@@ -1,0 +1,210 @@
+{
+  "profiles": {
+    "with_elderly": {
+      "en": [
+        "Keep walking blocks under 20 minutes and plan a seated rest every two stops.",
+        "Start before 09:00 so the busiest lakeside spots are seen while quiet.",
+        "Carry a light folding stool and a bottle of water; most free parks have benches but no shops."
+      ],
+      "zh": [
+        "每段步行控制在20分钟以内，每两个景点安排一次坐下休息。",
+        "尽量9点前出发，在人流高峰前看完最热门的湖边景点。",
+        "带一把轻便折叠凳和饮用水；免费公园多长椅但商铺少。"
+      ]
+    },
+    "with_children": {
+      "en": [
+        "Limit the day to three stops and include one indoor or interactive break.",
+        "Book the Songcheng show in advance and arrive 30 minutes before the doors open.",
+        "Bring snacks; the gap between West Lake and Songcheng has few family-friendly restaurants."
+      ],
+      "zh": [
+        "一天不超过三个景点，并安排一个室内或互动型休息点。",
+        "提前预订宋城演出票，提前30分钟到场。",
+        "随身带零食；西湖到宋城之间适合孩子的餐厅较少。"
+      ]
+    },
+    "couple": {
+      "en": [
+        "Sunrise at Broken Bridge and sunset at Leifeng Pagoda give the best light of the day.",
+        "Leave the midday hours for a tea house or a museum instead of walking in the sun.",
+        "An evening canal walk is quieter than the lakeside fountain crowd."
+      ],
+      "zh": [
+        "断桥日出与雷峰塔日落是一天中光线最好的两个时段。",
+        "正午高温时段安排茶馆或博物馆，避免暴晒步行。",
+        "夜晚的运河步道比湖滨喷泉一带更安静。"
+      ]
+    },
+    "solo": {
+      "en": [
+        "A compact route works better: two major sights, one tea stop, and one flexible hour.",
+        "Museums and art academies are free and easy to visit alone.",
+        "Keep the last slot open so you can follow a local recommendation."
+      ],
+      "zh": [
+        "路线可以更紧凑：两个主要景点、一个茶馆、一小时机动时间。",
+        "博物馆与美院展览免费，适合独自参观。",
+        "最后留一个空档，方便临时接受本地人的推荐。"
+      ]
+    }
+  },
+  "mobility": {
+    "standard": {
+      "en": [
+        "Public buses and taxis are both practical around West Lake."
+      ],
+      "zh": [
+        "西湖周边公交与打车都很方便。"
+      ]
+    },
+    "elderly": {
+      "en": [
+        "Prefer taxis or sightseeing carts between stops to avoid long walks.",
+        "Avoid Jiuxi Streams and the upper slopes of Longjing Village."
+      ],
+      "zh": [
+        "景点之间优先打车或坐景区电瓶车，减少长距离步行。",
+        "避免九溪烟树与龙井村的上坡路段。"
+      ]
+    },
+    "wheelchair": {
+      "en": [
+        "Choose step-free attractions: the provincial museum, Leifeng Pagoda, eastern Xixi and Xianghu.",
+        "Boat boarding at Three Pools has a short step; ask staff for the accessible ramp."
+      ],
+      "zh": [
+        "优先选择无障碍景点：浙江省博物馆、雷峰塔、西溪东区与湘湖。",
+        "三潭印月登船有一小段台阶，可请工作人员协助使用坡道。"
+      ]
+    },
+    "stroller": {
+      "en": [
+        "Lakeside promenades and museum floors are stroller-friendly; pagoda stairs are not.",
+        "Use the east gate of Xixi Wetland where the paths are widest."
+      ],
+      "zh": [
+        "湖边步道与博物馆适合婴儿车，古塔台阶不适合。",
+        "西溪湿地从东门进入，步道最宽。"
+      ]
+    }
+  },
+  "categories": {
+    "west_lake": {
+      "en": [
+        "Free, open all day, and best before 09:00 or after 17:00."
+      ],
+      "zh": [
+        "免费开放、全天可逛，9点前或17点后体验最佳。"
+      ]
+    },
+    "temple": {
+      "en": [
+        "Cover shoulders and knees; incense smoke can irritate children's eyes."
+      ],
+      "zh": [
+        "注意着装遮肩过膝；香火烟雾可能刺激孩子眼睛。"
+      ]
+    },
+    "pagoda": {
+      "en": [
+        "Check whether there is a lift before climbing; sunset slots are the busiest."
+      ],
+      "zh": [
+        "登塔前确认是否有电梯；日落时段最拥挤。"
+      ]
+    },
+    "theme_park": {
+      "en": [
+        "Shows have fixed times; plan the park visit around the main performance."
+      ],
+      "zh": [
+        "演出时间固定，园区游览应围绕主演出安排。"
+      ]
+    },
+    "wetland": {
+      "en": [
+        "Boat tickets are separate; the last boat usually leaves two hours before closing."
+      ],
+      "zh": [
+        "船票另购，末班船通常在闭园前两小时发出。"
+      ]
+    },
+    "street": {
+      "en": [
+        "Watch belongings in crowds; snack prices rise after 20:00."
+      ],
+      "zh": [
+        "人多时注意随身物品；20点后小吃价格会上涨。"
+      ]
+    },
+    "tea": {
+      "en": [
+        "Ask for the price per cup before sitting down; tasting is usually free."
+      ],
+      "zh": [
+        "落座前先问清每杯价格；品茶通常免费。"
+      ]
+    },
+    "canal": {
+      "en": [
+        "The promenade is flat and free; night cruise tickets sell out on weekends."
+      ],
+      "zh": [
+        "运河步道平坦免费；周末夜游船票容易售罄。"
+      ]
+    },
+    "historic": {
+      "en": [
+        "Shuttle buses may be required inside large heritage parks."
+      ],
+      "zh": [
+        "大型遗址公园内通常需要乘坐接驳车。"
+      ]
+    },
+    "lake": {
+      "en": [
+        "Sun protection is essential; shade is limited on open lakesides."
+      ],
+      "zh": [
+        "湖边遮阴少，务必做好防晒。"
+      ]
+    },
+    "nature": {
+      "en": [
+        "Trails can be slippery after rain; wear shoes with grip."
+      ],
+      "zh": [
+        "雨后步道湿滑，请穿防滑鞋。"
+      ]
+    },
+    "museum": {
+      "en": [
+        "Most museums are free with reservation and closed on Mondays."
+      ],
+      "zh": [
+        "多数博物馆免费预约，周一闭馆。"
+      ]
+    },
+    "river": {
+      "en": [
+        "Stay behind the railings during the tidal bore; never walk onto the mudflats."
+      ],
+      "zh": [
+        "观潮时站在护栏内，切勿走下江滩。"
+      ]
+    }
+  },
+  "general": {
+    "en": [
+      "Hangzhou rush hours are 07:30-09:00 and 17:00-18:30; avoid cross-district travel then.",
+      "Keep one indoor backup per day for rain or heat.",
+      "Most free parks have toilets and benches but few food options; carry water."
+    ],
+    "zh": [
+      "杭州早晚高峰约为7:30-9:00与17:00-18:30，跨区移动尽量避开。",
+      "每天预留一个室内备选点，应对下雨或高温。",
+      "免费公园多有厕所与长椅，但餐饮较少，请自带饮水。"
+    ]
+  }
+}

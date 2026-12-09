@@ -1,0 +1,839 @@
+{
+  "name": "AR landmark SmallResNet",
+  "version": 1,
+  "labels": [
+    "leifengta",
+    "lingyinsi",
+    "duanqiao",
+    "santanyinyue",
+    "liuheta",
+    "yuewangmiao",
+    "hefangjie",
+    "liangzhu"
+  ],
+  "classes": [
+    {
+      "key": "leifengta",
+      "en": "Leifeng Pagoda",
+      "zh": "雷峰塔"
+    },
+    {
+      "key": "lingyinsi",
+      "en": "Lingyin Temple",
+      "zh": "灵隐寺"
+    },
+    {
+      "key": "duanqiao",
+      "en": "Broken Bridge",
+      "zh": "断桥残雪"
+    },
+    {
+      "key": "santanyinyue",
+      "en": "Three Pools Mirroring the Moon",
+      "zh": "三潭印月"
+    },
+    {
+      "key": "liuheta",
+      "en": "Six Harmonies Pagoda",
+      "zh": "六和塔"
+    },
+    {
+      "key": "yuewangmiao",
+      "en": "Yue Fei Temple",
+      "zh": "岳王庙"
+    },
+    {
+      "key": "hefangjie",
+      "en": "Hefang Street",
+      "zh": "河坊街"
+    },
+    {
+      "key": "liangzhu",
+      "en": "Liangzhu Ancient City",
+      "zh": "良渚古城"
+    }
+  ],
+  "input_shape": [
+    3,
+    32,
+    32
+  ],
+  "channels": 12,
+  "blocks": 2,
+  "epochs": 16,
+  "batch_size": 32,
+  "learning_rate": 0.003,
+  "seed": 42,
+  "per_class": [
+    {
+      "key": "leifengta",
+      "en": "Leifeng Pagoda",
+      "zh": "雷峰塔",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "key": "lingyinsi",
+      "en": "Lingyin Temple",
+      "zh": "灵隐寺",
+      "precision": 0.9474,
+      "recall": 0.9,
+      "f1": 0.9231,
+      "support": 20
+    },
+    {
+      "key": "duanqiao",
+      "en": "Broken Bridge",
+      "zh": "断桥残雪",
+      "precision": 0.9091,
+      "recall": 1.0,
+      "f1": 0.9524,
+      "support": 20
+    },
+    {
+      "key": "santanyinyue",
+      "en": "Three Pools Mirroring the Moon",
+      "zh": "三潭印月",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "key": "liuheta",
+      "en": "Six Harmonies Pagoda",
+      "zh": "六和塔",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "key": "yuewangmiao",
+      "en": "Yue Fei Temple",
+      "zh": "岳王庙",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "key": "hefangjie",
+      "en": "Hefang Street",
+      "zh": "河坊街",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    },
+    {
+      "key": "liangzhu",
+      "en": "Liangzhu Ancient City",
+      "zh": "良渚古城",
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.9744,
+      "support": 20
+    }
+  ],
+  "train_samples": 640,
+  "test_samples": 160,
+  "accuracy": 0.9812,
+  "loss_history": [
+    2.07996,
+    1.98796,
+    1.88505,
+    1.66293,
+    1.31877,
+    0.94053,
+    0.92496,
+    1.09095,
+    0.67841,
+    0.41166,
+    1.6508,
+    1.40932,
+    0.89369,
+    0.48276,
+    0.32892,
+    0.2062
+  ],
+  "confusion_matrix": [
+    [
+      20,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      18,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      20,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      20,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      19
+    ]
+  ],
+  "pca": {
+    "points": [
+      {
+        "x": -58.565,
+        "y": -4.87,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -78.383,
+        "y": -14.355,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -72.821,
+        "y": -12.747,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -62.3,
+        "y": -8.756,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -68.32,
+        "y": -9.736,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -55.27,
+        "y": -5.813,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -44.196,
+        "y": 0.466,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -58.064,
+        "y": -5.335,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -63.318,
+        "y": -9.487,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -41.728,
+        "y": 2.93,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -55.055,
+        "y": -5.919,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": -37.912,
+        "y": 4.113,
+        "label": 0,
+        "key": "leifengta"
+      },
+      {
+        "x": 20.752,
+        "y": -0.041,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 12.443,
+        "y": -0.76,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 14.539,
+        "y": -3.223,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 12.984,
+        "y": -1.747,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 18.482,
+        "y": -2.496,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 15.957,
+        "y": -2.171,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 20.236,
+        "y": -1.596,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 12.446,
+        "y": -2.198,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 14.727,
+        "y": -2.73,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 13.246,
+        "y": -3.006,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 18.873,
+        "y": -0.951,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 13.369,
+        "y": -3.58,
+        "label": 1,
+        "key": "lingyinsi"
+      },
+      {
+        "x": 33.754,
+        "y": -2.939,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 32.888,
+        "y": -1.851,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 33.361,
+        "y": -2.437,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 34.306,
+        "y": -4.247,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 31.623,
+        "y": -0.85,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 33.312,
+        "y": -3.406,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 34.189,
+        "y": -3.971,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 34.027,
+        "y": -4.214,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 33.541,
+        "y": -4.013,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 34.3,
+        "y": -4.285,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 34.015,
+        "y": -3.63,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 34.095,
+        "y": -3.91,
+        "label": 2,
+        "key": "duanqiao"
+      },
+      {
+        "x": 29.901,
+        "y": -6.587,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 30.341,
+        "y": -6.529,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 29.445,
+        "y": -6.201,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 30.129,
+        "y": -6.637,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 28.857,
+        "y": -5.825,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 29.757,
+        "y": -6.623,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 29.634,
+        "y": -6.158,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 30.184,
+        "y": -7.094,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 29.48,
+        "y": -6.239,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 30.573,
+        "y": -7.189,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 31.015,
+        "y": -7.379,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 28.808,
+        "y": -4.702,
+        "label": 3,
+        "key": "santanyinyue"
+      },
+      {
+        "x": 2.19,
+        "y": 6.764,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 0.158,
+        "y": 7.129,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 1.967,
+        "y": 9.274,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 4.612,
+        "y": 4.016,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 3.553,
+        "y": 8.378,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 4.928,
+        "y": 5.71,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 3.993,
+        "y": 5.683,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 6.568,
+        "y": 5.17,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 3.305,
+        "y": 5.576,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 4.48,
+        "y": 7.871,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 1.896,
+        "y": 9.117,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": 1.952,
+        "y": 5.31,
+        "label": 4,
+        "key": "liuheta"
+      },
+      {
+        "x": -23.014,
+        "y": 0.939,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -22.674,
+        "y": 0.061,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -11.681,
+        "y": 5.508,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -25.067,
+        "y": 0.029,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -22.346,
+        "y": 0.798,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -25.34,
+        "y": 0.016,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -14.761,
+        "y": 2.049,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -13.423,
+        "y": 0.525,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -23.613,
+        "y": 1.606,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -16.03,
+        "y": 5.093,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -22.222,
+        "y": 1.479,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -9.465,
+        "y": 5.391,
+        "label": 5,
+        "key": "yuewangmiao"
+      },
+      {
+        "x": -9.922,
+        "y": 13.556,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -9.105,
+        "y": 13.779,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -10.276,
+        "y": 13.372,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -0.566,
+        "y": 14.505,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -1.542,
+        "y": 14.615,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": 1.637,
+        "y": 14.205,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -2.872,
+        "y": 13.797,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -3.777,
+        "y": 15.038,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -0.349,
+        "y": 16.538,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -8.521,
+        "y": 13.46,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -4.125,
+        "y": 15.251,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": -5.238,
+        "y": 15.351,
+        "label": 6,
+        "key": "hefangjie"
+      },
+      {
+        "x": 0.694,
+        "y": -6.247,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": -4.7,
+        "y": -7.71,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": -1.335,
+        "y": -7.352,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": 2.453,
+        "y": -5.78,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": 3.87,
+        "y": -2.754,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": -8.712,
+        "y": -5.129,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": -2.497,
+        "y": -5.431,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": 1.604,
+        "y": -6.188,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": 0.438,
+        "y": -6.913,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": 6.352,
+        "y": -2.754,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": -6.287,
+        "y": -3.838,
+        "label": 7,
+        "key": "liangzhu"
+      },
+      {
+        "x": -0.849,
+        "y": -5.94,
+        "label": 7,
+        "key": "liangzhu"
+      }
+    ],
+    "explained": [
+      0.8954,
+      0.0605
+    ]
+  },
+  "augmentation": [
+    "shift",
+    "scale",
+    "rotation",
+    "brightness",
+    "gaussian noise"
+  ],
+  "architecture": "Stem Conv3x3 -> ResidualBlock x2 -> GlobalAvgPool -> Dense -> Softmax",
+  "training_seconds": 119.58,
+  "generated_at": "2026-12-07T19:05:54Z",
+  "note": "Trained on procedurally drawn stylised landmark images; see Method page for limitations."
+}

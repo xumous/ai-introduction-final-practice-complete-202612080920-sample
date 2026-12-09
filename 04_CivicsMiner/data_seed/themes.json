@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "tech_nation",
+      "order": 1,
+      "name_en": "Serving the nation through science",
+      "name_zh": "科技报国",
+      "tagline_en": "Put professional knowledge at the service of the country and its people.",
+      "tagline_zh": "把专业所学用在国家与人民最需要的地方。",
+      "description_en": "Scientists such as Qian Xuesen, Deng Jiaxian and Hua Luogeng linked their personal ideals with the needs of the nation. Civic education asks students to see knowledge as a responsibility, not only a private asset.",
+      "description_zh": "钱学森、邓稼先、华罗庚等科学家把个人理想同国家需要紧紧连在一起。科技报国不是抽象口号，而是把专业能力转化为服务人民的具体行动。",
+      "keywords": [
+        "报国",
+        "祖国",
+        "国家",
+        "民族",
+        "人民",
+        "回国",
+        "归国",
+        "强国",
+        "使命",
+        "担当",
+        "奉献",
+        "服务"
+      ],
+      "color": "#9A3412",
+      "objective_en": "Understand how scientists connected personal growth with national needs.",
+      "objective_zh": "理解科学家如何把个人成长融入国家需要。",
+      "discussion": [
+        {
+          "en": "Why did so many scientists choose to return to a materially poorer country? What did they value most?",
+          "zh": "为什么许多科学家选择回到物质条件更艰苦的祖国？他们最看重的是什么？"
+        },
+        {
+          "en": "What does 'serving the nation through science' mean for a student who is not a scientist?",
+          "zh": "对一名不从事科研的学生来说，“科技报国”可以怎样落实？"
+        },
+        {
+          "en": "Can personal success and national contribution conflict? How should one choose?",
+          "zh": "个人成功与国家贡献会发生冲突吗？应当如何选择？"
+        }
+      ],
+      "activity_en": "Ask students to interview a family member about a job that serves the public, then connect the story to one scientist in the document.",
+      "activity_zh": "请学生采访一位家人，了解其工作中服务公众的部分，再与文档中的一位科学家故事建立联系。"
+    },
+    {
+      "id": "self_reliance",
+      "order": 2,
+      "name_en": "Self-reliance in core technology",
+      "name_zh": "自主创新",
+      "tagline_en": "Core technologies cannot be bought, begged for, or borrowed.",
+      "tagline_zh": "关键核心技术要不来、买不来、讨不来。",
+      "description_en": "From the Two Bombs, One Satellite program to the Yinhe supercomputer and Loongson chips, Chinese researchers chose independent design when technology was blocked. Self-reliance means learning openly while building one's own core competence.",
+      "description_zh": "从“两弹一星”到银河机、龙芯，中国科研人员在技术封锁面前选择自主设计。自主创新不是闭门造车，而是在开放学习中形成自己的核心竞争力。",
+      "keywords": [
+        "自主",
+        "独立自主",
+        "核心技术",
+        "封锁",
+        "卡脖子",
+        "自力更生",
+        "研制",
+        "创新",
+        "自主创新",
+        "国产",
+        "自主设计",
+        "国产化"
+      ],
+      "color": "#1D4ED8",
+      "objective_en": "Explain why independent innovation matters for national security and development.",
+      "objective_zh": "说明自主创新对国家发展与安全的意义。",
+      "discussion": [
+        {
+          "en": "Why is a bought technology not the same as a technology you can build yourself?",
+          "zh": "买来的技术为什么不等同于自己掌握的技术？"
+        },
+        {
+          "en": "How can a team stay open to learning while insisting on independent core technology?",
+          "zh": "团队如何在坚持自主核心技术的同时保持开放学习？"
+        },
+        {
+          "en": "Which 'choke-point' technology should young people pay attention to today?",
+          "zh": "今天的青年应当关注哪些“卡脖子”技术？"
+        }
+      ],
+      "activity_en": "Divide the class into groups and ask each group to trace one technology in the document from import dependence to independent design.",
+      "activity_zh": "分组梳理文档中的一项技术，从依赖进口到自主设计的关键步骤。"
+    },
+    {
+      "id": "perseverance",
+      "order": 3,
+      "name_en": "Perseverance in hardship",
+      "name_zh": "艰苦奋斗",
+      "tagline_en": "Great work is often done quietly, slowly, and under difficult conditions.",
+      "tagline_zh": "伟大的事业常常在艰苦、漫长而安静的坚持中完成。",
+      "description_en": "Deng Jiaxian worked for decades in anonymity; Guo Yonghuai gave his life; Loongson engineers kept improving a chip family for twenty years. Perseverance turns a slogan into a result.",
+      "description_zh": "邓稼先隐姓埋名数十年，郭永怀献出生命，龙芯团队持续改进芯片二十年。艰苦奋斗不是一时的热情，而是把目标坚持到结果出现。",
+      "keywords": [
+        "艰苦",
+        "隐姓埋名",
+        "戈壁",
+        "高原",
+        "坚持",
+        "奋斗",
+        "困难",
+        "牺牲",
+        "拼搏",
+        "几十年",
+        "失事",
+        "辐射"
+      ],
+      "color": "#B45309",
+      "objective_en": "Recognize the patience and resilience behind major scientific achievements.",
+      "objective_zh": "认识重大科技成就背后的耐心与韧性。",
+      "discussion": [
+        {
+          "en": "Deng Jiaxian's work was secret for 28 years. Is unrecognized effort still worthwhile? Why?",
+          "zh": "邓稼先的工作保密了二十八年。不被看见的努力是否仍然值得？为什么？"
+        },
+        {
+          "en": "What small habit helps a person keep going when progress is slow?",
+          "zh": "当进展缓慢时，哪些小习惯能帮助一个人坚持下去？"
+        },
+        {
+          "en": "How should a team support members who are exhausted or discouraged?",
+          "zh": "团队应当如何支持疲惫或受挫的成员？"
+        }
+      ],
+      "activity_en": "Ask students to write a one-week 'perseverance log' and compare it with one scientist's long project.",
+      "activity_zh": "让学生记录一周的“坚持日志”，并与一位科学家的长期项目作比较。"
+    },
+    {
+      "id": "teamwork",
+      "order": 4,
+      "name_en": "Collaboration and collective strength",
+      "name_zh": "协同攻关",
+      "tagline_en": "Big problems are solved by teams, not by lone heroes.",
+      "tagline_zh": "重大难题靠团队攻克，而不是靠孤胆英雄。",
+      "description_en": "The Two Bombs, One Satellite program, the Yinhe supercomputer and Beidou all required scientists, engineers, factories and users to work as one system. Collaboration is a technical skill as well as a virtue.",
+      "description_zh": "“两弹一星”、银河机、北斗导航都需要科学家、工程师、工厂和使用部门协同作战。协同既是道德品质，也是需要训练的专业能力。",
+      "keywords": [
+        "团队",
+        "协同",
+        "攻关",
+        "合作",
+        "集体",
+        "带领",
+        "共同",
+        "接力",
+        "协作",
+        "总体设计",
+        "联合"
+      ],
+      "color": "#0F766E",
+      "objective_en": "Value teamwork and understand how large projects coordinate many roles.",
+      "objective_zh": "体会团队合作的价值，理解大工程如何协调多种角色。",
+      "discussion": [
+        {
+          "en": "In a large project, who deserves credit: the chief designer or the whole team? Why?",
+          "zh": "在大工程中，功劳应归总设计师还是整个团队？为什么？"
+        },
+        {
+          "en": "What makes a team trust each other when the task is urgent and resources are limited?",
+          "zh": "任务紧急、资源有限时，团队靠什么建立信任？"
+        },
+        {
+          "en": "How can you contribute to a group project without taking the lead?",
+          "zh": "在小组项目中，不作为负责人时可以怎样作出贡献？"
+        }
+      ],
+      "activity_en": "Run a short group task where each student has one piece of information and the group must assemble the full timeline.",
+      "activity_zh": "开展一次小组任务：每人掌握一条信息，合作拼出完整时间线。"
+    },
+    {
+      "id": "scientific_integrity",
+      "order": 5,
+      "name_en": "Seeking truth with rigor",
+      "name_zh": "求真务实",
+      "tagline_en": "Science advances through evidence, verification, and honesty.",
+      "tagline_zh": "科学靠证据、验证与诚实前进。",
+      "description_en": "Qian Xuesen insisted on rigorous experiments; Wang Xuan tested prototypes repeatedly; Hua Luogeng checked methods in real workplaces. Scientific integrity means refusing to exaggerate results and being willing to correct oneself.",
+      "description_zh": "钱学森坚持严谨试验，王选反复验证样机，华罗庚到生产一线检验方法。求真务实意味着不夸大结论，也意味着勇于修正自己。",
+      "keywords": [
+        "严谨",
+        "求真",
+        "求证",
+        "实事求是",
+        "实验",
+        "数据",
+        "真理",
+        "科学精神",
+        "一丝不苟",
+        "严谨求实",
+        "检验",
+        "求真务实"
+      ],
+      "color": "#6D28D9",
+      "objective_en": "Practice evidence-based reasoning and honesty in reporting results.",
+      "objective_zh": "养成基于证据的推理习惯，如实报告结果。",
+      "discussion": [
+        {
+          "en": "Why is a negative result still valuable in science?",
+          "zh": "在科学研究中，为什么“失败的结果”仍然有价值？"
+        },
+        {
+          "en": "What should you do if your experiment does not support your favorite hypothesis?",
+          "zh": "如果实验结果不支持你最喜欢的假设，你会怎么做？"
+        },
+        {
+          "en": "How can students practice honesty in homework and group reports?",
+          "zh": "学生可以在作业和小组报告中怎样践行诚实？"
+        }
+      ],
+      "activity_en": "Give students a claim from the document and ask them to find two pieces of evidence and one possible counter-example.",
+      "activity_zh": "给出文档中的一个结论，请学生找出两条证据和一个可能的反例。"
+    }
+  ]
+}

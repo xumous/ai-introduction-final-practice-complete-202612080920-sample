@@ -1,0 +1,469 @@
+/* style.css —— “历史景点 AR 讲解员”的专属样式（通用外观来自 base.css）。
+ * 设计要点：
+ * 1. 主题是“取景器”：深色底 + 角标 + 扫描线，让 canvas 像相机取景框；
+ * 2. AR 信息层用半透明玻璃质感，压在画面左下角，不遮挡主体；
+ * 3. 卷积特征图用小方格热力图呈现：蓝=正响应，红=负响应，颜色即语义。
+ */
+
+/* ---------- 取景器 ---------- */
+.ar-frame { /* 取景器容器 */
+    position: relative; /* 让叠加层可以绝对定位 */
+    width: 100%; /* 自适应宽度 */
+    max-width: 420px; /* 不要过大，保持取景器比例 */
+    margin: 0 auto; /* 居中 */
+    aspect-ratio: 1 / 1; /* 正方形 */
+    border-radius: 14px; /* 圆角 */
+    overflow: hidden; /* 裁掉溢出的叠加层 */
+    background: #05070c; /* 深色底 */
+    border: 1px solid var(--line); /* 边框 */
+    box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.5); /* 内阴影，像镜头暗角 */
+}
+
+.ar-canvas { /* 画面本身 */
+    width: 100%;
+    height: 100%; /* 铺满容器 */
+    display: block; /* 去掉行内空隙 */
+    object-fit: cover; /* 保持比例填充 */
+}
+
+.ar-scan { /* 扫描线 */
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0; /* 从顶部开始 */
+    height: 34%; /* 光带高度 */
+    background: linear-gradient(180deg, rgba(14, 165, 233, 0) 0%, rgba(14, 165, 233, 0.18) 70%, rgba(255, 255, 255, 0.35) 100%); /* 渐隐光带 */
+    opacity: 0.45; /* 平时半透明 */
+    pointer-events: none; /* 不拦截交互 */
+}
+
+.ar-scan.run { /* 识别中 */
+    opacity: 1; /* 更亮 */
+    animation: scan 1.2s linear infinite; /* 上下扫描 */
+}
+
+@keyframes scan {
+    0% {
+        transform: translateY(-40%);
+    }
+    100% {
+        transform: translateY(320%);
+    }
+}
+
+/* 扫描动画 */
+
+.ar-corner { /* 四角取景框 */
+    position: absolute;
+    width: 22px;
+    height: 22px; /* 尺寸 */
+    border: 2px solid rgba(255, 255, 255, 0.75); /* 白色细线 */
+    pointer-events: none; /* 不拦截 */
+}
+
+.ar-corner.tl {
+    top: 10px;
+    left: 10px;
+    border-right: none;
+    border-bottom: none;
+}
+
+/* 左上 */
+.ar-corner.tr {
+    top: 10px;
+    right: 10px;
+    border-left: none;
+    border-bottom: none;
+}
+
+/* 右上 */
+.ar-corner.bl {
+    bottom: 10px;
+    left: 10px;
+    border-right: none;
+    border-top: none;
+}
+
+/* 左下 */
+.ar-corner.br {
+    bottom: 10px;
+    right: 10px;
+    border-left: none;
+    border-top: none;
+}
+
+/* 右下 */
+
+.ar-badge { /* 置信度角标 */
+    position: absolute;
+    top: 12px;
+    right: 38px; /* 右上角 */
+    padding: 3px 9px;
+    border-radius: 99px; /* 胶囊形 */
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff; /* 深底白字 */
+    font-size: 11.5px;
+    font-weight: 700; /* 字号 */
+    backdrop-filter: blur(4px); /* 毛玻璃 */
+}
+
+.ar-card { /* AR 信息层 */
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 12px; /* 压在画面底部 */
+    padding: 12px 14px; /* 内边距 */
+    border-radius: 12px; /* 圆角 */
+    background: linear-gradient(180deg, rgba(10, 16, 26, 0.55), rgba(10, 16, 26, 0.82)); /* 半透明渐变 */
+    border: 1px solid rgba(255, 255, 255, 0.18); /* 细描边 */
+    backdrop-filter: blur(10px); /* 毛玻璃 */
+    color: #f3f6fb; /* 文字提亮 */
+    animation: pop 0.25s ease; /* 弹出动画 */
+}
+
+.ar-kicker {
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.78;
+}
+
+/* 年代小字 */
+.ar-name {
+    font-size: 19px;
+    font-weight: 750;
+    margin-top: 2px;
+    letter-spacing: -0.01em;
+}
+
+/* 景点名 */
+.ar-meta {
+    font-size: 11.5px;
+    opacity: 0.8;
+    margin-top: 2px;
+}
+
+/* 位置 */
+.ar-poem {
+    font-size: 12px;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    font-family: var(--font);
+}
+
+/* 诗句 */
+
+.hidden-file {
+    display: none;
+}
+
+/* 隐藏原生文件输入 */
+
+/* ---------- 示例按钮 ---------- */
+.samples {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+/* 示例组 */
+.sample { /* 示例按钮 */
+    display: inline-flex;
+    align-items: center;
+    gap: 6px; /* 图标 + 文字 */
+    padding: 5px 10px;
+    border-radius: 99px;
+    border: 1px solid var(--line); /* 外观 */
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 11.5px; /* 文字 */
+    cursor: pointer;
+    transition: all 0.15s ease; /* 过渡 */
+}
+
+.sample:hover {
+    border-color: var(--accent);
+    color: var(--text);
+}
+
+/* 悬浮 */
+.sample.on {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-color: rgba(161, 98, 7, 0.4);
+}
+
+/* 选中 */
+.sample-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* 调色板圆点 */
+
+.swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    display: inline-block;
+    margin-right: 5px;
+    vertical-align: -1px;
+}
+
+/* 主色小块 */
+
+/* ---------- 识别结果 ---------- */
+.verdict { /* 成功结论块 */
+    padding: 12px 14px;
+    border-radius: 12px; /* 外观 */
+    background: var(--accent-soft);
+    border: 1px solid rgba(161, 98, 7, 0.35); /* 强调淡底 */
+}
+
+.verdict-name {
+    font-size: 20px;
+    font-weight: 750;
+    letter-spacing: -0.01em;
+}
+
+/* 景点名 */
+.verdict-meta {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+/* 置信度与耗时 */
+
+.warn-box { /* 低置信提示 */
+    padding: 12px 14px;
+    border-radius: 12px; /* 外观 */
+    background: rgba(240, 180, 41, 0.1);
+    border: 1px solid rgba(240, 180, 41, 0.34); /* 警示色 */
+    color: var(--warn); /* 文字色 */
+}
+
+.cand {
+    margin-bottom: 10px;
+}
+
+/* 候选行 */
+.cand .bar {
+    margin: 5px 0 3px;
+}
+
+/* 进度条间距 */
+
+/* ---------- 卷积热力图 ---------- */
+.conv-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    align-items: flex-start;
+}
+
+/* 三张图 + 说明 */
+.conv {
+    flex: none;
+}
+
+/* 单张特征图 */
+.conv-grid { /* 7×7 网格 */
+    display: grid;
+    grid-template-columns: repeat(7, 22px);
+    gap: 2px;
+    margin-top: 6px; /* 七列 */
+}
+
+.conv-grid span {
+    width: 22px;
+    height: 22px;
+    border-radius: 4px;
+    display: block;
+}
+
+/* 单个响应格 */
+.conv-meta {
+    flex: 1;
+    min-width: 220px;
+}
+
+/* 说明区 */
+
+/* ---------- 景点图鉴 ---------- */
+.atlas-card {
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+/* 可点卡片 */
+.atlas-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* 悬浮 */
+.atlas-head {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* 卡片头部 */
+.atlas-swatch {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    flex: none;
+    border: 1px solid var(--line);
+}
+
+/* 调色板方块 */
+
+/* ---------- 详情弹窗内容 ---------- */
+.story-block h4 {
+    margin: 16px 0 6px;
+    font-size: 13px;
+    color: var(--text);
+}
+
+/* 小标题 */
+.story-block p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12.8px;
+    line-height: 1.75;
+}
+
+/* 正文 */
+.poem {
+    padding: 10px 12px;
+    border-left: 3px solid var(--accent);
+    background: var(--surface-2);
+    border-radius: 8px;
+}
+
+/* 诗词块 */
+.poem-title {
+    font-size: 11.5px;
+    color: var(--faint);
+    margin-bottom: 4px;
+}
+
+/* 诗题 */
+.poem-line {
+    font-size: 13.5px;
+    line-height: 1.9;
+    color: var(--text);
+}
+
+/* 诗句 */
+.anecdotes {
+    margin: 0;
+    padding-left: 18px;
+    color: var(--muted);
+    font-size: 12.8px;
+    line-height: 1.8;
+}
+
+/* 典故列表 */
+
+/* ---------- 历史时间线 ---------- */
+.timeline {
+    position: relative;
+    padding-left: 18px;
+}
+
+/* 时间线 */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 4px;
+    bottom: 4px;
+    width: 1px;
+    background: var(--line);
+}
+
+/* 竖线 */
+.tl-item {
+    position: relative;
+    padding: 0 0 16px 6px;
+}
+
+/* 单条 */
+.tl-item::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 5px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+/* 圆点 */
+.tl-item .t {
+    font-size: 11.5px;
+    color: var(--faint);
+}
+
+/* 时间 */
+.tl-item .c {
+    font-size: 12.8px;
+    color: var(--text);
+    margin-top: 2px;
+}
+
+/* 内容 */
+
+/* ---------- 管理端通用 ---------- */
+.user-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex: none;
+}
+
+/* 头像 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 平板 */
+    .ar-frame {
+        max-width: 360px;
+    }
+
+    /* 取景器略小 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .ar-frame {
+        max-width: 100%;
+    }
+
+    /* 占满宽度 */
+    .conv-grid {
+        grid-template-columns: repeat(7, 18px);
+    }
+
+    /* 格子缩小 */
+    .conv-grid span {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* 格子缩小 */
+}

@@ -1,0 +1,40 @@
+{
+  "num": 8,
+  "folder": "08_MindCare",
+  "app_name": "MindCare",
+  "app_id": "mind_care",
+  "title_en": "MindCare Companion",
+  "title_zh": "心理健康陪伴机器人",
+  "tagline_en": "An empathetic listener that notices risk and offers grounded next steps.",
+  "tagline_zh": "以共情对话引导倾诉，识别风险并给出可靠的心理疏导资源。",
+  "port": 47115,
+  "accent": "#BE185D",
+  "brand": "MC",
+  "domain": "medical",
+  "default_view": "chat",
+  "summary_en": "A CBT-informed conversational agent for student anxiety. Empathetic templates, sentiment and risk classifiers, and a safety escalation protocol work together; it never claims to replace professional care.",
+  "summary_zh": "面向大学生焦虑情绪的 CBT 取向对话智能体：共情回应模板、情感与风险分类器、安全升级流程协同工作，并明确不替代专业医疗。",
+  "features_en": [
+    "Empathetic dialogue with CBT prompts",
+    "Sentiment and risk level detection",
+    "Mood diary and trend chart",
+    "Grounding exercises",
+    "Emergency resource panel",
+    "Privacy notice and data control"
+  ],
+  "features_zh": [
+    "共情对话与 CBT 引导",
+    "情感与风险等级识别",
+    "心情日记与趋势图",
+    "接地练习",
+    "紧急资源面板",
+    "隐私说明与数据控制"
+  ],
+  "ai_methods": [
+    "SVM / Naive Bayes sentiment",
+    "Decision Tree risk triage",
+    "Retrieval + template dialogue",
+    "N-gram response generation",
+    "Knowledge-based CBT rules"
+  ]
+}

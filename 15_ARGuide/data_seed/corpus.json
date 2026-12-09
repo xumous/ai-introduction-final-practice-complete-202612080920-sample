@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "corpus-leifengta",
+      "landmark": "leifengta",
+      "text": "Leifeng Pagoda 雷峰塔 was first built in 977 by King Qian Chu of Wuyue to enshrine a Buddha relic. The original tower collapsed in 1924 and the present five-storey octagonal tower opened in 2002 above the excavated Song foundation. The Legend of the White Snake imprisons Lady White Snake beneath the pagoda. 雷峰塔始建于公元 977 年，由吴越国王钱俶为供奉佛舍利而建，1924 年倒塌，2002 年在宋代塔基上重建为五层八角塔。《白蛇传》中白娘子被法海镇于塔下。"
+    },
+    {
+      "id": "corpus-lingyinsi",
+      "landmark": "lingyinsi",
+      "text": "Lingyin Temple 灵隐寺 was founded in 328 AD by the Indian monk Huili and is one of China's most important Chan Buddhist monasteries. Its Hall of Mahavira houses a 24.8-metre camphor-wood Buddha, and the Feilai Feng limestone cliff preserves more than three hundred Buddhist carvings. 灵隐寺由印度僧人慧理于公元 328 年创建，是江南重要禅宗丛林；大雄宝殿供奉 24.8 米香樟木释迦牟尼像，飞来峰保存三百余尊佛教造像。"
+    },
+    {
+      "id": "corpus-duanqiao",
+      "landmark": "duanqiao",
+      "text": "Broken Bridge 断桥 is a single-arch stone bridge on the Bai Causeway at the northern shore of West Lake. Its name comes from the way melting snow divides the white causeway into what looks like two broken sections. It is the legendary meeting place of Xu Xian and Lady White Snake. 断桥位于西湖北岸白堤，是单孔石拱桥；雪后桥面融雪使白堤远望似断，因而得名，也是许仙与白娘子相遇的传说地点。"
+    },
+    {
+      "id": "corpus-santanyinyue",
+      "landmark": "santanyinyue",
+      "text": "Three Pools Mirroring the Moon 三潭印月 consists of three stone lanterns built on the orders of Su Shi in 1089 as boundary markers after he dredged West Lake. On Mid-Autumn night candles inside the lanterns shine through five holes and multiply the moon's reflection across the water. The scene appears on the one-yuan banknote. 三潭印月源于苏轼 1089 年疏浚西湖时设立的三座石塔界标，明代改筑为石灯塔；中秋夜塔内烛光从小孔透出，与月影交叠。该景印在一元人民币背面。"
+    },
+    {
+      "id": "corpus-liuheta",
+      "landmark": "liuheta",
+      "text": "Six Harmonies Pagoda 六和塔 was built in 970 by King Qian Chu to calm the Qiantang tidal bore and guide river boats. The brick core dates from the original structure while the thirteen timber eaves were rebuilt in 1165. Its name refers to six Buddhist harmonies and its eaves carry one hundred and four iron bells. 六和塔由吴越国王钱俶于公元 970 年建造，用于镇江潮、引夜航；砖心为原构，十三层木檐于 1165 年重建。塔名取自佛教六和，檐角挂一百零四只铁铃。"
+    },
+    {
+      "id": "corpus-yuewangmiao",
+      "landmark": "yuewangmiao",
+      "text": "Yue Fei Temple 岳王庙 was founded in 1221 to honour the Southern Song general Yue Fei, who was executed in 1142 after false accusations. The complex contains his tomb, a stele corridor and a 4.5-metre statue. Four iron figures of the officials blamed for his death kneel before the tomb. 岳王庙始建于 1221 年，纪念 1142 年蒙冤遇害的南宋名将岳飞；庙内有岳飞墓、碑廊与 4.5 米坐像，墓前跪着四尊铁铸奸臣像。"
+    },
+    {
+      "id": "corpus-hefangjie",
+      "landmark": "hefangjie",
+      "text": "Hefang Street 河坊街 formed part of the Southern Song imperial thoroughfare near the palace and has been Hangzhou's commercial heart for centuries. Restored as a pedestrian street in 2002, it preserves grey-tiled shophouses, red lanterns and historic brands such as the Hu Qing Yu Tang pharmacy. 河坊街是南宋御街的组成部分，靠近皇城，历代为杭州商业中心；2002 年修复为步行街，保留灰瓦商铺、红灯笼以及胡庆余堂等老字号。"
+    },
+    {
+      "id": "corpus-liangzhu",
+      "landmark": "liangzhu",
+      "text": "Liangzhu Ancient City 良渚古城 is a Neolithic walled city of about 3300 to 2300 BC with an advanced water-management system of moats and dams. Its people produced ritual jade cong and bi objects. The site became a UNESCO World Heritage Site in 2019 and the David Chipperfield-designed museum displays its jade and pottery. 良渚古城是约公元前 3300 至 2300 年的新石器时代水城，拥有壕沟与水坝系统，出土玉琮、玉璧等礼器；2019 年列入世界遗产，良渚博物院由大卫·奇普菲尔德设计。"
+    },
+    {
+      "id": "corpus-guide",
+      "landmark": "guide",
+      "text": "This offline heritage guide uses a small residual convolutional neural network trained on stylised landmark drawings to recognise eight Hangzhou landmarks: Leifeng Pagoda, Lingyin Temple, Broken Bridge, Three Pools Mirroring the Moon, Six Harmonies Pagoda, Yue Fei Temple, Hefang Street and Liangzhu Ancient City. 本离线讲解器使用小型残差卷积网络识别八处杭州景点：雷峰塔、灵隐寺、断桥残雪、三潭印月、六和塔、岳王庙、河坊街与良渚古城。"
+    }
+  ]
+}

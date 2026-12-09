@@ -1,0 +1,456 @@
+/* style.css —— 学术论文阅读助手（项目 02）专属样式。
+ *
+ * 设计思路：
+ * 1. 复用 base.css 的设计变量（--accent / --surface 等）与基础组件，只补充本项目独有的块；
+ * 2. 论文阅读界面以“文字密度”为核心：正文宽度、行高、引用块样式都要可读；
+ * 3. 思维导图用 SVG，节点悬停与选中用强调色区分；
+ * 4. 1080px 与 760px 两个断点下不横向滚动、不重叠（侧边栏收窄、网格降列）。
+ */
+
+/* ------------------------------------------------------------ 论文输入区 */
+.paper-editor { /* 论文正文编辑框 */
+    width: 100%; /* 占满卡片宽度 */
+    min-height: 230px; /* 至少十行，方便粘贴 */
+    font-family: var(--mono); /* 等宽字体，便于对照原文 */
+    font-size: 12.5px; /* 小一号，容纳更多文字 */
+    line-height: 1.65; /* 行距放宽，长时间阅读不累 */
+    resize: vertical; /* 只允许纵向拉伸 */
+}
+
+.editor-foot { /* 输入区底部信息条 */
+    display: flex; /* 两端对齐布局 */
+    justify-content: space-between; /* 左侧字符数、右侧统计 */
+    gap: 10px; /* 中间留白 */
+    margin-top: 6px; /* 与输入框的间距 */
+    color: var(--faint); /* 弱化文字颜色 */
+    font-size: 11.5px; /* 小字 */
+}
+
+/* ------------------------------------------------------------ 顶部摘要卡 */
+.hero { /* 一句话总结区 */
+    position: relative; /* 作为装饰渐变的定位父级 */
+    padding: 22px 24px; /* 内边距 */
+    margin-bottom: 16px; /* 与下方标签页的间距 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 14px; /* 圆角 */
+    background: radial-gradient(700px 240px at 12% -10%, var(--accent-soft), transparent 70%), var(--surface); /* 左上角淡色光晕 */
+    overflow: hidden; /* 裁掉溢出的渐变 */
+}
+
+.hero-title { /* 总结正文 */
+    font-size: 16px; /* 比正文稍大 */
+    line-height: 1.6; /* 行高 */
+    max-width: 900px; /* 限制行宽，提升可读性 */
+}
+
+.stat-strip { /* 统计条 */
+    display: flex; /* 横向排列 */
+    flex-wrap: wrap; /* 允许换行 */
+    gap: 18px; /* 卡片间距 */
+    margin-top: 16px; /* 与标题的间距 */
+}
+
+.stat-mini .k { /* 统计项名称 */
+    color: var(--faint); /* 弱化 */
+    font-size: 11px; /* 小字 */
+    letter-spacing: 0.02em; /* 轻微字距 */
+}
+
+.stat-mini .v { /* 统计项数值 */
+    font-size: 15px; /* 略大于正文 */
+    font-weight: 650; /* 半粗体 */
+    font-variant-numeric: tabular-nums; /* 数字等宽，避免跳动 */
+}
+
+/* ------------------------------------------------------------ 标签页 */
+.tabs { /* 结果标签栏 */
+    display: flex; /* 横向 */
+    gap: 4px; /* 间隙 */
+    padding: 4px; /* 内边距（形成“胶囊槽”） */
+    margin-bottom: 16px; /* 与内容的间距 */
+    background: var(--surface-2); /* 底色 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 11px; /* 圆角 */
+    overflow-x: auto; /* 窄屏可横向滚动但不会撑破布局 */
+}
+
+.tabs button { /* 单个标签 */
+    flex: none; /* 不压缩 */
+    padding: 7px 16px; /* 内边距 */
+    border: none; /* 去掉默认边框 */
+    border-radius: 8px; /* 圆角 */
+    background: transparent; /* 透明背景 */
+    color: var(--muted); /* 未选中文字色 */
+    font-size: 13px; /* 字号 */
+    cursor: pointer; /* 手型光标 */
+    transition: background 0.15s ease, color 0.15s ease; /* 平滑过渡 */
+}
+
+.tabs button:hover {
+    color: var(--text);
+}
+
+/* 悬停提亮 */
+
+.tabs button.on { /* 选中态 */
+    background: var(--accent-soft); /* 强调淡底 */
+    color: var(--accent); /* 强调色文字 */
+    font-weight: 600; /* 加粗 */
+}
+
+/* ------------------------------------------------------------ 摘要正文 */
+.prose { /* 带简单富文本的段落容器 */
+    font-size: 13.5px; /* 正文大小 */
+    line-height: 1.75; /* 宽松行距 */
+    color: var(--text); /* 主文字色 */
+    word-break: break-word; /* 长单词换行 */
+}
+
+.prose b { /* 模板里的粗体小标题 */
+    color: var(--accent); /* 用强调色区分结构 */
+}
+
+/* ------------------------------------------------------------ 贡献列表 */
+.contrib { /* 一条贡献 */
+    padding: 12px 0; /* 上下内边距 */
+    border-top: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.contrib:first-of-type {
+    border-top: none;
+}
+
+/* 第一条不需要分隔线 */
+
+.contrib-head { /* 贡献头部信息行 */
+    display: flex; /* 横向 */
+    align-items: center; /* 垂直居中 */
+    gap: 8px; /* 间隙 */
+    margin-bottom: 8px; /* 与引用块的间距 */
+}
+
+.contrib-head .num { /* 序号圆点 */
+    width: 22px; /* 宽 */
+    height: 22px; /* 高 */
+    border-radius: 50%; /* 圆形 */
+    display: grid; /* 网格居中 */
+    place-items: center; /* 文本居中 */
+    background: var(--accent); /* 强调色底 */
+    color: #fff; /* 白字 */
+    font-size: 11.5px; /* 小字 */
+    font-weight: 700; /* 粗体 */
+}
+
+.quote { /* 原文引用块 */
+    margin: 0 0 6px; /* 只留下方间距 */
+    padding: 10px 14px; /* 内边距 */
+    border-left: 3px solid var(--accent); /* 左侧强调竖线 */
+    background: var(--surface-2); /* 浅底 */
+    border-radius: 0 8px 8px 0; /* 右侧圆角 */
+    font-size: 13px; /* 字号 */
+    line-height: 1.7; /* 行距 */
+    color: var(--text); /* 正文色 */
+}
+
+/* ------------------------------------------------------------ 方法流程 */
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* 纵向步骤列表 */
+
+.step { /* 单个步骤 */
+    display: flex; /* 编号 + 内容 */
+    gap: 12px; /* 间距 */
+    align-items: flex-start; /* 顶部对齐 */
+}
+
+.step-no { /* 步骤编号 */
+    flex: none; /* 不压缩 */
+    width: 26px; /* 宽 */
+    height: 26px; /* 高 */
+    border-radius: 8px; /* 圆角方块 */
+    display: grid; /* 居中 */
+    place-items: center; /* 内容居中 */
+    background: var(--accent-soft); /* 淡底 */
+    color: var(--accent); /* 强调色 */
+    font-weight: 700; /* 粗体 */
+    font-size: 12px; /* 字号 */
+}
+
+.step-title {
+    font-weight: 620;
+    font-size: 13.5px;
+    margin-bottom: 3px;
+}
+
+/* 步骤标题 */
+
+.step-body {
+    color: var(--muted);
+    font-size: 12.5px;
+    line-height: 1.65;
+}
+
+/* 步骤正文 */
+
+.tiny-chip {
+    padding: 1px 6px;
+    font-size: 10px;
+}
+
+/* 更小的标签 */
+
+/* ------------------------------------------------------------ 局限 / 金句 */
+.limit {
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--line-soft);
+}
+
+/* 一条局限 */
+.limit:last-child {
+    border-bottom: none;
+}
+
+/* 去掉最后一条的分隔线 */
+
+.quote-grid { /* 金句网格 */
+    display: grid; /* 网格布局 */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); /* 自适应列宽 */
+    gap: 12px; /* 间距 */
+}
+
+.quote-card { /* 单张金句卡 */
+    padding: 14px; /* 内边距 */
+    background: var(--surface-2); /* 浅底 */
+    border: 1px solid var(--line-soft); /* 细边框 */
+    border-radius: 11px; /* 圆角 */
+}
+
+.quote-card .q-text { /* 引文正文 */
+    font-size: 13px; /* 字号 */
+    line-height: 1.7; /* 行距 */
+    font-style: italic; /* 斜体表示引用 */
+}
+
+/* ------------------------------------------------------------ 思维导图 */
+.mindmap { /* 导图容器 */
+    width: 100%; /* 占满卡片 */
+    background: radial-gradient(600px 320px at 50% 45%, var(--accent-soft), transparent 72%), var(--bg-2); /* 中心淡光晕 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 12px; /* 圆角 */
+    padding: 6px; /* 内边距 */
+}
+
+.mind-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* SVG 自适应宽度 */
+
+.mm-link {
+    stroke: var(--line);
+    stroke-width: 1.1;
+}
+
+/* 连线默认色 */
+.mm-link.lvl1 {
+    stroke: var(--accent);
+    opacity: 0.55;
+    stroke-width: 1.6;
+}
+
+/* 根到分支的连线用强调色 */
+
+.mm-node circle {
+    fill: var(--surface-3);
+    stroke: var(--line);
+    stroke-width: 1.2;
+}
+
+/* 节点圆 */
+.mm-node.lvl0 circle {
+    fill: var(--accent);
+    stroke: var(--accent);
+}
+
+/* 根节点实心 */
+.mm-node.lvl1 circle {
+    fill: var(--accent-soft);
+    stroke: var(--accent);
+}
+
+/* 分支节点淡底 */
+.mm-node text {
+    fill: var(--text);
+    font-size: 11px;
+}
+
+/* 节点文字 */
+.mm-node.lvl0 text {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* 根文字更大 */
+.mm-node .mm-cite {
+    fill: var(--accent-2);
+    font-size: 9px;
+}
+
+/* 引用角标 */
+.mm-node {
+    cursor: pointer;
+}
+
+/* 可点击 */
+.mm-node:hover circle {
+    stroke: var(--accent-2);
+    stroke-width: 2;
+}
+
+/* 悬停提示 */
+.mm-node.on circle {
+    stroke: var(--accent-2);
+    stroke-width: 2.4;
+    fill: var(--accent-soft);
+}
+
+/* 选中态 */
+
+.sec-row { /* 小节概览行 */
+    display: flex; /* 两端对齐 */
+    justify-content: space-between; /* 左右分布 */
+    padding: 7px 0; /* 上下间距 */
+    border-bottom: 1px dashed var(--line-soft); /* 分隔线 */
+    font-size: 12.5px; /* 字号 */
+}
+
+.sec-row:last-child {
+    border-bottom: none;
+}
+
+/* 最后一行无分隔线 */
+
+/* ------------------------------------------------------------ 术语表 */
+.term-card { /* 术语卡 */
+    padding: 12px 14px; /* 内边距 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 11px; /* 圆角 */
+    background: var(--surface-2); /* 浅底 */
+    transition: border-color 0.15s ease, transform 0.15s ease; /* 悬停过渡 */
+}
+
+.term-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* 悬停微动 */
+
+.term-name {
+    font-weight: 650;
+    font-size: 13.5px;
+}
+
+/* 术语名 */
+
+/* ------------------------------------------------------------ 引用卡片 */
+.cite-card { /* 问答引用卡 */
+    padding: 12px 14px; /* 内边距 */
+    margin-bottom: 10px; /* 卡间距 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-left: 3px solid var(--accent); /* 左侧强调线 */
+    border-radius: 0 10px 10px 0; /* 右侧圆角 */
+    background: var(--surface-2); /* 浅底 */
+}
+
+.cite-card .bar {
+    height: 6px;
+}
+
+/* 进度条细一点 */
+
+/* ------------------------------------------------------------ 用户单元格 */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 头像 + 文字 */
+
+.user-avatar { /* 头像方块 */
+    width: 28px; /* 宽 */
+    height: 28px; /* 高 */
+    border-radius: 8px; /* 圆角 */
+    display: grid; /* 居中 */
+    place-items: center; /* 内容居中 */
+    background: var(--accent-soft); /* 淡底 */
+    color: var(--accent); /* 强调色字 */
+    font-weight: 700; /* 粗体 */
+    font-size: 12px; /* 字号 */
+    flex: none; /* 不压缩 */
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+/* 表格右侧操作组 */
+
+/* ------------------------------------------------------------ 响应式 */
+@media (max-width: 1080px) {
+    /* 中等屏幕 */
+    .grid.side {
+        grid-template-columns: 1fr;
+    }
+
+    /* 主次栏改为单列 */
+    .grid.cols-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 四列改两列 */
+    .hero-title {
+        font-size: 15px;
+    }
+
+    /* 标题略小 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 / 窄窗口 */
+    .tabs {
+        flex-wrap: nowrap;
+    }
+
+    /* 保持单行可滚动 */
+    .grid.cols-2, .grid.cols-3, .grid.cols-4 {
+        grid-template-columns: 1fr;
+    }
+
+    /* 全部单列 */
+    .stat-strip {
+        gap: 12px;
+    }
+
+    /* 统计条更紧凑 */
+    .quote-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 金句单列 */
+    .paper-editor {
+        min-height: 180px;
+    }
+
+    /* 编辑框降低高度 */
+}

@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "key": "cough_fever",
+      "expected_department": "respiratory",
+      "label_en": "Cough and fever for three days",
+      "label_zh": "咳嗽发热三天",
+      "symptoms_en": "I have had a cough with yellow phlegm and a fever around 38.2 C for three days. My chest feels tight when I climb stairs.",
+      "symptoms_zh": "我咳嗽三天了，有黄痰，体温大约 38.2 度，上楼梯时觉得胸口发闷。",
+      "duration_days": 3,
+      "severity": "moderate",
+      "age_group": "adult"
+    },
+    {
+      "key": "stomach_pain",
+      "expected_department": "gastroenterology",
+      "label_en": "Stomach pain and nausea after meals",
+      "label_zh": "饭后胃痛恶心",
+      "symptoms_en": "For the past week I get stomach pain and nausea after meals, with acid reflux at night. I also feel bloated.",
+      "symptoms_zh": "最近一周饭后胃痛、恶心，晚上反酸，还总是胃胀。",
+      "duration_days": 7,
+      "severity": "moderate",
+      "age_group": "adult"
+    },
+    {
+      "key": "child_fever",
+      "expected_department": "pediatrics",
+      "label_en": "Two-year-old with fever",
+      "label_zh": "两岁宝宝发热",
+      "symptoms_en": "My two-year-old has had a fever of 38.8 C since last night, is coughing and does not want to eat. She is still drinking water.",
+      "symptoms_zh": "我家两岁宝宝从昨晚开始发热 38.8 度，有点咳嗽，不太想吃饭，但还愿意喝水。",
+      "duration_days": 1,
+      "severity": "moderate",
+      "age_group": "child"
+    },
+    {
+      "key": "rash_itch",
+      "expected_department": "dermatology",
+      "label_en": "Itchy rash on both arms",
+      "label_zh": "双臂瘙痒皮疹",
+      "symptoms_en": "An itchy red rash appeared on both arms after I tried a new laundry detergent. There is no breathing difficulty.",
+      "symptoms_zh": "换了新的洗衣液后两条手臂起了发痒的红疹，没有呼吸困难。",
+      "duration_days": 2,
+      "severity": "mild",
+      "age_group": "adult"
+    },
+    {
+      "key": "back_pain",
+      "expected_department": "orthopedics",
+      "label_en": "Lower back pain after lifting",
+      "label_zh": "搬东西后腰痛",
+      "symptoms_en": "I hurt my lower back while lifting boxes two days ago. It hurts when I bend forward, and my right leg feels a little numb.",
+      "symptoms_zh": "两天前搬箱子时闪到腰，弯腰时很痛，右腿还有点发麻。",
+      "duration_days": 2,
+      "severity": "moderate",
+      "age_group": "adult"
+    },
+    {
+      "key": "headache_dizzy",
+      "expected_department": "neurology",
+      "label_en": "Recurrent headache and dizziness",
+      "label_zh": "反复头痛头晕",
+      "symptoms_en": "For a month I have had headaches three or four times a week, with dizziness and poor sleep. No fever and no weakness on one side.",
+      "symptoms_zh": "一个月来每周头痛三四次，伴有头晕和睡眠不好。没有发热，也没有一侧无力。",
+      "duration_days": 30,
+      "severity": "mild",
+      "age_group": "senior"
+    },
+    {
+      "key": "chest_pain_emergency",
+      "expected_department": "emergency",
+      "label_en": "Chest pain with sweating",
+      "label_zh": "胸痛伴冷汗",
+      "symptoms_en": "Since 40 minutes ago I have had heavy chest pain spreading to my left arm, with sweating and shortness of breath.",
+      "symptoms_zh": "40 分钟前开始胸口压榨样疼痛，放射到左臂，伴冷汗和呼吸困难。",
+      "duration_days": 0,
+      "severity": "severe",
+      "age_group": "senior"
+    }
+  ]
+}

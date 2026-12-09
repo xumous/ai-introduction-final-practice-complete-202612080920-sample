@@ -1,0 +1,721 @@
+{
+  "meta": {
+    "eighteen_incompatibilities_categories": 18,
+    "nineteen_antagonisms_categories": 9,
+    "note_en": "Pairs are stored explicitly so the forward-chaining rule engine can derive a violation for any herb combination.",
+    "note_zh": "把每一对禁忌显式存成规则，前向推理引擎才能对任意药对推导出违规事实。"
+  },
+  "incompatibilities": [
+    {
+      "id": "fan_01",
+      "a": "gancao",
+      "b": "gansui",
+      "canonical_zh": "甘草反甘遂",
+      "canonical_en": "Licorice is incompatible with kansui",
+      "note_zh": "十八反：藻戟遂芫俱战草。甘草与甘遂同用可能增强毒性并引起剧烈泻下。",
+      "note_en": "Eighteen incompatibilities: licorice conflicts with sargassum, euphorbia, kansui and genkwa. Licorice with kansui may increase toxicity and cause severe purgation."
+    },
+    {
+      "id": "fan_02",
+      "a": "gancao",
+      "b": "daji",
+      "canonical_zh": "甘草反大戟",
+      "canonical_en": "Licorice is incompatible with euphorbia",
+      "note_zh": "十八反：甘草与大戟同用可能加重毒性反应。",
+      "note_en": "Eighteen incompatibilities: licorice with euphorbia may intensify toxic reactions."
+    },
+    {
+      "id": "fan_03",
+      "a": "gancao",
+      "b": "haizao",
+      "canonical_zh": "甘草反海藻",
+      "canonical_en": "Licorice is incompatible with sargassum",
+      "note_zh": "十八反：甘草与海藻同用属传统配伍禁忌，现代应避免。",
+      "note_en": "Eighteen incompatibilities: licorice with sargassum is a classical prohibited pair and should be avoided in modern practice."
+    },
+    {
+      "id": "fan_04",
+      "a": "gancao",
+      "b": "yuanhua",
+      "canonical_zh": "甘草反芫花",
+      "canonical_en": "Licorice is incompatible with genkwa",
+      "note_zh": "十八反：甘草与芫花同用可能增强毒性。",
+      "note_en": "Eighteen incompatibilities: licorice with genkwa may increase toxicity."
+    },
+    {
+      "id": "fan_05",
+      "a": "fuzi",
+      "b": "banxia",
+      "canonical_zh": "乌头反半夏",
+      "canonical_en": "Aconite is incompatible with pinellia",
+      "note_zh": "十八反：半蒌贝蔹及攻乌。附子（乌头类）与半夏同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: pinellia, trichosanthes, fritillary, ampelopsis and bletilla conflict with aconite. Prepared aconite with pinellia is prohibited."
+    },
+    {
+      "id": "fan_06",
+      "a": "fuzi",
+      "b": "gualou",
+      "canonical_zh": "乌头反瓜蒌",
+      "canonical_en": "Aconite is incompatible with trichosanthes",
+      "note_zh": "十八反：附子与瓜蒌同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: prepared aconite with trichosanthes is prohibited."
+    },
+    {
+      "id": "fan_07",
+      "a": "fuzi",
+      "b": "zhebeimu",
+      "canonical_zh": "乌头反贝母",
+      "canonical_en": "Aconite is incompatible with fritillary",
+      "note_zh": "十八反：附子与浙贝母同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: prepared aconite with Zhejiang fritillary is prohibited."
+    },
+    {
+      "id": "fan_08",
+      "a": "fuzi",
+      "b": "chuanbeimu",
+      "canonical_zh": "乌头反贝母",
+      "canonical_en": "Aconite is incompatible with fritillary",
+      "note_zh": "十八反：附子与川贝母同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: prepared aconite with Sichuan fritillary is prohibited."
+    },
+    {
+      "id": "fan_09",
+      "a": "fuzi",
+      "b": "bailian",
+      "canonical_zh": "乌头反白蔹",
+      "canonical_en": "Aconite is incompatible with ampelopsis",
+      "note_zh": "十八反：附子与白蔹同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: prepared aconite with ampelopsis is prohibited."
+    },
+    {
+      "id": "fan_10",
+      "a": "fuzi",
+      "b": "baiji",
+      "canonical_zh": "乌头反白及",
+      "canonical_en": "Aconite is incompatible with bletilla",
+      "note_zh": "十八反：附子与白及同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: prepared aconite with bletilla is prohibited."
+    },
+    {
+      "id": "fan_11",
+      "a": "chuanwu",
+      "b": "banxia",
+      "canonical_zh": "川乌反半夏",
+      "canonical_en": "Sichuan aconite is incompatible with pinellia",
+      "note_zh": "十八反：川乌与半夏同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: Sichuan aconite with pinellia is prohibited."
+    },
+    {
+      "id": "fan_12",
+      "a": "chuanwu",
+      "b": "gualou",
+      "canonical_zh": "川乌反瓜蒌",
+      "canonical_en": "Sichuan aconite is incompatible with trichosanthes",
+      "note_zh": "十八反：川乌与瓜蒌同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: Sichuan aconite with trichosanthes is prohibited."
+    },
+    {
+      "id": "fan_13",
+      "a": "chuanwu",
+      "b": "zhebeimu",
+      "canonical_zh": "川乌反贝母",
+      "canonical_en": "Sichuan aconite is incompatible with fritillary",
+      "note_zh": "十八反：川乌与浙贝母同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: Sichuan aconite with Zhejiang fritillary is prohibited."
+    },
+    {
+      "id": "fan_14",
+      "a": "chuanwu",
+      "b": "chuanbeimu",
+      "canonical_zh": "川乌反贝母",
+      "canonical_en": "Sichuan aconite is incompatible with fritillary",
+      "note_zh": "十八反：川乌与川贝母同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: Sichuan aconite with Sichuan fritillary is prohibited."
+    },
+    {
+      "id": "fan_15",
+      "a": "chuanwu",
+      "b": "bailian",
+      "canonical_zh": "川乌反白蔹",
+      "canonical_en": "Sichuan aconite is incompatible with ampelopsis",
+      "note_zh": "十八反：川乌与白蔹同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: Sichuan aconite with ampelopsis is prohibited."
+    },
+    {
+      "id": "fan_16",
+      "a": "chuanwu",
+      "b": "baiji",
+      "canonical_zh": "川乌反白及",
+      "canonical_en": "Sichuan aconite is incompatible with bletilla",
+      "note_zh": "十八反：川乌与白及同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: Sichuan aconite with bletilla is prohibited."
+    },
+    {
+      "id": "fan_17",
+      "a": "caowu",
+      "b": "banxia",
+      "canonical_zh": "草乌反半夏",
+      "canonical_en": "Wild aconite is incompatible with pinellia",
+      "note_zh": "十八反：草乌与半夏同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: wild aconite with pinellia is prohibited."
+    },
+    {
+      "id": "fan_18",
+      "a": "caowu",
+      "b": "gualou",
+      "canonical_zh": "草乌反瓜蒌",
+      "canonical_en": "Wild aconite is incompatible with trichosanthes",
+      "note_zh": "十八反：草乌与瓜蒌同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: wild aconite with trichosanthes is prohibited."
+    },
+    {
+      "id": "fan_19",
+      "a": "caowu",
+      "b": "zhebeimu",
+      "canonical_zh": "草乌反贝母",
+      "canonical_en": "Wild aconite is incompatible with fritillary",
+      "note_zh": "十八反：草乌与浙贝母同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: wild aconite with Zhejiang fritillary is prohibited."
+    },
+    {
+      "id": "fan_20",
+      "a": "caowu",
+      "b": "chuanbeimu",
+      "canonical_zh": "草乌反贝母",
+      "canonical_en": "Wild aconite is incompatible with fritillary",
+      "note_zh": "十八反：草乌与川贝母同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: wild aconite with Sichuan fritillary is prohibited."
+    },
+    {
+      "id": "fan_21",
+      "a": "caowu",
+      "b": "bailian",
+      "canonical_zh": "草乌反白蔹",
+      "canonical_en": "Wild aconite is incompatible with ampelopsis",
+      "note_zh": "十八反：草乌与白蔹同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: wild aconite with ampelopsis is prohibited."
+    },
+    {
+      "id": "fan_22",
+      "a": "caowu",
+      "b": "baiji",
+      "canonical_zh": "草乌反白及",
+      "canonical_en": "Wild aconite is incompatible with bletilla",
+      "note_zh": "十八反：草乌与白及同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: wild aconite with bletilla is prohibited."
+    },
+    {
+      "id": "fan_23",
+      "a": "lilu",
+      "b": "renshen",
+      "canonical_zh": "藜芦反人参",
+      "canonical_en": "Veratrum is incompatible with ginseng",
+      "note_zh": "十八反：诸参辛芍叛藜芦。藜芦与人参同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: ginseng, adenophora, salvia, scrophularia, asarum and peony conflict with veratrum. Veratrum with ginseng is prohibited."
+    },
+    {
+      "id": "fan_24",
+      "a": "lilu",
+      "b": "shashen",
+      "canonical_zh": "藜芦反沙参",
+      "canonical_en": "Veratrum is incompatible with adenophora",
+      "note_zh": "十八反：藜芦与沙参同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: veratrum with adenophora is prohibited."
+    },
+    {
+      "id": "fan_25",
+      "a": "lilu",
+      "b": "danshen",
+      "canonical_zh": "藜芦反丹参",
+      "canonical_en": "Veratrum is incompatible with salvia",
+      "note_zh": "十八反：藜芦与丹参同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: veratrum with salvia is prohibited."
+    },
+    {
+      "id": "fan_26",
+      "a": "lilu",
+      "b": "xuanshen",
+      "canonical_zh": "藜芦反玄参",
+      "canonical_en": "Veratrum is incompatible with scrophularia",
+      "note_zh": "十八反：藜芦与玄参同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: veratrum with scrophularia is prohibited."
+    },
+    {
+      "id": "fan_27",
+      "a": "lilu",
+      "b": "xixin",
+      "canonical_zh": "藜芦反细辛",
+      "canonical_en": "Veratrum is incompatible with asarum",
+      "note_zh": "十八反：藜芦与细辛同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: veratrum with asarum is prohibited."
+    },
+    {
+      "id": "fan_28",
+      "a": "lilu",
+      "b": "baishao",
+      "canonical_zh": "藜芦反芍药",
+      "canonical_en": "Veratrum is incompatible with peony",
+      "note_zh": "十八反：藜芦与白芍同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: veratrum with white peony is prohibited."
+    },
+    {
+      "id": "fan_29",
+      "a": "lilu",
+      "b": "chishao",
+      "canonical_zh": "藜芦反芍药",
+      "canonical_en": "Veratrum is incompatible with peony",
+      "note_zh": "十八反：藜芦与赤芍同用属禁忌。",
+      "note_en": "Eighteen incompatibilities: veratrum with red peony is prohibited."
+    }
+  ],
+  "antagonisms": [
+    {
+      "id": "wei_01",
+      "a": "liuhuang",
+      "b": "puning",
+      "canonical_zh": "硫黄畏朴硝",
+      "canonical_en": "Sulfur is antagonized by crude mirabilite",
+      "note_zh": "十九畏：硫黄畏朴硝，同用可能产生不良反应。",
+      "note_en": "Nineteen antagonisms: sulfur is antagonized by crude mirabilite; the pair may cause adverse reactions."
+    },
+    {
+      "id": "wei_02",
+      "a": "shuiyin",
+      "b": "pishuang",
+      "canonical_zh": "水银畏砒霜",
+      "canonical_en": "Mercury is antagonized by arsenic",
+      "note_zh": "十九畏：水银畏砒霜，两者均为剧毒，现代禁用。",
+      "note_en": "Nineteen antagonisms: mercury is antagonized by arsenic; both are highly toxic and prohibited in modern practice."
+    },
+    {
+      "id": "wei_03",
+      "a": "langdu",
+      "b": "mituoseng",
+      "canonical_zh": "狼毒畏密陀僧",
+      "canonical_en": "Euphorbia fischeriana is antagonized by litharge",
+      "note_zh": "十九畏：狼毒畏密陀僧。",
+      "note_en": "Nineteen antagonisms: Euphorbia fischeriana is antagonized by litharge."
+    },
+    {
+      "id": "wei_04",
+      "a": "badou",
+      "b": "qianniuzi",
+      "canonical_zh": "巴豆畏牵牛",
+      "canonical_en": "Croton is antagonized by morning glory seed",
+      "note_zh": "十九畏：巴豆畏牵牛子，峻下药同用风险极高。",
+      "note_en": "Nineteen antagonisms: croton is antagonized by morning glory seed; combining harsh purgatives is extremely risky."
+    },
+    {
+      "id": "wei_05",
+      "a": "dingxiang",
+      "b": "yujin",
+      "canonical_zh": "丁香畏郁金",
+      "canonical_en": "Clove is antagonized by curcuma",
+      "note_zh": "十九畏：丁香畏郁金，属传统配伍禁忌。",
+      "note_en": "Nineteen antagonisms: clove is antagonized by curcuma, a classical prohibited pair."
+    },
+    {
+      "id": "wei_06",
+      "a": "chuanwu",
+      "b": "shuiniujiao",
+      "canonical_zh": "川乌畏犀角",
+      "canonical_en": "Sichuan aconite is antagonized by rhinoceros horn",
+      "note_zh": "十九畏：川乌畏犀角；现代以水牛角代犀角，仍应避免同用。",
+      "note_en": "Nineteen antagonisms: Sichuan aconite is antagonized by rhinoceros horn; buffalo horn is the modern substitute and should still be separated."
+    },
+    {
+      "id": "wei_07",
+      "a": "caowu",
+      "b": "shuiniujiao",
+      "canonical_zh": "草乌畏犀角",
+      "canonical_en": "Wild aconite is antagonized by rhinoceros horn",
+      "note_zh": "十九畏：草乌畏犀角；现代以水牛角代犀角，仍应避免同用。",
+      "note_en": "Nineteen antagonisms: wild aconite is antagonized by rhinoceros horn; buffalo horn is the modern substitute and should still be separated."
+    },
+    {
+      "id": "wei_08",
+      "a": "mangxiao",
+      "b": "sanleng",
+      "canonical_zh": "牙硝畏三棱",
+      "canonical_en": "Mirabilite is antagonized by sparganium",
+      "note_zh": "十九畏：牙硝（芒硝）畏三棱。",
+      "note_en": "Nineteen antagonisms: mirabilite (tooth-salt) is antagonized by sparganium."
+    },
+    {
+      "id": "wei_09",
+      "a": "rougui",
+      "b": "chishizhi",
+      "canonical_zh": "官桂畏赤石脂",
+      "canonical_en": "Cinnamon bark is antagonized by halloysite",
+      "note_zh": "十九畏：官桂（肉桂）畏赤石脂。",
+      "note_en": "Nineteen antagonisms: cinnamon bark (official cassia) is antagonized by halloysite."
+    },
+    {
+      "id": "wei_10",
+      "a": "renshen",
+      "b": "wulingzhi",
+      "canonical_zh": "人参畏五灵脂",
+      "canonical_en": "Ginseng is antagonized by trogopterus dung",
+      "note_zh": "十九畏：人参畏五灵脂，传统认为同用会削弱补气作用。",
+      "note_en": "Nineteen antagonisms: ginseng is antagonized by trogopterus dung; the pair is traditionally thought to weaken qi-tonifying effects."
+    }
+  ],
+  "pregnancy_cautions": [
+    {
+      "id": "preg_01",
+      "herb": "taoren",
+      "severity": "caution",
+      "note_zh": "桃仁活血祛瘀，孕妇慎用。",
+      "note_en": "Peach seed invigorates blood and dispels stasis; use with caution in pregnancy."
+    },
+    {
+      "id": "preg_02",
+      "herb": "honghua",
+      "severity": "caution",
+      "note_zh": "红花活血通经，孕妇慎用。",
+      "note_en": "Safflower invigorates blood and opens menstruation; use with caution in pregnancy."
+    },
+    {
+      "id": "preg_03",
+      "herb": "dahuang",
+      "severity": "caution",
+      "note_zh": "大黄泻下攻积，孕妇慎用。",
+      "note_en": "Rhubarb is a purgative; use with caution in pregnancy."
+    },
+    {
+      "id": "preg_04",
+      "herb": "mangxiao",
+      "severity": "caution",
+      "note_zh": "芒硝泻下软坚，孕妇慎用。",
+      "note_en": "Mirabilite purges and softens; use with caution in pregnancy."
+    },
+    {
+      "id": "preg_05",
+      "herb": "sanleng",
+      "severity": "forbidden",
+      "note_zh": "三棱破血行气，孕妇禁用。",
+      "note_en": "Sparganium breaks blood stasis; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_06",
+      "herb": "ezhu",
+      "severity": "forbidden",
+      "note_zh": "莪术破血消积，孕妇禁用。",
+      "note_en": "Curcuma breaks blood stasis; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_07",
+      "herb": "fuzi",
+      "severity": "forbidden",
+      "note_zh": "附子大热有毒，孕妇禁用。",
+      "note_en": "Prepared aconite is hot and toxic; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_08",
+      "herb": "banxia",
+      "severity": "caution",
+      "note_zh": "半夏辛温有毒，孕妇慎用。",
+      "note_en": "Pinellia is warm and toxic; use with caution in pregnancy."
+    },
+    {
+      "id": "preg_09",
+      "herb": "gansui",
+      "severity": "forbidden",
+      "note_zh": "甘遂峻下逐水，孕妇禁用。",
+      "note_en": "Kansui is a harsh water-driving purgative; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_10",
+      "herb": "yuanhua",
+      "severity": "forbidden",
+      "note_zh": "芫花峻下逐水，孕妇禁用。",
+      "note_en": "Genkwa is a harsh water-driving purgative; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_11",
+      "herb": "daji",
+      "severity": "forbidden",
+      "note_zh": "大戟峻下逐水，孕妇禁用。",
+      "note_en": "Euphorbia is a harsh water-driving purgative; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_12",
+      "herb": "badou",
+      "severity": "forbidden",
+      "note_zh": "巴豆峻下冷积，孕妇禁用。",
+      "note_en": "Croton is a harsh purgative; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_13",
+      "herb": "chuanwu",
+      "severity": "forbidden",
+      "note_zh": "川乌有大毒，孕妇禁用。",
+      "note_en": "Sichuan aconite is highly toxic; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_14",
+      "herb": "caowu",
+      "severity": "forbidden",
+      "note_zh": "草乌有大毒，孕妇禁用。",
+      "note_en": "Wild aconite is highly toxic; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_15",
+      "herb": "lilu",
+      "severity": "forbidden",
+      "note_zh": "藜芦有毒，孕妇禁用。",
+      "note_en": "Veratrum is toxic; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_16",
+      "herb": "shuiyin",
+      "severity": "forbidden",
+      "note_zh": "水银为剧毒重金属，孕妇禁用。",
+      "note_en": "Mercury is a highly toxic heavy metal; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_17",
+      "herb": "pishuang",
+      "severity": "forbidden",
+      "note_zh": "砒霜为剧毒砷化物，孕妇禁用。",
+      "note_en": "Arsenic trioxide is a highly toxic arsenical; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_18",
+      "herb": "qianniuzi",
+      "severity": "forbidden",
+      "note_zh": "牵牛子峻下逐水，孕妇禁用。",
+      "note_en": "Morning glory seed is a harsh water-driving purgative; contraindicated in pregnancy."
+    },
+    {
+      "id": "preg_19",
+      "herb": "wulingzhi",
+      "severity": "caution",
+      "note_zh": "五灵脂活血化瘀，孕妇慎用。",
+      "note_en": "Trogopterus dung invigorates blood; use with caution in pregnancy."
+    },
+    {
+      "id": "preg_20",
+      "herb": "niuxi",
+      "severity": "caution",
+      "note_zh": "牛膝引血下行，孕妇慎用。",
+      "note_en": "Achyranthes directs blood downward; use with caution in pregnancy."
+    },
+    {
+      "id": "preg_21",
+      "herb": "rougui",
+      "severity": "caution",
+      "note_zh": "肉桂大热，孕妇慎用。",
+      "note_en": "Cinnamon bark is very hot; use with caution in pregnancy."
+    },
+    {
+      "id": "preg_22",
+      "herb": "dingxiang",
+      "severity": "caution",
+      "note_zh": "丁香辛温，孕妇慎用。",
+      "note_en": "Clove is warm and pungent; use with caution in pregnancy."
+    }
+  ],
+  "overdose_limits": [
+    {
+      "id": "od_01",
+      "herb": "xixin",
+      "max_dose_g": 3,
+      "note_zh": "细辛现代药典用量 1-3 g；超量可能引起神经系统与心血管毒性。",
+      "note_en": "Modern pharmacopoeia limits asarum to 1-3 g; overdose may cause neurological and cardiovascular toxicity."
+    },
+    {
+      "id": "od_02",
+      "herb": "fuzi",
+      "max_dose_g": 15,
+      "note_zh": "附子有毒，常用 3-15 g，必须先煎 60 分钟以上。",
+      "note_en": "Prepared aconite is toxic; usual range 3-15 g and it must be pre-decocted for at least 60 minutes."
+    },
+    {
+      "id": "od_03",
+      "herb": "mahuang",
+      "max_dose_g": 10,
+      "note_zh": "麻黄常用 2-10 g，超量易致心悸、血压升高。",
+      "note_en": "Ephedra is usually 2-10 g; overdose may cause palpitations and raised blood pressure."
+    },
+    {
+      "id": "od_04",
+      "herb": "banxia",
+      "max_dose_g": 9,
+      "note_zh": "半夏常用 3-9 g，须用制品；生半夏毒性大。",
+      "note_en": "Pinellia is usually 3-9 g and must be processed; raw pinellia is highly toxic."
+    },
+    {
+      "id": "od_05",
+      "herb": "gansui",
+      "max_dose_g": 1.5,
+      "note_zh": "甘遂有毒，常用 0.5-1.5 g，多入丸散。",
+      "note_en": "Kansui is toxic; usual range 0.5-1.5 g, often in pills or powder."
+    },
+    {
+      "id": "od_06",
+      "herb": "yuanhua",
+      "max_dose_g": 1.5,
+      "note_zh": "芫花有毒，常用 0.5-1.5 g。",
+      "note_en": "Genkwa is toxic; usual range 0.5-1.5 g."
+    },
+    {
+      "id": "od_07",
+      "herb": "daji",
+      "max_dose_g": 1.5,
+      "note_zh": "大戟有毒，常用 0.5-1.5 g。",
+      "note_en": "Euphorbia is toxic; usual range 0.5-1.5 g."
+    },
+    {
+      "id": "od_08",
+      "herb": "badou",
+      "max_dose_g": 0.3,
+      "note_zh": "巴豆有大毒，内服 0.1-0.3 g，多入丸散。",
+      "note_en": "Croton is highly toxic; internal dose 0.1-0.3 g, usually in pills or powder."
+    },
+    {
+      "id": "od_09",
+      "herb": "chuanwu",
+      "max_dose_g": 3,
+      "note_zh": "川乌有大毒，常用 1.5-3 g，必须先煎。",
+      "note_en": "Sichuan aconite is highly toxic; usual range 1.5-3 g and must be pre-decocted."
+    },
+    {
+      "id": "od_10",
+      "herb": "caowu",
+      "max_dose_g": 3,
+      "note_zh": "草乌有大毒，常用 1.5-3 g，必须先煎。",
+      "note_en": "Wild aconite is highly toxic; usual range 1.5-3 g and must be pre-decocted."
+    },
+    {
+      "id": "od_11",
+      "herb": "lilu",
+      "max_dose_g": 1.5,
+      "note_zh": "藜芦有毒，常用 0.3-1.5 g。",
+      "note_en": "Veratrum is toxic; usual range 0.3-1.5 g."
+    },
+    {
+      "id": "od_12",
+      "herb": "liuhuang",
+      "max_dose_g": 3,
+      "note_zh": "硫黄内服 1-3 g，多入丸散，不可久服。",
+      "note_en": "Sulfur is taken internally at 1-3 g, usually in pills or powder, and not for prolonged use."
+    },
+    {
+      "id": "od_13",
+      "herb": "shuiyin",
+      "max_dose_g": 0.1,
+      "note_zh": "水银剧毒，现代临床禁用。",
+      "note_en": "Mercury is highly toxic and prohibited in modern clinical practice."
+    },
+    {
+      "id": "od_14",
+      "herb": "pishuang",
+      "max_dose_g": 0.01,
+      "note_zh": "砒霜剧毒，现代严格管制，仅限特殊治疗。",
+      "note_en": "Arsenic trioxide is highly toxic and strictly regulated; reserved for special treatments."
+    },
+    {
+      "id": "od_15",
+      "herb": "langdu",
+      "max_dose_g": 1.5,
+      "note_zh": "狼毒有毒，常用 0.5-1.5 g。",
+      "note_en": "Euphorbia fischeriana is toxic; usual range 0.5-1.5 g."
+    },
+    {
+      "id": "od_16",
+      "herb": "mituoseng",
+      "max_dose_g": 3,
+      "note_zh": "密陀僧含铅，内服 0.3-1 g，现代多外用。",
+      "note_en": "Litharge contains lead; internal dose 0.3-1 g, mostly used externally today."
+    },
+    {
+      "id": "od_17",
+      "herb": "dahuang",
+      "max_dose_g": 15,
+      "note_zh": "大黄常用 3-15 g，泻下不宜久煎。",
+      "note_en": "Rhubarb is usually 3-15 g; for purgation it should not be decocted for long."
+    },
+    {
+      "id": "od_18",
+      "herb": "mangxiao",
+      "max_dose_g": 12,
+      "note_zh": "芒硝常用 6-12 g，冲入药汁溶化。",
+      "note_en": "Mirabilite is usually 6-12 g and is dissolved in the strained decoction."
+    },
+    {
+      "id": "od_19",
+      "herb": "gancao",
+      "max_dose_g": 10,
+      "note_zh": "甘草常用 2-10 g，长期大剂量可致水钠潴留。",
+      "note_en": "Licorice is usually 2-10 g; long-term high doses may cause sodium and water retention."
+    },
+    {
+      "id": "od_20",
+      "herb": "rougui",
+      "max_dose_g": 5,
+      "note_zh": "肉桂常用 1-5 g，宜后下或焗服。",
+      "note_en": "Cinnamon bark is usually 1-5 g and is added near the end or taken infused."
+    },
+    {
+      "id": "od_21",
+      "herb": "qianniuzi",
+      "max_dose_g": 6,
+      "note_zh": "牵牛子常用 3-6 g，有毒。",
+      "note_en": "Morning glory seed is usually 3-6 g and is toxic."
+    },
+    {
+      "id": "od_22",
+      "herb": "taoren",
+      "max_dose_g": 12,
+      "note_zh": "桃仁常用 5-12 g，打碎入煎。",
+      "note_en": "Peach seed is usually 5-12 g and should be crushed before decoction."
+    },
+    {
+      "id": "od_23",
+      "herb": "honghua",
+      "max_dose_g": 10,
+      "note_zh": "红花常用 3-10 g。",
+      "note_en": "Safflower is usually 3-10 g."
+    },
+    {
+      "id": "od_24",
+      "herb": "renshen",
+      "max_dose_g": 9,
+      "note_zh": "人参常用 3-9 g，另煎兑服。",
+      "note_en": "Ginseng is usually 3-9 g and is decocted separately before mixing."
+    }
+  ],
+  "scoring_rules": [
+    {
+      "id": "score_nb",
+      "weight": 0.6,
+      "label_zh": "朴素贝叶斯后验概率",
+      "label_en": "Naive Bayes posterior"
+    },
+    {
+      "id": "score_coverage",
+      "weight": 0.25,
+      "label_zh": "症状覆盖率",
+      "label_en": "Symptom coverage"
+    },
+    {
+      "id": "score_pattern",
+      "weight": 0.15,
+      "label_zh": "舌象/脉象匹配",
+      "label_en": "Tongue and pulse match"
+    },
+    {
+      "id": "score_tongue_bonus",
+      "bonus": 0.5,
+      "label_zh": "舌象命中加成",
+      "label_en": "Tongue match bonus"
+    },
+    {
+      "id": "score_pulse_bonus",
+      "bonus": 0.5,
+      "label_zh": "脉象命中加成",
+      "label_en": "Pulse match bonus"
+    }
+  ]
+}

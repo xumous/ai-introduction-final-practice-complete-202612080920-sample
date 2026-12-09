@@ -1,0 +1,53 @@
+{
+  "trained_at": "2026-12-08",
+  "mastery": {
+    "accuracy": 0.7604,
+    "train_accuracy": 0.7708,
+    "samples": 2400,
+    "features": [
+      "accuracy",
+      "recent_accuracy",
+      "avg_difficulty",
+      "hard_accuracy",
+      "streak",
+      "coverage"
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "irt": {
+    "accuracy": 0.725,
+    "brier": 0.1825,
+    "samples": 2200,
+    "temperature": 1.15
+  },
+  "routing": {
+    "accuracy": 0.9625,
+    "samples": 2400,
+    "features": [
+      "mastery_band",
+      "weak_topic",
+      "recent_accuracy",
+      "streak",
+      "avg_difficulty"
+    ]
+  },
+  "clusters": {
+    "inertia": 501.3068,
+    "sizes": [
+      631,
+      659,
+      1110
+    ],
+    "labels": [
+      "support",
+      "steady",
+      "advanced"
+    ]
+  },
+  "note": "Synthetic data generated from an IRT model with fixed seeds; fully reproducible and offline."
+}

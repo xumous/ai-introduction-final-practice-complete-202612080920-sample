@@ -1,0 +1,40 @@
+{
+  "num": 1,
+  "folder": "01_CodeTutor",
+  "app_name": "CodeTutor",
+  "app_id": "code_tutor",
+  "title_en": "Code Tutor Agent",
+  "title_zh": "代码导师智能体",
+  "tagline_en": "Reads your error log, locates the bug, and teaches instead of answering.",
+  "tagline_zh": "读取错误日志、定位问题，用教学口吻引导你自己改对代码。",
+  "port": 47101,
+  "accent": "#4F46E5",
+  "brand": "CT",
+  "domain": "education",
+  "default_view": "tutor",
+  "summary_en": "An offline teaching agent for PTA-style programming practice. It parses Python/Java error logs and source snippets, classifies the error type with a decision tree, retrieves the relevant concept from a knowledge graph, and replies with Socratic hints rather than the final answer.",
+  "summary_zh": "面向 PTA 等编程练习场景的离线教学智能体：解析 Python/Java 错误日志与代码片段，用决策树判断错误类型，从知识图谱检索相关概念，以苏格拉底式提示引导修改，而不是直接给答案。",
+  "features_en": [
+    "Error-log parser with line/column extraction",
+    "Decision-tree error classifier with explainable path",
+    "Socratic hint ladder (3 levels)",
+    "Python concept knowledge graph",
+    "Session history and teacher-style feedback",
+    "Admin: user management, audit, data export"
+  ],
+  "features_zh": [
+    "错误日志解析（提取行号/列号/异常类型）",
+    "决策树错误分类与可解释路径",
+    "三级苏格拉底提示阶梯",
+    "Python 概念知识图谱",
+    "会话历史与教学式反馈",
+    "管理端：用户管理、审计、数据导出"
+  ],
+  "ai_methods": [
+    "Decision Tree (CART, Gini)",
+    "Knowledge Graph reasoning",
+    "Heuristic search over hint space",
+    "TF-IDF retrieval + n-gram local language model",
+    "Rule-based static analysis"
+  ]
+}

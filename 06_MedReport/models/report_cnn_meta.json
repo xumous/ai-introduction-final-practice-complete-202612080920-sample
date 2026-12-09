@@ -1,0 +1,109 @@
+{
+  "name": "medreport-report-cnn",
+  "task": "report layout classification",
+  "classes": [
+    "chest_ct",
+    "abdominal_ct",
+    "head_ct",
+    "unreadable"
+  ],
+  "labels": {
+    "chest_ct": {
+      "en": "Chest CT layout",
+      "zh": "胸部 CT 版式"
+    },
+    "abdominal_ct": {
+      "en": "Abdominal CT layout",
+      "zh": "腹部 CT 版式"
+    },
+    "head_ct": {
+      "en": "Head CT layout",
+      "zh": "头颅 CT 版式"
+    },
+    "unreadable": {
+      "en": "Unreadable / poor quality",
+      "zh": "不可读 / 图像质量差"
+    }
+  },
+  "in_shape": [
+    1,
+    32,
+    32
+  ],
+  "samples": 680,
+  "train_samples": 544,
+  "test_samples": 136,
+  "per_class": 170,
+  "epochs": 8,
+  "batch_size": 16,
+  "learning_rate": 0.012,
+  "accuracy": 1.0,
+  "train_accuracy": 1.0,
+  "confusion": [
+    [
+      36,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      32,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      36,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      32
+    ]
+  ],
+  "report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 36
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 32
+    },
+    "2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 36
+    },
+    "3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 32
+    },
+    "accuracy": 1.0
+  },
+  "loss_history": [
+    0.8743,
+    0.1871,
+    0.0367,
+    0.0076,
+    0.0031,
+    0.0023,
+    0.0016,
+    0.0017
+  ],
+  "training_seconds": 11.9,
+  "weights_bytes": 30735,
+  "trained_at": "2026-12-07T17:19:10Z",
+  "method": "SmallCNN (im2col convolution, ReLU, max-pooling, softmax), PyTorch-free NumPy implementation"
+}

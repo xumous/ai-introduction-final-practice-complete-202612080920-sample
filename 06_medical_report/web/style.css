@@ -1,0 +1,254 @@
+/* style.css —— “医疗报告解读助手”专属样式。
+ *
+ * 设计目标：
+ * 1. 解读台：左侧输入 + 示例，右侧结果，长结果内部滚动，避免页面来回跳；
+ * 2. 医疗场景的“安全优先”视觉：紧急信息用红色块 + 左侧粗边框，免责声明用虚线灰底常驻；
+ * 3. 解析表紧凑化（不做大留白），让用户一眼能核对“指标 / 数值 / 范围 / 状态”。
+ */
+
+/* ---------- 解读台布局 ---------- */
+.interpret-grid { /* 解读网格 */
+    display: grid; /* 网格布局 */
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); /* 左窄右宽 */
+    gap: 16px; /* 间距 */
+    align-items: start; /* 顶部对齐 */
+}
+
+.result-col { /* 结果列 */
+    position: sticky; /* 吸顶 */
+    top: 82px; /* 顶栏下方 */
+    max-height: calc(100vh - 104px); /* 限高 */
+    overflow-y: auto; /* 内部滚动 */
+}
+
+/* ---------- 编辑器：医学文本较长，给一个中等高度 ---------- */
+.editor { /* 文本域 */
+    width: 100%; /* 占满 */
+    min-height: 130px; /* 默认高度 */
+    padding: 11px 12px; /* 内边距 */
+    background: var(--bg-2); /* 深色底 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    color: var(--text); /* 字色 */
+    font-family: var(--mono); /* 等宽，便于对齐数值 */
+    font-size: 12.5px; /* 字号 */
+    line-height: 1.65; /* 行高 */
+    resize: vertical; /* 纵向缩放 */
+    outline: none; /* 自绘焦点 */
+}
+
+.editor:focus { /* 聚焦 */
+    border-color: var(--accent); /* 强调边框 */
+    box-shadow: 0 0 0 3px var(--accent-soft); /* 光晕 */
+}
+
+.editor.med {
+    min-height: 220px;
+}
+
+/* 中等高度 */
+
+/* ---------- 示例卡片 ---------- */
+.example { /* 单个示例 */
+    padding: 10px 12px; /* 内边距 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    background: var(--surface-2); /* 淡底 */
+    margin-bottom: 8px; /* 间距 */
+    cursor: pointer; /* 可点击 */
+    transition: border-color 0.15s ease, background 0.15s ease; /* 过渡 */
+}
+
+.example:hover { /* 悬浮 */
+    border-color: var(--accent); /* 强调边框 */
+    background: var(--surface-3); /* 强调底 */
+}
+
+/* ---------- 安全守卫横幅 ---------- */
+.safety { /* 安全块 */
+    margin-top: 12px; /* 上间距 */
+    padding: 12px 14px; /* 内边距 */
+    border-radius: 10px; /* 圆角 */
+    border-left: 4px solid var(--ok); /* 默认绿色左边框 */
+    background: rgba(47, 191, 113, 0.10); /* 默认淡绿底 */
+}
+
+.safety.danger { /* 紧急状态 */
+    border-left-color: var(--danger); /* 红色左边框 */
+    background: rgba(239, 91, 107, 0.12); /* 淡红底 */
+}
+
+/* ---------- 风险区块 ---------- */
+.risk-block { /* 风险行 */
+    display: flex; /* 横向 */
+    gap: 16px; /* 间距 */
+    align-items: center; /* 居中 */
+}
+
+.contrib { /* 单个特征贡献 */
+    padding: 8px 0; /* 上下内边距 */
+    border-bottom: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.contrib:last-child {
+    border-bottom: none;
+}
+
+/* 最后一条无线 */
+
+/* ---------- 解析表：紧凑一些，便于逐行核对 ---------- */
+.table.compact th,
+.table.compact td { /* 表头与单元格 */
+    padding: 7px 10px; /* 更小的内边距 */
+    font-size: 12.5px; /* 略小字号 */
+}
+
+/* ---------- 解释卡片 ---------- */
+.explain-card { /* 单个指标解释 */
+    padding: 12px 14px; /* 内边距 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    background: var(--surface-2); /* 淡底 */
+    margin-bottom: 10px; /* 间距 */
+}
+
+/* ---------- 建议列表 ---------- */
+.advice { /* 单条建议 */
+    display: flex; /* 横向 */
+    gap: 10px; /* 间距 */
+    align-items: flex-start; /* 顶部对齐 */
+    padding: 7px 0; /* 上下内边距 */
+    border-bottom: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.advice:last-child {
+    border-bottom: none;
+}
+
+/* 最后一条无线 */
+
+/* ---------- 免责声明：虚线灰底，视觉上“常驻” ---------- */
+.disclaimer { /* 免责声明块 */
+    padding: 10px 12px; /* 内边距 */
+    border: 1px dashed var(--line); /* 虚线边框 */
+    border-radius: 10px; /* 圆角 */
+    background: var(--bg-2); /* 深色底 */
+    color: var(--muted); /* 次要文字 */
+    font-size: 11.5px; /* 小字号 */
+    line-height: 1.7; /* 行高 */
+}
+
+/* ---------- 拒答状态 ---------- */
+.refused { /* 拒答容器 */
+    padding: 20px 12px; /* 内边距 */
+    text-align: center; /* 居中 */
+    border: 1px dashed var(--line); /* 虚线边框 */
+    border-radius: 12px; /* 圆角 */
+    color: var(--muted); /* 次要色 */
+}
+
+.refused .big {
+    font-size: 28px;
+    opacity: 0.8;
+    margin-bottom: 6px;
+}
+
+/* 图标 */
+
+/* ---------- 决策树规则 ---------- */
+.code.rule { /* 规则行 */
+    font-size: 11.5px; /* 小字号 */
+    padding: 6px 10px; /* 内边距 */
+    margin-bottom: 6px; /* 间距 */
+    white-space: pre-wrap; /* 保留空格 */
+}
+
+/* ---------- 历史时间线 ---------- */
+.timeline { /* 时间线 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 方向 */
+    gap: 10px; /* 间距 */
+}
+
+.tl-item { /* 单条记录 */
+    padding: 10px 12px; /* 内边距 */
+    background: var(--surface-2); /* 淡底 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+}
+
+.tl-item .t {
+    font-size: 12px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+/* 时间 */
+.tl-item .c {
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+/* 内容 */
+
+/* ---------- 管理端表格辅助 ---------- */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 头像 + 名字 */
+.user-avatar { /* 头像 */
+    width: 30px;
+    height: 30px;
+    border-radius: 9px; /* 尺寸 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--accent-soft);
+    color: var(--accent); /* 强调底 */
+    font-weight: 700;
+    font-size: 13px;
+    flex: none; /* 字体 */
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+/* 操作按钮 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1180px) {
+    /* 中等屏幕 */
+    .interpret-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .result-col {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+
+    /* 取消吸顶 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .risk-block {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 风险纵向 */
+    .editor.med {
+        min-height: 180px;
+    }
+
+    /* 降高 */
+}

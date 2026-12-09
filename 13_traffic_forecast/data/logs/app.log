@@ -1,0 +1,6 @@
+2026-12-08 00:47:41,807 [INFO] seeded account: admin
+2026-12-08 00:47:41,873 [INFO] seeded account: student
+2026-12-08 00:47:41,881 [INFO] launching Traffic Forecast on 17843
+2026-12-08 00:47:41,882 [INFO] starting Traffic Forecast v1.0.0
+2026-12-08 00:47:42,253 [INFO] http server serving on 0.0.0.0:17843
+2026-12-08 00:47:42,323 [INFO] ready at http://127.0.0.1:17843/ (LAN: http://10.133.87.111:17843/)

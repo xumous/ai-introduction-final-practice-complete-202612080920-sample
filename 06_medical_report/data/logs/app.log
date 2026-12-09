@@ -1,0 +1,10 @@
+2026-12-08 00:41:38,709 [INFO] seeded account: admin
+2026-12-08 00:41:38,751 [INFO] seeded account: student
+2026-12-08 00:41:38,758 [INFO] launching Medical Report Interpreter on 17836
+2026-12-08 00:41:38,759 [INFO] starting Medical Report Interpreter v1.0.0
+2026-12-08 00:41:39,123 [INFO] http server serving on 0.0.0.0:17836
+2026-12-08 00:41:39,161 [INFO] ready at http://127.0.0.1:17836/ (LAN: http://10.133.87.111:17836/)
+2026-12-08 00:49:32,516 [INFO] launching Medical Report Interpreter on 17836
+2026-12-08 00:49:32,518 [INFO] starting Medical Report Interpreter v1.0.0
+2026-12-08 00:49:32,885 [INFO] http server serving on 0.0.0.0:17836
+2026-12-08 00:49:32,941 [INFO] ready at http://127.0.0.1:17836/ (LAN: http://10.133.87.111:17836/)

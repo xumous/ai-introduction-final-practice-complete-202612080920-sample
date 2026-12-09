@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "note": "Short CBT-informed micro-skills. The dialogue engine retrieves the most relevant item and offers it as one small experiment.",
+  "items": [
+    {
+      "id": "skill_anx_01",
+      "tags": [
+        "anxiety",
+        "general"
+      ],
+      "en": "Name the worry as a prediction, then ask what evidence you would need to believe it. Putting a thought into words makes it easier to examine.",
+      "zh": "把这个担心写成一个预测，再问自己：需要什么证据才会相信它。把想法写出来，会更容易审视它。"
+    },
+    {
+      "id": "skill_anx_02",
+      "tags": [
+        "anxiety"
+      ],
+      "en": "Try a slow exhale that is longer than the inhale. A longer out-breath signals safety to your nervous system.",
+      "zh": "尝试让呼气比吸气更长。较长的呼气会向神经系统传递“安全”的信号。"
+    },
+    {
+      "id": "skill_anx_03",
+      "tags": [
+        "anxiety",
+        "academic"
+      ],
+      "en": "Write down the next three tasks, then cross out two. Doing one thing fully is usually better than circling three half-finished ones.",
+      "zh": "写下接下来的三个任务，然后划掉两个。完整做一件事，通常比三件都做一半更好。"
+    },
+    {
+      "id": "skill_sad_01",
+      "tags": [
+        "sadness",
+        "general"
+      ],
+      "en": "Choose one tiny action that connects you to the world, such as opening a window or stepping outside for two minutes.",
+      "zh": "选择一个与世界重新连接的小动作，比如打开窗户，或到门外待两分钟。"
+    },
+    {
+      "id": "skill_sad_02",
+      "tags": [
+        "sadness",
+        "self_worth"
+      ],
+      "en": "Write down one thing you did today that took effort. Low mood tends to delete evidence of your effort, so store it somewhere visible.",
+      "zh": "写下今天一件你付出努力的事。低落情绪会删掉你努力的证据，所以要把它放在看得见的地方。"
+    },
+    {
+      "id": "skill_sad_03",
+      "tags": [
+        "sadness"
+      ],
+      "en": "If a friend felt exactly as you do, what would you offer them? Try offering yourself the same small kindness.",
+      "zh": "如果一个朋友和你感受完全一样，你会为他做什么？试着把同样的小小善意给自己。"
+    },
+    {
+      "id": "skill_sleep_01",
+      "tags": [
+        "sleep"
+      ],
+      "en": "Keep the bed for sleep only. If you are awake for more than twenty minutes, sit somewhere dim and quiet until you feel drowsy.",
+      "zh": "让床只用来睡觉。如果醒着超过二十分钟，就到昏暗安静的地方坐一会儿，困了再回床上。"
+    },
+    {
+      "id": "skill_sleep_02",
+      "tags": [
+        "sleep",
+        "anxiety"
+      ],
+      "en": "Park tomorrow's worries in a notebook before bed. Tell yourself they will still be there in the morning, and they can wait.",
+      "zh": "睡前把明天的担心写进笔记本。告诉自己：它们明早还在，可以等一等。"
+    },
+    {
+      "id": "skill_sleep_03",
+      "tags": [
+        "sleep"
+      ],
+      "en": "Reduce bright light and caffeine after the afternoon. Small physiological shifts often help more than trying harder to fall asleep.",
+      "zh": "下午之后减少强光与咖啡因。身体节律上的小调整，往往比“更努力入睡”更有效。"
+    },
+    {
+      "id": "skill_acad_01",
+      "tags": [
+        "academic"
+      ],
+      "en": "Set a twenty-minute timer and work on the smallest visible piece. Stopping on purpose makes it easier to return.",
+      "zh": "设一个二十分钟计时器，只做最小、最可见的一部分。故意停下来，会让你更容易再回来。"
+    },
+    {
+      "id": "skill_acad_02",
+      "tags": [
+        "academic",
+        "self_worth"
+      ],
+      "en": "Separate the result from your worth. A grade describes one piece of work under specific conditions, not the whole person.",
+      "zh": "把结果和自我价值分开。一个分数描述的只是在特定条件下的一份作业，而不是整个人。"
+    },
+    {
+      "id": "skill_lone_01",
+      "tags": [
+        "loneliness",
+        "relationships"
+      ],
+      "en": "Send one low-pressure message to someone safe: \"I have been quiet lately, but I would like to talk.\" You do not need a long explanation.",
+      "zh": "给一个让你安全的人发一条低压力消息：“我最近有点安静，但我想聊聊。”不需要长篇解释。"
+    },
+    {
+      "id": "skill_lone_02",
+      "tags": [
+        "loneliness"
+      ],
+      "en": "Choose a shared activity instead of a big conversation. Being alongside someone can feel safer than facing them directly.",
+      "zh": "选择一项共同活动，而不是一次深入的谈话。并肩待着，可能比面对面更让人安全。"
+    },
+    {
+      "id": "skill_rel_01",
+      "tags": [
+        "relationships",
+        "anger"
+      ],
+      "en": "Use a sentence that starts with what you need, not what the other person did wrong. Needs are easier to hear than accusations.",
+      "zh": "用“我需要……”开头，而不是“你做错了……”。需要比指责更容易被听见。"
+    },
+    {
+      "id": "skill_rel_02",
+      "tags": [
+        "relationships"
+      ],
+      "en": "Wait until your body is calmer before sending the message. A ten-minute walk can prevent a conversation you later regret.",
+      "zh": "等身体平静下来再发消息。十分钟的散步，可能避免一场之后会后悔的对话。"
+    },
+    {
+      "id": "skill_anger_01",
+      "tags": [
+        "anger"
+      ],
+      "en": "Name the need under the anger: respect, safety, fairness, or rest. Then choose one action that protects that need without harming you.",
+      "zh": "说出愤怒底下的需要：尊重、安全、公平或休息。然后选择一个既能保护这种需要、又不伤害自己的行动。"
+    },
+    {
+      "id": "skill_worth_01",
+      "tags": [
+        "self_worth"
+      ],
+      "en": "Write the critical sentence, then rewrite it as something a fair observer could defend. Keep both versions side by side.",
+      "zh": "写下那句苛责自己的话，再把它改写成一位公正的旁观者也能认同的说法。把两个版本并排放着。"
+    },
+    {
+      "id": "skill_worth_02",
+      "tags": [
+        "self_worth",
+        "sadness"
+      ],
+      "en": "Ask whether you would use those words with someone you love. If not, they are probably too harsh to be true.",
+      "zh": "问问自己：你会用这些话对你爱的人说吗？如果不会，它大概太苛刻，不可能是真实的。"
+    },
+    {
+      "id": "skill_general_01",
+      "tags": [
+        "general"
+      ],
+      "en": "Pick one grounding cue you can use anywhere: press your feet into the floor and name five things you can see.",
+      "zh": "选一个随时可用的稳定线索：把脚掌压向地面，说出你能看到的五样东西。"
+    },
+    {
+      "id": "skill_general_02",
+      "tags": [
+        "general"
+      ],
+      "en": "Change one physical thing in your environment: open a curtain, tidy one square metre, or drink a glass of water.",
+      "zh": "改变环境里的一件具体事物：拉开窗帘、整理一平方米，或喝一杯水。"
+    },
+    {
+      "id": "skill_general_03",
+      "tags": [
+        "general",
+        "anxiety"
+      ],
+      "en": "Set a five-minute timer to worry on purpose, then close the notebook. Containing worry can make it feel less endless.",
+      "zh": "设一个五分钟计时器，专门用来担心，时间到就合上笔记本。给担心设边界，会让它不那么没完没了。"
+    },
+    {
+      "id": "skill_help_01",
+      "tags": [
+        "general",
+        "help_seek"
+      ],
+      "en": "Write the first sentence you would say to a counselor. Having it ready lowers the barrier when you finally call.",
+      "zh": "写下你准备对心理咨询师说的第一句话。提前准备好，会降低真正打电话时的门槛。"
+    },
+    {
+      "id": "skill_help_02",
+      "tags": [
+        "help_seek",
+        "relationships"
+      ],
+      "en": "Ask a friend to sit with you while you make the appointment. Support can be practical, not only emotional.",
+      "zh": "请一个朋友陪你一起预约。支持可以是实际的行动，而不只是情绪上的安慰。"
+    },
+    {
+      "id": "skill_body_01",
+      "tags": [
+        "anxiety",
+        "sleep"
+      ],
+      "en": "Relax your jaw and drop your shoulders. The body often holds tension before the mind notices it.",
+      "zh": "放松下巴，让肩膀沉下来。身体常常先于意识察觉到紧张。"
+    }
+  ]
+}

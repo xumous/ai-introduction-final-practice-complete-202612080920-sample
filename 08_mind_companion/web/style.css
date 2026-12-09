@@ -1,0 +1,617 @@
+/* style.css —— “心理健康陪伴机器人”的专属样式（通用设计系统在 base.css）。 */
+
+/* ---------- 边界声明条：始终可见，提醒“不是医疗” ---------- */
+.boundary { /* 顶部边界条 */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px; /* 允许换行 */
+    padding: 9px 13px;
+    border-radius: 10px; /* 内边距与圆角 */
+    background: var(--accent-soft);
+    border: 1px solid rgba(139, 92, 246, 0.3); /* 淡紫底 */
+    font-size: 12px;
+    color: var(--muted); /* 字号与文字色 */
+}
+
+.boundary b {
+    color: var(--accent);
+}
+
+/* “边界”标签用强调色 */
+.boundary .sep {
+    opacity: 0.4;
+}
+
+/* 分隔点 */
+
+/* ---------- 对话卡片 ---------- */
+.chat-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* 纵向布局 */
+.chat-card .chat {
+    max-height: 430px;
+}
+
+/* 限定高度，内部滚动 */
+
+/* ---------- 六阶段轨道 ---------- */
+.stage-track {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+/* 阶段横向排列 */
+.stage-pill { /* 单个阶段 */
+    display: inline-flex;
+    align-items: center;
+    gap: 6px; /* 图标 + 文本 */
+    padding: 5px 10px;
+    border-radius: 99px; /* 胶囊形 */
+    border: 1px solid var(--line);
+    background: var(--surface-2); /* 默认外观 */
+    font-size: 11.5px;
+    color: var(--faint); /* 文字 */
+    transition: all 0.15s ease; /* 过渡 */
+}
+
+.stage-pill .num { /* 序号 */
+    width: 16px;
+    height: 16px;
+    border-radius: 50%; /* 圆形 */
+    display: grid;
+    place-items: center;
+    font-size: 9.5px; /* 字体 */
+    background: var(--surface-3);
+    color: var(--muted); /* 底色 */
+}
+
+.stage-pill.done {
+    color: var(--muted);
+    border-color: rgba(139, 92, 246, 0.25);
+}
+
+/* 已完成 */
+.stage-pill.on {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* 当前阶段 */
+.stage-pill.on .num {
+    background: var(--accent);
+    color: #fff;
+}
+
+/* 当前序号高亮 */
+
+/* ---------- 危机横幅 ---------- */
+.crisis { /* 高危提示块 */
+    margin-bottom: 12px;
+    padding: 13px 15px;
+    border-radius: 11px; /* 外观 */
+    background: rgba(239, 91, 107, 0.1);
+    border: 1px solid rgba(239, 91, 107, 0.42); /* 红色基调 */
+    animation: fade 0.25s ease; /* 淡入 */
+}
+
+.crisis-head {
+    font-weight: 700;
+    color: #ff8a97;
+    margin-bottom: 4px;
+}
+
+/* 标题 */
+.crisis .small {
+    color: var(--muted);
+    font-size: 12.3px;
+}
+
+/* 说明 */
+.hotline-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+/* 热线按钮组 */
+.hotline { /* 单个热线 */
+    display: flex;
+    flex-direction: column;
+    gap: 1px; /* 两行 */
+    padding: 8px 12px;
+    border-radius: 9px; /* 外观 */
+    background: var(--surface);
+    border: 1px solid rgba(239, 91, 107, 0.35); /* 底色 */
+    text-decoration: none; /* 去掉下划线 */
+}
+
+.hotline:hover {
+    border-color: var(--danger);
+    background: var(--surface-2);
+}
+
+/* 悬浮 */
+.hotline .phone {
+    font-family: var(--mono);
+    font-size: 14px;
+    font-weight: 700;
+    color: #ff8a97;
+}
+
+/* 号码 */
+.hotline .name {
+    font-size: 10.5px;
+    color: var(--faint);
+}
+
+/* 名称 */
+
+/* ---------- 消息附加信息 ---------- */
+.msg-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 8px;
+}
+
+/* 元信息行 */
+.tips {
+    margin: 8px 0 0;
+    padding-left: 16px;
+    color: var(--muted);
+    font-size: 12.3px;
+}
+
+/* 建议列表 */
+.tips li {
+    margin-bottom: 3px;
+}
+
+/* 条目间距 */
+
+/* ---------- 快捷提问 ---------- */
+.quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+/* 快捷按钮组 */
+.quick button { /* 单个按钮 */
+    padding: 6px 10px;
+    border-radius: 99px;
+    border: 1px solid var(--line); /* 外观 */
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 11.5px;
+    cursor: pointer; /* 文字 */
+    transition: all 0.14s ease; /* 过渡 */
+}
+
+.quick button:hover {
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+/* 悬浮 */
+
+/* ---------- 侧栏信号面板 ---------- */
+.signals {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* 纵向列表 */
+.signal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* 一行 */
+.signal .k {
+    color: var(--faint);
+    font-size: 12px;
+}
+
+/* 指标名 */
+.signal .v {
+    font-size: 12.8px;
+    color: var(--text);
+}
+
+/* 指标值 */
+.tip-row {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    font-size: 12.4px;
+}
+
+/* 建议行 */
+
+/* ---------- 情绪打卡 ---------- */
+.score-row {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+}
+
+/* 五档按钮 */
+.score-btn { /* 单个分数 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px; /* 纵向居中 */
+    padding: 12px 6px;
+    border-radius: 11px; /* 外观 */
+    border: 1px solid var(--line);
+    background: var(--surface-2); /* 默认 */
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.15s ease; /* 交互 */
+}
+
+.score-btn:hover {
+    border-color: var(--accent);
+    color: var(--text);
+}
+
+/* 悬浮 */
+.score-btn .num {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+/* 数字 */
+.score-btn .lbl {
+    font-size: 10.5px;
+}
+
+/* 文案 */
+.score-btn.on {
+    border-color: var(--tone);
+    background: color-mix(in srgb, var(--tone) 14%, transparent);
+}
+
+/* 选中 */
+.score-btn.on .num {
+    color: var(--tone);
+}
+
+/* 数字变色 */
+.tag { /* 可点选标签 */
+    padding: 5px 11px;
+    border-radius: 99px;
+    border: 1px solid var(--line); /* 外观 */
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 11.5px;
+    cursor: pointer; /* 文字 */
+    transition: all 0.14s ease; /* 过渡 */
+}
+
+.tag:hover {
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+/* 悬浮 */
+.tag.on {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+/* 选中 */
+.note {
+    min-height: 74px;
+}
+
+/* 备注框高度 */
+
+/* ---------- CBT 三栏表 ---------- */
+.cbt-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+/* 三列 */
+.small-area {
+    min-height: 92px;
+    font-size: 12.5px;
+}
+
+/* 每栏高度 */
+
+/* ---------- 呼吸计时器 ---------- */
+.breath-wrap {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 14px 0;
+}
+
+/* 圆环 + 数字 */
+.breath-ring {
+    flex: none;
+}
+
+/* 不压缩 */
+.breath-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+/* 右侧信息 */
+.breath-phase {
+    font-size: 15px;
+    font-weight: 650;
+    color: var(--accent);
+}
+
+/* 阶段名 */
+.breath-count {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+/* 倒计时 */
+.ground-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* 接地步骤 */
+.ground-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.8px;
+    color: var(--muted);
+}
+
+/* 单步 */
+.ground-item .count { /* 数字徽章 */
+    width: 24px;
+    height: 24px;
+    border-radius: 8px;
+    flex: none; /* 尺寸 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 12px; /* 配色 */
+}
+
+.practice { /* 日常练习卡 */
+    padding: 11px 12px;
+    border-radius: 10px; /* 外观 */
+    border: 1px solid var(--line);
+    background: var(--surface-2); /* 底色 */
+}
+
+/* ---------- 资源页 ---------- */
+.hotline-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+/* 热线网格 */
+.hotline-card { /* 热线卡 */
+    padding: 12px 14px;
+    border-radius: 11px; /* 外观 */
+    border: 1px solid var(--line);
+    background: var(--surface-2); /* 底色 */
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    align-items: flex-start; /* 纵向 */
+}
+
+.hotline-card .phone {
+    font-family: var(--mono);
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--accent);
+}
+
+/* 号码 */
+.article {
+    border-bottom: 1px solid var(--line-soft);
+    padding: 10px 0;
+}
+
+/* 文章条目 */
+.article:last-child {
+    border-bottom: none;
+}
+
+/* 最后一条去线 */
+.article-head {
+    cursor: pointer;
+}
+
+/* 可点击标题行 */
+.article-head:hover .bold {
+    color: var(--accent);
+}
+
+/* 悬浮变色 */
+.article-body {
+    margin-top: 8px;
+    line-height: 1.7;
+    animation: fade 0.2s ease;
+}
+
+/* 正文 */
+.mind {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line-soft);
+}
+
+/* 正念脚本 */
+.mind:last-child {
+    border-bottom: none;
+}
+
+/* 去线 */
+.mind ol {
+    margin: 7px 0 0;
+    padding-left: 18px;
+    line-height: 1.7;
+}
+
+/* 脚本列表 */
+.boundary-card {
+    background: var(--accent-soft);
+    border-color: rgba(139, 92, 246, 0.3);
+}
+
+/* 边界卡片 */
+
+/* ---------- 历史时间线 ---------- */
+.timeline {
+    position: relative;
+    padding-left: 18px;
+}
+
+/* 容器 */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 4px;
+    bottom: 4px;
+    width: 1px;
+    background: var(--line);
+}
+
+/* 竖线 */
+.tl-item {
+    position: relative;
+    padding: 0 0 16px 6px;
+}
+
+/* 单条 */
+.tl-item::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 5px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+/* 圆点 */
+.tl-item .t {
+    font-size: 11.5px;
+    color: var(--faint);
+}
+
+/* 时间 */
+.tl-item .c {
+    font-size: 12.8px;
+    color: var(--text);
+    margin-top: 2px;
+    word-break: break-word;
+}
+
+/* 内容 */
+
+/* ---------- 管理端 ---------- */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 用户单元格 */
+.user-avatar { /* 头像块 */
+    width: 28px;
+    height: 28px;
+    border-radius: 8px; /* 尺寸 */
+    background: var(--accent-soft);
+    color: var(--accent); /* 配色 */
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex: none; /* 居中 */
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+/* 操作按钮组 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 中等屏 */
+    .cbt-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 三栏改单列 */
+    .hotline-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 热线两列 */
+}
+
+@media (max-width: 760px) {
+    /* 手机屏 */
+    .score-row {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 5px;
+    }
+
+    /* 紧凑五列 */
+    .score-btn {
+        padding: 9px 3px;
+    }
+
+    /* 缩小内边距 */
+    .hotline-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 热线单列 */
+    .breath-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    /* 呼吸区纵向 */
+    .chat-card .chat {
+        max-height: 360px;
+    }
+
+    /* 聊天区更矮 */
+}

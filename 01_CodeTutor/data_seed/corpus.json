@@ -1,0 +1,31 @@
+{
+  "documents": [
+    "SyntaxError means the parser could not understand the program. Check the reported line and the line immediately before it for a missing colon, an unclosed bracket, or a misspelled keyword.",
+    "IndentationError means the block structure is inconsistent. Python uses indentation to decide which statements belong to a function, loop, or condition. Align statements that should run together.",
+    "NameError means a name was used before it was assigned. Check spelling, make sure the variable is defined on every path, and remember that function-local variables are not visible outside the function.",
+    "TypeError means an operation received an incompatible type. For example, adding a string and an integer is invalid. Convert explicitly: int(text), str(number), or float(value).",
+    "IndexError means the index is outside the valid range. For a list of length n, valid indices are 0 through n-1. Print len(data) before indexing and check the loop boundary.",
+    "KeyError means a dictionary key does not exist. Use data.get(key, default) when the key is optional, or check if key in data before indexing.",
+    "AttributeError means the object does not have that attribute or method. Print type(obj) to confirm what the object actually is; None often appears when a function forgot to return a value.",
+    "ValueError means the type is right but the value is unacceptable, for example int('abc'). Validate input and handle the failure with try/except.",
+    "ImportError or ModuleNotFoundError means the module cannot be found. Check the module name, the file location, and whether the package is installed in the current environment.",
+    "ZeroDivisionError means the denominator evaluated to zero. Guard the division with a condition or handle the exception explicitly.",
+    "A logic error produces no exception but the result is wrong. Add print statements or use a debugger, trace a tiny input by hand, and compare the expected intermediate values with the actual ones.",
+    "Read a traceback from the bottom up: the last line names the exception and message, and the line above points to the failing statement. The first lines show the call chain.",
+    "A function without a return statement returns None. If you assign the result of such a function and then access an attribute, you will see AttributeError mentioning NoneType.",
+    "In a loop, verify the initial value, the condition, and the update step. An off-by-one error often comes from using <= instead of < or from starting at 1 instead of 0.",
+    "Use == to compare values and = to assign. Writing if x = 1 is a syntax error in Python, and writing if x = 1 inside an expression is invalid as well.",
+    "A recursive function must move toward a base case. Check that every recursive call uses a smaller or simpler input and that the base case is reachable.",
+    "Open files with a with statement so the file closes even when an exception occurs. Read or write inside the with block.",
+    "A class method receives self as its first parameter. Attributes should be created in __init__ before any method tries to read them.",
+    "When debugging, change one thing at a time and re-run the smallest possible example. If you change several things at once, you cannot tell which change fixed the problem.",
+    "The teaching approach: ask the student what they expected, what actually happened, and which line first diverges from the expectation. The answer usually follows from that comparison.",
+    "中文提示：语法错误先看报错行和它的上一行，常见原因是缺少冒号、括号不匹配或关键字拼写错误。",
+    "中文提示：缩进错误说明代码块结构不一致；同一代码块内的语句必须对齐。",
+    "中文提示：名字未定义时检查拼写、赋值是否真的执行到，以及函数内部变量是否被误用到了外部。",
+    "中文提示：类型错误要显式转换，例如 int()、str()、float()，不要依赖 Python 自动转换。",
+    "中文提示：列表下标越界时先打印长度，确认循环边界与索引范围。",
+    "中文提示：字典取不存在的键会报错，可以用 get 方法提供默认值，或先用 in 判断。",
+    "中文提示：逻辑错误不会抛异常，需要用小输入手工跟踪中间值，一次只改一处。"
+  ]
+}

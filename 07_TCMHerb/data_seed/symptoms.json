@@ -1,0 +1,1189 @@
+{
+  "categories": [
+    {
+      "id": "systemic",
+      "name_en": "Systemic",
+      "name_zh": "全身症状"
+    },
+    {
+      "id": "respiratory",
+      "name_en": "Respiratory",
+      "name_zh": "呼吸系统"
+    },
+    {
+      "id": "digestive",
+      "name_en": "Digestive",
+      "name_zh": "消化系统"
+    },
+    {
+      "id": "mental",
+      "name_en": "Mental & sleep",
+      "name_zh": "精神睡眠"
+    },
+    {
+      "id": "urinary",
+      "name_en": "Urinary & kidney",
+      "name_zh": "泌尿肾系"
+    },
+    {
+      "id": "pain",
+      "name_en": "Pain & body",
+      "name_zh": "疼痛身体"
+    },
+    {
+      "id": "gynecology",
+      "name_en": "Gynecology",
+      "name_zh": "妇科"
+    },
+    {
+      "id": "general",
+      "name_en": "General signs",
+      "name_zh": "一般体征"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "fever",
+      "name_en": "Fever",
+      "name_zh": "发热",
+      "category": "systemic",
+      "keywords_en": [
+        "fever",
+        "temperature"
+      ],
+      "keywords_zh": [
+        "发热",
+        "发烧",
+        "身热"
+      ]
+    },
+    {
+      "id": "chills",
+      "name_en": "Chills",
+      "name_zh": "恶寒",
+      "category": "systemic",
+      "keywords_en": [
+        "chills",
+        "aversion to cold",
+        "cold sensation"
+      ],
+      "keywords_zh": [
+        "恶寒",
+        "怕冷",
+        "畏寒"
+      ]
+    },
+    {
+      "id": "alternating_chills_fever",
+      "name_en": "Alternating chills and fever",
+      "name_zh": "寒热往来",
+      "category": "systemic",
+      "keywords_en": [
+        "alternating chills",
+        "chills and fever"
+      ],
+      "keywords_zh": [
+        "寒热往来",
+        "忽冷忽热"
+      ]
+    },
+    {
+      "id": "high_fever",
+      "name_en": "High fever",
+      "name_zh": "高热",
+      "category": "systemic",
+      "keywords_en": [
+        "high fever",
+        "burning heat"
+      ],
+      "keywords_zh": [
+        "高热",
+        "壮热",
+        "大热"
+      ]
+    },
+    {
+      "id": "night_sweats",
+      "name_en": "Night sweats",
+      "name_zh": "盗汗",
+      "category": "systemic",
+      "keywords_en": [
+        "night sweats",
+        "sweating at night"
+      ],
+      "keywords_zh": [
+        "盗汗",
+        "夜间出汗"
+      ]
+    },
+    {
+      "id": "spontaneous_sweating",
+      "name_en": "Spontaneous sweating",
+      "name_zh": "自汗",
+      "category": "systemic",
+      "keywords_en": [
+        "spontaneous sweating",
+        "easy sweating"
+      ],
+      "keywords_zh": [
+        "自汗",
+        "动辄汗出"
+      ]
+    },
+    {
+      "id": "no_sweat",
+      "name_en": "No sweating",
+      "name_zh": "无汗",
+      "category": "systemic",
+      "keywords_en": [
+        "no sweat",
+        "absence of sweating"
+      ],
+      "keywords_zh": [
+        "无汗",
+        "不出汗"
+      ]
+    },
+    {
+      "id": "aversion_to_wind",
+      "name_en": "Aversion to wind",
+      "name_zh": "恶风",
+      "category": "systemic",
+      "keywords_en": [
+        "aversion to wind",
+        "wind sensitivity"
+      ],
+      "keywords_zh": [
+        "恶风",
+        "怕风"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "name_en": "Fatigue",
+      "name_zh": "乏力",
+      "category": "systemic",
+      "keywords_en": [
+        "fatigue",
+        "tiredness",
+        "weakness"
+      ],
+      "keywords_zh": [
+        "乏力",
+        "疲倦",
+        "神疲"
+      ]
+    },
+    {
+      "id": "cold_limbs",
+      "name_en": "Cold limbs",
+      "name_zh": "四肢厥冷",
+      "category": "systemic",
+      "keywords_en": [
+        "cold limbs",
+        "cold hands and feet"
+      ],
+      "keywords_zh": [
+        "四肢厥冷",
+        "手足冰凉",
+        "畏寒肢冷"
+      ]
+    },
+    {
+      "id": "five_palm_heat",
+      "name_en": "Five-palm heat",
+      "name_zh": "五心烦热",
+      "category": "systemic",
+      "keywords_en": [
+        "five palm heat",
+        "hot palms and soles"
+      ],
+      "keywords_zh": [
+        "五心烦热",
+        "手足心热"
+      ]
+    },
+    {
+      "id": "dizziness",
+      "name_en": "Dizziness",
+      "name_zh": "头晕",
+      "category": "systemic",
+      "keywords_en": [
+        "dizziness",
+        "vertigo",
+        "light-headed"
+      ],
+      "keywords_zh": [
+        "头晕",
+        "眩晕",
+        "头昏"
+      ]
+    },
+    {
+      "id": "red_face",
+      "name_en": "Red face",
+      "name_zh": "面赤",
+      "category": "systemic",
+      "keywords_en": [
+        "red face",
+        "flushed face"
+      ],
+      "keywords_zh": [
+        "面赤",
+        "满面通红"
+      ]
+    },
+    {
+      "id": "cough",
+      "name_en": "Cough",
+      "name_zh": "咳嗽",
+      "category": "respiratory",
+      "keywords_en": [
+        "cough",
+        "coughing"
+      ],
+      "keywords_zh": [
+        "咳嗽",
+        "咳"
+      ]
+    },
+    {
+      "id": "wheezing",
+      "name_en": "Wheezing",
+      "name_zh": "喘息",
+      "category": "respiratory",
+      "keywords_en": [
+        "wheezing",
+        "asthma",
+        "short of breath"
+      ],
+      "keywords_zh": [
+        "喘息",
+        "哮喘",
+        "气促"
+      ]
+    },
+    {
+      "id": "sore_throat",
+      "name_en": "Sore throat",
+      "name_zh": "咽痛",
+      "category": "respiratory",
+      "keywords_en": [
+        "sore throat",
+        "throat pain"
+      ],
+      "keywords_zh": [
+        "咽痛",
+        "喉咙痛"
+      ]
+    },
+    {
+      "id": "nasal_congestion",
+      "name_en": "Nasal congestion",
+      "name_zh": "鼻塞",
+      "category": "respiratory",
+      "keywords_en": [
+        "nasal congestion",
+        "stuffy nose",
+        "runny nose"
+      ],
+      "keywords_zh": [
+        "鼻塞",
+        "流涕",
+        "鼻流清涕"
+      ]
+    },
+    {
+      "id": "abundant_phlegm",
+      "name_en": "Abundant phlegm",
+      "name_zh": "痰多",
+      "category": "respiratory",
+      "keywords_en": [
+        "abundant phlegm",
+        "much phlegm"
+      ],
+      "keywords_zh": [
+        "痰多",
+        "咳痰量多"
+      ]
+    },
+    {
+      "id": "white_phlegm",
+      "name_en": "White or clear phlegm",
+      "name_zh": "痰白清稀",
+      "category": "respiratory",
+      "keywords_en": [
+        "white phlegm",
+        "clear phlegm"
+      ],
+      "keywords_zh": [
+        "痰白",
+        "清稀痰"
+      ]
+    },
+    {
+      "id": "yellow_phlegm",
+      "name_en": "Yellow thick phlegm",
+      "name_zh": "痰黄稠",
+      "category": "respiratory",
+      "keywords_en": [
+        "yellow phlegm",
+        "thick phlegm"
+      ],
+      "keywords_zh": [
+        "痰黄",
+        "黄稠痰"
+      ]
+    },
+    {
+      "id": "chest_oppression",
+      "name_en": "Chest oppression",
+      "name_zh": "胸闷",
+      "category": "respiratory",
+      "keywords_en": [
+        "chest oppression",
+        "tight chest"
+      ],
+      "keywords_zh": [
+        "胸闷",
+        "胸中窒闷"
+      ]
+    },
+    {
+      "id": "shortness_of_breath",
+      "name_en": "Shortness of breath",
+      "name_zh": "气短",
+      "category": "respiratory",
+      "keywords_en": [
+        "shortness of breath",
+        "breathless"
+      ],
+      "keywords_zh": [
+        "气短",
+        "呼吸短促"
+      ]
+    },
+    {
+      "id": "poor_appetite",
+      "name_en": "Poor appetite",
+      "name_zh": "食欲不振",
+      "category": "digestive",
+      "keywords_en": [
+        "poor appetite",
+        "no appetite"
+      ],
+      "keywords_zh": [
+        "食欲不振",
+        "纳差",
+        "不思饮食"
+      ]
+    },
+    {
+      "id": "nausea",
+      "name_en": "Nausea",
+      "name_zh": "恶心",
+      "category": "digestive",
+      "keywords_en": [
+        "nausea",
+        "queasy"
+      ],
+      "keywords_zh": [
+        "恶心",
+        "泛恶"
+      ]
+    },
+    {
+      "id": "vomiting",
+      "name_en": "Vomiting",
+      "name_zh": "呕吐",
+      "category": "digestive",
+      "keywords_en": [
+        "vomiting",
+        "throwing up"
+      ],
+      "keywords_zh": [
+        "呕吐",
+        "呕"
+      ]
+    },
+    {
+      "id": "diarrhea",
+      "name_en": "Diarrhea",
+      "name_zh": "腹泻",
+      "category": "digestive",
+      "keywords_en": [
+        "diarrhea",
+        "loose stool"
+      ],
+      "keywords_zh": [
+        "腹泻",
+        "泄泻",
+        "拉肚子"
+      ]
+    },
+    {
+      "id": "loose_stools",
+      "name_en": "Loose stools",
+      "name_zh": "大便溏薄",
+      "category": "digestive",
+      "keywords_en": [
+        "loose stools",
+        "sloppy stool"
+      ],
+      "keywords_zh": [
+        "大便溏薄",
+        "便溏"
+      ]
+    },
+    {
+      "id": "constipation",
+      "name_en": "Constipation",
+      "name_zh": "便秘",
+      "category": "digestive",
+      "keywords_en": [
+        "constipation",
+        "hard stool"
+      ],
+      "keywords_zh": [
+        "便秘",
+        "大便干结"
+      ]
+    },
+    {
+      "id": "abdominal_pain",
+      "name_en": "Abdominal pain",
+      "name_zh": "腹痛",
+      "category": "digestive",
+      "keywords_en": [
+        "abdominal pain",
+        "stomach ache"
+      ],
+      "keywords_zh": [
+        "腹痛",
+        "肚子痛"
+      ]
+    },
+    {
+      "id": "abdominal_bloating",
+      "name_en": "Abdominal bloating",
+      "name_zh": "腹胀",
+      "category": "digestive",
+      "keywords_en": [
+        "bloating",
+        "abdominal distension"
+      ],
+      "keywords_zh": [
+        "腹胀",
+        "脘腹胀满"
+      ]
+    },
+    {
+      "id": "bitter_taste",
+      "name_en": "Bitter taste",
+      "name_zh": "口苦",
+      "category": "digestive",
+      "keywords_en": [
+        "bitter taste",
+        "bitter mouth"
+      ],
+      "keywords_zh": [
+        "口苦",
+        "口中发苦"
+      ]
+    },
+    {
+      "id": "dry_mouth",
+      "name_en": "Dry mouth",
+      "name_zh": "口干",
+      "category": "digestive",
+      "keywords_en": [
+        "dry mouth",
+        "dry throat"
+      ],
+      "keywords_zh": [
+        "口干",
+        "咽干"
+      ]
+    },
+    {
+      "id": "thirst",
+      "name_en": "Thirst",
+      "name_zh": "口渴",
+      "category": "digestive",
+      "keywords_en": [
+        "thirst",
+        "very thirsty"
+      ],
+      "keywords_zh": [
+        "口渴",
+        "烦渴"
+      ]
+    },
+    {
+      "id": "hypochondriac_pain",
+      "name_en": "Hypochondriac pain",
+      "name_zh": "胁肋胀痛",
+      "category": "digestive",
+      "keywords_en": [
+        "hypochondriac pain",
+        "rib-side pain"
+      ],
+      "keywords_zh": [
+        "胁肋胀痛",
+        "两胁胀痛"
+      ]
+    },
+    {
+      "id": "insomnia",
+      "name_en": "Insomnia",
+      "name_zh": "失眠",
+      "category": "mental",
+      "keywords_en": [
+        "insomnia",
+        "cannot sleep"
+      ],
+      "keywords_zh": [
+        "失眠",
+        "睡不着",
+        "不寐"
+      ]
+    },
+    {
+      "id": "palpitations",
+      "name_en": "Palpitations",
+      "name_zh": "心悸",
+      "category": "mental",
+      "keywords_en": [
+        "palpitations",
+        "racing heart"
+      ],
+      "keywords_zh": [
+        "心悸",
+        "心慌"
+      ]
+    },
+    {
+      "id": "anxiety",
+      "name_en": "Anxiety",
+      "name_zh": "焦虑",
+      "category": "mental",
+      "keywords_en": [
+        "anxiety",
+        "restless"
+      ],
+      "keywords_zh": [
+        "焦虑",
+        "心神不宁"
+      ]
+    },
+    {
+      "id": "irritability",
+      "name_en": "Irritability",
+      "name_zh": "烦躁易怒",
+      "category": "mental",
+      "keywords_en": [
+        "irritability",
+        "irritable"
+      ],
+      "keywords_zh": [
+        "烦躁",
+        "易怒",
+        "心烦"
+      ]
+    },
+    {
+      "id": "poor_memory",
+      "name_en": "Poor memory",
+      "name_zh": "健忘",
+      "category": "mental",
+      "keywords_en": [
+        "poor memory",
+        "forgetful"
+      ],
+      "keywords_zh": [
+        "健忘",
+        "记忆力差"
+      ]
+    },
+    {
+      "id": "edema",
+      "name_en": "Edema",
+      "name_zh": "水肿",
+      "category": "urinary",
+      "keywords_en": [
+        "edema",
+        "swelling"
+      ],
+      "keywords_zh": [
+        "水肿",
+        "浮肿"
+      ]
+    },
+    {
+      "id": "scanty_urine",
+      "name_en": "Scanty urine",
+      "name_zh": "小便不利",
+      "category": "urinary",
+      "keywords_en": [
+        "scanty urine",
+        "difficult urination"
+      ],
+      "keywords_zh": [
+        "小便不利",
+        "尿少"
+      ]
+    },
+    {
+      "id": "frequent_urination",
+      "name_en": "Frequent urination",
+      "name_zh": "小便频数",
+      "category": "urinary",
+      "keywords_en": [
+        "frequent urination",
+        "urinary frequency"
+      ],
+      "keywords_zh": [
+        "小便频数",
+        "尿频"
+      ]
+    },
+    {
+      "id": "lower_back_pain",
+      "name_en": "Lower back pain",
+      "name_zh": "腰膝酸软",
+      "category": "urinary",
+      "keywords_en": [
+        "lower back pain",
+        "sore back and knees"
+      ],
+      "keywords_zh": [
+        "腰膝酸软",
+        "腰痛"
+      ]
+    },
+    {
+      "id": "tinnitus",
+      "name_en": "Tinnitus",
+      "name_zh": "耳鸣",
+      "category": "urinary",
+      "keywords_en": [
+        "tinnitus",
+        "ringing ears"
+      ],
+      "keywords_zh": [
+        "耳鸣",
+        "耳中鸣响"
+      ]
+    },
+    {
+      "id": "headache",
+      "name_en": "Headache",
+      "name_zh": "头痛",
+      "category": "pain",
+      "keywords_en": [
+        "headache",
+        "head pain"
+      ],
+      "keywords_zh": [
+        "头痛",
+        "头疼"
+      ]
+    },
+    {
+      "id": "body_ache",
+      "name_en": "Body ache",
+      "name_zh": "身痛",
+      "category": "pain",
+      "keywords_en": [
+        "body ache",
+        "muscle ache"
+      ],
+      "keywords_zh": [
+        "身痛",
+        "全身酸痛",
+        "肌肉酸痛"
+      ]
+    },
+    {
+      "id": "chest_pain",
+      "name_en": "Chest pain",
+      "name_zh": "胸痛",
+      "category": "pain",
+      "keywords_en": [
+        "chest pain",
+        "pain in chest"
+      ],
+      "keywords_zh": [
+        "胸痛",
+        "胸部刺痛"
+      ]
+    },
+    {
+      "id": "fixed_pain",
+      "name_en": "Fixed stabbing pain",
+      "name_zh": "痛处固定",
+      "category": "pain",
+      "keywords_en": [
+        "fixed pain",
+        "stabbing pain"
+      ],
+      "keywords_zh": [
+        "痛处固定",
+        "刺痛"
+      ]
+    },
+    {
+      "id": "lower_abdominal_pain",
+      "name_en": "Lower abdominal pain",
+      "name_zh": "少腹急结",
+      "category": "pain",
+      "keywords_en": [
+        "lower abdominal pain",
+        "lower belly pain"
+      ],
+      "keywords_zh": [
+        "少腹急结",
+        "小腹痛"
+      ]
+    },
+    {
+      "id": "neck_mass",
+      "name_en": "Neck mass or goiter",
+      "name_zh": "颈部肿块",
+      "category": "pain",
+      "keywords_en": [
+        "neck mass",
+        "goiter",
+        "thyroid swelling"
+      ],
+      "keywords_zh": [
+        "颈部肿块",
+        "瘿瘤",
+        "甲状腺肿大"
+      ]
+    },
+    {
+      "id": "irregular_menstruation",
+      "name_en": "Irregular menstruation",
+      "name_zh": "月经不调",
+      "category": "gynecology",
+      "keywords_en": [
+        "irregular menstruation",
+        "irregular periods"
+      ],
+      "keywords_zh": [
+        "月经不调",
+        "经期紊乱"
+      ]
+    },
+    {
+      "id": "amenorrhea",
+      "name_en": "Amenorrhea",
+      "name_zh": "闭经",
+      "category": "gynecology",
+      "keywords_en": [
+        "amenorrhea",
+        "no period"
+      ],
+      "keywords_zh": [
+        "闭经",
+        "月经停闭"
+      ]
+    },
+    {
+      "id": "breast_distension",
+      "name_en": "Breast distension",
+      "name_zh": "乳房胀痛",
+      "category": "gynecology",
+      "keywords_en": [
+        "breast distension",
+        "breast pain"
+      ],
+      "keywords_zh": [
+        "乳房胀痛",
+        "乳胀"
+      ]
+    },
+    {
+      "id": "pale_complexion",
+      "name_en": "Pale complexion",
+      "name_zh": "面色苍白",
+      "category": "general",
+      "keywords_en": [
+        "pale complexion",
+        "pale face"
+      ],
+      "keywords_zh": [
+        "面色苍白",
+        "面色萎黄"
+      ]
+    },
+    {
+      "id": "dark_lips",
+      "name_en": "Dark lips",
+      "name_zh": "口唇紫暗",
+      "category": "general",
+      "keywords_en": [
+        "dark lips",
+        "purple lips"
+      ],
+      "keywords_zh": [
+        "口唇紫暗",
+        "唇色紫暗"
+      ]
+    },
+    {
+      "id": "weak_voice",
+      "name_en": "Weak voice",
+      "name_zh": "声低气怯",
+      "category": "general",
+      "keywords_en": [
+        "weak voice",
+        "low voice"
+      ],
+      "keywords_zh": [
+        "声低气怯",
+        "语声低微"
+      ]
+    },
+    {
+      "id": "drowsiness",
+      "name_en": "Drowsiness",
+      "name_zh": "嗜睡",
+      "category": "general",
+      "keywords_en": [
+        "drowsiness",
+        "sleepy"
+      ],
+      "keywords_zh": [
+        "嗜睡",
+        "但欲寐"
+      ]
+    },
+    {
+      "id": "frequent_colds",
+      "name_en": "Frequent colds",
+      "name_zh": "易感冒",
+      "category": "general",
+      "keywords_en": [
+        "frequent colds",
+        "catch cold easily"
+      ],
+      "keywords_zh": [
+        "易感冒",
+        "反复感冒"
+      ]
+    }
+  ],
+  "tongues": [
+    {
+      "id": "tongue_pale_white",
+      "name_en": "Pale tongue, white coating",
+      "name_zh": "舌淡苔白",
+      "keywords_en": [
+        "pale tongue",
+        "white coating"
+      ],
+      "keywords_zh": [
+        "舌淡苔白",
+        "舌淡"
+      ]
+    },
+    {
+      "id": "tongue_thin_white",
+      "name_en": "Pale-red tongue, thin white coating",
+      "name_zh": "舌淡红、苔薄白",
+      "keywords_en": [
+        "thin white coating",
+        "pale-red tongue"
+      ],
+      "keywords_zh": [
+        "舌淡红",
+        "苔薄白"
+      ]
+    },
+    {
+      "id": "tongue_red_tip",
+      "name_en": "Red tongue tip",
+      "name_zh": "舌尖红",
+      "keywords_en": [
+        "red tongue tip",
+        "red tip"
+      ],
+      "keywords_zh": [
+        "舌尖红",
+        "舌边尖红"
+      ]
+    },
+    {
+      "id": "tongue_red_yellow_dry",
+      "name_en": "Red tongue, yellow dry coating",
+      "name_zh": "舌红苔黄燥",
+      "keywords_en": [
+        "yellow dry coating",
+        "red tongue"
+      ],
+      "keywords_zh": [
+        "舌红苔黄燥",
+        "苔黄燥"
+      ]
+    },
+    {
+      "id": "tongue_red_less_coat",
+      "name_en": "Red tongue with little coating",
+      "name_zh": "舌红少苔",
+      "keywords_en": [
+        "red tongue less coating",
+        "little coating"
+      ],
+      "keywords_zh": [
+        "舌红少苔",
+        "少苔"
+      ]
+    },
+    {
+      "id": "tongue_greasy_white",
+      "name_en": "White greasy coating",
+      "name_zh": "舌苔白腻",
+      "keywords_en": [
+        "greasy white coating",
+        "greasy tongue"
+      ],
+      "keywords_zh": [
+        "舌苔白腻",
+        "苔白腻"
+      ]
+    },
+    {
+      "id": "tongue_purple_dark",
+      "name_en": "Purple-dark tongue",
+      "name_zh": "舌紫暗",
+      "keywords_en": [
+        "purple tongue",
+        "dark tongue"
+      ],
+      "keywords_zh": [
+        "舌紫暗",
+        "舌质紫暗"
+      ]
+    },
+    {
+      "id": "tongue_pale_greasy",
+      "name_en": "Pale swollen tongue, greasy coating",
+      "name_zh": "舌淡胖苔腻",
+      "keywords_en": [
+        "pale swollen tongue",
+        "greasy coating"
+      ],
+      "keywords_zh": [
+        "舌淡胖",
+        "苔腻"
+      ]
+    }
+  ],
+  "pulses": [
+    {
+      "id": "pulse_floating_tight",
+      "name_en": "Floating tight pulse",
+      "name_zh": "脉浮紧",
+      "keywords_en": [
+        "floating tight",
+        "tight pulse"
+      ],
+      "keywords_zh": [
+        "脉浮紧",
+        "浮紧脉"
+      ]
+    },
+    {
+      "id": "pulse_floating_slow",
+      "name_en": "Floating moderate pulse",
+      "name_zh": "脉浮缓",
+      "keywords_en": [
+        "floating slow",
+        "moderate pulse"
+      ],
+      "keywords_zh": [
+        "脉浮缓",
+        "浮缓脉"
+      ]
+    },
+    {
+      "id": "pulse_floating_fast",
+      "name_en": "Floating rapid pulse",
+      "name_zh": "脉浮数",
+      "keywords_en": [
+        "floating rapid",
+        "fast pulse"
+      ],
+      "keywords_zh": [
+        "脉浮数",
+        "浮数脉"
+      ]
+    },
+    {
+      "id": "pulse_surging",
+      "name_en": "Surging pulse",
+      "name_zh": "脉洪大",
+      "keywords_en": [
+        "surging pulse",
+        "bounding pulse"
+      ],
+      "keywords_zh": [
+        "脉洪大",
+        "洪脉"
+      ]
+    },
+    {
+      "id": "pulse_wiry",
+      "name_en": "Wiry pulse",
+      "name_zh": "脉弦",
+      "keywords_en": [
+        "wiry pulse",
+        "string-like pulse"
+      ],
+      "keywords_zh": [
+        "脉弦",
+        "弦脉"
+      ]
+    },
+    {
+      "id": "pulse_weak",
+      "name_en": "Weak pulse",
+      "name_zh": "脉虚弱",
+      "keywords_en": [
+        "weak pulse",
+        "deficient pulse"
+      ],
+      "keywords_zh": [
+        "脉虚弱",
+        "虚脉"
+      ]
+    },
+    {
+      "id": "pulse_thin_fast",
+      "name_en": "Thin rapid pulse",
+      "name_zh": "脉细数",
+      "keywords_en": [
+        "thin rapid",
+        "thin fast pulse"
+      ],
+      "keywords_zh": [
+        "脉细数",
+        "细数脉"
+      ]
+    },
+    {
+      "id": "pulse_wiry_weak",
+      "name_en": "Wiry and weak pulse",
+      "name_zh": "脉弦细弱",
+      "keywords_en": [
+        "wiry weak",
+        "thin wiry"
+      ],
+      "keywords_zh": [
+        "脉弦细弱",
+        "弦细"
+      ]
+    },
+    {
+      "id": "pulse_slippery",
+      "name_en": "Slippery pulse",
+      "name_zh": "脉滑",
+      "keywords_en": [
+        "slippery pulse",
+        "smooth pulse"
+      ],
+      "keywords_zh": [
+        "脉滑",
+        "滑脉"
+      ]
+    },
+    {
+      "id": "pulse_deep_slow",
+      "name_en": "Deep slow pulse",
+      "name_zh": "脉沉迟",
+      "keywords_en": [
+        "deep slow",
+        "slow pulse"
+      ],
+      "keywords_zh": [
+        "脉沉迟",
+        "沉迟脉"
+      ]
+    },
+    {
+      "id": "pulse_floating_slippery",
+      "name_en": "Floating slippery pulse",
+      "name_zh": "脉浮滑",
+      "keywords_en": [
+        "floating slippery"
+      ],
+      "keywords_zh": [
+        "脉浮滑",
+        "浮滑脉"
+      ]
+    },
+    {
+      "id": "pulse_wiry_choppy",
+      "name_en": "Wiry choppy pulse",
+      "name_zh": "脉弦涩",
+      "keywords_en": [
+        "wiry choppy",
+        "choppy pulse"
+      ],
+      "keywords_zh": [
+        "脉弦涩",
+        "涩脉"
+      ]
+    },
+    {
+      "id": "pulse_thin_wiry",
+      "name_en": "Thin wiry pulse",
+      "name_zh": "脉细弦",
+      "keywords_en": [
+        "thin wiry"
+      ],
+      "keywords_zh": [
+        "脉细弦",
+        "细弦脉"
+      ]
+    },
+    {
+      "id": "pulse_floating_weak",
+      "name_en": "Floating weak pulse",
+      "name_zh": "脉浮弱",
+      "keywords_en": [
+        "floating weak"
+      ],
+      "keywords_zh": [
+        "脉浮弱",
+        "浮弱脉"
+      ]
+    },
+    {
+      "id": "pulse_deep_wiry",
+      "name_en": "Deep wiry pulse",
+      "name_zh": "脉沉弦",
+      "keywords_en": [
+        "deep wiry"
+      ],
+      "keywords_zh": [
+        "脉沉弦",
+        "沉弦脉"
+      ]
+    },
+    {
+      "id": "pulse_deep_choppy",
+      "name_en": "Deep choppy pulse",
+      "name_zh": "脉沉涩",
+      "keywords_en": [
+        "deep choppy"
+      ],
+      "keywords_zh": [
+        "脉沉涩",
+        "沉涩脉"
+      ]
+    }
+  ]
+}

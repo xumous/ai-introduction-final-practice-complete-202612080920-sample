@@ -1,0 +1,464 @@
+{
+  "cases": [
+    {
+      "id": "CASE-001",
+      "code": "RDX-C-001",
+      "disease_id": "RD-001",
+      "age": 33,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000025",
+        "HP:0000010",
+        "HP:0000075",
+        "HP:0000048",
+        "HP:0000104"
+      ],
+      "symptom_keys": [
+        "angiokeratoma",
+        "peripheral_neuropathy",
+        "proteinuria",
+        "cardiomyopathy",
+        "tinnitus"
+      ],
+      "summary_en": "A 33-year-old male presents with angiokeratoma, peripheral neuropathy, proteinuria, cardiomyopathy, tinnitus.",
+      "summary_zh": "33 岁男性，主要表现为血管角皮瘤、周围神经病、蛋白尿、心肌病、耳鸣。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-002",
+      "code": "RDX-C-002",
+      "disease_id": "RD-002",
+      "age": 44,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000071",
+        "HP:0000082",
+        "HP:0000081",
+        "HP:0000020",
+        "HP:0000105"
+      ],
+      "symptom_keys": [
+        "splenomegaly",
+        "thrombocytopenia",
+        "anemia",
+        "bone_pain",
+        "fatigue"
+      ],
+      "summary_en": "A 44-year-old male presents with splenomegaly, thrombocytopenia, anemia, bone pain, fatigue.",
+      "summary_zh": "44 岁男性，主要表现为脾大、血小板减少、贫血、骨痛、疲劳。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-003",
+      "code": "RDX-C-003",
+      "disease_id": "RD-003",
+      "age": 24,
+      "sex": "F",
+      "symptoms": [
+        "HP:0000005",
+        "HP:0000004",
+        "HP:0000058",
+        "HP:0000070"
+      ],
+      "symptom_keys": [
+        "muscle_weakness",
+        "hypotonia",
+        "dyspnea",
+        "hepatomegaly"
+      ],
+      "summary_en": "A 24-year-old female presents with muscle weakness, hypotonia, dyspnea, hepatomegaly.",
+      "summary_zh": "24 岁女性，主要表现为肌无力、肌张力低下、呼吸困难、肝大。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-004",
+      "code": "RDX-C-004",
+      "disease_id": "RD-004",
+      "age": 32,
+      "sex": "F",
+      "symptoms": [
+        "HP:0000044",
+        "HP:0000051",
+        "HP:0000015",
+        "HP:0000063",
+        "HP:0000019"
+      ],
+      "symptom_keys": [
+        "ectopia_lentis",
+        "aortic_aneurysm",
+        "joint_hypermobility",
+        "pneumothorax",
+        "tall_stature"
+      ],
+      "summary_en": "A 32-year-old female presents with ectopia lentis, aortic aneurysm, joint hypermobility, pneumothorax, tall stature.",
+      "summary_zh": "32 岁女性，主要表现为晶状体异位、主动脉瘤、关节过度活动、气胸、身材高大。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-005",
+      "code": "RDX-C-005",
+      "disease_id": "RD-005",
+      "age": 19,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000015",
+        "HP:0000027",
+        "HP:0000083",
+        "HP:0000023"
+      ],
+      "symptom_keys": [
+        "joint_hypermobility",
+        "skin_fragility",
+        "easy_bruising",
+        "myalgia"
+      ],
+      "summary_en": "A 19-year-old male presents with joint hypermobility, skin fragility, easy bruising, myalgia.",
+      "summary_zh": "19 岁男性，主要表现为关节过度活动、皮肤脆弱、容易瘀伤、肌痛。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-006",
+      "code": "RDX-C-006",
+      "disease_id": "RD-006",
+      "age": 28,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000051",
+        "HP:0000015",
+        "HP:0000027",
+        "HP:0000017"
+      ],
+      "symptom_keys": [
+        "aortic_aneurysm",
+        "joint_hypermobility",
+        "skin_fragility",
+        "scoliosis"
+      ],
+      "summary_en": "A 28-year-old male presents with aortic aneurysm, joint hypermobility, skin fragility, scoliosis.",
+      "summary_zh": "28 岁男性，主要表现为主动脉瘤、关节过度活动、皮肤脆弱、脊柱侧弯。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-007",
+      "code": "RDX-C-007",
+      "disease_id": "RD-007",
+      "age": 4,
+      "sex": "F",
+      "symptoms": [
+        "HP:0000059",
+        "HP:0000062",
+        "HP:0000065",
+        "HP:0000074",
+        "HP:0000068"
+      ],
+      "symptom_keys": [
+        "chronic_cough",
+        "recurrent_infections",
+        "clubbing",
+        "pancreatic_insufficiency",
+        "diarrhea"
+      ],
+      "summary_en": "A 4-year-old female presents with chronic cough, recurrent infections, clubbing, pancreatic insufficiency, diarrhea.",
+      "summary_zh": "4 岁女性，主要表现为慢性咳嗽、反复感染、杵状指、胰腺功能不全、腹泻。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-008",
+      "code": "RDX-C-008",
+      "disease_id": "RD-008",
+      "age": 14,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000005",
+        "HP:0000024",
+        "HP:0000113"
+      ],
+      "symptom_keys": [
+        "muscle_weakness",
+        "calf_pseudohypertrophy",
+        "elevated_ck"
+      ],
+      "summary_en": "A 14-year-old male presents with muscle weakness, calf pseudohypertrophy, elevated creatine kinase.",
+      "summary_zh": "14 岁男性，主要表现为肌无力、腓肠肌假性肥大、肌酸激酶升高。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-009",
+      "code": "RDX-C-009",
+      "disease_id": "RD-009",
+      "age": 9,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000005",
+        "HP:0000073",
+        "HP:0000058",
+        "HP:0000016"
+      ],
+      "symptom_keys": [
+        "muscle_weakness",
+        "dysphagia",
+        "dyspnea",
+        "contractures"
+      ],
+      "summary_en": "A 9-year-old male presents with muscle weakness, dysphagia, dyspnea, contractures.",
+      "summary_zh": "9 岁男性，主要表现为肌无力、吞咽困难、呼吸困难、关节挛缩。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-010",
+      "code": "RDX-C-010",
+      "disease_id": "RD-010",
+      "age": 52,
+      "sex": "F",
+      "symptoms": [
+        "HP:0000013",
+        "HP:0000003",
+        "HP:0000011",
+        "HP:0000106"
+      ],
+      "symptom_keys": [
+        "chorea",
+        "cognitive_impairment",
+        "dysarthria",
+        "weight_loss"
+      ],
+      "summary_en": "A 52-year-old female presents with chorea, cognitive impairment, dysarthria, weight loss.",
+      "summary_zh": "52 岁女性，主要表现为舞蹈症、认知障碍、构音障碍、体重下降。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-011",
+      "code": "RDX-C-011",
+      "disease_id": "RD-011",
+      "age": 43,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000072",
+        "HP:0000070",
+        "HP:0000008",
+        "HP:0000009",
+        "HP:0000039"
+      ],
+      "symptom_keys": [
+        "jaundice",
+        "hepatomegaly",
+        "tremor",
+        "dystonia",
+        "corneal_clouding"
+      ],
+      "summary_en": "A 43-year-old male presents with jaundice, hepatomegaly, tremor, dystonia, corneal clouding.",
+      "summary_zh": "43 岁男性，主要表现为黄疸、肝大、震颤、肌张力障碍、角膜混浊。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-012",
+      "code": "RDX-C-012",
+      "disease_id": "RD-012",
+      "age": 33,
+      "sex": "F",
+      "symptoms": [
+        "HP:0000105",
+        "HP:0000088",
+        "HP:0000070"
+      ],
+      "symptom_keys": [
+        "fatigue",
+        "diabetes",
+        "hepatomegaly"
+      ],
+      "summary_en": "A 33-year-old female presents with fatigue, diabetes mellitus, hepatomegaly.",
+      "summary_zh": "33 岁女性，主要表现为疲劳、糖尿病、肝大。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-013",
+      "code": "RDX-C-013",
+      "disease_id": "RD-013",
+      "age": 41,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000081",
+        "HP:0000020",
+        "HP:0000072",
+        "HP:0000071",
+        "HP:0000062",
+        "HP:0000087"
+      ],
+      "symptom_keys": [
+        "anemia",
+        "bone_pain",
+        "jaundice",
+        "splenomegaly",
+        "recurrent_infections",
+        "pallor"
+      ],
+      "summary_en": "A 41-year-old male presents with anemia, bone pain, jaundice, splenomegaly, recurrent infections, pallor.",
+      "summary_zh": "41 岁男性，主要表现为贫血、骨痛、黄疸、脾大、反复感染、苍白。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-014",
+      "code": "RDX-C-014",
+      "disease_id": "RD-014",
+      "age": 23,
+      "sex": "F",
+      "symptoms": [
+        "HP:0000081",
+        "HP:0000072",
+        "HP:0000071",
+        "HP:0000108",
+        "HP:0000087"
+      ],
+      "symptom_keys": [
+        "anemia",
+        "jaundice",
+        "splenomegaly",
+        "growth_retardation",
+        "pallor"
+      ],
+      "summary_en": "A 23-year-old female presents with anemia, jaundice, splenomegaly, growth retardation, pallor.",
+      "summary_zh": "23 岁女性，主要表现为贫血、黄疸、脾大、生长迟缓、苍白。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-015",
+      "code": "RDX-C-015",
+      "disease_id": "RD-015",
+      "age": 51,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000084",
+        "HP:0000083",
+        "HP:0000020",
+        "HP:0000081"
+      ],
+      "symptom_keys": [
+        "bleeding_tendency",
+        "easy_bruising",
+        "bone_pain",
+        "anemia"
+      ],
+      "summary_en": "A 51-year-old male presents with bleeding tendency, easy bruising, bone pain, anemia.",
+      "summary_zh": "51 岁男性，主要表现为出血倾向、容易瘀伤、骨痛、贫血。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-016",
+      "code": "RDX-C-016",
+      "disease_id": "RD-016",
+      "age": 57,
+      "sex": "F",
+      "symptoms": [
+        "HP:0000084",
+        "HP:0000100",
+        "HP:0000101"
+      ],
+      "symptom_keys": [
+        "bleeding_tendency",
+        "epistaxis",
+        "menorrhagia"
+      ],
+      "summary_en": "A 57-year-old female presents with bleeding tendency, epistaxis, menorrhagia.",
+      "summary_zh": "57 岁女性，主要表现为出血倾向、鼻出血、月经过多。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-017",
+      "code": "RDX-C-017",
+      "disease_id": "RD-017",
+      "age": 20,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000034",
+        "HP:0000057"
+      ],
+      "symptom_keys": [
+        "xanthomas",
+        "claudication"
+      ],
+      "summary_en": "A 20-year-old male presents with xanthomas, claudication.",
+      "summary_zh": "20 岁男性，主要表现为黄色瘤、间歇性跛行。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-018",
+      "code": "RDX-C-018",
+      "disease_id": "RD-018",
+      "age": 47,
+      "sex": "F",
+      "symptoms": [
+        "HP:0000053",
+        "HP:0000049",
+        "HP:0000050"
+      ],
+      "symptom_keys": [
+        "syncope",
+        "arrhythmia",
+        "prolonged_qt"
+      ],
+      "summary_en": "A 47-year-old female presents with syncope, arrhythmia, prolonged qt.",
+      "summary_zh": "47 岁女性，主要表现为晕厥、心律失常、长 QT。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-019",
+      "code": "RDX-C-019",
+      "disease_id": "RD-019",
+      "age": 42,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000049",
+        "HP:0000058",
+        "HP:0000052"
+      ],
+      "symptom_keys": [
+        "arrhythmia",
+        "dyspnea",
+        "heart_murmur"
+      ],
+      "summary_en": "A 42-year-old male presents with arrhythmia, dyspnea, heart murmur.",
+      "summary_zh": "42 岁男性，主要表现为心律失常、呼吸困难、心脏杂音。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    },
+    {
+      "id": "CASE-020",
+      "code": "RDX-C-020",
+      "disease_id": "RD-020",
+      "age": 15,
+      "sex": "M",
+      "symptoms": [
+        "HP:0000032",
+        "HP:0000030",
+        "HP:0000003"
+      ],
+      "symptom_keys": [
+        "skin_nodules",
+        "hypopigmentation",
+        "cognitive_impairment"
+      ],
+      "summary_en": "A 15-year-old male presents with skin nodules, hypopigmentation, cognitive impairment.",
+      "summary_zh": "15 岁男性，主要表现为皮肤结节、色素减退、认知障碍。",
+      "note_en": "Synthetic teaching case. Reference label is kept for retrieval evaluation only.",
+      "note_zh": "合成教学病例，参考标签仅用于检索评估。"
+    }
+  ]
+}

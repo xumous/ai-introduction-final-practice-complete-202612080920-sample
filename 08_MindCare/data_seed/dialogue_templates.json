@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "note": "Bilingual CBT-informed dialogue templates. Retrieval selects the best reflection and question for the detected topic.",
+  "empathy_openers": [
+    {
+      "id": "opener_01",
+      "en": "Thank you for trusting me with this. I'm here, and I'm listening.",
+      "zh": "谢谢你愿意信任我，把这些说出来。我在这里，认真听你讲。"
+    },
+    {
+      "id": "opener_02",
+      "en": "That sounds like a lot to carry. I'm glad you said it out loud.",
+      "zh": "听起来你背负了很多。很高兴你愿意把它说出来。"
+    },
+    {
+      "id": "opener_03",
+      "en": "I hear you. There is no rush here — we can take this one step at a time.",
+      "zh": "我听到了。这里不用着急，我们可以一步一步来。"
+    },
+    {
+      "id": "opener_04",
+      "en": "It makes sense that you feel this way given what you are facing.",
+      "zh": "考虑到你正在面对的事情，有这样的感受是很正常的。"
+    },
+    {
+      "id": "opener_05",
+      "en": "I'm here with you. You do not have to sort this out alone.",
+      "zh": "我陪着你。你不需要一个人把所有事情理清楚。"
+    },
+    {
+      "id": "opener_06",
+      "en": "I appreciate you being honest about how you feel.",
+      "zh": "谢谢你诚实地告诉我你的感受。"
+    },
+    {
+      "id": "opener_07",
+      "en": "Let's slow down for a moment. What you feel matters.",
+      "zh": "我们先慢下来一会儿。你的感受很重要。"
+    },
+    {
+      "id": "opener_08",
+      "en": "Thank you for sharing that. It takes courage to put it into words.",
+      "zh": "谢谢你分享这些。把感受说出口需要勇气。"
+    },
+    {
+      "id": "opener_09",
+      "en": "I'm listening carefully. You can tell me as much or as little as you want.",
+      "zh": "我在仔细听。你想说多少都可以。"
+    },
+    {
+      "id": "opener_10",
+      "en": "It is okay to feel what you are feeling right now.",
+      "zh": "此刻有这些感受，是没关系的。"
+    }
+  ],
+  "reflections": [
+    {
+      "id": "ref_anx_01",
+      "tag": "anxiety",
+      "en": "It sounds like your mind is staying on high alert, and that is exhausting.",
+      "zh": "听起来你的大脑一直处在高度警觉状态，这很消耗人。"
+    },
+    {
+      "id": "ref_anx_02",
+      "tag": "anxiety",
+      "en": "The worry seems to arrive before you can stop it, which can feel frightening.",
+      "zh": "担心好像总在你来得及阻止之前就出现了，这会让人害怕。"
+    },
+    {
+      "id": "ref_anx_03",
+      "tag": "anxiety",
+      "en": "Your body may be bracing for something even when the danger is not here right now.",
+      "zh": "即使此刻并没有真正的危险，你的身体也像在提前防备。"
+    },
+    {
+      "id": "ref_sad_01",
+      "tag": "sadness",
+      "en": "There is a heaviness here that makes ordinary things take more effort.",
+      "zh": "这里有一种沉重感，让普通的小事都变得更费力。"
+    },
+    {
+      "id": "ref_sad_02",
+      "tag": "sadness",
+      "en": "It sounds like you have been carrying sadness without much room to rest.",
+      "zh": "听起来你一直带着难过，却很少有机会休息。"
+    },
+    {
+      "id": "ref_sad_03",
+      "tag": "sadness",
+      "en": "When energy is low, even small tasks can feel like climbing a hill.",
+      "zh": "当精力很低时，连小事都像在爬一座山。"
+    },
+    {
+      "id": "ref_acad_01",
+      "tag": "academic",
+      "en": "The pressure around your work seems to be taking up a lot of space in your head.",
+      "zh": "学业上的压力似乎占据了你脑子里很大的空间。"
+    },
+    {
+      "id": "ref_acad_02",
+      "tag": "academic",
+      "en": "It sounds like you are measuring yourself against a very high standard.",
+      "zh": "听起来你在用一个很高的标准要求自己。"
+    },
+    {
+      "id": "ref_acad_03",
+      "tag": "academic",
+      "en": "A deadline can make everything else feel urgent at once.",
+      "zh": "一个截止日期会让所有事情同时变得紧急。"
+    },
+    {
+      "id": "ref_sleep_01",
+      "tag": "sleep",
+      "en": "Not sleeping well makes everything harder to manage the next day.",
+      "zh": "睡不好会让第二天的一切都更难应付。"
+    },
+    {
+      "id": "ref_sleep_02",
+      "tag": "sleep",
+      "en": "It sounds like your nights have become a place of worry rather than rest.",
+      "zh": "听起来夜晚对你来说不再是休息，而变成了担心的地方。"
+    },
+    {
+      "id": "ref_sleep_03",
+      "tag": "sleep",
+      "en": "Your body may be tired while your mind keeps running.",
+      "zh": "你的身体可能很累，但脑子却停不下来。"
+    },
+    {
+      "id": "ref_lone_01",
+      "tag": "loneliness",
+      "en": "Feeling alone in this can make the whole situation heavier.",
+      "zh": "独自面对这些，会让整件事更沉重。"
+    },
+    {
+      "id": "ref_lone_02",
+      "tag": "loneliness",
+      "en": "It sounds like you want to be understood, not just heard.",
+      "zh": "听起来你希望被真正理解，而不只是被听见。"
+    },
+    {
+      "id": "ref_lone_03",
+      "tag": "loneliness",
+      "en": "Even when people are around, it can still feel lonely.",
+      "zh": "即使身边有人，也仍然可能感到孤单。"
+    },
+    {
+      "id": "ref_anger_01",
+      "tag": "anger",
+      "en": "Anger often shows up when something important to you has been crossed.",
+      "zh": "愤怒常常出现在你在意的东西被冒犯的时候。"
+    },
+    {
+      "id": "ref_anger_02",
+      "tag": "anger",
+      "en": "It sounds like frustration has been building up with nowhere to go.",
+      "zh": "听起来挫败感一直在积累，却没有出口。"
+    },
+    {
+      "id": "ref_anger_03",
+      "tag": "anger",
+      "en": "Under the anger, there may be something you need people to respect.",
+      "zh": "愤怒之下，也许有某些东西是你希望别人尊重的。"
+    },
+    {
+      "id": "ref_worth_01",
+      "tag": "self_worth",
+      "en": "It sounds like you are being very hard on yourself right now.",
+      "zh": "听起来你现在对自己非常苛刻。"
+    },
+    {
+      "id": "ref_worth_02",
+      "tag": "self_worth",
+      "en": "You are describing yourself in a way you probably would not describe a friend.",
+      "zh": "你描述自己的方式，大概不会用来描述一个朋友。"
+    },
+    {
+      "id": "ref_worth_03",
+      "tag": "self_worth",
+      "en": "A difficult moment can start to feel like a verdict on who you are.",
+      "zh": "一个困难的时刻，容易让人误以为这是对自己的最终判决。"
+    },
+    {
+      "id": "ref_rel_01",
+      "tag": "relationships",
+      "en": "Relationships can hurt most when we care deeply about the other person.",
+      "zh": "当我们很在意对方时，关系带来的伤害往往最深。"
+    },
+    {
+      "id": "ref_rel_02",
+      "tag": "relationships",
+      "en": "It sounds like you are trying to protect yourself while still wanting connection.",
+      "zh": "听起来你一边想保护自己，一边又仍然渴望连接。"
+    },
+    {
+      "id": "ref_rel_03",
+      "tag": "relationships",
+      "en": "Being misunderstood by someone close can leave a lasting echo.",
+      "zh": "被亲近的人误解，会在心里留下很久的回响。"
+    },
+    {
+      "id": "ref_gen_01",
+      "tag": "general",
+      "en": "It sounds like something has been sitting with you for a while.",
+      "zh": "听起来有件事已经在你心里放了一段时间。"
+    },
+    {
+      "id": "ref_gen_02",
+      "tag": "general",
+      "en": "I can hear how much this matters to you.",
+      "zh": "我能听出这件事对你很重要。"
+    },
+    {
+      "id": "ref_gen_03",
+      "tag": "general",
+      "en": "You are making sense of a lot at once.",
+      "zh": "你正在同时消化很多事情。"
+    }
+  ],
+  "cbt_questions": [
+    {
+      "id": "cbt_anx_01",
+      "tag": "anxiety",
+      "en": "What is the worry predicting will happen, and what evidence supports that prediction?",
+      "zh": "这个担心在预测会发生什么？有哪些证据支持这个预测？"
+    },
+    {
+      "id": "cbt_anx_02",
+      "tag": "anxiety",
+      "en": "If a friend had this exact thought, what would you say to them?",
+      "zh": "如果一个朋友有完全一样的想法，你会怎么对他说？"
+    },
+    {
+      "id": "cbt_anx_03",
+      "tag": "anxiety",
+      "en": "What is one small action that would help you feel 5% safer right now?",
+      "zh": "现在有哪一个小动作，能让你感觉安全 5%？"
+    },
+    {
+      "id": "cbt_sad_01",
+      "tag": "sadness",
+      "en": "Which activity used to give you even a little energy, and what would a very small version look like?",
+      "zh": "以前哪件事能给你一点点能量？它最小的版本会是什么样？"
+    },
+    {
+      "id": "cbt_sad_02",
+      "tag": "sadness",
+      "en": "What have you been telling yourself about this sadness?",
+      "zh": "你一直在如何对自己解释这份难过？"
+    },
+    {
+      "id": "cbt_sad_03",
+      "tag": "sadness",
+      "en": "Who could you let know that today feels heavy?",
+      "zh": "你可以让谁知道，今天对你来说很沉重？"
+    },
+    {
+      "id": "cbt_acad_01",
+      "tag": "academic",
+      "en": "What is the next single task, small enough to finish in 20 minutes?",
+      "zh": "下一件小到 20 分钟就能完成的任务是什么？"
+    },
+    {
+      "id": "cbt_acad_02",
+      "tag": "academic",
+      "en": "What standard are you applying to yourself, and would you apply it to a classmate?",
+      "zh": "你在用怎样的标准要求自己？你会用同样的标准要求同学吗？"
+    },
+    {
+      "id": "cbt_acad_03",
+      "tag": "academic",
+      "en": "What is the worst realistic outcome, and how could you cope if it happened?",
+      "zh": "最现实的糟糕结果是什么？如果发生，你可以怎样应对？"
+    },
+    {
+      "id": "cbt_sleep_01",
+      "tag": "sleep",
+      "en": "What does your last hour before bed look like?",
+      "zh": "你睡前最后一小时通常是什么样子？"
+    },
+    {
+      "id": "cbt_sleep_02",
+      "tag": "sleep",
+      "en": "What thought tends to meet you when the lights go out?",
+      "zh": "关灯之后，通常是哪个念头来找你？"
+    },
+    {
+      "id": "cbt_sleep_03",
+      "tag": "sleep",
+      "en": "If sleep does not come tonight, what gentle plan could get you through tomorrow?",
+      "zh": "如果今晚睡不着，一个温和的计划可以怎样帮你度过明天？"
+    },
+    {
+      "id": "cbt_lone_01",
+      "tag": "loneliness",
+      "en": "What kind of connection would feel safe to try this week?",
+      "zh": "这周可以尝试哪一种让你觉得安全的连接？"
+    },
+    {
+      "id": "cbt_lone_02",
+      "tag": "loneliness",
+      "en": "What makes it hard to reach out — the energy, the fear, or the belief that no one will understand?",
+      "zh": "是什么让你难以开口——是精力、害怕，还是觉得没人会理解？"
+    },
+    {
+      "id": "cbt_lone_03",
+      "tag": "loneliness",
+      "en": "Who has been kind to you before, even in a small way?",
+      "zh": "以前有谁哪怕以很小的方式对你好过？"
+    },
+    {
+      "id": "cbt_anger_01",
+      "tag": "anger",
+      "en": "What need is underneath the anger?",
+      "zh": "愤怒之下，藏着什么需要？"
+    },
+    {
+      "id": "cbt_anger_02",
+      "tag": "anger",
+      "en": "What would change if the other person understood your side?",
+      "zh": "如果对方理解了你的立场，会有什么不同？"
+    },
+    {
+      "id": "cbt_anger_03",
+      "tag": "anger",
+      "en": "How can you express this without hurting yourself or the relationship?",
+      "zh": "你可以怎样表达，既不伤害自己，也不伤害这段关系？"
+    },
+    {
+      "id": "cbt_worth_01",
+      "tag": "self_worth",
+      "en": "What evidence would you need to conclude that you are a failure, and is that evidence complete?",
+      "zh": "要得出“我是个失败者”的结论，需要哪些证据？这些证据完整吗？"
+    },
+    {
+      "id": "cbt_worth_02",
+      "tag": "self_worth",
+      "en": "What is one thing you did today that took effort, even if it was small?",
+      "zh": "今天有哪件事是你付出了努力的，哪怕很小？"
+    },
+    {
+      "id": "cbt_worth_03",
+      "tag": "self_worth",
+      "en": "Whose voice does that critical thought sound like?",
+      "zh": "那个苛刻的声音，听起来像谁的？"
+    },
+    {
+      "id": "cbt_rel_01",
+      "tag": "relationships",
+      "en": "What do you wish the other person knew about how you feel?",
+      "zh": "你最希望对方知道你的什么感受？"
+    },
+    {
+      "id": "cbt_rel_02",
+      "tag": "relationships",
+      "en": "What boundary would protect your energy without closing the door completely?",
+      "zh": "怎样的边界能保护你的精力，又不至于把门完全关上？"
+    },
+    {
+      "id": "cbt_rel_03",
+      "tag": "relationships",
+      "en": "What part of this is within your control today?",
+      "zh": "今天这件事里，哪一部分是你能控制的？"
+    },
+    {
+      "id": "cbt_gen_01",
+      "tag": "general",
+      "en": "What would make today 1% more manageable?",
+      "zh": "什么能让今天好应付 1%？"
+    },
+    {
+      "id": "cbt_gen_02",
+      "tag": "general",
+      "en": "What have you already tried, and what happened?",
+      "zh": "你已经尝试过什么？结果怎样？"
+    },
+    {
+      "id": "cbt_gen_03",
+      "tag": "general",
+      "en": "If you could name the feeling more precisely, what would you call it?",
+      "zh": "如果能更准确地命名这种感受，你会叫它什么？"
+    }
+  ],
+  "closings": [
+    {
+      "id": "close_01",
+      "en": "Would you like to try one small step together?",
+      "zh": "你愿意和我一起尝试一个小步骤吗？"
+    },
+    {
+      "id": "close_02",
+      "en": "We can stop here, or keep going. What feels right for you?",
+      "zh": "我们可以停在这里，也可以继续。怎样对你来说更合适？"
+    },
+    {
+      "id": "close_03",
+      "en": "Which of these feels possible today?",
+      "zh": "今天有哪一项是你觉得可以做到的？"
+    },
+    {
+      "id": "close_04",
+      "en": "You do not have to do all of it at once.",
+      "zh": "你不需要一次做完所有事情。"
+    },
+    {
+      "id": "close_05",
+      "en": "I'm still here if you want to talk more.",
+      "zh": "如果你想继续聊，我一直在这里。"
+    },
+    {
+      "id": "close_06",
+      "en": "What would be a kind next step for yourself?",
+      "zh": "对自己来说，下一步怎样才算温和？"
+    }
+  ],
+  "positive_reflections": [
+    {
+      "id": "pos_ref_01",
+      "tag": "positive",
+      "en": "It is good to hear there was some lightness today. Those moments matter too.",
+      "zh": "很高兴听到今天有一些轻松的时刻。这样的时刻同样重要。"
+    },
+    {
+      "id": "pos_ref_02",
+      "tag": "positive",
+      "en": "Something went right, and it makes sense that you want to hold onto it.",
+      "zh": "有些事情进展得不错，你想留住这种感觉是很自然的。"
+    },
+    {
+      "id": "pos_ref_03",
+      "tag": "positive",
+      "en": "It sounds like you had a moment of ease. Let us notice what made it possible.",
+      "zh": "听起来你有一段放松的时光。我们来看看是什么让它发生的。"
+    }
+  ],
+  "positive_questions": [
+    {
+      "id": "pos_cbt_01",
+      "tag": "positive",
+      "en": "What helped make that moment possible, and how could you repeat a small part of it?",
+      "zh": "是什么让那个时刻成为可能？你可以怎样重复其中的一小部分？"
+    },
+    {
+      "id": "pos_cbt_02",
+      "tag": "positive",
+      "en": "Who or what supported you today?",
+      "zh": "今天是谁或什么支持了你？"
+    },
+    {
+      "id": "pos_cbt_03",
+      "tag": "positive",
+      "en": "What would it look like to protect a little space for more of this?",
+      "zh": "如果为更多这样的时刻留出一点空间，会是什么样子？"
+    }
+  ],
+  "neutral_reflections": [
+    {
+      "id": "neu_ref_01",
+      "tag": "neutral",
+      "en": "Thanks for the update. It sounds like a fairly ordinary moment in a busy week.",
+      "zh": "谢谢你告诉我。听起来这是忙碌一周里比较普通的一个时刻。"
+    },
+    {
+      "id": "neu_ref_02",
+      "tag": "neutral",
+      "en": "It sounds like you are keeping track of what is coming up.",
+      "zh": "听起来你在留意接下来要发生的事情。"
+    },
+    {
+      "id": "neu_ref_03",
+      "tag": "neutral",
+      "en": "That sounds like part of your routine right now.",
+      "zh": "听起来这是你目前日常的一部分。"
+    }
+  ],
+  "neutral_questions": [
+    {
+      "id": "neu_cbt_01",
+      "tag": "neutral",
+      "en": "Is there anything about it you want to think through together?",
+      "zh": "关于这件事，有哪部分你想一起理一理？"
+    },
+    {
+      "id": "neu_cbt_02",
+      "tag": "neutral",
+      "en": "What would be helpful to focus on next?",
+      "zh": "接下来关注什么会对你更有帮助？"
+    },
+    {
+      "id": "neu_cbt_03",
+      "tag": "neutral",
+      "en": "How are you feeling about it as you say it out loud?",
+      "zh": "把它说出来的时候，你感觉如何？"
+    }
+  ],
+  "medium_note": {
+    "en": "What you are describing deserves real support, not only a chat. Please consider contacting a counselor or one of the support lines below today.",
+    "zh": "你现在描述的这些值得获得真实的支持，而不只是一次聊天。请考虑今天联系学校心理中心或下方的一条支持热线。"
+  },
+  "high_note": {
+    "en": "This sounds serious enough that I do not want you to carry it alone. Please contact a counselor or a crisis line today, and consider telling someone nearby how you feel.",
+    "zh": "你描述的情况已经比较严重，我不希望你一个人扛着。请今天联系心理咨询师或危机热线，并考虑告诉身边的人你的感受。"
+  },
+  "crisis_reply": {
+    "en": "I'm really glad you told me. What you are describing sounds like an emergency, and I want you to get real human support right now.\n\nPlease do this now:\n1. If you might act on these thoughts, call emergency services (120 in mainland China, 911 in the US) or go to the nearest emergency department.\n2. Contact a crisis line:\n{hotlines}\n3. Tell someone nearby how you are feeling and ask them to stay with you.\n4. Move away from anything you could use to hurt yourself.\n\nI am an AI companion, not a crisis service. I will stay with you here, but a trained person needs to be involved. Are you in immediate danger right now?",
+    "zh": "很感谢你告诉我这些。你描述的情况听起来像是紧急状况，我希望你现在就获得真实的人的支持。\n\n请现在就做这几件事：\n1. 如果你可能会付诸行动，请拨打急救电话（中国大陆 120，美国 911）或前往最近的急诊。\n2. 联系一条危机热线：\n{hotlines}\n3. 告诉身边的人你现在的感受，并请对方陪着你。\n4. 远离任何可能用来伤害自己的物品。\n\n我是 AI 陪伴工具，不是危机干预服务。我会在这里陪你，但必须有受过训练的人参与。你现在有立即的危险吗？"
+  },
+  "disclaimer": {
+    "en": "MindCare is an AI companion for reflection and grounding. It does not diagnose or replace professional mental health care.",
+    "zh": "MindCare 是用于自我觉察与情绪稳定的 AI 陪伴工具，不做诊断，也不替代专业心理或医疗服务。"
+  }
+}

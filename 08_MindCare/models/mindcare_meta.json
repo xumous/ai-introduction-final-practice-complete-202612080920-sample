@@ -1,0 +1,98 @@
+{
+  "trained_at": "2026-12-07T17:57:29Z",
+  "dataset": {
+    "sentiment_samples": 408,
+    "risk_samples": 396,
+    "vocabulary": 500,
+    "lexicon_groups": 14
+  },
+  "metrics": {
+    "sentiment_svm": {
+      "accuracy": 0.8659,
+      "train_accuracy": 0.8589,
+      "report": {
+        "negative": {
+          "precision": 0.9545,
+          "recall": 0.8077,
+          "f1": 0.875,
+          "support": 26
+        },
+        "neutral": {
+          "precision": 0.8333,
+          "recall": 0.9091,
+          "f1": 0.8696,
+          "support": 33
+        },
+        "positive": {
+          "precision": 0.8333,
+          "recall": 0.8696,
+          "f1": 0.8511,
+          "support": 23
+        },
+        "accuracy": 0.8659
+      }
+    },
+    "sentiment_nb": {
+      "accuracy": 0.7683,
+      "train_accuracy": 0.9448,
+      "report": {
+        "negative": {
+          "precision": 0.6579,
+          "recall": 0.9615,
+          "f1": 0.7812,
+          "support": 26
+        },
+        "neutral": {
+          "precision": 0.8889,
+          "recall": 0.7273,
+          "f1": 0.8,
+          "support": 33
+        },
+        "positive": {
+          "precision": 0.8235,
+          "recall": 0.6087,
+          "f1": 0.7,
+          "support": 23
+        },
+        "accuracy": 0.7683
+      }
+    },
+    "risk_tree": {
+      "accuracy": 0.8354,
+      "train_accuracy": 0.8233,
+      "report": {
+        "high": {
+          "precision": 0.7179,
+          "recall": 0.9655,
+          "f1": 0.8235,
+          "support": 29
+        },
+        "low": {
+          "precision": 0.875,
+          "recall": 0.6087,
+          "f1": 0.7179,
+          "support": 23
+        },
+        "medium": {
+          "precision": 1.0,
+          "recall": 0.8889,
+          "f1": 0.9412,
+          "support": 27
+        },
+        "accuracy": 0.8354
+      }
+    }
+  },
+  "classes": {
+    "sentiment": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "risk": [
+      "high",
+      "low",
+      "medium"
+    ]
+  }
+}

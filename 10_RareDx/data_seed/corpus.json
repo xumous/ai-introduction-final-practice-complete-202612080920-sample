@@ -1,0 +1,249 @@
+{
+  "documents": [
+    {
+      "id": "DOC-RD-001",
+      "title_en": "Fabry disease",
+      "title_zh": "法布雷病",
+      "text": "Fabry disease is a rare disorder caused by GLA variants with x-linked inheritance. Prevalence is about 1/40,000-1/117,000. Typical findings include angiokeratoma, peripheral neuropathy, proteinuria, renal failure, cardiomyopathy, corneal clouding, hearing loss, tinnitus. Fabry disease is an X-linked lysosomal storage disorder caused by GLA variants. Sphingolipid accumulation damages small vessels, kidneys, heart and peripheral nerves. Angiokeratoma, acroparesthesia, proteinuria and hypertrophic cardiomyopathy form a recognizable pattern.",
+      "text_zh": "法布雷病由GLA变异引起，遗传方式为X-linked，患病率约1/40,000-1/117,000，典型表现包括血管角皮瘤、周围神经病、蛋白尿、肾衰竭、心肌病、角膜混浊、听力下降、耳鸣。法布雷病是由 GLA 基因变异引起的 X 连锁溶酶体贮积病。鞘脂沉积损伤小血管、肾脏、心脏与周围神经，血管角皮瘤、肢端疼痛、蛋白尿与肥厚型心肌病构成较典型组合。"
+    },
+    {
+      "id": "DOC-RD-002",
+      "title_en": "Gaucher disease",
+      "title_zh": "戈谢病",
+      "text": "Gaucher disease is a rare disorder caused by GBA variants with autosomal recessive inheritance. Prevalence is about 1/40,000-1/60,000. Typical findings include hepatomegaly, splenomegaly, thrombocytopenia, anemia, bone pain, fatigue, easy bruising. Gaucher disease is a lysosomal storage disorder with glucocerebroside accumulation in macrophages. Massive hepatosplenomegaly, cytopenias and bone pain are typical; enzyme replacement changes the course substantially.",
+      "text_zh": "戈谢病由GBA变异引起，遗传方式为Autosomal recessive，患病率约1/40,000-1/60,000，典型表现包括肝大、脾大、血小板减少、贫血、骨痛、疲劳、容易瘀伤。戈谢病是葡萄糖脑苷脂在巨噬细胞中沉积的溶酶体贮积病，典型表现为明显肝脾肿大、血细胞减少与骨痛；酶替代治疗可显著改变病程。"
+    },
+    {
+      "id": "DOC-RD-003",
+      "title_en": "Pompe disease",
+      "title_zh": "庞贝病",
+      "text": "Pompe disease is a rare disorder caused by GAA variants with autosomal recessive inheritance. Prevalence is about 1/40,000. Typical findings include muscle weakness, hypotonia, cardiomyopathy, dyspnea, hepatomegaly, elevated creatine kinase. Pompe disease results from acid alpha-glucosidase deficiency and glycogen accumulation in muscle. Infantile forms show hypotonia, cardiomegaly and respiratory distress; later-onset forms present with proximal weakness.",
+      "text_zh": "庞贝病由GAA变异引起，遗传方式为Autosomal recessive，患病率约1/40,000，典型表现包括肌无力、肌张力低下、心肌病、呼吸困难、肝大、肌酸激酶升高。庞贝病由酸性 α-葡萄糖苷酶缺乏导致糖原在肌肉沉积。婴儿型表现为肌张力低下、心脏增大与呼吸窘迫；晚发型以近端肌无力为主。"
+    },
+    {
+      "id": "DOC-RD-004",
+      "title_en": "Marfan syndrome",
+      "title_zh": "马凡综合征",
+      "text": "Marfan syndrome is a rare disorder caused by FBN1 variants with autosomal dominant inheritance. Prevalence is about 1/5,000. Typical findings include ectopia lentis, aortic aneurysm, joint hypermobility, scoliosis, pneumothorax, tall stature. Marfan syndrome is a connective-tissue disorder caused by FBN1 variants. Aortic root dilation, ectopia lentis, tall stature, joint hypermobility and scoliosis are the core clues; aortic dissection is the main emergency.",
+      "text_zh": "马凡综合征由FBN1变异引起，遗传方式为Autosomal dominant，患病率约1/5,000，典型表现包括晶状体异位、主动脉瘤、关节过度活动、脊柱侧弯、气胸、身材高大。马凡综合征是 FBN1 变异引起的结缔组织病，核心线索包括主动脉根部扩张、晶状体异位、身材高大、关节过度活动与脊柱侧弯；主动脉夹层是主要急症。"
+    },
+    {
+      "id": "DOC-RD-005",
+      "title_en": "Ehlers-Danlos syndrome",
+      "title_zh": "埃勒斯-当洛斯综合征",
+      "text": "Ehlers-Danlos syndrome is a rare disorder caused by COL5A1/COL3A1 variants with autosomal dominant inheritance. Prevalence is about 1/5,000-1/20,000. Typical findings include joint hypermobility, skin fragility, easy bruising, myalgia, scoliosis. Ehlers-Danlos syndromes are heritable connective-tissue disorders. Joint hypermobility, skin fragility, easy bruising and chronic pain are common; vascular subtypes carry arterial and organ rupture risk.",
+      "text_zh": "埃勒斯-当洛斯综合征由COL5A1/COL3A1变异引起，遗传方式为Autosomal dominant，患病率约1/5,000-1/20,000，典型表现包括关节过度活动、皮肤脆弱、容易瘀伤、肌痛、脊柱侧弯。埃勒斯-当洛斯综合征是遗传性结缔组织病，常见关节过度活动、皮肤脆弱、容易瘀伤与慢性疼痛；血管型存在动脉与器官破裂风险。"
+    },
+    {
+      "id": "DOC-RD-006",
+      "title_en": "Loeys-Dietz syndrome",
+      "title_zh": "洛伊-迪茨综合征",
+      "text": "Loeys-Dietz syndrome is a rare disorder caused by TGFBR1/TGFBR2 variants with autosomal dominant inheritance. Prevalence is about <1/100,000. Typical findings include aortic aneurysm, joint hypermobility, skin fragility, scoliosis. Loeys-Dietz syndrome is a TGF-beta signalling disorder with aggressive aortic aneurysms. Unlike Marfan syndrome, lens dislocation is not typical and skin fragility or craniofacial features may appear.",
+      "text_zh": "洛伊-迪茨综合征由TGFBR1/TGFBR2变异引起，遗传方式为Autosomal dominant，患病率约<1/100,000，典型表现包括主动脉瘤、关节过度活动、皮肤脆弱、脊柱侧弯。洛伊-迪茨综合征是 TGF-β 信号通路异常导致的主动脉瘤易感综合征，主动脉扩张进展较激进；与马凡不同，晶状体脱位不典型，可见皮肤脆弱或颅面特征。"
+    },
+    {
+      "id": "DOC-RD-007",
+      "title_en": "Cystic fibrosis",
+      "title_zh": "囊性纤维化",
+      "text": "Cystic fibrosis is a rare disorder caused by CFTR variants with autosomal recessive inheritance. Prevalence is about 1/2,500-1/3,000. Typical findings include chronic cough, bronchiectasis, recurrent infections, failure to thrive, clubbing, pancreatic insufficiency, diarrhea. Cystic fibrosis is caused by CFTR variants that thicken secretions. Chronic cough, bronchiectasis, recurrent respiratory infection, pancreatic insufficiency and failure to thrive are typical.",
+      "text_zh": "囊性纤维化由CFTR变异引起，遗传方式为Autosomal recessive，患病率约1/2,500-1/3,000，典型表现包括慢性咳嗽、支气管扩张、反复感染、生长发育不良、杵状指、胰腺功能不全、腹泻。囊性纤维化由 CFTR 变异导致分泌物黏稠，典型表现为慢性咳嗽、支气管扩张、反复呼吸道感染、胰腺功能不全与生长发育不良。"
+    },
+    {
+      "id": "DOC-RD-008",
+      "title_en": "Duchenne muscular dystrophy",
+      "title_zh": "杜氏肌营养不良",
+      "text": "Duchenne muscular dystrophy is a rare disorder caused by DMD variants with x-linked recessive inheritance. Prevalence is about 1/3,500 boys. Typical findings include muscle weakness, calf pseudohypertrophy, elevated creatine kinase, cardiomyopathy, dyspnea, limb deformity. Duchenne muscular dystrophy is an X-linked dystrophinopathy. Boys show progressive proximal weakness, calf pseudohypertrophy and markedly elevated creatine kinase; cardiomyopathy develops later.",
+      "text_zh": "杜氏肌营养不良由DMD变异引起，遗传方式为X-linked recessive，患病率约1/3,500 boys，典型表现包括肌无力、腓肠肌假性肥大、肌酸激酶升高、心肌病、呼吸困难、肢体畸形。杜氏肌营养不良是 X 连锁抗肌萎缩蛋白病，男孩表现为进行性近端肌无力、腓肠肌假性肥大与肌酸激酶显著升高，后期出现心肌病。"
+    },
+    {
+      "id": "DOC-RD-009",
+      "title_en": "Spinal muscular atrophy",
+      "title_zh": "脊髓性肌萎缩症",
+      "text": "Spinal muscular atrophy is a rare disorder caused by SMN1 variants with autosomal recessive inheritance. Prevalence is about 1/6,000-1/10,000. Typical findings include hypotonia, muscle weakness, dysphagia, dyspnea, contractures. Spinal muscular atrophy is caused by SMN1 loss and degeneration of lower motor neurons. Hypotonia, symmetric weakness, bulbar difficulties and respiratory compromise are central.",
+      "text_zh": "脊髓性肌萎缩症由SMN1变异引起，遗传方式为Autosomal recessive，患病率约1/6,000-1/10,000，典型表现包括肌张力低下、肌无力、吞咽困难、呼吸困难、关节挛缩。脊髓性肌萎缩症由 SMN1 缺失导致下运动神经元退变，核心表现为肌张力低下、对称性肌无力、延髓症状与呼吸功能受损。"
+    },
+    {
+      "id": "DOC-RD-010",
+      "title_en": "Huntington disease",
+      "title_zh": "亨廷顿病",
+      "text": "Huntington disease is a rare disorder caused by HTT variants with autosomal dominant inheritance. Prevalence is about 3-10/100,000. Typical findings include chorea, cognitive impairment, dysarthria, ataxia, weight loss. Huntington disease is an autosomal dominant CAG-repeat disorder. Chorea, cognitive decline, dysarthria and weight loss usually begin in mid-adulthood.",
+      "text_zh": "亨廷顿病由HTT变异引起，遗传方式为Autosomal dominant，患病率约3-10/100,000，典型表现包括舞蹈症、认知障碍、构音障碍、共济失调、体重下降。亨廷顿病是常染色体显性 CAG 重复扩增疾病，舞蹈症、认知下降、构音障碍与体重下降多在中年起病。"
+    },
+    {
+      "id": "DOC-RD-011",
+      "title_en": "Wilson disease",
+      "title_zh": "肝豆状核变性",
+      "text": "Wilson disease is a rare disorder caused by ATP7B variants with autosomal recessive inheritance. Prevalence is about 1/30,000. Typical findings include jaundice, hepatomegaly, tremor, dystonia, corneal clouding, cognitive impairment, dysarthria. Wilson disease impairs copper excretion. Liver disease, tremor, dystonia, dysarthria and Kayser-Fleischer corneal rings are classic; early treatment prevents irreversible damage.",
+      "text_zh": "肝豆状核变性由ATP7B变异引起，遗传方式为Autosomal recessive，患病率约1/30,000，典型表现包括黄疸、肝大、震颤、肌张力障碍、角膜混浊、认知障碍、构音障碍。肝豆状核变性由铜排泄障碍引起，肝病、震颤、肌张力障碍、构音障碍与 Kayser-Fleischer 角膜环较典型；早期治疗可避免不可逆损伤。"
+    },
+    {
+      "id": "DOC-RD-012",
+      "title_en": "Hereditary hemochromatosis",
+      "title_zh": "遗传性血色病",
+      "text": "Hereditary hemochromatosis is a rare disorder caused by HFE variants with autosomal recessive inheritance. Prevalence is about 1/200-1/500. Typical findings include fatigue, hyperpigmentation, diabetes mellitus, hepatomegaly, myalgia, cardiomyopathy. Hereditary hemochromatosis causes progressive iron overload. Fatigue, bronze skin pigmentation, diabetes, liver enlargement and arthropathy form the classic late picture.",
+      "text_zh": "遗传性血色病由HFE变异引起，遗传方式为Autosomal recessive，患病率约1/200-1/500，典型表现包括疲劳、色素沉着、糖尿病、肝大、肌痛、心肌病。遗传性血色病导致进行性铁过载，疲劳、皮肤古铜色沉着、糖尿病、肝大与关节痛构成典型晚期表现。"
+    },
+    {
+      "id": "DOC-RD-013",
+      "title_en": "Sickle cell disease",
+      "title_zh": "镰状细胞病",
+      "text": "Sickle cell disease is a rare disorder caused by HBB variants with autosomal recessive inheritance. Prevalence is about 1/365 Black births. Typical findings include anemia, bone pain, jaundice, splenomegaly, recurrent infections, stroke, pallor. Sickle cell disease results from HbS polymerisation. Hemolytic anemia, vaso-occlusive bone pain, jaundice, splenic sequestration and infection risk are typical.",
+      "text_zh": "镰状细胞病由HBB变异引起，遗传方式为Autosomal recessive，患病率约1/365 Black births，典型表现包括贫血、骨痛、黄疸、脾大、反复感染、卒中、苍白。镰状细胞病由 HbS 聚合引起，典型表现为溶血性贫血、血管闭塞性骨痛、黄疸、脾隔离与感染风险增加。"
+    },
+    {
+      "id": "DOC-RD-014",
+      "title_en": "Beta-thalassemia major",
+      "title_zh": "重型 β 地中海贫血",
+      "text": "Beta-thalassemia major is a rare disorder caused by HBB variants with autosomal recessive inheritance. Prevalence is about 1/100,000. Typical findings include anemia, jaundice, hepatomegaly, splenomegaly, growth retardation, limb deformity, pallor. Beta-thalassemia major causes ineffective erythropoiesis and severe transfusion-dependent anemia. Jaundice, hepatosplenomegaly, growth retardation and bone deformity from marrow expansion are typical.",
+      "text_zh": "重型 β 地中海贫血由HBB变异引起，遗传方式为Autosomal recessive，患病率约1/100,000，典型表现包括贫血、黄疸、肝大、脾大、生长迟缓、肢体畸形、苍白。重型 β 地中海贫血导致无效造血与依赖输血的严重贫血，黄疸、肝脾肿大、生长迟缓与骨髓扩张所致骨骼畸形较典型。"
+    },
+    {
+      "id": "DOC-RD-015",
+      "title_en": "Hemophilia A",
+      "title_zh": "甲型血友病",
+      "text": "Hemophilia A is a rare disorder caused by F8 variants with x-linked recessive inheritance. Prevalence is about 1/5,000 males. Typical findings include bleeding tendency, easy bruising, bone pain, anemia. Hemophilia A is factor VIII deficiency. Prolonged bleeding, easy bruising and recurrent joint bleeds are typical; intracranial bleeding is the feared complication.",
+      "text_zh": "甲型血友病由F8变异引起，遗传方式为X-linked recessive，患病率约1/5,000 males，典型表现包括出血倾向、容易瘀伤、骨痛、贫血。甲型血友病为凝血因子 VIII 缺乏，表现为出血时间延长、容易瘀伤与反复关节出血；颅内出血是最危险的并发症。"
+    },
+    {
+      "id": "DOC-RD-016",
+      "title_en": "von Willebrand disease",
+      "title_zh": "血管性血友病",
+      "text": "von Willebrand disease is a rare disorder caused by VWF variants with autosomal dominant inheritance. Prevalence is about 1/100-1/1,000. Typical findings include bleeding tendency, easy bruising, epistaxis, menorrhagia. von Willebrand disease is the most common inherited bleeding disorder. Mucocutaneous bleeding, nosebleeds, easy bruising and heavy menstrual bleeding are typical.",
+      "text_zh": "血管性血友病由VWF变异引起，遗传方式为Autosomal dominant，患病率约1/100-1/1,000，典型表现包括出血倾向、容易瘀伤、鼻出血、月经过多。血管性血友病是最常见的遗传性出血性疾病，典型表现为黏膜皮肤出血、鼻出血、容易瘀伤与月经过多。"
+    },
+    {
+      "id": "DOC-RD-017",
+      "title_en": "Familial hypercholesterolemia",
+      "title_zh": "家族性高胆固醇血症",
+      "text": "Familial hypercholesterolemia is a rare disorder caused by LDLR/APOB variants with autosomal dominant inheritance. Prevalence is about 1/250. Typical findings include xanthomas, claudication, corneal clouding, stroke. Familial hypercholesterolemia causes lifelong elevated LDL cholesterol. Tendon xanthomas, corneal arcus and premature atherosclerotic disease are characteristic.",
+      "text_zh": "家族性高胆固醇血症由LDLR/APOB变异引起，遗传方式为Autosomal dominant，患病率约1/250，典型表现包括黄色瘤、间歇性跛行、角膜混浊、卒中。家族性高胆固醇血症导致终生 LDL 胆固醇升高，肌腱黄色瘤、角膜老年环与早发动脉粥样硬化性疾病具有提示意义。"
+    },
+    {
+      "id": "DOC-RD-018",
+      "title_en": "Long QT syndrome",
+      "title_zh": "长 QT 综合征",
+      "text": "Long QT syndrome is a rare disorder caused by KCNQ1/KCNH2 variants with autosomal dominant inheritance. Prevalence is about 1/2,000. Typical findings include syncope, arrhythmia, prolonged qt, seizures. Long QT syndrome is a cardiac repolarisation disorder. Exertional syncope, ventricular arrhythmia, QT prolongation and seizure-like episodes are warning signs.",
+      "text_zh": "长 QT 综合征由KCNQ1/KCNH2变异引起，遗传方式为Autosomal dominant，患病率约1/2,000，典型表现包括晕厥、心律失常、长 QT、癫痫发作。长 QT 综合征是心脏复极异常，运动性晕厥、室性心律失常、QT 间期延长与癫痫样发作是危险信号。"
+    },
+    {
+      "id": "DOC-RD-019",
+      "title_en": "Hypertrophic cardiomyopathy",
+      "title_zh": "肥厚型心肌病",
+      "text": "Hypertrophic cardiomyopathy is a rare disorder caused by MYH7/MYBPC3 variants with autosomal dominant inheritance. Prevalence is about 1/500. Typical findings include cardiomyopathy, syncope, arrhythmia, dyspnea, heart murmur. Hypertrophic cardiomyopathy is a sarcomere disorder with left ventricular hypertrophy. Exertional dyspnea, syncope, arrhythmia and a systolic murmur are typical; sudden death risk must be assessed.",
+      "text_zh": "肥厚型心肌病由MYH7/MYBPC3变异引起，遗传方式为Autosomal dominant，患病率约1/500，典型表现包括心肌病、晕厥、心律失常、呼吸困难、心脏杂音。肥厚型心肌病是肌节蛋白病，表现为左心室肥厚，运动性呼吸困难、晕厥、心律失常与收缩期杂音较典型，需要评估猝死风险。"
+    },
+    {
+      "id": "DOC-RD-020",
+      "title_en": "Tuberous sclerosis complex",
+      "title_zh": "结节性硬化症",
+      "text": "Tuberous sclerosis complex is a rare disorder caused by TSC1/TSC2 variants with autosomal dominant inheritance. Prevalence is about 1/6,000. Typical findings include seizures, skin nodules, hypopigmentation, kidney cysts, cognitive impairment. Tuberous sclerosis complex is an mTOR pathway disorder. Seizures, hypopigmented macules, facial angiofibromas, renal cysts and cognitive impairment are typical.",
+      "text_zh": "结节性硬化症由TSC1/TSC2变异引起，遗传方式为Autosomal dominant，患病率约1/6,000，典型表现包括癫痫发作、皮肤结节、色素减退、肾囊肿、认知障碍。结节性硬化症是 mTOR 通路疾病，癫痫、色素减退斑、面部血管纤维瘤、肾囊肿与认知障碍较典型。"
+    },
+    {
+      "id": "DOC-RD-021",
+      "title_en": "Neurofibromatosis type 1",
+      "title_zh": "1 型神经纤维瘤病",
+      "text": "Neurofibromatosis type 1 is a rare disorder caused by NF1 variants with autosomal dominant inheritance. Prevalence is about 1/3,000. Typical findings include hyperpigmentation, skin nodules, optic atrophy, scoliosis, cognitive impairment. Neurofibromatosis type 1 causes benign nerve-sheath tumours. Cafe-au-lait macules, neurofibromas, optic pathway glioma and scoliosis are core features.",
+      "text_zh": "1 型神经纤维瘤病由NF1变异引起，遗传方式为Autosomal dominant，患病率约1/3,000，典型表现包括色素沉着、皮肤结节、视神经萎缩、脊柱侧弯、认知障碍。1 型神经纤维瘤病导致良性神经鞘瘤，牛奶咖啡斑、神经纤维瘤、视路胶质瘤与脊柱侧弯是核心特征。"
+    },
+    {
+      "id": "DOC-RD-022",
+      "title_en": "Xeroderma pigmentosum",
+      "title_zh": "着色性干皮病",
+      "text": "Xeroderma pigmentosum is a rare disorder caused by XPA/ERCC2 variants with autosomal recessive inheritance. Prevalence is about 1/1,000,000. Typical findings include photosensitivity, skin fragility, blistering, photophobia, skin nodules. Xeroderma pigmentosum is a nucleotide excision repair defect. Extreme photosensitivity, blistering, photophobia and early skin cancers appear after minimal sun exposure.",
+      "text_zh": "着色性干皮病由XPA/ERCC2变异引起，遗传方式为Autosomal recessive，患病率约1/1,000,000，典型表现包括光敏感、皮肤脆弱、水疱、畏光、皮肤结节。着色性干皮病是核苷酸切除修复缺陷，轻微日晒后即可出现极度光敏感、水疱、畏光与早发皮肤肿瘤。"
+    },
+    {
+      "id": "DOC-RD-023",
+      "title_en": "Achondroplasia",
+      "title_zh": "软骨发育不全",
+      "text": "Achondroplasia is a rare disorder caused by FGFR3 variants with autosomal dominant inheritance. Prevalence is about 1/15,000-1/40,000. Typical findings include short stature, limb deformity, macrocephaly, sleep apnea, scoliosis. Achondroplasia is an FGFR3 gain-of-function disorder causing disproportionate short stature. Rhizomelic limb shortening, macrocephaly, spinal stenosis and sleep apnea are typical.",
+      "text_zh": "软骨发育不全由FGFR3变异引起，遗传方式为Autosomal dominant，患病率约1/15,000-1/40,000，典型表现包括身材矮小、肢体畸形、大头畸形、睡眠呼吸暂停、脊柱侧弯。软骨发育不全是 FGFR3 功能获得性变异导致的比例失调性矮小，近端肢体短小、大头畸形、椎管狭窄与睡眠呼吸暂停较典型。"
+    },
+    {
+      "id": "DOC-RD-024",
+      "title_en": "Osteogenesis imperfecta",
+      "title_zh": "成骨不全",
+      "text": "Osteogenesis imperfecta is a rare disorder caused by COL1A1/COL1A2 variants with autosomal dominant inheritance. Prevalence is about 1/10,000-1/20,000. Typical findings include recurrent fractures, blue sclerae, short stature, hearing loss, scoliosis. Osteogenesis imperfecta is a collagen disorder with bone fragility. Recurrent fractures, blue sclerae, short stature, hearing loss and scoliosis are characteristic.",
+      "text_zh": "成骨不全由COL1A1/COL1A2变异引起，遗传方式为Autosomal dominant，患病率约1/10,000-1/20,000，典型表现包括反复骨折、蓝巩膜、身材矮小、听力下降、脊柱侧弯。成骨不全是胶原蛋白病，以骨脆性增加为核心，反复骨折、蓝巩膜、身材矮小、听力下降与脊柱侧弯具有提示性。"
+    },
+    {
+      "id": "DOC-RD-025",
+      "title_en": "Phenylketonuria",
+      "title_zh": "苯丙酮尿症",
+      "text": "Phenylketonuria is a rare disorder caused by PAH variants with autosomal recessive inheritance. Prevalence is about 1/10,000-1/15,000. Typical findings include cognitive impairment, seizures, hypopigmentation, abnormal odor, microcephaly. Phenylketonuria is a phenylalanine hydroxylase deficiency. Untreated children develop cognitive impairment, seizures, hypopigmentation, a musty odor and microcephaly.",
+      "text_zh": "苯丙酮尿症由PAH变异引起，遗传方式为Autosomal recessive，患病率约1/10,000-1/15,000，典型表现包括认知障碍、癫痫发作、色素减退、特殊气味、小头畸形。苯丙酮尿症是苯丙氨酸羟化酶缺乏，未治疗儿童会出现认知障碍、癫痫、色素减退、特殊霉味与头小畸形。"
+    },
+    {
+      "id": "DOC-RD-026",
+      "title_en": "Classic galactosemia",
+      "title_zh": "经典型半乳糖血症",
+      "text": "Classic galactosemia is a rare disorder caused by GALT variants with autosomal recessive inheritance. Prevalence is about 1/30,000-1/60,000. Typical findings include jaundice, hepatomegaly, vomiting, cataract, failure to thrive, cognitive impairment. Classic galactosemia is GALT deficiency. Neonatal jaundice, hepatomegaly, vomiting, failure to thrive and cataracts appear after milk feeding.",
+      "text_zh": "经典型半乳糖血症由GALT变异引起，遗传方式为Autosomal recessive，患病率约1/30,000-1/60,000，典型表现包括黄疸、肝大、呕吐、白内障、生长发育不良、认知障碍。经典型半乳糖血症由 GALT 缺乏引起，喂奶后出现新生儿黄疸、肝大、呕吐、生长发育不良与白内障。"
+    },
+    {
+      "id": "DOC-RD-027",
+      "title_en": "Maple syrup urine disease",
+      "title_zh": "枫糖尿病",
+      "text": "Maple syrup urine disease is a rare disorder caused by BCKDHA/BCKDHB variants with autosomal recessive inheritance. Prevalence is about 1/100,000-1/185,000. Typical findings include encephalopathy, seizures, hypoglycemia, vomiting, abnormal odor. Maple syrup urine disease is a branched-chain amino acidopathy. Neonatal encephalopathy, seizures, hypoglycemia, vomiting and a maple-syrup odor are classic.",
+      "text_zh": "枫糖尿病由BCKDHA/BCKDHB变异引起，遗传方式为Autosomal recessive，患病率约1/100,000-1/185,000，典型表现包括脑病、癫痫发作、低血糖、呕吐、特殊气味。枫糖尿病是支链氨基酸代谢病，新生儿脑病、癫痫、低血糖、呕吐与枫糖样气味是经典表现。"
+    },
+    {
+      "id": "DOC-RD-028",
+      "title_en": "MELAS syndrome",
+      "title_zh": "MELAS 综合征",
+      "text": "MELAS syndrome is a rare disorder caused by MT-TL1 variants with mitochondrial (maternal) inheritance. Prevalence is about 1/100,000. Typical findings include stroke-like episodes, seizures, muscle weakness, lactic acidosis, hearing loss, diabetes mellitus. MELAS is a mitochondrial encephalomyopathy. Stroke-like episodes, seizures, muscle weakness, lactic acidosis, hearing loss and diabetes reflect multi-organ energy failure.",
+      "text_zh": "MELAS 综合征由MT-TL1变异引起，遗传方式为Mitochondrial (maternal)，患病率约1/100,000，典型表现包括卒中样发作、癫痫发作、肌无力、乳酸酸中毒、听力下降、糖尿病。MELAS 是线粒体脑肌病，卒中样发作、癫痫、肌无力、乳酸酸中毒、听力下降与糖尿病反映多器官能量代谢障碍。"
+    },
+    {
+      "id": "DOC-RD-029",
+      "title_en": "Friedreich ataxia",
+      "title_zh": "弗里德赖希共济失调",
+      "text": "Friedreich ataxia is a rare disorder caused by FXN variants with autosomal recessive inheritance. Prevalence is about 1/40,000. Typical findings include ataxia, dysarthria, peripheral neuropathy, cardiomyopathy, scoliosis, diabetes mellitus. Friedreich ataxia is a GAA-repeat disorder affecting frataxin. Progressive ataxia, dysarthria, peripheral neuropathy, cardiomyopathy, scoliosis and diabetes occur.",
+      "text_zh": "弗里德赖希共济失调由FXN变异引起，遗传方式为Autosomal recessive，患病率约1/40,000，典型表现包括共济失调、构音障碍、周围神经病、心肌病、脊柱侧弯、糖尿病。弗里德赖希共济失调是 FXN GAA 重复扩增疾病，表现为进行性共济失调、构音障碍、周围神经病、心肌病、脊柱侧弯与糖尿病。"
+    },
+    {
+      "id": "DOC-RD-030",
+      "title_en": "Ataxia-telangiectasia",
+      "title_zh": "共济失调-毛细血管扩张症",
+      "text": "Ataxia-telangiectasia is a rare disorder caused by ATM variants with autosomal recessive inheritance. Prevalence is about 1/40,000-1/100,000. Typical findings include ataxia, telangiectasia, recurrent infections, immunodeficiency, lymphadenopathy. Ataxia-telangiectasia is an ATM repair defect. Progressive ataxia, conjunctival telangiectasia, immunodeficiency, recurrent infections and cancer predisposition are typical.",
+      "text_zh": "共济失调-毛细血管扩张症由ATM变异引起，遗传方式为Autosomal recessive，患病率约1/40,000-1/100,000，典型表现包括共济失调、毛细血管扩张、反复感染、免疫缺陷、淋巴结肿大。共济失调-毛细血管扩张症是 ATM 修复缺陷，表现为进行性共济失调、结膜毛细血管扩张、免疫缺陷、反复感染与肿瘤易感。"
+    },
+    {
+      "id": "DOC-GEN-01",
+      "title_en": "How RareDx works",
+      "title_zh": "RareDx 工作方式",
+      "text": "RareDx is an offline differential-diagnosis assistant. A clinician selects HPO-style symptoms and a patient profile. A symptom-disease knowledge graph retrieves candidate diseases, a Bayesian model ranks hypotheses, EM-GMM clusters phenotype patterns and LSA retrieves similar cases. Every output is decision support, never a diagnosis.",
+      "text_zh": "RareDx 是离线鉴别诊断辅助工具。医生选择 HPO 风格症状与患者信息，症状-疾病知识图谱召回候选，贝叶斯模型排序假设，EM-GMM 聚类表型模式，LSA 检索相似病例。所有输出仅为决策支持，绝不构成诊断。"
+    },
+    {
+      "id": "DOC-GEN-02",
+      "title_en": "Uncertainty and safety",
+      "title_zh": "不确定性与安全",
+      "text": "Rare disease presentations are heterogeneous. Absence of a symptom does not exclude a disease, and a high posterior does not confirm it. RareDx reports entropy, margin and confidence bands, and flags red-flag combinations for urgent human review. Confirmatory testing and specialist consultation are always required.",
+      "text_zh": "罕见病表现高度异质，缺少某个症状不能排除疾病，较高的后验概率也不能确诊。RareDx 展示熵、领先差距与置信区间，并对红旗组合提示紧急人工复核。始终需要确诊试验与专科会诊。"
+    },
+    {
+      "id": "DOC-GEN-03",
+      "title_en": "Phenotype clustering",
+      "title_zh": "表型聚类",
+      "text": "Phenotype clusters group diseases with similar symptom distributions. Clusters are descriptive, not taxonomic. If a case falls near a cluster, the cluster's common symptoms and member diseases help explain why several hypotheses remain plausible.",
+      "text_zh": "表型聚类把症状分布相近的疾病归为一组。聚类只是描述性的，不是疾病分类学。病例靠近某簇时，该簇的常见症状与成员疾病有助于解释为何多个假设同时合理。"
+    },
+    {
+      "id": "DOC-GEN-04",
+      "title_en": "Predicate-logic evidence layer",
+      "title_zh": "谓词逻辑证据层",
+      "text": "The rule layer converts the case into logical facts such as Symptom(patient, HP:xxxx), Absent(patient, HP:xxxx), AgeBand(patient, child) and Sex(patient, female). Horn-style rules derive RuleFired facts by forward chaining. Each fired rule is shown with a bilingual explanation and may support or conflict with a hypothesis.",
+      "text_zh": "规则层把病例转换为 Symptom、Absent、AgeBand、Sex 等逻辑事实，Horn 规则通过前向推理派生 RuleFired 事实。每条触发的规则都给出双语解释，并可支持或反驳某个假设。"
+    },
+    {
+      "id": "DOC-GEN-05",
+      "title_en": "Reading the ranked hypotheses",
+      "title_zh": "如何阅读排序假设",
+      "text": "The posterior is normalized across the candidate list, so probabilities sum to one within this session. Use the ranking to decide what to test next, not to label the patient. A low margin means several diseases remain plausible and further phenotyping is needed.",
+      "text_zh": "后验概率在候选列表内归一化，因此同一次会话内概率之和为 1。排序用于决定下一步检查什么，而不是给患者贴标签。领先差距较小意味着多个疾病仍有可能，需要补充表型。"
+    }
+  ]
+}

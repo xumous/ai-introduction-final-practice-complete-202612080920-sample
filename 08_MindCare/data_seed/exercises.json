@@ -1,0 +1,629 @@
+{
+  "version": 1,
+  "note": "Guided grounding exercises. Each step has a fixed duration so the timer can advance automatically.",
+  "exercises": [
+    {
+      "id": "box_breathing",
+      "icon": "activity",
+      "tags": [
+        "anxiety",
+        "sleep"
+      ],
+      "title": {
+        "en": "Box breathing",
+        "zh": "方块呼吸"
+      },
+      "desc": {
+        "en": "A steady four-part breath that slows a racing mind. Repeat the cycle for as long as it helps.",
+        "zh": "四段等长的呼吸节奏，用来放慢高速运转的大脑。觉得有用就多重复几轮。"
+      },
+      "duration_sec": 62,
+      "steps": [
+        {
+          "title": {
+            "en": "Settle",
+            "zh": "安顿"
+          },
+          "body": {
+            "en": "Sit upright, let your shoulders drop, and rest your feet on the floor.",
+            "zh": "坐直，让肩膀自然下沉，双脚平放在地面上。"
+          },
+          "seconds": 15
+        },
+        {
+          "title": {
+            "en": "Inhale · 4",
+            "zh": "吸气 · 4 拍"
+          },
+          "body": {
+            "en": "Breathe in slowly through your nose for a count of four.",
+            "zh": "用鼻子缓慢吸气，数到四。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Hold · 4",
+            "zh": "屏息 · 4 拍"
+          },
+          "body": {
+            "en": "Keep the breath gently, without straining.",
+            "zh": "轻轻屏住呼吸，不要用力。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Exhale · 4",
+            "zh": "呼气 · 4 拍"
+          },
+          "body": {
+            "en": "Release the air slowly through your mouth.",
+            "zh": "用嘴缓慢把气呼出。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Hold · 4",
+            "zh": "屏息 · 4 拍"
+          },
+          "body": {
+            "en": "Pause at the bottom of the breath.",
+            "zh": "在呼气末端稍作停留。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Inhale · 4",
+            "zh": "吸气 · 4 拍"
+          },
+          "body": {
+            "en": "Begin the second round, keeping the same rhythm.",
+            "zh": "开始第二轮，保持同样的节奏。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Hold · 4",
+            "zh": "屏息 · 4 拍"
+          },
+          "body": {
+            "en": "Stay soft in the chest and jaw.",
+            "zh": "让胸口与下巴保持放松。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Exhale · 4",
+            "zh": "呼气 · 4 拍"
+          },
+          "body": {
+            "en": "Let the out-breath be smooth, not forced.",
+            "zh": "让呼气顺畅，不要用力。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Hold · 4",
+            "zh": "屏息 · 4 拍"
+          },
+          "body": {
+            "en": "Notice any change in your body.",
+            "zh": "留意身体有没有什么变化。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Close",
+            "zh": "收尾"
+          },
+          "body": {
+            "en": "Return to a natural breath. You can repeat the cycle whenever you need it.",
+            "zh": "回到自然呼吸。需要时可以随时重复这一轮。"
+          },
+          "seconds": 15
+        }
+      ]
+    },
+    {
+      "id": "four_seven_eight",
+      "icon": "moon",
+      "tags": [
+        "sleep",
+        "anxiety"
+      ],
+      "title": {
+        "en": "4-7-8 breathing",
+        "zh": "4-7-8 呼吸"
+      },
+      "desc": {
+        "en": "A longer exhale pattern often used before sleep. Stop if you feel dizzy and return to normal breathing.",
+        "zh": "呼气更长的呼吸法，常用于睡前。如果感到头晕就停下，回到自然呼吸。"
+      },
+      "duration_sec": 76,
+      "steps": [
+        {
+          "title": {
+            "en": "Settle",
+            "zh": "安顿"
+          },
+          "body": {
+            "en": "Sit or lie down comfortably and loosen tight clothing.",
+            "zh": "舒适地坐下或躺下，松开过紧的衣物。"
+          },
+          "seconds": 12
+        },
+        {
+          "title": {
+            "en": "Inhale · 4",
+            "zh": "吸气 · 4 拍"
+          },
+          "body": {
+            "en": "Breathe in quietly through the nose.",
+            "zh": "用鼻子安静地吸气。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Hold · 7",
+            "zh": "屏息 · 7 拍"
+          },
+          "body": {
+            "en": "Hold lightly for a count of seven.",
+            "zh": "轻轻屏住呼吸，数到七。"
+          },
+          "seconds": 7
+        },
+        {
+          "title": {
+            "en": "Exhale · 8",
+            "zh": "呼气 · 8 拍"
+          },
+          "body": {
+            "en": "Exhale through the mouth for a count of eight.",
+            "zh": "用嘴呼气，数到八。"
+          },
+          "seconds": 8
+        },
+        {
+          "title": {
+            "en": "Inhale · 4",
+            "zh": "吸气 · 4 拍"
+          },
+          "body": {
+            "en": "Second round. Keep the breath quiet.",
+            "zh": "第二轮，让呼吸保持安静。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Hold · 7",
+            "zh": "屏息 · 7 拍"
+          },
+          "body": {
+            "en": "Relax your face while you hold.",
+            "zh": "屏息时放松面部。"
+          },
+          "seconds": 7
+        },
+        {
+          "title": {
+            "en": "Exhale · 8",
+            "zh": "呼气 · 8 拍"
+          },
+          "body": {
+            "en": "Let the exhale be slow and unforced.",
+            "zh": "让呼气缓慢而不费力。"
+          },
+          "seconds": 8
+        },
+        {
+          "title": {
+            "en": "Inhale · 4",
+            "zh": "吸气 · 4 拍"
+          },
+          "body": {
+            "en": "Third round, at your own pace.",
+            "zh": "第三轮，按自己的节奏来。"
+          },
+          "seconds": 4
+        },
+        {
+          "title": {
+            "en": "Hold · 7",
+            "zh": "屏息 · 7 拍"
+          },
+          "body": {
+            "en": "Only hold as long as feels comfortable.",
+            "zh": "只屏息到你觉得舒适的长度。"
+          },
+          "seconds": 7
+        },
+        {
+          "title": {
+            "en": "Exhale · 8",
+            "zh": "呼气 · 8 拍"
+          },
+          "body": {
+            "en": "Finish this round gently.",
+            "zh": "温和地完成这一轮。"
+          },
+          "seconds": 8
+        },
+        {
+          "title": {
+            "en": "Close",
+            "zh": "收尾"
+          },
+          "body": {
+            "en": "Return to normal breathing and notice how your body feels.",
+            "zh": "回到自然呼吸，感受一下身体的状态。"
+          },
+          "seconds": 15
+        }
+      ]
+    },
+    {
+      "id": "grounding_54321",
+      "icon": "shield",
+      "tags": [
+        "anxiety",
+        "panic",
+        "general"
+      ],
+      "title": {
+        "en": "5-4-3-2-1 grounding",
+        "zh": "5-4-3-2-1 接地练习"
+      },
+      "desc": {
+        "en": "Bring attention back to the present room through your five senses. Useful when thoughts start to spiral.",
+        "zh": "通过五种感官把注意力带回此刻所在的房间。适合思绪开始打转时使用。"
+      },
+      "duration_sec": 165,
+      "steps": [
+        {
+          "title": {
+            "en": "Arrive",
+            "zh": "回到当下"
+          },
+          "body": {
+            "en": "Stop where you are. Feel your feet and take one slow breath.",
+            "zh": "先停下来，感受双脚，做一次缓慢的呼吸。"
+          },
+          "seconds": 15
+        },
+        {
+          "title": {
+            "en": "5 things you see",
+            "zh": "看见 5 样东西"
+          },
+          "body": {
+            "en": "Name five objects you can see, one by one.",
+            "zh": "逐一说出你能看到的五样东西。"
+          },
+          "seconds": 30
+        },
+        {
+          "title": {
+            "en": "4 things you feel",
+            "zh": "触摸 4 样东西"
+          },
+          "body": {
+            "en": "Notice four physical sensations: fabric, chair, air, floor.",
+            "zh": "感受四种触觉：衣物、椅子、空气、地面。"
+          },
+          "seconds": 30
+        },
+        {
+          "title": {
+            "en": "3 things you hear",
+            "zh": "听见 3 种声音"
+          },
+          "body": {
+            "en": "Listen for three sounds near and far.",
+            "zh": "听三种声音，近的或远的都可以。"
+          },
+          "seconds": 30
+        },
+        {
+          "title": {
+            "en": "2 things you smell",
+            "zh": "闻到 2 种气味"
+          },
+          "body": {
+            "en": "Notice two smells, or simply the air.",
+            "zh": "留意两种气味，或者只是空气的味道。"
+          },
+          "seconds": 30
+        },
+        {
+          "title": {
+            "en": "1 thing you taste",
+            "zh": "尝到 1 种味道"
+          },
+          "body": {
+            "en": "Notice one taste, or take a sip of water.",
+            "zh": "留意一种味道，或喝一口水。"
+          },
+          "seconds": 30
+        }
+      ]
+    },
+    {
+      "id": "body_scan",
+      "icon": "sun",
+      "tags": [
+        "anxiety",
+        "sleep",
+        "sadness"
+      ],
+      "title": {
+        "en": "Short body scan",
+        "zh": "简短身体扫描"
+      },
+      "desc": {
+        "en": "Move attention slowly from feet to face, softening tension without trying to change it.",
+        "zh": "把注意力从脚慢慢移到面部，在不强求改变的前提下放松紧张。"
+      },
+      "duration_sec": 170,
+      "steps": [
+        {
+          "title": {
+            "en": "Settle",
+            "zh": "安顿"
+          },
+          "body": {
+            "en": "Sit or lie down. Let your hands rest and close your eyes if comfortable.",
+            "zh": "坐下或躺下，把手放好；舒服的话可以闭上眼睛。"
+          },
+          "seconds": 20
+        },
+        {
+          "title": {
+            "en": "Feet and legs",
+            "zh": "双脚与双腿"
+          },
+          "body": {
+            "en": "Notice contact with the floor. Let the muscles soften.",
+            "zh": "感受与地面的接触，让肌肉松下来。"
+          },
+          "seconds": 30
+        },
+        {
+          "title": {
+            "en": "Belly and chest",
+            "zh": "腹部与胸口"
+          },
+          "body": {
+            "en": "Notice the rise and fall of your breath without controlling it.",
+            "zh": "留意呼吸的起伏，不去控制它。"
+          },
+          "seconds": 30
+        },
+        {
+          "title": {
+            "en": "Shoulders and hands",
+            "zh": "肩膀与双手"
+          },
+          "body": {
+            "en": "Drop the shoulders and unclench your hands.",
+            "zh": "让肩膀下沉，松开紧握的手。"
+          },
+          "seconds": 30
+        },
+        {
+          "title": {
+            "en": "Jaw and face",
+            "zh": "下巴与面部"
+          },
+          "body": {
+            "en": "Separate the teeth slightly and soften the space between your eyebrows.",
+            "zh": "上下牙齿微微分开，放松眉心。"
+          },
+          "seconds": 30
+        },
+        {
+          "title": {
+            "en": "Whole body",
+            "zh": "整个身体"
+          },
+          "body": {
+            "en": "Feel the body as one piece, sitting or lying here.",
+            "zh": "把身体作为一个整体来感受，它就在这里。"
+          },
+          "seconds": 15
+        },
+        {
+          "title": {
+            "en": "Close",
+            "zh": "收尾"
+          },
+          "body": {
+            "en": "Open your eyes slowly and choose one small next action.",
+            "zh": "慢慢睁开眼睛，选择一个小的下一步。"
+          },
+          "seconds": 15
+        }
+      ]
+    },
+    {
+      "id": "thought_record",
+      "icon": "book",
+      "tags": [
+        "anxiety",
+        "self_worth",
+        "academic"
+      ],
+      "title": {
+        "en": "Guided thought record",
+        "zh": "引导式想法记录"
+      },
+      "desc": {
+        "en": "A short CBT exercise that separates a triggering moment from the conclusion you drew about yourself.",
+        "zh": "一个简短的 CBT 练习，把触发事件与你对自身下的结论分开。"
+      },
+      "duration_sec": 330,
+      "steps": [
+        {
+          "title": {
+            "en": "The moment",
+            "zh": "触发时刻"
+          },
+          "body": {
+            "en": "Describe what happened in one factual sentence, without judging it.",
+            "zh": "用一句事实性的话描述发生了什么，先不做评价。"
+          },
+          "seconds": 50
+        },
+        {
+          "title": {
+            "en": "The automatic thought",
+            "zh": "自动想法"
+          },
+          "body": {
+            "en": "Write the thought exactly as it appeared in your mind.",
+            "zh": "把当时脑子里出现的那句话原样写下来。"
+          },
+          "seconds": 50
+        },
+        {
+          "title": {
+            "en": "Evidence for",
+            "zh": "支持它的证据"
+          },
+          "body": {
+            "en": "List only facts that support the thought, not feelings.",
+            "zh": "只列出支持这个想法的事实，而不是感受。"
+          },
+          "seconds": 50
+        },
+        {
+          "title": {
+            "en": "Evidence against",
+            "zh": "反对它的证据"
+          },
+          "body": {
+            "en": "List facts that do not fit the thought, including past exceptions.",
+            "zh": "列出不符合这个想法的事实，包括过去的例外。"
+          },
+          "seconds": 50
+        },
+        {
+          "title": {
+            "en": "A balanced thought",
+            "zh": "更平衡的想法"
+          },
+          "body": {
+            "en": "Write a sentence that accounts for both sides and is still believable.",
+            "zh": "写一句同时考虑两边、且你仍然相信的话。"
+          },
+          "seconds": 60
+        },
+        {
+          "title": {
+            "en": "Next action",
+            "zh": "下一步行动"
+          },
+          "body": {
+            "en": "Choose one small action that fits the balanced thought.",
+            "zh": "选择一个与这个平衡想法一致的小行动。"
+          },
+          "seconds": 40
+        },
+        {
+          "title": {
+            "en": "Close",
+            "zh": "收尾"
+          },
+          "body": {
+            "en": "Notice that the thought was one interpretation, not a fact.",
+            "zh": "留意到：那个想法只是一种解释，而不是事实。"
+          },
+          "seconds": 30
+        }
+      ]
+    },
+    {
+      "id": "grounding_object",
+      "icon": "spark",
+      "tags": [
+        "panic",
+        "anxiety"
+      ],
+      "title": {
+        "en": "Grounding object",
+        "zh": "接地物件"
+      },
+      "desc": {
+        "en": "Use one ordinary object to anchor attention when you cannot leave the room.",
+        "zh": "当你无法离开当前场所时，用一件普通物品把注意力锚定下来。"
+      },
+      "duration_sec": 130,
+      "steps": [
+        {
+          "title": {
+            "en": "Choose",
+            "zh": "选择"
+          },
+          "body": {
+            "en": "Pick up any object within reach: a cup, a key, a stone, a pen.",
+            "zh": "拿起手边任意一件物品：杯子、钥匙、石头或笔。"
+          },
+          "seconds": 20
+        },
+        {
+          "title": {
+            "en": "Look",
+            "zh": "看"
+          },
+          "body": {
+            "en": "Describe its colour, shape, and surface in detail.",
+            "zh": "仔细描述它的颜色、形状和表面。"
+          },
+          "seconds": 35
+        },
+        {
+          "title": {
+            "en": "Touch",
+            "zh": "触摸"
+          },
+          "body": {
+            "en": "Notice temperature, weight, edges, and texture.",
+            "zh": "感受它的温度、重量、边缘与质地。"
+          },
+          "seconds": 35
+        },
+        {
+          "title": {
+            "en": "Listen",
+            "zh": "听"
+          },
+          "body": {
+            "en": "Tap it gently and listen to the sound. Then take one slow breath.",
+            "zh": "轻轻敲一敲，听它的声音；然后做一次缓慢的呼吸。"
+          },
+          "seconds": 25
+        },
+        {
+          "title": {
+            "en": "Close",
+            "zh": "收尾"
+          },
+          "body": {
+            "en": "Put the object down and name how your body feels now.",
+            "zh": "放下物品，说出你此刻身体的感觉。"
+          },
+          "seconds": 15
+        }
+      ]
+    }
+  ]
+}

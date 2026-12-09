@@ -1,0 +1,184 @@
+{
+  "features": [
+    "syntax_keyword",
+    "indent_keyword",
+    "name_keyword",
+    "type_keyword",
+    "index_keyword",
+    "key_keyword",
+    "attribute_keyword",
+    "value_keyword",
+    "import_keyword",
+    "zero_keyword",
+    "colon_hint",
+    "paren_hint",
+    "quote_hint",
+    "none_hint"
+  ],
+  "labels": [
+    "syntax",
+    "indentation",
+    "name",
+    "type",
+    "index",
+    "key",
+    "attribute",
+    "value",
+    "import",
+    "zero_division",
+    "logic"
+  ],
+  "tree": {
+    "leaf": false,
+    "feature": 0,
+    "threshold": 0.0,
+    "samples": 660,
+    "left": {
+      "leaf": false,
+      "feature": 1,
+      "threshold": 0.0,
+      "samples": 600,
+      "left": {
+        "leaf": false,
+        "feature": 3,
+        "threshold": 0.0,
+        "samples": 540,
+        "left": {
+          "leaf": false,
+          "feature": 4,
+          "threshold": 0.0,
+          "samples": 480,
+          "left": {
+            "leaf": false,
+            "feature": 5,
+            "threshold": 0.0,
+            "samples": 420,
+            "left": {
+              "leaf": false,
+              "feature": 6,
+              "threshold": 0.0,
+              "samples": 360,
+              "left": {
+                "leaf": false,
+                "feature": 7,
+                "threshold": 0.0,
+                "samples": 300,
+                "left": {
+                  "leaf": false,
+                  "feature": 8,
+                  "threshold": 0.0,
+                  "samples": 240,
+                  "left": {
+                    "leaf": false,
+                    "feature": 9,
+                    "threshold": 0.0,
+                    "samples": 180,
+                    "left": {
+                      "leaf": false,
+                      "feature": 2,
+                      "threshold": 0.0,
+                      "samples": 120,
+                      "left": {
+                        "leaf": true,
+                        "value": "10",
+                        "samples": 86,
+                        "distribution": {
+                          "2": 26,
+                          "10": 60
+                        }
+                      },
+                      "right": {
+                        "leaf": true,
+                        "value": "2",
+                        "samples": 34,
+                        "distribution": {
+                          "2": 34
+                        }
+                      }
+                    },
+                    "right": {
+                      "leaf": true,
+                      "value": "9",
+                      "samples": 60,
+                      "distribution": {
+                        "9": 60
+                      }
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "8",
+                    "samples": 60,
+                    "distribution": {
+                      "8": 60
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "7",
+                  "samples": 60,
+                  "distribution": {
+                    "7": 60
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "6",
+                "samples": 60,
+                "distribution": {
+                  "6": 60
+                }
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "5",
+              "samples": 60,
+              "distribution": {
+                "5": 60
+              }
+            }
+          },
+          "right": {
+            "leaf": true,
+            "value": "4",
+            "samples": 60,
+            "distribution": {
+              "4": 60
+            }
+          }
+        },
+        "right": {
+          "leaf": true,
+          "value": "3",
+          "samples": 60,
+          "distribution": {
+            "3": 60
+          }
+        }
+      },
+      "right": {
+        "leaf": true,
+        "value": "1",
+        "samples": 60,
+        "distribution": {
+          "1": 60
+        }
+      }
+    },
+    "right": {
+      "leaf": true,
+      "value": "0",
+      "samples": 60,
+      "distribution": {
+        "0": 60
+      }
+    }
+  },
+  "accuracy": 0.9606,
+  "samples": 660,
+  "seed": 7,
+  "note": "Synthetic training data generated from error templates; deterministic and reproducible."
+}

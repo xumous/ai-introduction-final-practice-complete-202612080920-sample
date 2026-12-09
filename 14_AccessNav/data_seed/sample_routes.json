@@ -1,0 +1,32 @@
+[
+  {
+    "key": "clinic_wheelchair",
+    "start": "main_gate",
+    "goal": "clinic_door",
+    "profile": "wheelchair",
+    "title_en": "Main Gate to the clinic, step-free",
+    "title_zh": "正门到门诊，全程无台阶",
+    "note_en": "Uses the civic avenue and the clinic ramp; avoids the library steps and the steep bridge.",
+    "note_zh": "经市政大道与门诊坡道，避开图书馆台阶与陡桥。"
+  },
+  {
+    "key": "library_lowvision",
+    "start": "plaza_west",
+    "goal": "library_entrance",
+    "profile": "low_vision",
+    "title_en": "West Plaza to the library with tactile guidance",
+    "title_zh": "西广场到图书馆，沿盲道引导",
+    "note_en": "Prefers tactile segments and accepts the short staircase with a handrail.",
+    "note_zh": "优先盲道路段，可使用带扶手的短台阶。"
+  },
+  {
+    "key": "tower_wheelchair",
+    "start": "bus_stop",
+    "goal": "tower_deck",
+    "profile": "wheelchair",
+    "title_en": "Bus stop to the tower deck via the underpass and lift",
+    "title_zh": "公交站到塔楼观景台，经地下通道与电梯",
+    "note_en": "The steep old bridge is blocked for wheelchairs, so the planner uses the level underpass and the public lift.",
+    "note_zh": "陡峭的老桥对轮椅不可通行，规划器改走平层地下通道与公共电梯。"
+  }
+]

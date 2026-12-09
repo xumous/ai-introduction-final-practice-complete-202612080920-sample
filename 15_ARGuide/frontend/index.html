@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- ↑ HTML5 文档声明：让浏览器使用标准模式渲染，避免怪异模式导致布局错乱。 -->
+<html lang="en">
+<!-- ↑ 默认语言英文：课程要求默认英语，用户可在界面右上角切换中文。 -->
+<head>
+    <!-- ↓ 字符编码：UTF-8 保证中英文与符号正常显示。 -->
+    <meta charset="UTF-8">
+    <!-- ↓ 视口设置：桌面与手机浏览器都能按设备宽度渲染，是响应式布局的前提。 -->
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <!-- ↓ 页面标题：单文件 EXE 内嵌页面，标题由前端脚本在加载后覆盖为项目名称。 -->
+    <title>AI Practice Platform</title>
+    <!-- ↓ 禁止搜索引擎索引：这是本地离线教学工具，不需要被收录。 -->
+    <meta content="noindex, nofollow" name="robots">
+    <!-- ↓ 主题色：移动端浏览器地址栏会使用该颜色，与界面主色保持一致。 -->
+    <meta content="#161821" name="theme-color">
+    <!-- ↓ 站点图标：由后端 /favicon.ico 提供（来自 App.ico）。 -->
+    <link href="/favicon.ico" rel="icon">
+    <!-- ↓ 预加载展示字体：减少首屏字体闪烁（FOUT）。 -->
+    <link as="font" crossorigin href="/assets/fonts/space-grotesk-latin.woff2" rel="preload" type="font/woff2">
+    <!-- ↓ 预加载等宽字体：代码展示区域使用。 -->
+    <link as="font" crossorigin href="/assets/fonts/jetbrains-mono-latin.woff2" rel="preload" type="font/woff2">
+    <!-- ↓ 设计系统样式：所有布局、组件、主题与动效都在 ui.css 中定义。 -->
+    <link href="/assets/ui.css" rel="stylesheet">
+</head>
+<body>
+<!-- ↓ Vue 挂载点：整个单页应用渲染到这个容器内。 -->
+<div id="app">
+    <!-- ↓ 首屏加载提示：Vue 脚本执行前用户能看到内容，避免白屏。 -->
+    <div class="boot-screen">
+        <!-- ↓ 旋转指示器：纯 CSS 动画，不依赖图片。 -->
+        <div aria-hidden="true" class="boot-spinner"></div>
+        <!-- ↓ 文案：同时给出中英文，符合双语要求。 -->
+        <p class="boot-text">Starting local workspace · 正在启动本地工作台</p>
+    </div>
+</div>
+<!-- ↓ 无 JavaScript 提示：极少数禁用脚本的环境也能得到说明。 -->
+<noscript>
+    <!-- ↓ 提示内容：说明必须启用 JavaScript。 -->
+    <div class="noscript">This application requires JavaScript. Please enable it and reload.</div>
+</noscript>
+<!-- ↓ Vue 3 全局构建（本地文件，不联网）：提供响应式与模板编译能力。 -->
+<script src="/assets/vue.global.prod.js"></script>
+<!-- ↓ ECharts（本地文件）：仪表盘与可视化图表使用。 -->
+<script src="/assets/echarts.min.js"></script>
+<!-- ↓ 项目页面脚本：每个项目自定义的视图组件、导航与文案。 -->
+<script src="/pages/pages.js"></script>
+<!-- ↓ 平台外壳脚本：登录、路由、管理端、主题、i18n 与通用组件。 -->
+<script src="/assets/shell.js"></script>
+</body>
+</html>

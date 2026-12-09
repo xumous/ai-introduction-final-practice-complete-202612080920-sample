@@ -1,0 +1,79 @@
+{
+  "created_at": "2026-12-07T18:39:31Z",
+  "lookup": {
+    "correct": 128,
+    "total": 128,
+    "accuracy": 1.0,
+    "note": "Every curated phrase is translated in both directions; this measures table coverage, not generalisation."
+  },
+  "variants": {
+    "correct": 390,
+    "total": 397,
+    "accuracy": 0.9824,
+    "by_direction": {
+      "zh-en": {
+        "correct": 199,
+        "total": 199,
+        "accuracy": 1.0
+      },
+      "en-zh": {
+        "correct": 191,
+        "total": 198,
+        "accuracy": 0.9646
+      }
+    },
+    "avg_latency_ms": 3.92,
+    "failures": [
+      {
+        "source": "Is this dish sipcy?",
+        "expected": "这道菜辣吗？",
+        "got": "",
+        "kind": "typo-transpose",
+        "direction": "en-zh"
+      },
+      {
+        "source": "I am just lokoing.",
+        "expected": "我只是看看。",
+        "got": "",
+        "kind": "typo-transpose",
+        "direction": "en-zh"
+      },
+      {
+        "source": "Can I rteurn it?",
+        "expected": "可以退货吗？",
+        "got": "",
+        "kind": "typo-transpose",
+        "direction": "en-zh"
+      },
+      {
+        "source": "Wehre is this made?",
+        "expected": "这个在哪里生产的？",
+        "got": "",
+        "kind": "typo-transpose",
+        "direction": "en-zh"
+      },
+      {
+        "source": "Pelase help me.",
+        "expected": "请帮帮我。",
+        "got": "",
+        "kind": "typo-transpose",
+        "direction": "en-zh"
+      },
+      {
+        "source": "I lost my psasport.",
+        "expected": "我的护照丢了。",
+        "got": "",
+        "kind": "typo-transpose",
+        "direction": "en-zh"
+      },
+      {
+        "source": "I have a fveer.",
+        "expected": "我发烧了。",
+        "got": "",
+        "kind": "typo-transpose",
+        "direction": "en-zh"
+      }
+    ],
+    "note": "Surface variants add polite prefixes/suffixes, punctuation, spacing, contractions and common synonyms; expected output is the base phrase translation."
+  }
+}

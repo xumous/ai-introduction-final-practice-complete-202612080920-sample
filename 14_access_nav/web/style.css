@@ -1,0 +1,409 @@
+/* style.css —— “无障碍出行导航助手”的专属样式（通用外观来自 base.css）。
+ * 设计要点：
+ * 1. 无障碍优先：正文 13.5px 起、关键数字 26px、对比度 ≥ 4.5:1，键盘 focus-visible 明显；
+ * 2. 地图是主视觉：地形用低饱和色块区分，路线用高对比强调色 + 虚线描边保证在浅色主题也看得清；
+ * 3. 只用一个强调色（绿）表达“可通行/已选”，红/黄只用于“危险/注意”，不做装饰性配色。
+ */
+
+/* ---------- 地图卡片 ---------- */
+.map { /* SVG 画布 */
+    width: 100%; /* 自适应宽度 */
+    height: auto; /* 高度按比例 */
+    display: block; /* 去掉行内元素底部空隙 */
+    background: var(--bg-2); /* 底色 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+}
+
+.cell { /* 单个格子 */
+    stroke: var(--bg-2); /* 格线用底色，看起来像拼图 */
+    stroke-width: 2; /* 线宽 */
+    cursor: pointer; /* 可点选 */
+    transition: fill 0.15s ease, opacity 0.15s ease; /* 过渡 */
+}
+
+.cell:hover {
+    opacity: 0.82;
+}
+
+/* 悬浮提亮 */
+.cell.sel {
+    stroke: var(--accent);
+    stroke-width: 4;
+}
+
+/* 选中格子用强调色描边 */
+.cell.onroute {
+    opacity: 0.92;
+}
+
+/* 路线经过的格子稍亮 */
+
+/* 地形配色：只区分语义，不追求鲜艳；同一色系内用明度区分 */
+.t-road {
+    fill: #24344a;
+}
+
+/* 平整人行道 */
+.t-tactile {
+    fill: #4c6b2f;
+}
+
+/* 盲道（橄榄绿） */
+.t-stairs {
+    fill: #6b4a2f;
+}
+
+/* 台阶（棕） */
+.t-elevator {
+    fill: #2f5f6b;
+}
+
+/* 电梯（青） */
+.t-toilet {
+    fill: #3b3f6b;
+}
+
+/* 无障碍卫生间（蓝紫） */
+.t-rest {
+    fill: #5a4a6b;
+}
+
+/* 休息区（紫） */
+.t-wall {
+    fill: #101724;
+}
+
+/* 墙 / 建筑（近黑） */
+.t-obstacle {
+    fill: #6b2f36;
+}
+
+/* 上报障碍（红褐） */
+
+[data-theme="light"] .t-road {
+    fill: #dde5f2;
+}
+
+/* 浅色主题：道路 */
+[data-theme="light"] .t-tactile {
+    fill: #cfe3b8;
+}
+
+/* 浅色主题：盲道 */
+[data-theme="light"] .t-stairs {
+    fill: #e8d3bd;
+}
+
+/* 浅色主题：台阶 */
+[data-theme="light"] .t-elevator {
+    fill: #c6e2e8;
+}
+
+/* 浅色主题：电梯 */
+[data-theme="light"] .t-toilet {
+    fill: #d5d8f2;
+}
+
+/* 浅色主题：卫生间 */
+[data-theme="light"] .t-rest {
+    fill: #e0d4ec;
+}
+
+/* 浅色主题：休息区 */
+[data-theme="light"] .t-wall {
+    fill: #b9c4d6;
+}
+
+/* 浅色主题：墙 */
+[data-theme="light"] .t-obstacle {
+    fill: #f0c9cd;
+}
+
+/* 浅色主题：障碍 */
+
+.cell-icon { /* 格子里的图标文字 */
+    font-size: 15px; /* 字号 */
+    fill: rgba(255, 255, 255, 0.82); /* 半透明白，深色底可读 */
+    pointer-events: none; /* 不拦截点击，保证格子可点 */
+    font-family: var(--font); /* 系统字体 */
+}
+
+[data-theme="light"] .cell-icon {
+    fill: rgba(16, 24, 39, 0.72);
+}
+
+/* 浅色主题改深色文字 */
+
+.explored { /* 搜索访问过的节点 */
+    fill: var(--accent); /* 强调色 */
+    opacity: 0.1; /* 很淡，只作为“搜索范围”背景 */
+    pointer-events: none; /* 不拦截交互 */
+}
+
+.route-line { /* 路线折线 */
+    fill: none; /* 只画线 */
+    stroke: var(--accent); /* 强调色 */
+    stroke-width: 7; /* 足够粗，弱视也能看清 */
+    stroke-linecap: round; /* 圆头 */
+    stroke-linejoin: round; /* 圆角转折 */
+    filter: drop-shadow(0 0 6px rgba(22, 163, 74, 0.55)); /* 发光，突出主路径 */
+    pointer-events: none; /* 不拦截格子点击 */
+}
+
+.pin-start {
+    fill: var(--accent-2);
+    stroke: #fff;
+    stroke-width: 3;
+}
+
+/* 起点标记 */
+.pin-goal {
+    fill: var(--danger);
+    stroke: #fff;
+    stroke-width: 3;
+}
+
+/* 终点标记 */
+
+/* ---------- 图例 ---------- */
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-size: 11.5px;
+    color: var(--muted);
+}
+
+/* 图例容器 */
+.legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* 单个图例 */
+.legend-item .lg {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+/* 色块 */
+
+/* ---------- 逐步导航 ---------- */
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 420px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+/* 指令列表 */
+.step {
+    display: flex;
+    gap: 10px;
+    padding: 9px 10px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface-2);
+}
+
+/* 单条指令 */
+.step-no { /* 序号圆点 */
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    flex: none; /* 尺寸 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--accent-soft);
+    color: var(--accent); /* 强调色 */
+    font-size: 11.5px;
+    font-weight: 700; /* 字号 */
+}
+
+.step-body {
+    min-width: 0;
+    flex: 1;
+}
+
+/* 内容区可压缩 */
+.step-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* 指令标题行 */
+.step-dir {
+    font-size: 16px;
+    color: var(--accent);
+}
+
+/* 方向箭头 */
+
+/* ---------- 约束检查清单 ---------- */
+.check {
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--line-soft);
+}
+
+/* 单条约束 */
+.check:last-child {
+    border-bottom: none;
+}
+
+/* 最后一条无虚线 */
+.badge { /* 通过 / 未通过徽章 */
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    flex: none; /* 尺寸 */
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700; /* 居中 */
+}
+
+.badge.ok {
+    background: rgba(47, 191, 113, 0.16);
+    color: var(--ok);
+}
+
+/* 通过 */
+.badge.danger {
+    background: rgba(239, 91, 107, 0.16);
+    color: var(--danger);
+}
+
+/* 未通过 */
+
+/* ---------- 障碍分类卡片 ---------- */
+.classification { /* 分类结果容器 */
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px; /* 外观 */
+    background: var(--surface-2); /* 内嵌底色 */
+}
+
+.fac-card {
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+/* 设施卡片可点 */
+.fac-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* 悬浮反馈 */
+.fac-icon { /* 设施图标 */
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    flex: none; /* 尺寸 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 15px; /* 强调色 */
+}
+
+/* ---------- 历史时间线（与 01 保持一致的结构，便于统一维护） ---------- */
+.timeline {
+    position: relative;
+    padding-left: 18px;
+}
+
+/* 时间线容器 */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 4px;
+    bottom: 4px;
+    width: 1px;
+    background: var(--line);
+}
+
+/* 竖线 */
+.tl-item {
+    position: relative;
+    padding: 0 0 16px 6px;
+}
+
+/* 单条记录 */
+.tl-item::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 5px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+/* 圆点 */
+.tl-item .t {
+    font-size: 11.5px;
+    color: var(--faint);
+}
+
+/* 时间行 */
+.tl-item .c {
+    font-size: 12.8px;
+    color: var(--text);
+    margin-top: 2px;
+}
+
+/* 内容行 */
+
+/* ---------- 管理端通用 ---------- */
+.user-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex: none;
+}
+
+/* 头像方块 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 平板 */
+    .steps {
+        max-height: none;
+    }
+
+    /* 不再限制高度 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .map {
+        min-height: 320px;
+    }
+
+    /* 保证地图不至于太小 */
+    .step-head {
+        gap: 6px;
+    }
+
+    /* 收紧间距 */
+}

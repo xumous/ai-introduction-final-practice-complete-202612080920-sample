@@ -1,0 +1,40 @@
+{
+  "num": 3,
+  "folder": "03_ExerciseForge",
+  "app_name": "ExerciseForge",
+  "app_id": "exercise_forge",
+  "title_en": "Adaptive Exercise Generator",
+  "title_zh": "个性化习题生成器",
+  "tagline_en": "Generates the right difficulty of deep-learning questions for each student.",
+  "tagline_zh": "根据学生掌握程度动态生成合适难度的深度学习习题与解析。",
+  "port": 47105,
+  "accent": "#B45309",
+  "brand": "EF",
+  "domain": "education",
+  "default_view": "generator",
+  "summary_en": "A question bank engine for the Deep Learning chapter. It estimates mastery with a small neural network, selects difficulty via item-response-style logistic regression, and generates multiple-choice, fill-in-the-blank, and coding tasks with standard explanations.",
+  "summary_zh": "面向“深度学习”章节的习题引擎：用小型神经网络估计掌握度，以项目反应理论式逻辑回归选择难度，动态生成选择题、填空题与编程题，并给出标准答案解析。",
+  "features_en": [
+    "Student mastery profile",
+    "Difficulty-calibrated generation",
+    "Three question types with answers",
+    "Practice history and error book",
+    "Coding question rubric",
+    "Admin question-bank management"
+  ],
+  "features_zh": [
+    "学生掌握度画像",
+    "难度校准的题目生成",
+    "三类题型与标准答案",
+    "练习历史与错题本",
+    "编程题评分要点",
+    "管理端题库管理"
+  ],
+  "ai_methods": [
+    "Logistic Regression (IRT-style)",
+    "Shallow Neural Network",
+    "Decision Tree for difficulty routing",
+    "Template-based NLG with n-gram smoothing",
+    "K-Means for student clustering"
+  ]
+}

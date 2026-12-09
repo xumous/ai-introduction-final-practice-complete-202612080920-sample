@@ -1,0 +1,138 @@
+[
+  {
+    "topic": "tfidf",
+    "text": "TF-IDF combines two signals. Term frequency measures how often a word appears in one document. Inverse document frequency gives rare words a higher weight because they carry more topical information. Multiplying the two produces a score, and normalizing each document vector makes cosine similarity equal to a dot product. In a paper reader, TF-IDF helps find the sentences and sections that best represent the paper."
+  },
+  {
+    "topic": "idf",
+    "text": "Inverse document frequency uses a logarithm of the ratio between the number of documents and the number of documents containing a term. The logarithm compresses the range, so a word that appears in one document is not infinitely more important than a word that appears in two. Smoothing adds one to both numerator and denominator to avoid division by zero."
+  },
+  {
+    "topic": "cosine",
+    "text": "Cosine similarity measures the angle between two vectors and ignores their length. For text, it answers a simple question: do two passages use their words in similar proportions? A value near one means the passages share vocabulary; a value near zero means they are unrelated. Because TF-IDF vectors are normalized, cosine similarity can be computed with a single dot product."
+  },
+  {
+    "topic": "lsa",
+    "text": "Latent semantic analysis applies truncated singular value decomposition to a term-document matrix. The decomposition finds directions that explain the most variance. Keeping only the largest directions compresses surface words into latent topics and groups synonyms that never co-occur literally. The explained variance ratio tells us how much structure the retained components capture."
+  },
+  {
+    "topic": "svd",
+    "text": "Singular value decomposition factors a matrix into three parts: left singular vectors, singular values, and right singular vectors. The singular values rank the importance of each direction. Truncating after the first few values gives the best low-rank approximation in the least-squares sense, which is the mathematical reason LSA works."
+  },
+  {
+    "topic": "textrank",
+    "text": "TextRank treats each sentence as a node in a graph. Edges connect sentences that share words, and the edge weight is a similarity such as Jaccard overlap. A PageRank-style iteration then gives high scores to sentences that are central to many other sentences. The selected sentences are extractive: they come directly from the source and can therefore be quoted with evidence."
+  },
+  {
+    "topic": "pagerank",
+    "text": "PageRank models a random walk on a graph. With probability alpha the walker follows an edge, and with probability one minus alpha it jumps to a random node. The stationary distribution is the importance score. The damping factor prevents the walk from getting trapped in a dead end and keeps the computation stable."
+  },
+  {
+    "topic": "ngram",
+    "text": "An n-gram language model estimates the probability of the next token from the previous n minus one tokens. Counting transitions in a training corpus is enough to build the model. Higher orders capture longer context but suffer from sparsity. Back-off falls back to shorter contexts when a longer context was never observed."
+  },
+  {
+    "topic": "perplexity",
+    "text": "Perplexity is the exponentiated average negative log probability of a sequence. Lower values mean the model assigns higher probability to the observed text. It is useful for comparing language models on the same data, but it does not measure factual correctness. A fluent sentence can still be false."
+  },
+  {
+    "topic": "retrieval",
+    "text": "Retrieval augments generation by finding relevant passages before producing an answer. The retriever usually ranks documents with TF-IDF or BM25, and the generator conditions on the retrieved text. In an offline reader, retrieval supplies background definitions and lets the interface show where a claim comes from."
+  },
+  {
+    "topic": "bm25",
+    "text": "BM25 improves on raw term frequency by saturating the contribution of repeated words and normalizing for document length. A term that appears twenty times is not twenty times more informative than a term that appears twice. The parameters k1 and b control saturation and length normalization."
+  },
+  {
+    "topic": "contribution",
+    "text": "A contribution statement explains what the paper adds to existing knowledge. Authors often signal it with phrases such as we propose, we introduce, this paper presents, or our main contributions. A reader should separate the claimed contribution from the evidence that supports it, because a claim is not a result."
+  },
+  {
+    "topic": "method",
+    "text": "The method section describes how the authors turn an idea into a procedure. A good method description covers inputs, architecture or algorithm, training objective, and inference procedure. When reading, look for the smallest set of steps that would be needed to reproduce the result."
+  },
+  {
+    "topic": "ablation",
+    "text": "An ablation study removes or replaces one component at a time to measure its effect. If performance drops when a component is removed, the authors have evidence that the component matters. An ablation is stronger than a correlation because it isolates a cause inside the system."
+  },
+  {
+    "topic": "benchmark",
+    "text": "A benchmark is a shared dataset and evaluation protocol. Benchmarks make results comparable, but they also create pressure to overfit. A credible benchmark report includes the data split, the metric definition, the number of runs, and confidence intervals."
+  },
+  {
+    "topic": "generalization",
+    "text": "Generalization is the ability to perform well on data that was not used for training. The gap between training and test performance is a practical warning sign. Regularization, data augmentation, and early stopping are common ways to reduce that gap."
+  },
+  {
+    "topic": "overfitting",
+    "text": "Overfitting happens when a model memorizes training examples instead of learning a pattern that transfers. It shows up as low training error and high validation error. More data, simpler models, weight decay, and dropout all reduce overfitting."
+  },
+  {
+    "topic": "regularization",
+    "text": "Regularization adds a preference for simpler solutions. Weight decay penalizes large parameters, dropout prevents units from co-adapting, and early stopping limits how long the model fits the training set. The goal is not to fit the training data perfectly but to find a solution that transfers."
+  },
+  {
+    "topic": "optimizer",
+    "text": "An optimizer updates parameters using gradients. Stochastic gradient descent uses a fixed learning rate, while Adam maintains per-parameter estimates of the first and second moments. Adaptive methods often converge faster, but well-tuned SGD with momentum can match them and sometimes generalizes better."
+  },
+  {
+    "topic": "transformer",
+    "text": "A transformer processes a sequence with self-attention. Each token attends to other tokens, and the attention weights determine how information is mixed. Because attention has no built-in notion of order, positional encodings are added. Transformers scale well with data and hardware because the computation is highly parallel."
+  },
+  {
+    "topic": "attention",
+    "text": "Attention computes a weighted average of values. The weights come from comparing a query with keys, usually through a dot product followed by a softmax. Multi-head attention runs several attention operations in parallel so that different heads can focus on different relationships."
+  },
+  {
+    "topic": "convolution",
+    "text": "A convolutional layer slides a small filter across an input and shares its weights across positions. Weight sharing encodes translation equivariance and drastically reduces the number of parameters. Convolutional networks remain strong baselines for images, especially when data are limited."
+  },
+  {
+    "topic": "recurrent",
+    "text": "A recurrent network maintains a hidden state that is updated at each time step. This design handles variable-length sequences, but the sequential dependency limits parallel training. Gated variants such as LSTM and GRU reduce the vanishing gradient problem."
+  },
+  {
+    "topic": "encoder_decoder",
+    "text": "An encoder maps an input into a latent representation, and a decoder maps that representation back into an output. In sequence models, the encoder compresses the input and the decoder generates tokens one at a time. Separating representation from generation makes the model easier to analyze."
+  },
+  {
+    "topic": "symbolic_regression",
+    "text": "Symbolic regression searches for a mathematical expression that fits data and remains interpretable. The search space grows exponentially with the number of variables, so strong priors are essential. Useful priors include dimensional consistency, sparsity, and a restricted library of operators."
+  },
+  {
+    "topic": "dimensional_analysis",
+    "text": "Dimensional analysis checks whether the units on both sides of an equation match. A candidate law that adds meters to seconds is physically meaningless. Filtering candidates by units is a cheap way to improve precision in scientific discovery systems."
+  },
+  {
+    "topic": "noise",
+    "text": "Measurement noise makes equation discovery harder because many expressions can fit a noisy trajectory. A robust system should report uncertainty and should be evaluated across several noise levels. Degrading gracefully is more informative than a single score at zero noise."
+  },
+  {
+    "topic": "evaluation_metrics",
+    "text": "Accuracy counts correct predictions but hides class imbalance. Precision asks how many predicted positives are correct, and recall asks how many real positives were found. The F1 score balances the two. Retrieval systems often use mean average precision because the rank of the first relevant result matters."
+  },
+  {
+    "topic": "scientific_reading",
+    "text": "A practical reading strategy has three passes. The first pass reads the title, abstract, and conclusion to decide whether the paper is relevant. The second pass reads the figures and method to understand the mechanism. The third pass checks the experiments, assumptions, and limitations to judge whether the claim is supported."
+  },
+  {
+    "topic": "evidence",
+    "text": "Evidence is the link between a claim and the text that supports it. A quote is useful evidence when it is specific, attributable, and sufficient. Highlighting the source sentence lets a reader verify a summary quickly and reduces the risk of trusting a hallucinated statement."
+  },
+  {
+    "topic": "rag",
+    "text": "Retrieval-augmented generation reduces hallucination by grounding generation in retrieved documents. The quality of the answer depends on both recall and precision: missing the relevant passage causes omission, while retrieving irrelevant passages causes distraction. Showing citations makes the failure modes visible."
+  },
+  {
+    "topic": "reproducibility",
+    "text": "Reproducibility means that another researcher can obtain the same result with the same data and procedure. It requires documenting the data split, random seeds, hyperparameters, and compute budget. A result that cannot be reproduced is a hypothesis, not a finding."
+  },
+  {
+    "topic": "peer_review",
+    "text": "Peer review checks whether a claim is novel, correct, and supported by evidence. Reviewers look for a clear contribution, a fair comparison, and a discussion of limitations. Reading a paper like a reviewer is a good way to identify what the authors actually demonstrated."
+  },
+  {
+    "topic": "dataset",
+    "text": "A dataset is not neutral. The sampling procedure, label definition, and preprocessing choices shape what a model can learn. Dataset documentation should describe collection, annotation, known biases, and licensing. Contamination between training and test data invalidates evaluation."
+  }
+]

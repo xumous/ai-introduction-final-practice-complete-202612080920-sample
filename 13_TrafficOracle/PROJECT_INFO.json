@@ -1,0 +1,40 @@
+{
+  "num": 13,
+  "folder": "13_TrafficOracle",
+  "app_name": "TrafficOracle",
+  "app_id": "traffic_oracle",
+  "title_en": "Traffic Forecast & Reroute",
+  "title_zh": "智能交通拥堵预测与诱导",
+  "tagline_en": "Forecasts the next hour of congestion and suggests a faster detour.",
+  "tagline_zh": "预测未来一小时拥堵指数，并向驾驶员推送绕行建议。",
+  "port": 47125,
+  "accent": "#1D4ED8",
+  "brand": "TO",
+  "domain": "travel",
+  "default_view": "forecast",
+  "summary_en": "A simulation dashboard: historical and live-like road data feed a ridge/AR forecaster, a causal model attributes congestion drivers, and A* recomputes a detour when a segment slows down.",
+  "summary_zh": "交通仿真仪表盘：历史与准实时路况输入岭回归/自回归预测器，因果模型解释拥堵成因，路段变慢时用 A* 重新计算绕行路线。",
+  "features_en": [
+    "Road network map with live-like states",
+    "1-hour congestion index forecast",
+    "Causal attribution of slowdowns",
+    "Automatic detour recommendation",
+    "Incident simulation controls",
+    "Model error tracking"
+  ],
+  "features_zh": [
+    "路网地图与准实时状态",
+    "未来 1 小时拥堵指数预测",
+    "拥堵成因因果归因",
+    "自动绕行建议",
+    "事件模拟控制",
+    "模型误差跟踪"
+  ],
+  "ai_methods": [
+    "Ridge Regression / AR time series",
+    "Causal inference (SCM)",
+    "A* rerouting",
+    "K-Means traffic pattern clustering",
+    "Simulation"
+  ]
+}

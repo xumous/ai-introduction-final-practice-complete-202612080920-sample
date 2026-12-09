@@ -1,0 +1,140 @@
+{
+  "method": "Maximum likelihood on simulated exponential inter-arrival and service times",
+  "seed": 42,
+  "samples_per_department": 500,
+  "departments": {
+    "internal": {
+      "lambda_per_hour": 9.4891,
+      "mu_per_doctor_hour": 3.8927,
+      "configured_lambda": 9.5,
+      "configured_mu": 4.0,
+      "lambda_relative_error": 0.0012,
+      "mu_relative_error": 0.0268,
+      "service_minutes_mean": 15.41,
+      "service_minutes_std": 16.03,
+      "samples": 500
+    },
+    "surgery": {
+      "lambda_per_hour": 5.4812,
+      "mu_per_doctor_hour": 3.1134,
+      "configured_lambda": 5.5,
+      "configured_mu": 3.2,
+      "lambda_relative_error": 0.0034,
+      "mu_relative_error": 0.0271,
+      "service_minutes_mean": 19.27,
+      "service_minutes_std": 20.39,
+      "samples": 500
+    },
+    "neurology": {
+      "lambda_per_hour": 7.4849,
+      "mu_per_doctor_hour": 2.9961,
+      "configured_lambda": 7.5,
+      "configured_mu": 3.0,
+      "lambda_relative_error": 0.002,
+      "mu_relative_error": 0.0013,
+      "service_minutes_mean": 20.03,
+      "service_minutes_std": 18.8,
+      "samples": 500
+    },
+    "cardiology": {
+      "lambda_per_hour": 8.1408,
+      "mu_per_doctor_hour": 3.562,
+      "configured_lambda": 8.0,
+      "configured_mu": 3.4,
+      "lambda_relative_error": 0.0176,
+      "mu_relative_error": 0.0476,
+      "service_minutes_mean": 16.84,
+      "service_minutes_std": 16.23,
+      "samples": 500
+    },
+    "respiratory": {
+      "lambda_per_hour": 9.3138,
+      "mu_per_doctor_hour": 3.8941,
+      "configured_lambda": 8.5,
+      "configured_mu": 3.6,
+      "lambda_relative_error": 0.0957,
+      "mu_relative_error": 0.0817,
+      "service_minutes_mean": 15.41,
+      "service_minutes_std": 15.33,
+      "samples": 500
+    },
+    "gastroenterology": {
+      "lambda_per_hour": 10.7134,
+      "mu_per_doctor_hour": 4.2583,
+      "configured_lambda": 11.0,
+      "configured_mu": 4.0,
+      "lambda_relative_error": 0.0261,
+      "mu_relative_error": 0.0646,
+      "service_minutes_mean": 14.09,
+      "service_minutes_std": 14.63,
+      "samples": 500
+    },
+    "pediatrics": {
+      "lambda_per_hour": 13.7214,
+      "mu_per_doctor_hour": 4.2479,
+      "configured_lambda": 14.0,
+      "configured_mu": 4.2,
+      "lambda_relative_error": 0.0199,
+      "mu_relative_error": 0.0114,
+      "service_minutes_mean": 14.12,
+      "service_minutes_std": 13.94,
+      "samples": 500
+    },
+    "dermatology": {
+      "lambda_per_hour": 6.7948,
+      "mu_per_doctor_hour": 3.5488,
+      "configured_lambda": 6.5,
+      "configured_mu": 3.5,
+      "lambda_relative_error": 0.0454,
+      "mu_relative_error": 0.0139,
+      "service_minutes_mean": 16.91,
+      "service_minutes_std": 16.46,
+      "samples": 500
+    },
+    "orthopedics": {
+      "lambda_per_hour": 8.2819,
+      "mu_per_doctor_hour": 2.9337,
+      "configured_lambda": 8.4,
+      "configured_mu": 3.0,
+      "lambda_relative_error": 0.0141,
+      "mu_relative_error": 0.0221,
+      "service_minutes_mean": 20.45,
+      "service_minutes_std": 21.32,
+      "samples": 500
+    },
+    "ent": {
+      "lambda_per_hour": 7.4127,
+      "mu_per_doctor_hour": 4.1247,
+      "configured_lambda": 7.5,
+      "configured_mu": 4.0,
+      "lambda_relative_error": 0.0116,
+      "mu_relative_error": 0.0312,
+      "service_minutes_mean": 14.55,
+      "service_minutes_std": 14.58,
+      "samples": 500
+    },
+    "ophthalmology": {
+      "lambda_per_hour": 4.1709,
+      "mu_per_doctor_hour": 4.522,
+      "configured_lambda": 4.5,
+      "configured_mu": 4.5,
+      "lambda_relative_error": 0.0731,
+      "mu_relative_error": 0.0049,
+      "service_minutes_mean": 13.27,
+      "service_minutes_std": 11.99,
+      "samples": 500
+    },
+    "emergency": {
+      "lambda_per_hour": 17.9318,
+      "mu_per_doctor_hour": 5.7167,
+      "configured_lambda": 18.0,
+      "configured_mu": 6.0,
+      "lambda_relative_error": 0.0038,
+      "mu_relative_error": 0.0472,
+      "service_minutes_mean": 10.5,
+      "service_minutes_std": 10.93,
+      "samples": 500
+    }
+  },
+  "note": "lambda_hat = n / sum(inter-arrival hours); mu_hat = n / sum(service hours)."
+}

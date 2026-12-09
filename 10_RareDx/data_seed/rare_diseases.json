@@ -1,0 +1,1444 @@
+{
+  "diseases": [
+    {
+      "id": "RD-001",
+      "name_en": "Fabry disease",
+      "name_zh": "法布雷病",
+      "gene": "GLA",
+      "inheritance": "X-linked",
+      "prevalence": "1/40,000-1/117,000",
+      "onset": "childhood-adulthood",
+      "prior_weight": 0.9,
+      "notes_en": "Fabry disease is an X-linked lysosomal storage disorder caused by GLA variants. Sphingolipid accumulation damages small vessels, kidneys, heart and peripheral nerves. Angiokeratoma, acroparesthesia, proteinuria and hypertrophic cardiomyopathy form a recognizable pattern.",
+      "notes_zh": "法布雷病是由 GLA 基因变异引起的 X 连锁溶酶体贮积病。鞘脂沉积损伤小血管、肾脏、心脏与周围神经，血管角皮瘤、肢端疼痛、蛋白尿与肥厚型心肌病构成较典型组合。",
+      "key": "fabry",
+      "symptoms": [
+        {
+          "id": "HP:0000025",
+          "key": "angiokeratoma",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000010",
+          "key": "peripheral_neuropathy",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000075",
+          "key": "proteinuria",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000077",
+          "key": "renal_failure",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000048",
+          "key": "cardiomyopathy",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000039",
+          "key": "corneal_clouding",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000102",
+          "key": "hearing_loss",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000104",
+          "key": "tinnitus",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-002",
+      "name_en": "Gaucher disease",
+      "name_zh": "戈谢病",
+      "gene": "GBA",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/40,000-1/60,000",
+      "onset": "childhood-adulthood",
+      "prior_weight": 0.8,
+      "notes_en": "Gaucher disease is a lysosomal storage disorder with glucocerebroside accumulation in macrophages. Massive hepatosplenomegaly, cytopenias and bone pain are typical; enzyme replacement changes the course substantially.",
+      "notes_zh": "戈谢病是葡萄糖脑苷脂在巨噬细胞中沉积的溶酶体贮积病，典型表现为明显肝脾肿大、血细胞减少与骨痛；酶替代治疗可显著改变病程。",
+      "key": "gaucher",
+      "symptoms": [
+        {
+          "id": "HP:0000070",
+          "key": "hepatomegaly",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000071",
+          "key": "splenomegaly",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000082",
+          "key": "thrombocytopenia",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000081",
+          "key": "anemia",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000020",
+          "key": "bone_pain",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000105",
+          "key": "fatigue",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000083",
+          "key": "easy_bruising",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-003",
+      "name_en": "Pompe disease",
+      "name_zh": "庞贝病",
+      "gene": "GAA",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/40,000",
+      "onset": "infancy-adulthood",
+      "prior_weight": 0.7,
+      "notes_en": "Pompe disease results from acid alpha-glucosidase deficiency and glycogen accumulation in muscle. Infantile forms show hypotonia, cardiomegaly and respiratory distress; later-onset forms present with proximal weakness.",
+      "notes_zh": "庞贝病由酸性 α-葡萄糖苷酶缺乏导致糖原在肌肉沉积。婴儿型表现为肌张力低下、心脏增大与呼吸窘迫；晚发型以近端肌无力为主。",
+      "key": "pompe",
+      "symptoms": [
+        {
+          "id": "HP:0000005",
+          "key": "muscle_weakness",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000004",
+          "key": "hypotonia",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000048",
+          "key": "cardiomyopathy",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000058",
+          "key": "dyspnea",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000070",
+          "key": "hepatomegaly",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000113",
+          "key": "elevated_ck",
+          "frequency": "common",
+          "p": 0.65
+        }
+      ]
+    },
+    {
+      "id": "RD-004",
+      "name_en": "Marfan syndrome",
+      "name_zh": "马凡综合征",
+      "gene": "FBN1",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/5,000",
+      "onset": "childhood-adulthood",
+      "prior_weight": 1.0,
+      "notes_en": "Marfan syndrome is a connective-tissue disorder caused by FBN1 variants. Aortic root dilation, ectopia lentis, tall stature, joint hypermobility and scoliosis are the core clues; aortic dissection is the main emergency.",
+      "notes_zh": "马凡综合征是 FBN1 变异引起的结缔组织病，核心线索包括主动脉根部扩张、晶状体异位、身材高大、关节过度活动与脊柱侧弯；主动脉夹层是主要急症。",
+      "key": "marfan",
+      "symptoms": [
+        {
+          "id": "HP:0000044",
+          "key": "ectopia_lentis",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000051",
+          "key": "aortic_aneurysm",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000015",
+          "key": "joint_hypermobility",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000017",
+          "key": "scoliosis",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000063",
+          "key": "pneumothorax",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000019",
+          "key": "tall_stature",
+          "frequency": "very_common",
+          "p": 0.9
+        }
+      ]
+    },
+    {
+      "id": "RD-005",
+      "name_en": "Ehlers-Danlos syndrome",
+      "name_zh": "埃勒斯-当洛斯综合征",
+      "gene": "COL5A1/COL3A1",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/5,000-1/20,000",
+      "onset": "childhood",
+      "prior_weight": 0.8,
+      "notes_en": "Ehlers-Danlos syndromes are heritable connective-tissue disorders. Joint hypermobility, skin fragility, easy bruising and chronic pain are common; vascular subtypes carry arterial and organ rupture risk.",
+      "notes_zh": "埃勒斯-当洛斯综合征是遗传性结缔组织病，常见关节过度活动、皮肤脆弱、容易瘀伤与慢性疼痛；血管型存在动脉与器官破裂风险。",
+      "key": "ehlers_danlos",
+      "symptoms": [
+        {
+          "id": "HP:0000015",
+          "key": "joint_hypermobility",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000027",
+          "key": "skin_fragility",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000083",
+          "key": "easy_bruising",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000023",
+          "key": "myalgia",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000017",
+          "key": "scoliosis",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-006",
+      "name_en": "Loeys-Dietz syndrome",
+      "name_zh": "洛伊-迪茨综合征",
+      "gene": "TGFBR1/TGFBR2",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "<1/100,000",
+      "onset": "childhood-adulthood",
+      "prior_weight": 0.4,
+      "notes_en": "Loeys-Dietz syndrome is a TGF-beta signalling disorder with aggressive aortic aneurysms. Unlike Marfan syndrome, lens dislocation is not typical and skin fragility or craniofacial features may appear.",
+      "notes_zh": "洛伊-迪茨综合征是 TGF-β 信号通路异常导致的主动脉瘤易感综合征，主动脉扩张进展较激进；与马凡不同，晶状体脱位不典型，可见皮肤脆弱或颅面特征。",
+      "key": "loeys_dietz",
+      "symptoms": [
+        {
+          "id": "HP:0000051",
+          "key": "aortic_aneurysm",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000015",
+          "key": "joint_hypermobility",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000027",
+          "key": "skin_fragility",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000017",
+          "key": "scoliosis",
+          "frequency": "common",
+          "p": 0.65
+        }
+      ]
+    },
+    {
+      "id": "RD-007",
+      "name_en": "Cystic fibrosis",
+      "name_zh": "囊性纤维化",
+      "gene": "CFTR",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/2,500-1/3,000",
+      "onset": "childhood",
+      "prior_weight": 1.0,
+      "notes_en": "Cystic fibrosis is caused by CFTR variants that thicken secretions. Chronic cough, bronchiectasis, recurrent respiratory infection, pancreatic insufficiency and failure to thrive are typical.",
+      "notes_zh": "囊性纤维化由 CFTR 变异导致分泌物黏稠，典型表现为慢性咳嗽、支气管扩张、反复呼吸道感染、胰腺功能不全与生长发育不良。",
+      "key": "cystic_fibrosis",
+      "symptoms": [
+        {
+          "id": "HP:0000059",
+          "key": "chronic_cough",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000060",
+          "key": "bronchiectasis",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000062",
+          "key": "recurrent_infections",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000107",
+          "key": "failure_to_thrive",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000065",
+          "key": "clubbing",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000074",
+          "key": "pancreatic_insufficiency",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000068",
+          "key": "diarrhea",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-008",
+      "name_en": "Duchenne muscular dystrophy",
+      "name_zh": "杜氏肌营养不良",
+      "gene": "DMD",
+      "inheritance": "X-linked recessive",
+      "prevalence": "1/3,500 boys",
+      "onset": "early childhood",
+      "prior_weight": 0.9,
+      "notes_en": "Duchenne muscular dystrophy is an X-linked dystrophinopathy. Boys show progressive proximal weakness, calf pseudohypertrophy and markedly elevated creatine kinase; cardiomyopathy develops later.",
+      "notes_zh": "杜氏肌营养不良是 X 连锁抗肌萎缩蛋白病，男孩表现为进行性近端肌无力、腓肠肌假性肥大与肌酸激酶显著升高，后期出现心肌病。",
+      "key": "dmd",
+      "symptoms": [
+        {
+          "id": "HP:0000005",
+          "key": "muscle_weakness",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000024",
+          "key": "calf_pseudohypertrophy",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000113",
+          "key": "elevated_ck",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000048",
+          "key": "cardiomyopathy",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000058",
+          "key": "dyspnea",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000022",
+          "key": "limb_deformity",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-009",
+      "name_en": "Spinal muscular atrophy",
+      "name_zh": "脊髓性肌萎缩症",
+      "gene": "SMN1",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/6,000-1/10,000",
+      "onset": "infancy-childhood",
+      "prior_weight": 0.8,
+      "notes_en": "Spinal muscular atrophy is caused by SMN1 loss and degeneration of lower motor neurons. Hypotonia, symmetric weakness, bulbar difficulties and respiratory compromise are central.",
+      "notes_zh": "脊髓性肌萎缩症由 SMN1 缺失导致下运动神经元退变，核心表现为肌张力低下、对称性肌无力、延髓症状与呼吸功能受损。",
+      "key": "sma",
+      "symptoms": [
+        {
+          "id": "HP:0000004",
+          "key": "hypotonia",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000005",
+          "key": "muscle_weakness",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000073",
+          "key": "dysphagia",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000058",
+          "key": "dyspnea",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000016",
+          "key": "contractures",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-010",
+      "name_en": "Huntington disease",
+      "name_zh": "亨廷顿病",
+      "gene": "HTT",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "3-10/100,000",
+      "onset": "adulthood",
+      "prior_weight": 0.8,
+      "notes_en": "Huntington disease is an autosomal dominant CAG-repeat disorder. Chorea, cognitive decline, dysarthria and weight loss usually begin in mid-adulthood.",
+      "notes_zh": "亨廷顿病是常染色体显性 CAG 重复扩增疾病，舞蹈症、认知下降、构音障碍与体重下降多在中年起病。",
+      "key": "huntington",
+      "symptoms": [
+        {
+          "id": "HP:0000013",
+          "key": "chorea",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000003",
+          "key": "cognitive_impairment",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000011",
+          "key": "dysarthria",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000006",
+          "key": "ataxia",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000106",
+          "key": "weight_loss",
+          "frequency": "common",
+          "p": 0.65
+        }
+      ]
+    },
+    {
+      "id": "RD-011",
+      "name_en": "Wilson disease",
+      "name_zh": "肝豆状核变性",
+      "gene": "ATP7B",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/30,000",
+      "onset": "childhood-adulthood",
+      "prior_weight": 0.7,
+      "notes_en": "Wilson disease impairs copper excretion. Liver disease, tremor, dystonia, dysarthria and Kayser-Fleischer corneal rings are classic; early treatment prevents irreversible damage.",
+      "notes_zh": "肝豆状核变性由铜排泄障碍引起，肝病、震颤、肌张力障碍、构音障碍与 Kayser-Fleischer 角膜环较典型；早期治疗可避免不可逆损伤。",
+      "key": "wilson",
+      "symptoms": [
+        {
+          "id": "HP:0000072",
+          "key": "jaundice",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000070",
+          "key": "hepatomegaly",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000008",
+          "key": "tremor",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000009",
+          "key": "dystonia",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000039",
+          "key": "corneal_clouding",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000003",
+          "key": "cognitive_impairment",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000011",
+          "key": "dysarthria",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-012",
+      "name_en": "Hereditary hemochromatosis",
+      "name_zh": "遗传性血色病",
+      "gene": "HFE",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/200-1/500",
+      "onset": "adulthood",
+      "prior_weight": 0.9,
+      "notes_en": "Hereditary hemochromatosis causes progressive iron overload. Fatigue, bronze skin pigmentation, diabetes, liver enlargement and arthropathy form the classic late picture.",
+      "notes_zh": "遗传性血色病导致进行性铁过载，疲劳、皮肤古铜色沉着、糖尿病、肝大与关节痛构成典型晚期表现。",
+      "key": "hemochromatosis",
+      "symptoms": [
+        {
+          "id": "HP:0000105",
+          "key": "fatigue",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000029",
+          "key": "hyperpigmentation",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000088",
+          "key": "diabetes",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000070",
+          "key": "hepatomegaly",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000023",
+          "key": "myalgia",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000048",
+          "key": "cardiomyopathy",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-013",
+      "name_en": "Sickle cell disease",
+      "name_zh": "镰状细胞病",
+      "gene": "HBB",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/365 Black births",
+      "onset": "infancy",
+      "prior_weight": 1.0,
+      "notes_en": "Sickle cell disease results from HbS polymerisation. Hemolytic anemia, vaso-occlusive bone pain, jaundice, splenic sequestration and infection risk are typical.",
+      "notes_zh": "镰状细胞病由 HbS 聚合引起，典型表现为溶血性贫血、血管闭塞性骨痛、黄疸、脾隔离与感染风险增加。",
+      "key": "sickle_cell",
+      "symptoms": [
+        {
+          "id": "HP:0000081",
+          "key": "anemia",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000020",
+          "key": "bone_pain",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000072",
+          "key": "jaundice",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000071",
+          "key": "splenomegaly",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000062",
+          "key": "recurrent_infections",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000114",
+          "key": "stroke",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000087",
+          "key": "pallor",
+          "frequency": "very_common",
+          "p": 0.9
+        }
+      ]
+    },
+    {
+      "id": "RD-014",
+      "name_en": "Beta-thalassemia major",
+      "name_zh": "重型 β 地中海贫血",
+      "gene": "HBB",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/100,000",
+      "onset": "infancy",
+      "prior_weight": 0.8,
+      "notes_en": "Beta-thalassemia major causes ineffective erythropoiesis and severe transfusion-dependent anemia. Jaundice, hepatosplenomegaly, growth retardation and bone deformity from marrow expansion are typical.",
+      "notes_zh": "重型 β 地中海贫血导致无效造血与依赖输血的严重贫血，黄疸、肝脾肿大、生长迟缓与骨髓扩张所致骨骼畸形较典型。",
+      "key": "thalassemia",
+      "symptoms": [
+        {
+          "id": "HP:0000081",
+          "key": "anemia",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000072",
+          "key": "jaundice",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000070",
+          "key": "hepatomegaly",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000071",
+          "key": "splenomegaly",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000108",
+          "key": "growth_retardation",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000022",
+          "key": "limb_deformity",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000087",
+          "key": "pallor",
+          "frequency": "very_common",
+          "p": 0.9
+        }
+      ]
+    },
+    {
+      "id": "RD-015",
+      "name_en": "Hemophilia A",
+      "name_zh": "甲型血友病",
+      "gene": "F8",
+      "inheritance": "X-linked recessive",
+      "prevalence": "1/5,000 males",
+      "onset": "infancy-childhood",
+      "prior_weight": 0.9,
+      "notes_en": "Hemophilia A is factor VIII deficiency. Prolonged bleeding, easy bruising and recurrent joint bleeds are typical; intracranial bleeding is the feared complication.",
+      "notes_zh": "甲型血友病为凝血因子 VIII 缺乏，表现为出血时间延长、容易瘀伤与反复关节出血；颅内出血是最危险的并发症。",
+      "key": "hemophilia_a",
+      "symptoms": [
+        {
+          "id": "HP:0000084",
+          "key": "bleeding_tendency",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000083",
+          "key": "easy_bruising",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000020",
+          "key": "bone_pain",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000081",
+          "key": "anemia",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-016",
+      "name_en": "von Willebrand disease",
+      "name_zh": "血管性血友病",
+      "gene": "VWF",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/100-1/1,000",
+      "onset": "childhood-adulthood",
+      "prior_weight": 1.0,
+      "notes_en": "von Willebrand disease is the most common inherited bleeding disorder. Mucocutaneous bleeding, nosebleeds, easy bruising and heavy menstrual bleeding are typical.",
+      "notes_zh": "血管性血友病是最常见的遗传性出血性疾病，典型表现为黏膜皮肤出血、鼻出血、容易瘀伤与月经过多。",
+      "key": "vwd",
+      "symptoms": [
+        {
+          "id": "HP:0000084",
+          "key": "bleeding_tendency",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000083",
+          "key": "easy_bruising",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000100",
+          "key": "epistaxis",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000101",
+          "key": "menorrhagia",
+          "frequency": "common",
+          "p": 0.65
+        }
+      ]
+    },
+    {
+      "id": "RD-017",
+      "name_en": "Familial hypercholesterolemia",
+      "name_zh": "家族性高胆固醇血症",
+      "gene": "LDLR/APOB",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/250",
+      "onset": "childhood-adulthood",
+      "prior_weight": 1.0,
+      "notes_en": "Familial hypercholesterolemia causes lifelong elevated LDL cholesterol. Tendon xanthomas, corneal arcus and premature atherosclerotic disease are characteristic.",
+      "notes_zh": "家族性高胆固醇血症导致终生 LDL 胆固醇升高，肌腱黄色瘤、角膜老年环与早发动脉粥样硬化性疾病具有提示意义。",
+      "key": "familial_hypercholesterolemia",
+      "symptoms": [
+        {
+          "id": "HP:0000034",
+          "key": "xanthomas",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000057",
+          "key": "claudication",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000039",
+          "key": "corneal_clouding",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000114",
+          "key": "stroke",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-018",
+      "name_en": "Long QT syndrome",
+      "name_zh": "长 QT 综合征",
+      "gene": "KCNQ1/KCNH2",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/2,000",
+      "onset": "childhood-adulthood",
+      "prior_weight": 0.9,
+      "notes_en": "Long QT syndrome is a cardiac repolarisation disorder. Exertional syncope, ventricular arrhythmia, QT prolongation and seizure-like episodes are warning signs.",
+      "notes_zh": "长 QT 综合征是心脏复极异常，运动性晕厥、室性心律失常、QT 间期延长与癫痫样发作是危险信号。",
+      "key": "long_qt",
+      "symptoms": [
+        {
+          "id": "HP:0000053",
+          "key": "syncope",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000049",
+          "key": "arrhythmia",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000050",
+          "key": "prolonged_qt",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000001",
+          "key": "seizures",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-019",
+      "name_en": "Hypertrophic cardiomyopathy",
+      "name_zh": "肥厚型心肌病",
+      "gene": "MYH7/MYBPC3",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/500",
+      "onset": "childhood-adulthood",
+      "prior_weight": 1.0,
+      "notes_en": "Hypertrophic cardiomyopathy is a sarcomere disorder with left ventricular hypertrophy. Exertional dyspnea, syncope, arrhythmia and a systolic murmur are typical; sudden death risk must be assessed.",
+      "notes_zh": "肥厚型心肌病是肌节蛋白病，表现为左心室肥厚，运动性呼吸困难、晕厥、心律失常与收缩期杂音较典型，需要评估猝死风险。",
+      "key": "hcm",
+      "symptoms": [
+        {
+          "id": "HP:0000048",
+          "key": "cardiomyopathy",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000053",
+          "key": "syncope",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000049",
+          "key": "arrhythmia",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000058",
+          "key": "dyspnea",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000052",
+          "key": "heart_murmur",
+          "frequency": "common",
+          "p": 0.65
+        }
+      ]
+    },
+    {
+      "id": "RD-020",
+      "name_en": "Tuberous sclerosis complex",
+      "name_zh": "结节性硬化症",
+      "gene": "TSC1/TSC2",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/6,000",
+      "onset": "childhood",
+      "prior_weight": 0.9,
+      "notes_en": "Tuberous sclerosis complex is an mTOR pathway disorder. Seizures, hypopigmented macules, facial angiofibromas, renal cysts and cognitive impairment are typical.",
+      "notes_zh": "结节性硬化症是 mTOR 通路疾病，癫痫、色素减退斑、面部血管纤维瘤、肾囊肿与认知障碍较典型。",
+      "key": "tsc",
+      "symptoms": [
+        {
+          "id": "HP:0000001",
+          "key": "seizures",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000032",
+          "key": "skin_nodules",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000030",
+          "key": "hypopigmentation",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000078",
+          "key": "kidney_cysts",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000003",
+          "key": "cognitive_impairment",
+          "frequency": "common",
+          "p": 0.65
+        }
+      ]
+    },
+    {
+      "id": "RD-021",
+      "name_en": "Neurofibromatosis type 1",
+      "name_zh": "1 型神经纤维瘤病",
+      "gene": "NF1",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/3,000",
+      "onset": "childhood",
+      "prior_weight": 0.9,
+      "notes_en": "Neurofibromatosis type 1 causes benign nerve-sheath tumours. Cafe-au-lait macules, neurofibromas, optic pathway glioma and scoliosis are core features.",
+      "notes_zh": "1 型神经纤维瘤病导致良性神经鞘瘤，牛奶咖啡斑、神经纤维瘤、视路胶质瘤与脊柱侧弯是核心特征。",
+      "key": "nf1",
+      "symptoms": [
+        {
+          "id": "HP:0000029",
+          "key": "hyperpigmentation",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000032",
+          "key": "skin_nodules",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000042",
+          "key": "optic_atrophy",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000017",
+          "key": "scoliosis",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000003",
+          "key": "cognitive_impairment",
+          "frequency": "common",
+          "p": 0.65
+        }
+      ]
+    },
+    {
+      "id": "RD-022",
+      "name_en": "Xeroderma pigmentosum",
+      "name_zh": "着色性干皮病",
+      "gene": "XPA/ERCC2",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/1,000,000",
+      "onset": "early childhood",
+      "prior_weight": 0.3,
+      "notes_en": "Xeroderma pigmentosum is a nucleotide excision repair defect. Extreme photosensitivity, blistering, photophobia and early skin cancers appear after minimal sun exposure.",
+      "notes_zh": "着色性干皮病是核苷酸切除修复缺陷，轻微日晒后即可出现极度光敏感、水疱、畏光与早发皮肤肿瘤。",
+      "key": "xeroderma_pigmentosum",
+      "symptoms": [
+        {
+          "id": "HP:0000026",
+          "key": "photosensitivity",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000027",
+          "key": "skin_fragility",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000028",
+          "key": "blistering",
+          "frequency": "occasional",
+          "p": 0.35
+        },
+        {
+          "id": "HP:0000047",
+          "key": "photophobia",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000032",
+          "key": "skin_nodules",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-023",
+      "name_en": "Achondroplasia",
+      "name_zh": "软骨发育不全",
+      "gene": "FGFR3",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/15,000-1/40,000",
+      "onset": "at birth",
+      "prior_weight": 0.7,
+      "notes_en": "Achondroplasia is an FGFR3 gain-of-function disorder causing disproportionate short stature. Rhizomelic limb shortening, macrocephaly, spinal stenosis and sleep apnea are typical.",
+      "notes_zh": "软骨发育不全是 FGFR3 功能获得性变异导致的比例失调性矮小，近端肢体短小、大头畸形、椎管狭窄与睡眠呼吸暂停较典型。",
+      "key": "achondroplasia",
+      "symptoms": [
+        {
+          "id": "HP:0000018",
+          "key": "short_stature",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000022",
+          "key": "limb_deformity",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000109",
+          "key": "macrocephaly",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000064",
+          "key": "sleep_apnea",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000017",
+          "key": "scoliosis",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-024",
+      "name_en": "Osteogenesis imperfecta",
+      "name_zh": "成骨不全",
+      "gene": "COL1A1/COL1A2",
+      "inheritance": "Autosomal dominant",
+      "prevalence": "1/10,000-1/20,000",
+      "onset": "childhood",
+      "prior_weight": 0.7,
+      "notes_en": "Osteogenesis imperfecta is a collagen disorder with bone fragility. Recurrent fractures, blue sclerae, short stature, hearing loss and scoliosis are characteristic.",
+      "notes_zh": "成骨不全是胶原蛋白病，以骨脆性增加为核心，反复骨折、蓝巩膜、身材矮小、听力下降与脊柱侧弯具有提示性。",
+      "key": "osteogenesis_imperfecta",
+      "symptoms": [
+        {
+          "id": "HP:0000021",
+          "key": "recurrent_fractures",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000046",
+          "key": "blue_sclerae",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000018",
+          "key": "short_stature",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000102",
+          "key": "hearing_loss",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000017",
+          "key": "scoliosis",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-025",
+      "name_en": "Phenylketonuria",
+      "name_zh": "苯丙酮尿症",
+      "gene": "PAH",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/10,000-1/15,000",
+      "onset": "infancy",
+      "prior_weight": 0.8,
+      "notes_en": "Phenylketonuria is a phenylalanine hydroxylase deficiency. Untreated children develop cognitive impairment, seizures, hypopigmentation, a musty odor and microcephaly.",
+      "notes_zh": "苯丙酮尿症是苯丙氨酸羟化酶缺乏，未治疗儿童会出现认知障碍、癫痫、色素减退、特殊霉味与头小畸形。",
+      "key": "pku",
+      "symptoms": [
+        {
+          "id": "HP:0000003",
+          "key": "cognitive_impairment",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000001",
+          "key": "seizures",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000030",
+          "key": "hypopigmentation",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000111",
+          "key": "odor",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000110",
+          "key": "microcephaly",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-026",
+      "name_en": "Classic galactosemia",
+      "name_zh": "经典型半乳糖血症",
+      "gene": "GALT",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/30,000-1/60,000",
+      "onset": "neonatal",
+      "prior_weight": 0.6,
+      "notes_en": "Classic galactosemia is GALT deficiency. Neonatal jaundice, hepatomegaly, vomiting, failure to thrive and cataracts appear after milk feeding.",
+      "notes_zh": "经典型半乳糖血症由 GALT 缺乏引起，喂奶后出现新生儿黄疸、肝大、呕吐、生长发育不良与白内障。",
+      "key": "galactosemia",
+      "symptoms": [
+        {
+          "id": "HP:0000072",
+          "key": "jaundice",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000070",
+          "key": "hepatomegaly",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000067",
+          "key": "vomiting",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000036",
+          "key": "cataract",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000107",
+          "key": "failure_to_thrive",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000003",
+          "key": "cognitive_impairment",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-027",
+      "name_en": "Maple syrup urine disease",
+      "name_zh": "枫糖尿病",
+      "gene": "BCKDHA/BCKDHB",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/100,000-1/185,000",
+      "onset": "neonatal",
+      "prior_weight": 0.5,
+      "notes_en": "Maple syrup urine disease is a branched-chain amino acidopathy. Neonatal encephalopathy, seizures, hypoglycemia, vomiting and a maple-syrup odor are classic.",
+      "notes_zh": "枫糖尿病是支链氨基酸代谢病，新生儿脑病、癫痫、低血糖、呕吐与枫糖样气味是经典表现。",
+      "key": "msud",
+      "symptoms": [
+        {
+          "id": "HP:0000012",
+          "key": "encephalopathy",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000001",
+          "key": "seizures",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000089",
+          "key": "hypoglycemia",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000067",
+          "key": "vomiting",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000111",
+          "key": "odor",
+          "frequency": "very_common",
+          "p": 0.9
+        }
+      ]
+    },
+    {
+      "id": "RD-028",
+      "name_en": "MELAS syndrome",
+      "name_zh": "MELAS 综合征",
+      "gene": "MT-TL1",
+      "inheritance": "Mitochondrial (maternal)",
+      "prevalence": "1/100,000",
+      "onset": "childhood-adulthood",
+      "prior_weight": 0.5,
+      "notes_en": "MELAS is a mitochondrial encephalomyopathy. Stroke-like episodes, seizures, muscle weakness, lactic acidosis, hearing loss and diabetes reflect multi-organ energy failure.",
+      "notes_zh": "MELAS 是线粒体脑肌病，卒中样发作、癫痫、肌无力、乳酸酸中毒、听力下降与糖尿病反映多器官能量代谢障碍。",
+      "key": "melas",
+      "symptoms": [
+        {
+          "id": "HP:0000014",
+          "key": "stroke_like_episodes",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000001",
+          "key": "seizures",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000005",
+          "key": "muscle_weakness",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000112",
+          "key": "lactic_acidosis",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000102",
+          "key": "hearing_loss",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000088",
+          "key": "diabetes",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-029",
+      "name_en": "Friedreich ataxia",
+      "name_zh": "弗里德赖希共济失调",
+      "gene": "FXN",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/40,000",
+      "onset": "childhood-adolescence",
+      "prior_weight": 0.6,
+      "notes_en": "Friedreich ataxia is a GAA-repeat disorder affecting frataxin. Progressive ataxia, dysarthria, peripheral neuropathy, cardiomyopathy, scoliosis and diabetes occur.",
+      "notes_zh": "弗里德赖希共济失调是 FXN GAA 重复扩增疾病，表现为进行性共济失调、构音障碍、周围神经病、心肌病、脊柱侧弯与糖尿病。",
+      "key": "friedreich_ataxia",
+      "symptoms": [
+        {
+          "id": "HP:0000006",
+          "key": "ataxia",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000011",
+          "key": "dysarthria",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000010",
+          "key": "peripheral_neuropathy",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000048",
+          "key": "cardiomyopathy",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000017",
+          "key": "scoliosis",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000088",
+          "key": "diabetes",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    },
+    {
+      "id": "RD-030",
+      "name_en": "Ataxia-telangiectasia",
+      "name_zh": "共济失调-毛细血管扩张症",
+      "gene": "ATM",
+      "inheritance": "Autosomal recessive",
+      "prevalence": "1/40,000-1/100,000",
+      "onset": "early childhood",
+      "prior_weight": 0.4,
+      "notes_en": "Ataxia-telangiectasia is an ATM repair defect. Progressive ataxia, conjunctival telangiectasia, immunodeficiency, recurrent infections and cancer predisposition are typical.",
+      "notes_zh": "共济失调-毛细血管扩张症是 ATM 修复缺陷，表现为进行性共济失调、结膜毛细血管扩张、免疫缺陷、反复感染与肿瘤易感。",
+      "key": "ataxia_telangiectasia",
+      "symptoms": [
+        {
+          "id": "HP:0000006",
+          "key": "ataxia",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000033",
+          "key": "telangiectasia",
+          "frequency": "very_common",
+          "p": 0.9
+        },
+        {
+          "id": "HP:0000062",
+          "key": "recurrent_infections",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000099",
+          "key": "immunodeficiency",
+          "frequency": "common",
+          "p": 0.65
+        },
+        {
+          "id": "HP:0000096",
+          "key": "lymphadenopathy",
+          "frequency": "occasional",
+          "p": 0.35
+        }
+      ]
+    }
+  ]
+}

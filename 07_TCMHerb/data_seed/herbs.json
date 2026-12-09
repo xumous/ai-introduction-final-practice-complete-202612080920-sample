@@ -1,0 +1,2236 @@
+{
+  "herbs": [
+    {
+      "id": "mahuang",
+      "name_zh": "麻黄",
+      "name_en": "Ephedra",
+      "pinyin": "Ma Huang",
+      "nature": "温",
+      "flavor": [
+        "辛",
+        "微苦"
+      ],
+      "meridians": [
+        "肺",
+        "膀胱"
+      ],
+      "group": "解表",
+      "functions_zh": "发汗解表，宣肺平喘，利水消肿。",
+      "functions_en": "Releases the exterior, disseminates lung qi, stops wheezing and promotes urination.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "low",
+      "aliases": [
+        "龙沙",
+        "狗骨"
+      ]
+    },
+    {
+      "id": "guizhi",
+      "name_zh": "桂枝",
+      "name_en": "Cassia Twig",
+      "pinyin": "Gui Zhi",
+      "nature": "温",
+      "flavor": [
+        "辛",
+        "甘"
+      ],
+      "meridians": [
+        "心",
+        "肺",
+        "膀胱"
+      ],
+      "group": "解表",
+      "functions_zh": "发汗解肌，温通经脉，助阳化气。",
+      "functions_en": "Releases muscle layer, warms channels, assists yang qi transformation.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "柳桂"
+      ]
+    },
+    {
+      "id": "xingren",
+      "name_zh": "苦杏仁",
+      "name_en": "Bitter Apricot Seed",
+      "pinyin": "Ku Xing Ren",
+      "nature": "微温",
+      "flavor": [
+        "苦",
+        "微辛"
+      ],
+      "meridians": [
+        "肺",
+        "大肠"
+      ],
+      "group": "化痰止咳平喘",
+      "functions_zh": "降气止咳平喘，润肠通便。",
+      "functions_en": "Descends lung qi, stops cough and wheezing, moistens the intestines.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "low",
+      "aliases": [
+        "杏仁",
+        "苦杏仁"
+      ]
+    },
+    {
+      "id": "gancao",
+      "name_zh": "甘草",
+      "name_en": "Licorice Root",
+      "pinyin": "Gan Cao",
+      "nature": "平",
+      "flavor": [
+        "甘"
+      ],
+      "meridians": [
+        "心",
+        "肺",
+        "脾",
+        "胃"
+      ],
+      "group": "补虚",
+      "functions_zh": "补脾益气，清热解毒，祛痰止咳，缓急止痛，调和诸药。",
+      "functions_en": "Tonifies spleen qi, clears heat, resolves phlegm, relieves pain and harmonizes formulas.",
+      "max_dose_g": 10,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "炙甘草",
+        "生甘草",
+        "国老"
+      ]
+    },
+    {
+      "id": "baishao",
+      "name_zh": "白芍",
+      "name_en": "White Peony Root",
+      "pinyin": "Bai Shao",
+      "nature": "微寒",
+      "flavor": [
+        "苦",
+        "酸",
+        "甘"
+      ],
+      "meridians": [
+        "肝",
+        "脾"
+      ],
+      "group": "补虚",
+      "functions_zh": "养血调经，敛阴止汗，柔肝止痛。",
+      "functions_en": "Nourishes blood, regulates menstruation, astringes yin, stops sweating and softens the liver.",
+      "max_dose_g": 15,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "芍药",
+        "白芍药"
+      ]
+    },
+    {
+      "id": "shengjiang",
+      "name_zh": "生姜",
+      "name_en": "Fresh Ginger",
+      "pinyin": "Sheng Jiang",
+      "nature": "微温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "肺",
+        "脾",
+        "胃"
+      ],
+      "group": "解表",
+      "functions_zh": "解表散寒，温中止呕，化痰止咳。",
+      "functions_en": "Releases the exterior, warms the middle, stops vomiting and resolves phlegm.",
+      "max_dose_g": 10,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "姜"
+      ]
+    },
+    {
+      "id": "dazao",
+      "name_zh": "大枣",
+      "name_en": "Jujube",
+      "pinyin": "Da Zao",
+      "nature": "温",
+      "flavor": [
+        "甘"
+      ],
+      "meridians": [
+        "脾",
+        "胃",
+        "心"
+      ],
+      "group": "补虚",
+      "functions_zh": "补中益气，养血安神。",
+      "functions_en": "Tonifies the middle, nourishes blood and calms the spirit.",
+      "max_dose_g": 30,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "红枣",
+        "枣"
+      ]
+    },
+    {
+      "id": "jinyinhua",
+      "name_zh": "金银花",
+      "name_en": "Honeysuckle Flower",
+      "pinyin": "Jin Yin Hua",
+      "nature": "寒",
+      "flavor": [
+        "甘"
+      ],
+      "meridians": [
+        "肺",
+        "心",
+        "胃"
+      ],
+      "group": "清热",
+      "functions_zh": "清热解毒，疏散风热。",
+      "functions_en": "Clears heat and detoxifies, disperses wind-heat.",
+      "max_dose_g": 15,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "忍冬花",
+        "双花"
+      ]
+    },
+    {
+      "id": "lianqiao",
+      "name_zh": "连翘",
+      "name_en": "Forsythia Fruit",
+      "pinyin": "Lian Qiao",
+      "nature": "微寒",
+      "flavor": [
+        "苦"
+      ],
+      "meridians": [
+        "肺",
+        "心",
+        "小肠"
+      ],
+      "group": "清热",
+      "functions_zh": "清热解毒，消肿散结，疏散风热。",
+      "functions_en": "Clears heat, detoxifies, reduces swelling and disperses wind-heat.",
+      "max_dose_g": 15,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "旱连子"
+      ]
+    },
+    {
+      "id": "jiegeng",
+      "name_zh": "桔梗",
+      "name_en": "Platycodon Root",
+      "pinyin": "Jie Geng",
+      "nature": "平",
+      "flavor": [
+        "苦",
+        "辛"
+      ],
+      "meridians": [
+        "肺"
+      ],
+      "group": "化痰止咳平喘",
+      "functions_zh": "宣肺祛痰，利咽排脓。",
+      "functions_en": "Opens the lung, resolves phlegm, benefits the throat and expels pus.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "苦桔梗",
+        "白药"
+      ]
+    },
+    {
+      "id": "bohe",
+      "name_zh": "薄荷",
+      "name_en": "Peppermint",
+      "pinyin": "Bo He",
+      "nature": "凉",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "肺",
+        "肝"
+      ],
+      "group": "解表",
+      "functions_zh": "疏散风热，清利头目，利咽透疹，疏肝行气。",
+      "functions_en": "Disperses wind-heat, clears head and eyes, benefits the throat and moves liver qi.",
+      "max_dose_g": 6,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "南薄荷"
+      ]
+    },
+    {
+      "id": "zhuye",
+      "name_zh": "淡竹叶",
+      "name_en": "Lophatherum Leaf",
+      "pinyin": "Dan Zhu Ye",
+      "nature": "寒",
+      "flavor": [
+        "甘",
+        "淡"
+      ],
+      "meridians": [
+        "心",
+        "胃",
+        "小肠"
+      ],
+      "group": "清热",
+      "functions_zh": "清热泻火，除烦止渴，利尿通淋。",
+      "functions_en": "Clears heat, drains fire, relieves irritability, thirst and urinary difficulty.",
+      "max_dose_g": 6,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "竹叶",
+        "淡竹叶"
+      ]
+    },
+    {
+      "id": "jingjie",
+      "name_zh": "荆芥",
+      "name_en": "Schizonepeta",
+      "pinyin": "Jing Jie",
+      "nature": "微温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "肺",
+        "肝"
+      ],
+      "group": "解表",
+      "functions_zh": "解表散风，透疹消疮，止血。",
+      "functions_en": "Releases the exterior, disperses wind, promotes rash eruption and stops bleeding.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "荆芥穗",
+        "假苏"
+      ]
+    },
+    {
+      "id": "dandouchi",
+      "name_zh": "淡豆豉",
+      "name_en": "Fermented Soybean",
+      "pinyin": "Dan Dou Chi",
+      "nature": "凉",
+      "flavor": [
+        "苦",
+        "辛"
+      ],
+      "meridians": [
+        "肺",
+        "胃"
+      ],
+      "group": "解表",
+      "functions_zh": "解表除烦，宣发郁热。",
+      "functions_en": "Releases the exterior, relieves irritability and disperses depressed heat.",
+      "max_dose_g": 10,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "豆豉",
+        "香豉"
+      ]
+    },
+    {
+      "id": "niubangzi",
+      "name_zh": "牛蒡子",
+      "name_en": "Burdock Fruit",
+      "pinyin": "Niu Bang Zi",
+      "nature": "寒",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "肺",
+        "胃"
+      ],
+      "group": "解表",
+      "functions_zh": "疏散风热，宣肺透疹，解毒利咽。",
+      "functions_en": "Disperses wind-heat, opens the lung, promotes rash and benefits the throat.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "大力子",
+        "鼠粘子"
+      ]
+    },
+    {
+      "id": "shigao",
+      "name_zh": "石膏",
+      "name_en": "Gypsum",
+      "pinyin": "Shi Gao",
+      "nature": "寒",
+      "flavor": [
+        "甘",
+        "辛"
+      ],
+      "meridians": [
+        "肺",
+        "胃"
+      ],
+      "group": "清热",
+      "functions_zh": "清热泻火，除烦止渴。",
+      "functions_en": "Clears heat, drains fire, relieves irritability and thirst.",
+      "max_dose_g": 60,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "生石膏",
+        "细理石"
+      ]
+    },
+    {
+      "id": "zhimu",
+      "name_zh": "知母",
+      "name_en": "Anemarrhena Rhizome",
+      "pinyin": "Zhi Mu",
+      "nature": "寒",
+      "flavor": [
+        "苦",
+        "甘"
+      ],
+      "meridians": [
+        "肺",
+        "胃",
+        "肾"
+      ],
+      "group": "清热",
+      "functions_zh": "清热泻火，滋阴润燥。",
+      "functions_en": "Clears heat and fire, nourishes yin and moistens dryness.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "肥知母",
+        "穿地龙"
+      ]
+    },
+    {
+      "id": "jingmi",
+      "name_zh": "粳米",
+      "name_en": "Japonica Rice",
+      "pinyin": "Jing Mi",
+      "nature": "平",
+      "flavor": [
+        "甘"
+      ],
+      "meridians": [
+        "脾",
+        "胃"
+      ],
+      "group": "补虚",
+      "functions_zh": "补中益气，健脾和胃，除烦止渴。",
+      "functions_en": "Tonifies the middle, harmonizes the stomach, relieves irritability and thirst.",
+      "max_dose_g": 30,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "大米",
+        "白米"
+      ]
+    },
+    {
+      "id": "chaihu",
+      "name_zh": "柴胡",
+      "name_en": "Bupleurum Root",
+      "pinyin": "Chai Hu",
+      "nature": "微寒",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "肝",
+        "胆",
+        "肺"
+      ],
+      "group": "解表",
+      "functions_zh": "疏散退热，疏肝解郁，升举阳气。",
+      "functions_en": "Disperses heat, relieves liver qi stagnation and raises yang qi.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "北柴胡",
+        "南柴胡"
+      ]
+    },
+    {
+      "id": "huangqin",
+      "name_zh": "黄芩",
+      "name_en": "Scutellaria Root",
+      "pinyin": "Huang Qin",
+      "nature": "寒",
+      "flavor": [
+        "苦"
+      ],
+      "meridians": [
+        "肺",
+        "胆",
+        "脾",
+        "大肠"
+      ],
+      "group": "清热",
+      "functions_zh": "清热燥湿，泻火解毒，止血安胎。",
+      "functions_en": "Clears heat and dries dampness, drains fire, detoxifies and calms the fetus.",
+      "max_dose_g": 10,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "枯黄芩",
+        "子芩"
+      ]
+    },
+    {
+      "id": "banxia",
+      "name_zh": "半夏",
+      "name_en": "Pinellia Rhizome",
+      "pinyin": "Ban Xia",
+      "nature": "温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "脾",
+        "胃",
+        "肺"
+      ],
+      "group": "化痰止咳平喘",
+      "functions_zh": "燥湿化痰，降逆止呕，消痞散结。",
+      "functions_en": "Dries dampness, resolves phlegm, descends rebellious qi and stops vomiting.",
+      "max_dose_g": 9,
+      "pregnancy": "caution",
+      "toxicity": "low",
+      "aliases": [
+        "制半夏",
+        "法半夏"
+      ]
+    },
+    {
+      "id": "renshen",
+      "name_zh": "人参",
+      "name_en": "Ginseng",
+      "pinyin": "Ren Shen",
+      "nature": "微温",
+      "flavor": [
+        "甘",
+        "微苦"
+      ],
+      "meridians": [
+        "脾",
+        "肺",
+        "心",
+        "肾"
+      ],
+      "group": "补虚",
+      "functions_zh": "大补元气，复脉固脱，补脾益肺，生津养血，安神益智。",
+      "functions_en": "Strongly tonifies original qi, restores the pulse, tonifies spleen and lung, generates fluids and calms the spirit.",
+      "max_dose_g": 9,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "红参",
+        "生晒参",
+        "白参"
+      ]
+    },
+    {
+      "id": "baizhu",
+      "name_zh": "白术",
+      "name_en": "Atractylodes Rhizome",
+      "pinyin": "Bai Zhu",
+      "nature": "温",
+      "flavor": [
+        "苦",
+        "甘"
+      ],
+      "meridians": [
+        "脾",
+        "胃"
+      ],
+      "group": "补虚",
+      "functions_zh": "健脾益气，燥湿利水，止汗安胎。",
+      "functions_en": "Tonifies spleen qi, dries dampness, promotes urination, stops sweating and calms the fetus.",
+      "max_dose_g": 12,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "于术",
+        "冬术"
+      ]
+    },
+    {
+      "id": "fuling",
+      "name_zh": "茯苓",
+      "name_en": "Poria",
+      "pinyin": "Fu Ling",
+      "nature": "平",
+      "flavor": [
+        "甘",
+        "淡"
+      ],
+      "meridians": [
+        "心",
+        "肺",
+        "脾",
+        "肾"
+      ],
+      "group": "利水渗湿",
+      "functions_zh": "利水渗湿，健脾宁心。",
+      "functions_en": "Promotes urination, drains dampness, tonifies the spleen and calms the heart.",
+      "max_dose_g": 15,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "云苓",
+        "白茯苓"
+      ]
+    },
+    {
+      "id": "shudihuang",
+      "name_zh": "熟地黄",
+      "name_en": "Prepared Rehmannia",
+      "pinyin": "Shu Di Huang",
+      "nature": "微温",
+      "flavor": [
+        "甘"
+      ],
+      "meridians": [
+        "肝",
+        "肾"
+      ],
+      "group": "补虚",
+      "functions_zh": "补血滋阴，益精填髓。",
+      "functions_en": "Nourishes blood and yin, replenishes essence and marrow.",
+      "max_dose_g": 30,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "熟地",
+        "大熟地"
+      ]
+    },
+    {
+      "id": "shanzhuyu",
+      "name_zh": "山茱萸",
+      "name_en": "Cornus Fruit",
+      "pinyin": "Shan Zhu Yu",
+      "nature": "微温",
+      "flavor": [
+        "酸",
+        "涩"
+      ],
+      "meridians": [
+        "肝",
+        "肾"
+      ],
+      "group": "收涩",
+      "functions_zh": "补益肝肾，收涩固脱。",
+      "functions_en": "Tonifies liver and kidney, astringes and prevents leakage.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "山萸肉",
+        "枣皮"
+      ]
+    },
+    {
+      "id": "shanyao",
+      "name_zh": "山药",
+      "name_en": "Chinese Yam",
+      "pinyin": "Shan Yao",
+      "nature": "平",
+      "flavor": [
+        "甘"
+      ],
+      "meridians": [
+        "脾",
+        "肺",
+        "肾"
+      ],
+      "group": "补虚",
+      "functions_zh": "补脾养胃，生津益肺，补肾涩精。",
+      "functions_en": "Tonifies spleen and stomach, generates fluids, benefits lung and kidney.",
+      "max_dose_g": 30,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "淮山",
+        "薯蓣"
+      ]
+    },
+    {
+      "id": "zexie",
+      "name_zh": "泽泻",
+      "name_en": "Alisma Rhizome",
+      "pinyin": "Ze Xie",
+      "nature": "寒",
+      "flavor": [
+        "甘",
+        "淡"
+      ],
+      "meridians": [
+        "肾",
+        "膀胱"
+      ],
+      "group": "利水渗湿",
+      "functions_zh": "利水渗湿，泄热化浊。",
+      "functions_en": "Promotes urination, drains dampness, clears heat and transforms turbidity.",
+      "max_dose_g": 15,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "建泽泻",
+        "水泽"
+      ]
+    },
+    {
+      "id": "mudanpi",
+      "name_zh": "牡丹皮",
+      "name_en": "Moutan Cortex",
+      "pinyin": "Mu Dan Pi",
+      "nature": "微寒",
+      "flavor": [
+        "苦",
+        "辛"
+      ],
+      "meridians": [
+        "心",
+        "肝",
+        "肾"
+      ],
+      "group": "清热",
+      "functions_zh": "清热凉血，活血化瘀。",
+      "functions_en": "Clears heat, cools blood, invigorates blood and dispels stasis.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "丹皮",
+        "粉丹皮"
+      ]
+    },
+    {
+      "id": "danggui",
+      "name_zh": "当归",
+      "name_en": "Angelica Sinensis",
+      "pinyin": "Dang Gui",
+      "nature": "温",
+      "flavor": [
+        "甘",
+        "辛"
+      ],
+      "meridians": [
+        "肝",
+        "心",
+        "脾"
+      ],
+      "group": "补虚",
+      "functions_zh": "补血活血，调经止痛，润肠通便。",
+      "functions_en": "Nourishes and invigorates blood, regulates menstruation, relieves pain and moistens the intestines.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "全当归",
+        "秦归"
+      ]
+    },
+    {
+      "id": "chenpi",
+      "name_zh": "陈皮",
+      "name_en": "Aged Tangerine Peel",
+      "pinyin": "Chen Pi",
+      "nature": "温",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "脾",
+        "肺"
+      ],
+      "group": "理气",
+      "functions_zh": "理气健脾，燥湿化痰。",
+      "functions_en": "Regulates qi, tonifies the spleen, dries dampness and resolves phlegm.",
+      "max_dose_g": 10,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "橘皮",
+        "广陈皮"
+      ]
+    },
+    {
+      "id": "wumei",
+      "name_zh": "乌梅",
+      "name_en": "Smoked Plum",
+      "pinyin": "Wu Mei",
+      "nature": "平",
+      "flavor": [
+        "酸",
+        "涩"
+      ],
+      "meridians": [
+        "肝",
+        "脾",
+        "肺",
+        "大肠"
+      ],
+      "group": "收涩",
+      "functions_zh": "敛肺止咳，涩肠止泻，生津安蛔。",
+      "functions_en": "Astringes the lung, stops cough and diarrhea, generates fluids and calms roundworms.",
+      "max_dose_g": 10,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "梅实",
+        "酸梅"
+      ]
+    },
+    {
+      "id": "ganjiang",
+      "name_zh": "干姜",
+      "name_en": "Dried Ginger",
+      "pinyin": "Gan Jiang",
+      "nature": "热",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "脾",
+        "胃",
+        "肾",
+        "心",
+        "肺"
+      ],
+      "group": "温里",
+      "functions_zh": "温中散寒，回阳通脉，温肺化饮。",
+      "functions_en": "Warms the middle, dispels cold, restores yang, opens channels and warms the lung.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "白姜",
+        "均姜"
+      ]
+    },
+    {
+      "id": "huoxiang",
+      "name_zh": "藿香",
+      "name_en": "Agastache",
+      "pinyin": "Huo Xiang",
+      "nature": "微温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "脾",
+        "胃",
+        "肺"
+      ],
+      "group": "化湿",
+      "functions_zh": "芳香化浊，和中止呕，发表解暑。",
+      "functions_en": "Aromatically transforms turbidity, harmonizes the middle, stops vomiting and releases summerheat.",
+      "max_dose_g": 10,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "广藿香",
+        "土藿香"
+      ]
+    },
+    {
+      "id": "zisu",
+      "name_zh": "紫苏叶",
+      "name_en": "Perilla Leaf",
+      "pinyin": "Zi Su Ye",
+      "nature": "温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "肺",
+        "脾"
+      ],
+      "group": "解表",
+      "functions_zh": "解表散寒，行气和胃。",
+      "functions_en": "Releases the exterior, disperses cold, moves qi and harmonizes the stomach.",
+      "max_dose_g": 10,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "苏叶",
+        "紫苏"
+      ]
+    },
+    {
+      "id": "baizhi",
+      "name_zh": "白芷",
+      "name_en": "Angelica Dahurica",
+      "pinyin": "Bai Zhi",
+      "nature": "温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "胃",
+        "大肠",
+        "肺"
+      ],
+      "group": "解表",
+      "functions_zh": "解表散寒，祛风止痛，通鼻窍，燥湿止带，消肿排脓。",
+      "functions_en": "Releases the exterior, disperses wind, relieves pain, opens the nose and reduces swelling.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "香白芷",
+        "杭白芷"
+      ]
+    },
+    {
+      "id": "houpo",
+      "name_zh": "厚朴",
+      "name_en": "Magnolia Bark",
+      "pinyin": "Hou Po",
+      "nature": "温",
+      "flavor": [
+        "苦",
+        "辛"
+      ],
+      "meridians": [
+        "脾",
+        "胃",
+        "肺",
+        "大肠"
+      ],
+      "group": "化湿",
+      "functions_zh": "燥湿消痰，下气除满。",
+      "functions_en": "Dries dampness, resolves phlegm, descends qi and relieves fullness.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "川朴",
+        "紫油厚朴"
+      ]
+    },
+    {
+      "id": "dafupi",
+      "name_zh": "大腹皮",
+      "name_en": "Areca Pericarp",
+      "pinyin": "Da Fu Pi",
+      "nature": "微温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "脾",
+        "胃",
+        "大肠",
+        "小肠"
+      ],
+      "group": "理气",
+      "functions_zh": "行气宽中，行水消肿。",
+      "functions_en": "Moves qi, relaxes the middle, promotes urination and reduces edema.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "槟榔皮",
+        "大腹毛"
+      ]
+    },
+    {
+      "id": "taoren",
+      "name_zh": "桃仁",
+      "name_en": "Peach Seed",
+      "pinyin": "Tao Ren",
+      "nature": "平",
+      "flavor": [
+        "苦",
+        "甘"
+      ],
+      "meridians": [
+        "心",
+        "肝",
+        "大肠"
+      ],
+      "group": "活血化瘀",
+      "functions_zh": "活血祛瘀，润肠通便，止咳平喘。",
+      "functions_en": "Invigorates blood, dispels stasis, moistens the intestines and stops cough.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "low",
+      "aliases": [
+        "毛桃仁",
+        "桃核仁"
+      ]
+    },
+    {
+      "id": "honghua",
+      "name_zh": "红花",
+      "name_en": "Safflower",
+      "pinyin": "Hong Hua",
+      "nature": "温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "心",
+        "肝"
+      ],
+      "group": "活血化瘀",
+      "functions_zh": "活血通经，散瘀止痛。",
+      "functions_en": "Invigorates blood, opens menstruation, dispels stasis and relieves pain.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "草红花",
+        "刺红花"
+      ]
+    },
+    {
+      "id": "shengdihuang",
+      "name_zh": "生地黄",
+      "name_en": "Raw Rehmannia",
+      "pinyin": "Sheng Di Huang",
+      "nature": "寒",
+      "flavor": [
+        "甘",
+        "苦"
+      ],
+      "meridians": [
+        "心",
+        "肝",
+        "肾"
+      ],
+      "group": "清热",
+      "functions_zh": "清热凉血，养阴生津。",
+      "functions_en": "Clears heat, cools blood, nourishes yin and generates fluids.",
+      "max_dose_g": 30,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "生地",
+        "干地黄"
+      ]
+    },
+    {
+      "id": "chuanxiong",
+      "name_zh": "川芎",
+      "name_en": "Ligusticum Chuanxiong",
+      "pinyin": "Chuan Xiong",
+      "nature": "温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "肝",
+        "胆",
+        "心包"
+      ],
+      "group": "活血化瘀",
+      "functions_zh": "活血行气，祛风止痛。",
+      "functions_en": "Invigorates blood, moves qi, dispels wind and relieves pain.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "芎䓖",
+        "西芎"
+      ]
+    },
+    {
+      "id": "chishao",
+      "name_zh": "赤芍",
+      "name_en": "Red Peony Root",
+      "pinyin": "Chi Shao",
+      "nature": "微寒",
+      "flavor": [
+        "苦"
+      ],
+      "meridians": [
+        "肝"
+      ],
+      "group": "清热",
+      "functions_zh": "清热凉血，散瘀止痛。",
+      "functions_en": "Clears heat, cools blood, dispels stasis and relieves pain.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "赤芍药",
+        "木芍药"
+      ]
+    },
+    {
+      "id": "niuxi",
+      "name_zh": "牛膝",
+      "name_en": "Achyranthes Root",
+      "pinyin": "Niu Xi",
+      "nature": "平",
+      "flavor": [
+        "苦",
+        "甘",
+        "酸"
+      ],
+      "meridians": [
+        "肝",
+        "肾"
+      ],
+      "group": "活血化瘀",
+      "functions_zh": "逐瘀通经，补肝肾，强筋骨，利尿通淋，引血下行。",
+      "functions_en": "Dispels stasis, opens menstruation, tonifies liver and kidney, strengthens bones and directs blood downward.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "怀牛膝",
+        "川牛膝"
+      ]
+    },
+    {
+      "id": "zhiqiao",
+      "name_zh": "枳壳",
+      "name_en": "Bitter Orange",
+      "pinyin": "Zhi Qiao",
+      "nature": "微寒",
+      "flavor": [
+        "苦",
+        "辛",
+        "酸"
+      ],
+      "meridians": [
+        "脾",
+        "胃"
+      ],
+      "group": "理气",
+      "functions_zh": "理气宽中，行滞消胀。",
+      "functions_en": "Regulates qi, relaxes the middle, moves stagnation and relieves distension.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "川枳壳",
+        "麸炒枳壳"
+      ]
+    },
+    {
+      "id": "suanzaoren",
+      "name_zh": "酸枣仁",
+      "name_en": "Spiny Date Seed",
+      "pinyin": "Suan Zao Ren",
+      "nature": "平",
+      "flavor": [
+        "甘",
+        "酸"
+      ],
+      "meridians": [
+        "肝",
+        "胆",
+        "心"
+      ],
+      "group": "安神",
+      "functions_zh": "养心补肝，宁心安神，敛汗生津。",
+      "functions_en": "Nourishes heart and liver, calms the spirit, astringes sweat and generates fluids.",
+      "max_dose_g": 30,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "枣仁",
+        "酸枣核"
+      ]
+    },
+    {
+      "id": "zhuling",
+      "name_zh": "猪苓",
+      "name_en": "Polyporus",
+      "pinyin": "Zhu Ling",
+      "nature": "平",
+      "flavor": [
+        "甘",
+        "淡"
+      ],
+      "meridians": [
+        "肾",
+        "膀胱"
+      ],
+      "group": "利水渗湿",
+      "functions_zh": "利水渗湿。",
+      "functions_en": "Promotes urination and drains dampness.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "猪屎苓",
+        "豕苓"
+      ]
+    },
+    {
+      "id": "huangqi",
+      "name_zh": "黄芪",
+      "name_en": "Astragalus Root",
+      "pinyin": "Huang Qi",
+      "nature": "微温",
+      "flavor": [
+        "甘"
+      ],
+      "meridians": [
+        "脾",
+        "肺"
+      ],
+      "group": "补虚",
+      "functions_zh": "补气升阳，固表止汗，利水消肿，生津养血，托毒排脓。",
+      "functions_en": "Tonifies qi, raises yang, stabilizes the exterior, stops sweating, promotes urination and generates flesh.",
+      "max_dose_g": 30,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "北芪",
+        "绵黄芪"
+      ]
+    },
+    {
+      "id": "fangfeng",
+      "name_zh": "防风",
+      "name_en": "Saposhnikovia Root",
+      "pinyin": "Fang Feng",
+      "nature": "微温",
+      "flavor": [
+        "辛",
+        "甘"
+      ],
+      "meridians": [
+        "膀胱",
+        "肝",
+        "脾"
+      ],
+      "group": "解表",
+      "functions_zh": "祛风解表，胜湿止痛，止痉。",
+      "functions_en": "Dispels wind, releases the exterior, dries dampness, relieves pain and stops spasms.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "关防风",
+        "屏风"
+      ]
+    },
+    {
+      "id": "fuzi",
+      "name_zh": "附子",
+      "name_en": "Prepared Aconite",
+      "pinyin": "Fu Zi",
+      "nature": "大热",
+      "flavor": [
+        "辛",
+        "甘"
+      ],
+      "meridians": [
+        "心",
+        "肾",
+        "脾"
+      ],
+      "group": "温里",
+      "functions_zh": "回阳救逆，补火助阳，散寒止痛。",
+      "functions_en": "Restores yang, rescues from collapse, warms fire, assists yang and dispels cold pain.",
+      "max_dose_g": 15,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "制附子",
+        "黑顺片",
+        "川乌头"
+      ]
+    },
+    {
+      "id": "xixin",
+      "name_zh": "细辛",
+      "name_en": "Asarum",
+      "pinyin": "Xi Xin",
+      "nature": "温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "心",
+        "肺",
+        "肾"
+      ],
+      "group": "解表",
+      "functions_zh": "解表散寒，祛风止痛，通窍，温肺化饮。",
+      "functions_en": "Releases the exterior, disperses cold, relieves pain, opens orifices and warms the lung.",
+      "max_dose_g": 3,
+      "pregnancy": "caution",
+      "toxicity": "high",
+      "aliases": [
+        "北细辛",
+        "华细辛"
+      ]
+    },
+    {
+      "id": "gansui",
+      "name_zh": "甘遂",
+      "name_en": "Kansui Root",
+      "pinyin": "Gan Sui",
+      "nature": "寒",
+      "flavor": [
+        "苦"
+      ],
+      "meridians": [
+        "肺",
+        "肾",
+        "大肠"
+      ],
+      "group": "泻下",
+      "functions_zh": "泻水逐饮，消肿散结。",
+      "functions_en": "Drives out water, expels rheum, reduces swelling and disperses masses.",
+      "max_dose_g": 1.5,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "主田",
+        "重泽"
+      ]
+    },
+    {
+      "id": "haizao",
+      "name_zh": "海藻",
+      "name_en": "Sargassum",
+      "pinyin": "Hai Zao",
+      "nature": "寒",
+      "flavor": [
+        "苦",
+        "咸"
+      ],
+      "meridians": [
+        "肝",
+        "胃",
+        "肾"
+      ],
+      "group": "化痰止咳平喘",
+      "functions_zh": "消痰软坚散结，利水消肿。",
+      "functions_en": "Resolves phlegm, softens hardness, disperses masses and reduces edema.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "海藻子",
+        "落首"
+      ]
+    },
+    {
+      "id": "kunbu",
+      "name_zh": "昆布",
+      "name_en": "Kelp",
+      "pinyin": "Kun Bu",
+      "nature": "寒",
+      "flavor": [
+        "咸"
+      ],
+      "meridians": [
+        "肝",
+        "胃",
+        "肾"
+      ],
+      "group": "化痰止咳平喘",
+      "functions_zh": "消痰软坚散结，利水消肿。",
+      "functions_en": "Resolves phlegm, softens hardness, disperses masses and reduces edema.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "海昆布",
+        "黑昆布"
+      ]
+    },
+    {
+      "id": "haidai",
+      "name_zh": "海带",
+      "name_en": "Seaweed",
+      "pinyin": "Hai Dai",
+      "nature": "寒",
+      "flavor": [
+        "咸"
+      ],
+      "meridians": [
+        "肝",
+        "胃",
+        "肾"
+      ],
+      "group": "化痰止咳平喘",
+      "functions_zh": "消痰软坚，利水消肿。",
+      "functions_en": "Resolves phlegm, softens hardness and reduces edema.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "海草"
+      ]
+    },
+    {
+      "id": "qingpi",
+      "name_zh": "青皮",
+      "name_en": "Green Tangerine Peel",
+      "pinyin": "Qing Pi",
+      "nature": "温",
+      "flavor": [
+        "苦",
+        "辛"
+      ],
+      "meridians": [
+        "肝",
+        "胆",
+        "胃"
+      ],
+      "group": "理气",
+      "functions_zh": "疏肝破气，消积化滞。",
+      "functions_en": "Soothes the liver, breaks qi stagnation and resolves accumulation.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "青橘皮",
+        "四花青皮"
+      ]
+    },
+    {
+      "id": "zhebeimu",
+      "name_zh": "浙贝母",
+      "name_en": "Zhejiang Fritillary",
+      "pinyin": "Zhe Bei Mu",
+      "nature": "寒",
+      "flavor": [
+        "苦"
+      ],
+      "meridians": [
+        "肺",
+        "心"
+      ],
+      "group": "化痰止咳平喘",
+      "functions_zh": "清热化痰，散结消痈。",
+      "functions_en": "Clears heat, resolves phlegm, disperses masses and treats abscess.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "象贝",
+        "大贝"
+      ]
+    },
+    {
+      "id": "chuanbeimu",
+      "name_zh": "川贝母",
+      "name_en": "Sichuan Fritillary",
+      "pinyin": "Chuan Bei Mu",
+      "nature": "微寒",
+      "flavor": [
+        "苦",
+        "甘"
+      ],
+      "meridians": [
+        "肺",
+        "心"
+      ],
+      "group": "化痰止咳平喘",
+      "functions_zh": "清热润肺，化痰止咳，散结消痈。",
+      "functions_en": "Clears heat, moistens the lung, resolves phlegm, stops cough and disperses masses.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "川贝",
+        "松贝"
+      ]
+    },
+    {
+      "id": "duhuo",
+      "name_zh": "独活",
+      "name_en": "Angelica Pubescens",
+      "pinyin": "Du Huo",
+      "nature": "微温",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "肾",
+        "膀胱"
+      ],
+      "group": "祛风湿",
+      "functions_zh": "祛风除湿，通痹止痛。",
+      "functions_en": "Dispels wind-dampness, opens painful obstruction and relieves pain.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "川独活",
+        "香独活"
+      ]
+    },
+    {
+      "id": "dahuang",
+      "name_zh": "大黄",
+      "name_en": "Rhubarb",
+      "pinyin": "Da Huang",
+      "nature": "寒",
+      "flavor": [
+        "苦"
+      ],
+      "meridians": [
+        "脾",
+        "胃",
+        "大肠",
+        "肝",
+        "心包"
+      ],
+      "group": "泻下",
+      "functions_zh": "泻下攻积，清热泻火，凉血解毒，逐瘀通经。",
+      "functions_en": "Purges accumulation, clears heat, cools blood, detoxifies and dispels stasis.",
+      "max_dose_g": 15,
+      "pregnancy": "caution",
+      "toxicity": "low",
+      "aliases": [
+        "川军",
+        "锦纹大黄"
+      ]
+    },
+    {
+      "id": "mangxiao",
+      "name_zh": "芒硝",
+      "name_en": "Mirabilite",
+      "pinyin": "Mang Xiao",
+      "nature": "寒",
+      "flavor": [
+        "咸",
+        "苦"
+      ],
+      "meridians": [
+        "胃",
+        "大肠"
+      ],
+      "group": "泻下",
+      "functions_zh": "泻下通便，润燥软坚，清火消肿。",
+      "functions_en": "Purges stool, moistens dryness, softens hardness and reduces swelling.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "牙硝",
+        "朴硝"
+      ]
+    },
+    {
+      "id": "danshen",
+      "name_zh": "丹参",
+      "name_en": "Salvia Root",
+      "pinyin": "Dan Shen",
+      "nature": "微寒",
+      "flavor": [
+        "苦"
+      ],
+      "meridians": [
+        "心",
+        "肝"
+      ],
+      "group": "活血化瘀",
+      "functions_zh": "活血祛瘀，通经止痛，清心除烦，凉血消痈。",
+      "functions_en": "Invigorates blood, opens menstruation, relieves pain, clears heart heat and reduces abscess.",
+      "max_dose_g": 15,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "紫丹参",
+        "赤参"
+      ]
+    },
+    {
+      "id": "xuanshen",
+      "name_zh": "玄参",
+      "name_en": "Scrophularia Root",
+      "pinyin": "Xuan Shen",
+      "nature": "微寒",
+      "flavor": [
+        "甘",
+        "苦",
+        "咸"
+      ],
+      "meridians": [
+        "肺",
+        "胃",
+        "肾"
+      ],
+      "group": "清热",
+      "functions_zh": "清热凉血，滋阴降火，解毒散结。",
+      "functions_en": "Clears heat, cools blood, nourishes yin, reduces fire, detoxifies and disperses masses.",
+      "max_dose_g": 15,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "元参",
+        "黑参"
+      ]
+    },
+    {
+      "id": "wulingzhi",
+      "name_zh": "五灵脂",
+      "name_en": "Trogopterus Dung",
+      "pinyin": "Wu Ling Zhi",
+      "nature": "温",
+      "flavor": [
+        "苦",
+        "咸",
+        "甘"
+      ],
+      "meridians": [
+        "肝",
+        "脾"
+      ],
+      "group": "活血化瘀",
+      "functions_zh": "活血止痛，化瘀止血。",
+      "functions_en": "Invigorates blood, relieves pain, dispels stasis and stops bleeding.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "寒号虫粪",
+        "五灵脂米"
+      ]
+    },
+    {
+      "id": "dingxiang",
+      "name_zh": "丁香",
+      "name_en": "Clove",
+      "pinyin": "Ding Xiang",
+      "nature": "温",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "脾",
+        "胃",
+        "肺",
+        "肾"
+      ],
+      "group": "温里",
+      "functions_zh": "温中降逆，补肾助阳。",
+      "functions_en": "Warms the middle, descends rebellious qi and assists kidney yang.",
+      "max_dose_g": 3,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "公丁香",
+        "母丁香"
+      ]
+    },
+    {
+      "id": "yujin",
+      "name_zh": "郁金",
+      "name_en": "Curcuma Tuber",
+      "pinyin": "Yu Jin",
+      "nature": "寒",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "肝",
+        "心",
+        "肺"
+      ],
+      "group": "理气",
+      "functions_zh": "活血止痛，行气解郁，清心凉血，利胆退黄。",
+      "functions_en": "Invigorates blood, relieves pain, moves qi, clears heart heat and promotes bile flow.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "川郁金",
+        "广郁金"
+      ]
+    },
+    {
+      "id": "sanleng",
+      "name_zh": "三棱",
+      "name_en": "Sparganium",
+      "pinyin": "San Leng",
+      "nature": "平",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "肝",
+        "脾"
+      ],
+      "group": "活血化瘀",
+      "functions_zh": "破血行气，消积止痛。",
+      "functions_en": "Breaks blood stasis, moves qi, resolves accumulation and relieves pain.",
+      "max_dose_g": 10,
+      "pregnancy": "forbidden",
+      "toxicity": "none",
+      "aliases": [
+        "荆三棱",
+        "京三棱"
+      ]
+    },
+    {
+      "id": "ezhu",
+      "name_zh": "莪术",
+      "name_en": "Curcuma Rhizome",
+      "pinyin": "E Zhu",
+      "nature": "温",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "肝",
+        "脾"
+      ],
+      "group": "活血化瘀",
+      "functions_zh": "行气破血，消积止痛。",
+      "functions_en": "Moves qi, breaks blood stasis, resolves accumulation and relieves pain.",
+      "max_dose_g": 10,
+      "pregnancy": "forbidden",
+      "toxicity": "none",
+      "aliases": [
+        "蓬莪术",
+        "广术"
+      ]
+    },
+    {
+      "id": "rougui",
+      "name_zh": "肉桂",
+      "name_en": "Cinnamon Bark",
+      "pinyin": "Rou Gui",
+      "nature": "大热",
+      "flavor": [
+        "辛",
+        "甘"
+      ],
+      "meridians": [
+        "肾",
+        "脾",
+        "心",
+        "肝"
+      ],
+      "group": "温里",
+      "functions_zh": "补火助阳，引火归元，散寒止痛，温通经脉。",
+      "functions_en": "Supplements fire and assists yang, guides fire back to its source, dispels cold and warms channels.",
+      "max_dose_g": 5,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "官桂",
+        "桂皮"
+      ]
+    },
+    {
+      "id": "chishizhi",
+      "name_zh": "赤石脂",
+      "name_en": "Halloysite",
+      "pinyin": "Chi Shi Zhi",
+      "nature": "温",
+      "flavor": [
+        "甘",
+        "酸",
+        "涩"
+      ],
+      "meridians": [
+        "大肠",
+        "胃"
+      ],
+      "group": "收涩",
+      "functions_zh": "涩肠止泻，收敛止血，生肌敛疮。",
+      "functions_en": "Astringes the intestines, stops diarrhea and bleeding, promotes tissue healing.",
+      "max_dose_g": 20,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "红高岭",
+        "赤石土"
+      ]
+    },
+    {
+      "id": "liuhuang",
+      "name_zh": "硫黄",
+      "name_en": "Sulfur",
+      "pinyin": "Liu Huang",
+      "nature": "温",
+      "flavor": [
+        "酸"
+      ],
+      "meridians": [
+        "肾",
+        "大肠"
+      ],
+      "group": "攻毒杀虫",
+      "functions_zh": "外用解毒杀虫疗疮，内服补火助阳通便。",
+      "functions_en": "External use detoxifies and kills parasites; internal use warms yang and unblocks stool.",
+      "max_dose_g": 3,
+      "pregnancy": "caution",
+      "toxicity": "high",
+      "aliases": [
+        "石硫黄",
+        "硫磺"
+      ]
+    },
+    {
+      "id": "puning",
+      "name_zh": "朴硝",
+      "name_en": "Crude Mirabilite",
+      "pinyin": "Po Xiao",
+      "nature": "寒",
+      "flavor": [
+        "咸",
+        "苦"
+      ],
+      "meridians": [
+        "胃",
+        "大肠"
+      ],
+      "group": "泻下",
+      "functions_zh": "泻下通便，润燥软坚，清火消肿。",
+      "functions_en": "Purges stool, moistens dryness, softens hardness and reduces swelling.",
+      "max_dose_g": 12,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "皮硝",
+        "毛硝"
+      ]
+    },
+    {
+      "id": "shuiyin",
+      "name_zh": "水银",
+      "name_en": "Mercury",
+      "pinyin": "Shui Yin",
+      "nature": "寒",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "心",
+        "肝",
+        "肾"
+      ],
+      "group": "攻毒杀虫",
+      "functions_zh": "外用杀虫攻毒；现代临床已基本禁用。",
+      "functions_en": "External parasite and toxin control; essentially prohibited in modern practice.",
+      "max_dose_g": 0.1,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "汞",
+        "姹女"
+      ]
+    },
+    {
+      "id": "pishuang",
+      "name_zh": "砒霜",
+      "name_en": "Arsenic Trioxide",
+      "pinyin": "Pi Shuang",
+      "nature": "大热",
+      "flavor": [
+        "辛",
+        "酸"
+      ],
+      "meridians": [
+        "肺",
+        "肝"
+      ],
+      "group": "攻毒杀虫",
+      "functions_zh": "外用攻毒杀虫，蚀疮去腐；剧毒，现代严格管制。",
+      "functions_en": "External toxin and parasite control, corrosive to necrotic tissue; highly toxic and strictly regulated.",
+      "max_dose_g": 0.01,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "信石",
+        "红砒"
+      ]
+    },
+    {
+      "id": "langdu",
+      "name_zh": "狼毒",
+      "name_en": "Euphorbia Fischeriana",
+      "pinyin": "Lang Du",
+      "nature": "平",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "肝",
+        "脾"
+      ],
+      "group": "攻毒杀虫",
+      "functions_zh": "散结杀虫，破积止痛；有毒。",
+      "functions_en": "Disperses masses, kills parasites, breaks accumulation and relieves pain; toxic.",
+      "max_dose_g": 1.5,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "白狼毒",
+        "瑞香狼毒"
+      ]
+    },
+    {
+      "id": "mituoseng",
+      "name_zh": "密陀僧",
+      "name_en": "Litharge",
+      "pinyin": "Mi Tuo Seng",
+      "nature": "平",
+      "flavor": [
+        "咸",
+        "辛"
+      ],
+      "meridians": [
+        "肝",
+        "脾"
+      ],
+      "group": "攻毒杀虫",
+      "functions_zh": "外用收湿敛疮，内服镇惊截疟；含铅，慎用。",
+      "functions_en": "External astringent for sores; internal use for convulsions and malaria; lead-containing and used with caution.",
+      "max_dose_g": 3,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "陀僧",
+        "金炉底"
+      ]
+    },
+    {
+      "id": "badou",
+      "name_zh": "巴豆",
+      "name_en": "Croton Seed",
+      "pinyin": "Ba Dou",
+      "nature": "热",
+      "flavor": [
+        "辛"
+      ],
+      "meridians": [
+        "胃",
+        "大肠"
+      ],
+      "group": "泻下",
+      "functions_zh": "峻下冷积，逐水退肿，豁痰利咽，外用蚀疮。",
+      "functions_en": "Harshly purges cold accumulation, drives out water, resolves phlegm and externally corrosives sores.",
+      "max_dose_g": 0.3,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "巴仁",
+        "江子"
+      ]
+    },
+    {
+      "id": "qianniuzi",
+      "name_zh": "牵牛子",
+      "name_en": "Morning Glory Seed",
+      "pinyin": "Qian Niu Zi",
+      "nature": "寒",
+      "flavor": [
+        "苦"
+      ],
+      "meridians": [
+        "肺",
+        "肾",
+        "大肠"
+      ],
+      "group": "泻下",
+      "functions_zh": "泻水通便，消痰涤饮，杀虫攻积。",
+      "functions_en": "Drives out water, unblocks stool, resolves phlegm, kills parasites and breaks accumulation.",
+      "max_dose_g": 6,
+      "pregnancy": "forbidden",
+      "toxicity": "low",
+      "aliases": [
+        "黑丑",
+        "白丑"
+      ]
+    },
+    {
+      "id": "chuanwu",
+      "name_zh": "川乌",
+      "name_en": "Sichuan Aconite",
+      "pinyin": "Chuan Wu",
+      "nature": "热",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "心",
+        "肝",
+        "肾",
+        "脾"
+      ],
+      "group": "祛风湿",
+      "functions_zh": "祛风除湿，温经止痛；有大毒，须制用。",
+      "functions_en": "Dispels wind-dampness, warms channels and relieves pain; highly toxic, must be processed.",
+      "max_dose_g": 3,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "川乌头",
+        "乌头"
+      ]
+    },
+    {
+      "id": "caowu",
+      "name_zh": "草乌",
+      "name_en": "Wild Aconite",
+      "pinyin": "Cao Wu",
+      "nature": "热",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "心",
+        "肝",
+        "肾",
+        "脾"
+      ],
+      "group": "祛风湿",
+      "functions_zh": "祛风除湿，温经止痛；有大毒。",
+      "functions_en": "Dispels wind-dampness, warms channels and relieves pain; highly toxic.",
+      "max_dose_g": 3,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "草乌头",
+        "北乌头"
+      ]
+    },
+    {
+      "id": "lilu",
+      "name_zh": "藜芦",
+      "name_en": "Veratrum",
+      "pinyin": "Li Lu",
+      "nature": "寒",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "肺",
+        "胃",
+        "肝"
+      ],
+      "group": "涌吐",
+      "functions_zh": "涌吐风痰，杀虫灭虱；有毒。",
+      "functions_en": "Induces vomiting of wind-phlegm and kills parasites; toxic.",
+      "max_dose_g": 1.5,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "山葱",
+        "鹿葱"
+      ]
+    },
+    {
+      "id": "gualou",
+      "name_zh": "瓜蒌",
+      "name_en": "Trichosanthes Fruit",
+      "pinyin": "Gua Lou",
+      "nature": "寒",
+      "flavor": [
+        "甘",
+        "微苦"
+      ],
+      "meridians": [
+        "肺",
+        "胃",
+        "大肠"
+      ],
+      "group": "化痰止咳平喘",
+      "functions_zh": "清热涤痰，宽胸散结，润肠通便。",
+      "functions_en": "Clears heat, resolves phlegm, relaxes the chest, disperses masses and moistens the intestines.",
+      "max_dose_g": 15,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "栝楼",
+        "全瓜蒌"
+      ]
+    },
+    {
+      "id": "bailian",
+      "name_zh": "白蔹",
+      "name_en": "Ampelopsis Root",
+      "pinyin": "Bai Lian",
+      "nature": "微寒",
+      "flavor": [
+        "苦",
+        "辛"
+      ],
+      "meridians": [
+        "心",
+        "胃"
+      ],
+      "group": "清热",
+      "functions_zh": "清热解毒，消痈散结，敛疮生肌。",
+      "functions_en": "Clears heat, detoxifies, reduces abscess, disperses masses and promotes tissue healing.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "白根",
+        "猫儿卵"
+      ]
+    },
+    {
+      "id": "baiji",
+      "name_zh": "白及",
+      "name_en": "Bletilla Tuber",
+      "pinyin": "Bai Ji",
+      "nature": "微寒",
+      "flavor": [
+        "苦",
+        "甘",
+        "涩"
+      ],
+      "meridians": [
+        "肺",
+        "肝",
+        "胃"
+      ],
+      "group": "收涩",
+      "functions_zh": "收敛止血，消肿生肌。",
+      "functions_en": "Astringes and stops bleeding, reduces swelling and promotes tissue healing.",
+      "max_dose_g": 10,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "白芨",
+        "甘根"
+      ]
+    },
+    {
+      "id": "yuanhua",
+      "name_zh": "芫花",
+      "name_en": "Genkwa Flower",
+      "pinyin": "Yuan Hua",
+      "nature": "温",
+      "flavor": [
+        "辛",
+        "苦"
+      ],
+      "meridians": [
+        "肺",
+        "脾",
+        "肾"
+      ],
+      "group": "泻下",
+      "functions_zh": "泻水逐饮，解毒杀虫；有毒。",
+      "functions_en": "Drives out water and rheum, detoxifies and kills parasites; toxic.",
+      "max_dose_g": 1.5,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "芫花",
+        "杜芫"
+      ]
+    },
+    {
+      "id": "daji",
+      "name_zh": "大戟",
+      "name_en": "Euphorbia Root",
+      "pinyin": "Da Ji",
+      "nature": "寒",
+      "flavor": [
+        "苦",
+        "辛"
+      ],
+      "meridians": [
+        "肺",
+        "脾",
+        "肾"
+      ],
+      "group": "泻下",
+      "functions_zh": "泻水逐饮，消肿散结；有毒。",
+      "functions_en": "Drives out water and rheum, reduces swelling and disperses masses; toxic.",
+      "max_dose_g": 1.5,
+      "pregnancy": "forbidden",
+      "toxicity": "high",
+      "aliases": [
+        "京大戟",
+        "红大戟"
+      ]
+    },
+    {
+      "id": "shuiniujiao",
+      "name_zh": "水牛角",
+      "name_en": "Buffalo Horn",
+      "pinyin": "Shui Niu Jiao",
+      "nature": "寒",
+      "flavor": [
+        "苦",
+        "咸"
+      ],
+      "meridians": [
+        "心",
+        "肝"
+      ],
+      "group": "清热",
+      "functions_zh": "清热凉血，解毒定惊；现代常代犀角使用。",
+      "functions_en": "Clears heat, cools blood, detoxifies and calms convulsions; modern substitute for rhinoceros horn.",
+      "max_dose_g": 30,
+      "pregnancy": "caution",
+      "toxicity": "none",
+      "aliases": [
+        "犀角代用品",
+        "牛角"
+      ]
+    },
+    {
+      "id": "shashen",
+      "name_zh": "沙参",
+      "name_en": "Adenophora Root",
+      "pinyin": "Sha Shen",
+      "nature": "微寒",
+      "flavor": [
+        "甘",
+        "微苦"
+      ],
+      "meridians": [
+        "肺",
+        "胃"
+      ],
+      "group": "补虚",
+      "functions_zh": "养阴清肺，益胃生津。",
+      "functions_en": "Nourishes yin, clears lung heat, benefits the stomach and generates fluids.",
+      "max_dose_g": 15,
+      "pregnancy": "safe",
+      "toxicity": "none",
+      "aliases": [
+        "北沙参",
+        "南沙参"
+      ]
+    }
+  ]
+}

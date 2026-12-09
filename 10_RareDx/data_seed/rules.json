@@ -1,0 +1,1530 @@
+{
+  "rules": [
+    {
+      "id": "R01",
+      "kind": "support",
+      "disease_id": "RD-001",
+      "disease_key": "fabry",
+      "weight": 0.5,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000025"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000010"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R01"
+        ]
+      },
+      "name_en": "Angiokeratoma with acroparesthesia is a classic Fabry pattern",
+      "name_zh": "血管角皮瘤伴肢端疼痛是法布雷病经典组合",
+      "text_en": "Angiokeratoma plus peripheral neuropathy strongly suggests Fabry disease.",
+      "text_zh": "血管角皮瘤伴周围神经病强烈提示法布雷病。"
+    },
+    {
+      "id": "R02",
+      "kind": "support",
+      "disease_id": "RD-001",
+      "disease_key": "fabry",
+      "weight": 0.2,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000075"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000077"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R02"
+        ]
+      },
+      "name_en": "Renal involvement supports Fabry disease",
+      "name_zh": "肾脏受累支持法布雷病",
+      "text_en": "Proteinuria with renal impairment fits Fabry nephropathy.",
+      "text_zh": "蛋白尿合并肾功能受损符合法布雷肾病。"
+    },
+    {
+      "id": "R03",
+      "kind": "support",
+      "disease_id": "RD-004",
+      "disease_key": "marfan",
+      "weight": 0.55,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000044"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000051"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R03"
+        ]
+      },
+      "name_en": "Lens dislocation with aortic dilation suggests Marfan syndrome",
+      "name_zh": "晶状体脱位伴主动脉扩张提示马凡综合征",
+      "text_en": "Ectopia lentis together with aortic root dilation is highly suggestive of Marfan syndrome.",
+      "text_zh": "晶状体异位合并主动脉根部扩张高度提示马凡综合征。"
+    },
+    {
+      "id": "R04",
+      "kind": "support",
+      "disease_id": "RD-004",
+      "disease_key": "marfan",
+      "weight": 0.3,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000019"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000015"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R04"
+        ]
+      },
+      "name_en": "Tall stature with joint hypermobility supports Marfan syndrome",
+      "name_zh": "身材高大伴关节松弛支持马凡综合征",
+      "text_en": "Tall stature and joint hypermobility support a connective-tissue diagnosis such as Marfan syndrome.",
+      "text_zh": "身材高大与关节过度活动支持马凡等结缔组织病。"
+    },
+    {
+      "id": "R05",
+      "kind": "support",
+      "disease_id": "RD-006",
+      "disease_key": "loeys_dietz",
+      "weight": 0.45,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000051"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000027"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R05"
+        ]
+      },
+      "name_en": "Aortic aneurysm with skin fragility suggests Loeys-Dietz syndrome",
+      "name_zh": "主动脉瘤伴皮肤脆弱提示洛伊-迪茨综合征",
+      "text_en": "Aortic aneurysm with skin fragility fits Loeys-Dietz more than Marfan syndrome.",
+      "text_zh": "主动脉瘤合并皮肤脆弱更符合洛伊-迪茨综合征而非马凡。"
+    },
+    {
+      "id": "R06",
+      "kind": "support",
+      "disease_id": "RD-005",
+      "disease_key": "ehlers_danlos",
+      "weight": 0.45,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000015"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000027"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R06"
+        ]
+      },
+      "name_en": "Joint hypermobility with skin fragility suggests Ehlers-Danlos syndrome",
+      "name_zh": "关节松弛伴皮肤脆弱提示埃勒斯-当洛斯综合征",
+      "text_en": "Joint hypermobility with skin fragility is the core Ehlers-Danlos pattern.",
+      "text_zh": "关节过度活动伴皮肤脆弱是埃勒斯-当洛斯综合征的核心组合。"
+    },
+    {
+      "id": "R07",
+      "kind": "support",
+      "disease_id": "RD-007",
+      "disease_key": "cystic_fibrosis",
+      "weight": 0.35,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000059"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000065"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R07"
+        ]
+      },
+      "name_en": "Chronic cough with clubbing supports cystic fibrosis",
+      "name_zh": "慢性咳嗽伴杵状指支持囊性纤维化",
+      "text_en": "Chronic productive cough with clubbing suggests bronchiectatic disease such as cystic fibrosis.",
+      "text_zh": "慢性咳嗽伴杵状指提示支气管扩张性疾病，如囊性纤维化。"
+    },
+    {
+      "id": "R08",
+      "kind": "support",
+      "disease_id": "RD-007",
+      "disease_key": "cystic_fibrosis",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000060"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000062"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R08"
+        ]
+      },
+      "name_en": "Bronchiectasis with recurrent infection supports cystic fibrosis",
+      "name_zh": "支气管扩张伴反复感染支持囊性纤维化",
+      "text_en": "Bronchiectasis plus recurrent respiratory infections is typical of cystic fibrosis.",
+      "text_zh": "支气管扩张伴反复呼吸道感染是囊性纤维化的典型表现。"
+    },
+    {
+      "id": "R09",
+      "kind": "support",
+      "disease_id": "RD-008",
+      "disease_key": "dmd",
+      "weight": 0.45,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000005"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000113"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R09"
+        ]
+      },
+      "name_en": "Weakness with elevated creatine kinase suggests dystrophinopathy",
+      "name_zh": "肌无力伴肌酶升高提示抗肌萎缩蛋白病",
+      "text_en": "Proximal weakness with elevated creatine kinase suggests Duchenne muscular dystrophy.",
+      "text_zh": "近端肌无力伴肌酸激酶升高提示杜氏肌营养不良。"
+    },
+    {
+      "id": "R10",
+      "kind": "support",
+      "disease_id": "RD-008",
+      "disease_key": "dmd",
+      "weight": 0.25,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000024"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        },
+        {
+          "pred": "Sex",
+          "args": [
+            "?p",
+            "male"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R10"
+        ]
+      },
+      "name_en": "Calf pseudohypertrophy in a boy supports Duchenne muscular dystrophy",
+      "name_zh": "男孩腓肠肌假性肥大支持杜氏肌营养不良",
+      "text_en": "Calf pseudohypertrophy in a boy points to Duchenne muscular dystrophy.",
+      "text_zh": "男孩出现腓肠肌假性肥大提示杜氏肌营养不良。"
+    },
+    {
+      "id": "R11",
+      "kind": "support",
+      "disease_id": "RD-009",
+      "disease_key": "sma",
+      "weight": 0.35,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000004"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000005"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R11"
+        ]
+      },
+      "name_en": "Infantile hypotonia with weakness suggests spinal muscular atrophy",
+      "name_zh": "婴儿肌张力低下伴肌无力提示脊髓性肌萎缩症",
+      "text_en": "Symmetric infantile hypotonia with weakness is consistent with spinal muscular atrophy.",
+      "text_zh": "婴儿对称性肌张力低下伴肌无力符合脊髓性肌萎缩症。"
+    },
+    {
+      "id": "R12",
+      "kind": "support",
+      "disease_id": "RD-010",
+      "disease_key": "huntington",
+      "weight": 0.5,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000013"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000003"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "adult"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R12"
+        ]
+      },
+      "name_en": "Chorea with cognitive decline suggests Huntington disease",
+      "name_zh": "舞蹈症伴认知下降提示亨廷顿病",
+      "text_en": "Chorea with cognitive decline in an adult suggests Huntington disease.",
+      "text_zh": "成人舞蹈症伴认知下降提示亨廷顿病。"
+    },
+    {
+      "id": "R13",
+      "kind": "support",
+      "disease_id": "RD-011",
+      "disease_key": "wilson",
+      "weight": 0.5,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000008"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000039"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R13"
+        ]
+      },
+      "name_en": "Tremor with corneal copper deposits suggests Wilson disease",
+      "name_zh": "震颤伴角膜铜沉积提示肝豆状核变性",
+      "text_en": "Tremor with Kayser-Fleischer corneal findings suggests Wilson disease.",
+      "text_zh": "震颤伴 Kayser-Fleischer 角膜表现提示肝豆状核变性。"
+    },
+    {
+      "id": "R14",
+      "kind": "support",
+      "disease_id": "RD-011",
+      "disease_key": "wilson",
+      "weight": 0.35,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000072"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000009"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R14"
+        ]
+      },
+      "name_en": "Liver disease with dystonia suggests Wilson disease",
+      "name_zh": "肝病伴肌张力障碍提示肝豆状核变性",
+      "text_en": "Hepatic jaundice with dystonia points to Wilson disease.",
+      "text_zh": "肝性黄疸伴肌张力障碍指向肝豆状核变性。"
+    },
+    {
+      "id": "R15",
+      "kind": "support",
+      "disease_id": "RD-012",
+      "disease_key": "hemochromatosis",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000029"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000088"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "adult"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R15"
+        ]
+      },
+      "name_en": "Bronze skin with diabetes suggests hemochromatosis",
+      "name_zh": "古铜色皮肤伴糖尿病提示血色病",
+      "text_en": "Bronze hyperpigmentation with diabetes suggests iron overload.",
+      "text_zh": "古铜色色素沉着伴糖尿病提示铁过载。"
+    },
+    {
+      "id": "R16",
+      "kind": "support",
+      "disease_id": "RD-013",
+      "disease_key": "sickle_cell",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000020"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000081"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R16"
+        ]
+      },
+      "name_en": "Pain crises with anemia suggest sickle cell disease",
+      "name_zh": "疼痛危象伴贫血提示镰状细胞病",
+      "text_en": "Vaso-occlusive bone pain with hemolytic anemia suggests sickle cell disease.",
+      "text_zh": "血管闭塞性骨痛伴溶血性贫血提示镰状细胞病。"
+    },
+    {
+      "id": "R17",
+      "kind": "support",
+      "disease_id": "RD-014",
+      "disease_key": "thalassemia",
+      "weight": 0.35,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000081"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000071"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000072"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R17"
+        ]
+      },
+      "name_en": "Anemia with splenomegaly and jaundice supports thalassemia",
+      "name_zh": "贫血伴脾大与黄疸支持地中海贫血",
+      "text_en": "Severe anemia with splenomegaly and jaundice suggests thalassemia.",
+      "text_zh": "严重贫血伴脾大与黄疸提示地中海贫血。"
+    },
+    {
+      "id": "R18",
+      "kind": "support",
+      "disease_id": "RD-015",
+      "disease_key": "hemophilia_a",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000084"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000083"
+          ]
+        },
+        {
+          "pred": "Sex",
+          "args": [
+            "?p",
+            "male"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R18"
+        ]
+      },
+      "name_en": "Bleeding tendency in a male suggests hemophilia",
+      "name_zh": "男性出血倾向提示血友病",
+      "text_en": "Mucocutaneous and joint bleeding in a male suggests hemophilia.",
+      "text_zh": "男性黏膜皮肤与关节出血提示血友病。"
+    },
+    {
+      "id": "R19",
+      "kind": "support",
+      "disease_id": "RD-016",
+      "disease_key": "vwd",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000100"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000101"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000084"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R19"
+        ]
+      },
+      "name_en": "Nosebleeds and heavy menses suggest von Willebrand disease",
+      "name_zh": "鼻出血与月经过多提示血管性血友病",
+      "text_en": "Recurrent epistaxis and heavy menstrual bleeding suggest von Willebrand disease.",
+      "text_zh": "反复鼻出血与月经过多提示血管性血友病。"
+    },
+    {
+      "id": "R20",
+      "kind": "support",
+      "disease_id": "RD-017",
+      "disease_key": "familial_hypercholesterolemia",
+      "weight": 0.35,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000034"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000039"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R20"
+        ]
+      },
+      "name_en": "Tendon xanthomas with corneal arcus suggest familial hypercholesterolemia",
+      "name_zh": "肌腱黄色瘤伴角膜环提示家族性高胆固醇血症",
+      "text_en": "Tendon xanthomas with corneal arcus suggest familial hypercholesterolemia.",
+      "text_zh": "肌腱黄色瘤伴角膜老年环提示家族性高胆固醇血症。"
+    },
+    {
+      "id": "R21",
+      "kind": "support",
+      "disease_id": "RD-018",
+      "disease_key": "long_qt",
+      "weight": 0.55,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000053"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000050"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R21"
+        ]
+      },
+      "name_en": "Exertional syncope with QT prolongation suggests long QT syndrome",
+      "name_zh": "运动性晕厥伴 QT 延长提示长 QT 综合征",
+      "text_en": "Syncope with documented QT prolongation is a classic long QT warning.",
+      "text_zh": "晕厥伴 QT 间期延长是长 QT 综合征的经典警报。"
+    },
+    {
+      "id": "R22",
+      "kind": "support",
+      "disease_id": "RD-019",
+      "disease_key": "hcm",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000048"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000053"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R22"
+        ]
+      },
+      "name_en": "Cardiomyopathy with syncope suggests hypertrophic cardiomyopathy",
+      "name_zh": "心肌病伴晕厥提示肥厚型心肌病",
+      "text_en": "Hypertrophic cardiomyopathy with syncope requires sudden-death risk assessment.",
+      "text_zh": "肥厚型心肌病伴晕厥需要评估猝死风险。"
+    },
+    {
+      "id": "R23",
+      "kind": "support",
+      "disease_id": "RD-020",
+      "disease_key": "tsc",
+      "weight": 0.45,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000001"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000030"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000032"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R23"
+        ]
+      },
+      "name_en": "Seizures with hypopigmented macules suggest tuberous sclerosis",
+      "name_zh": "癫痫伴色素减退斑提示结节性硬化",
+      "text_en": "Seizures with hypopigmented macules and skin nodules suggest tuberous sclerosis complex.",
+      "text_zh": "癫痫伴色素减退斑与皮肤结节提示结节性硬化症。"
+    },
+    {
+      "id": "R24",
+      "kind": "support",
+      "disease_id": "RD-021",
+      "disease_key": "nf1",
+      "weight": 0.45,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000029"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000032"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R24"
+        ]
+      },
+      "name_en": "Cafe-au-lait macules with neurofibromas suggest NF1",
+      "name_zh": "牛奶咖啡斑伴神经纤维瘤提示 NF1",
+      "text_en": "Cafe-au-lait macules with neurofibromas suggest neurofibromatosis type 1.",
+      "text_zh": "牛奶咖啡斑伴神经纤维瘤提示 1 型神经纤维瘤病。"
+    },
+    {
+      "id": "R25",
+      "kind": "support",
+      "disease_id": "RD-022",
+      "disease_key": "xeroderma_pigmentosum",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000026"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000047"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R25"
+        ]
+      },
+      "name_en": "Extreme photosensitivity with photophobia suggests xeroderma pigmentosum",
+      "name_zh": "极度光敏感伴畏光提示着色性干皮病",
+      "text_en": "Severe photosensitivity with photophobia in a child suggests a DNA repair disorder.",
+      "text_zh": "儿童极度光敏感伴畏光提示 DNA 修复缺陷病。"
+    },
+    {
+      "id": "R26",
+      "kind": "support",
+      "disease_id": "RD-023",
+      "disease_key": "achondroplasia",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000018"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000022"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R26"
+        ]
+      },
+      "name_en": "Disproportionate short stature suggests achondroplasia",
+      "name_zh": "比例失调性矮小提示软骨发育不全",
+      "text_en": "Short stature with limb deformity suggests achondroplasia.",
+      "text_zh": "身材矮小伴肢体畸形提示软骨发育不全。"
+    },
+    {
+      "id": "R27",
+      "kind": "support",
+      "disease_id": "RD-024",
+      "disease_key": "osteogenesis_imperfecta",
+      "weight": 0.5,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000021"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000046"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R27"
+        ]
+      },
+      "name_en": "Fractures with blue sclerae suggest osteogenesis imperfecta",
+      "name_zh": "反复骨折伴蓝巩膜提示成骨不全",
+      "text_en": "Recurrent fractures with blue sclerae suggest osteogenesis imperfecta.",
+      "text_zh": "反复骨折伴蓝巩膜提示成骨不全。"
+    },
+    {
+      "id": "R28",
+      "kind": "support",
+      "disease_id": "RD-025",
+      "disease_key": "pku",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000003"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000111"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R28"
+        ]
+      },
+      "name_en": "Cognitive impairment with a musty odor suggests PKU",
+      "name_zh": "认知障碍伴特殊霉味提示苯丙酮尿症",
+      "text_en": "Cognitive impairment with a musty odor suggests phenylketonuria.",
+      "text_zh": "认知障碍伴特殊霉味提示苯丙酮尿症。"
+    },
+    {
+      "id": "R29",
+      "kind": "support",
+      "disease_id": "RD-026",
+      "disease_key": "galactosemia",
+      "weight": 0.45,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000036"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000072"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R29"
+        ]
+      },
+      "name_en": "Infantile cataract with jaundice suggests galactosemia",
+      "name_zh": "婴儿白内障伴黄疸提示半乳糖血症",
+      "text_en": "Infantile cataract with jaundice after milk feeding suggests galactosemia.",
+      "text_zh": "喂奶后出现婴儿白内障与黄疸提示半乳糖血症。"
+    },
+    {
+      "id": "R30",
+      "kind": "support",
+      "disease_id": "RD-027",
+      "disease_key": "msud",
+      "weight": 0.45,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000012"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000111"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R30"
+        ]
+      },
+      "name_en": "Neonatal encephalopathy with maple-syrup odor suggests MSUD",
+      "name_zh": "新生儿脑病伴枫糖味提示枫糖尿病",
+      "text_en": "Neonatal encephalopathy with a maple-syrup odor suggests MSUD.",
+      "text_zh": "新生儿脑病伴枫糖样气味提示枫糖尿病。"
+    },
+    {
+      "id": "R31",
+      "kind": "support",
+      "disease_id": "RD-028",
+      "disease_key": "melas",
+      "weight": 0.55,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000014"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000112"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R31"
+        ]
+      },
+      "name_en": "Stroke-like episodes with lactic acidosis suggest MELAS",
+      "name_zh": "卒中样发作伴乳酸酸中毒提示 MELAS",
+      "text_en": "Stroke-like episodes with lactic acidosis suggest a mitochondrial disorder such as MELAS.",
+      "text_zh": "卒中样发作伴乳酸酸中毒提示 MELAS 等线粒体病。"
+    },
+    {
+      "id": "R32",
+      "kind": "support",
+      "disease_id": "RD-029",
+      "disease_key": "friedreich_ataxia",
+      "weight": 0.4,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000006"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000048"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R32"
+        ]
+      },
+      "name_en": "Ataxia with cardiomyopathy suggests Friedreich ataxia",
+      "name_zh": "共济失调伴心肌病提示弗里德赖希共济失调",
+      "text_en": "Progressive ataxia with cardiomyopathy suggests Friedreich ataxia.",
+      "text_zh": "进行性共济失调伴心肌病提示弗里德赖希共济失调。"
+    },
+    {
+      "id": "R33",
+      "kind": "support",
+      "disease_id": "RD-030",
+      "disease_key": "ataxia_telangiectasia",
+      "weight": 0.5,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000006"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000033"
+          ]
+        },
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "child"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R33"
+        ]
+      },
+      "name_en": "Ataxia with telangiectasia suggests ataxia-telangiectasia",
+      "name_zh": "共济失调伴毛细血管扩张提示共济失调-毛细血管扩张症",
+      "text_en": "Ataxia with conjunctival telangiectasia suggests ataxia-telangiectasia.",
+      "text_zh": "共济失调伴结膜毛细血管扩张提示共济失调-毛细血管扩张症。"
+    },
+    {
+      "id": "R34",
+      "kind": "conflict",
+      "disease_id": "RD-015",
+      "disease_key": "hemophilia_a",
+      "weight": 0.3,
+      "premises": [
+        {
+          "pred": "Sex",
+          "args": [
+            "?p",
+            "female"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R34"
+        ]
+      },
+      "name_en": "Female sex argues against classic hemophilia A",
+      "name_zh": "女性性别不支持经典型甲型血友病",
+      "text_en": "Classic hemophilia A is X-linked recessive; female sex lowers its prior probability, although carriers can bleed.",
+      "text_zh": "经典型甲型血友病为 X 连锁隐性遗传，女性性别降低其先验概率，但携带者仍可能出血。"
+    },
+    {
+      "id": "R35",
+      "kind": "conflict",
+      "disease_id": "RD-008",
+      "disease_key": "dmd",
+      "weight": 0.3,
+      "premises": [
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "older"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R35"
+        ]
+      },
+      "name_en": "Older age argues against Duchenne muscular dystrophy",
+      "name_zh": "年龄偏大不支持杜氏肌营养不良",
+      "text_en": "Duchenne muscular dystrophy usually presents in early childhood; older age lowers its probability.",
+      "text_zh": "杜氏肌营养不良通常在儿童早期起病，年龄偏大会降低其概率。"
+    },
+    {
+      "id": "R36",
+      "kind": "conflict",
+      "disease_id": "RD-004",
+      "disease_key": "marfan",
+      "weight": 0.25,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000051"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000027"
+          ]
+        },
+        {
+          "pred": "Absent",
+          "args": [
+            "?p",
+            "HP:0000044"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R36"
+        ]
+      },
+      "name_en": "Aortic disease with skin fragility but no lens dislocation argues against Marfan syndrome",
+      "name_zh": "主动脉病变伴皮肤脆弱但无晶状体脱位不支持马凡综合征",
+      "text_en": "Aortic aneurysm with skin fragility but no lens dislocation points away from Marfan syndrome.",
+      "text_zh": "主动脉瘤伴皮肤脆弱且无晶状体脱位，不太支持马凡综合征。"
+    },
+    {
+      "id": "R37",
+      "kind": "red_flag",
+      "disease_id": null,
+      "disease_key": null,
+      "weight": 0.0,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000053"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000049"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R37"
+        ]
+      },
+      "name_en": "Syncope with arrhythmia is a cardiac red flag",
+      "name_zh": "晕厥伴心律失常是心脏红旗",
+      "text_en": "Syncope with arrhythmia warrants urgent cardiac evaluation and ECG monitoring.",
+      "text_zh": "晕厥伴心律失常需要紧急心脏评估与心电监护。"
+    },
+    {
+      "id": "R38",
+      "kind": "red_flag",
+      "disease_id": null,
+      "disease_key": null,
+      "weight": 0.0,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000061"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000058"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R38"
+        ]
+      },
+      "name_en": "Hemoptysis with dyspnea is a respiratory red flag",
+      "name_zh": "咯血伴呼吸困难是呼吸红旗",
+      "text_en": "Hemoptysis with dyspnea requires urgent assessment for airway or bleeding emergencies.",
+      "text_zh": "咯血伴呼吸困难需要紧急评估气道与出血风险。"
+    },
+    {
+      "id": "R39",
+      "kind": "red_flag",
+      "disease_id": null,
+      "disease_key": null,
+      "weight": 0.0,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000012"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000089"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R39"
+        ]
+      },
+      "name_en": "Encephalopathy with hypoglycemia is a metabolic emergency",
+      "name_zh": "脑病伴低血糖是代谢急症",
+      "text_en": "Encephalopathy with hypoglycemia suggests a metabolic emergency requiring immediate glucose and ammonia assessment.",
+      "text_zh": "脑病伴低血糖提示代谢急症，需要立即评估血糖与血氨。"
+    },
+    {
+      "id": "R40",
+      "kind": "red_flag",
+      "disease_id": null,
+      "disease_key": null,
+      "weight": 0.0,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000014"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000112"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R40"
+        ]
+      },
+      "name_en": "Stroke-like episodes with lactic acidosis need urgent metabolic workup",
+      "name_zh": "卒中样发作伴乳酸酸中毒需紧急代谢评估",
+      "text_en": "Stroke-like episodes with lactic acidosis require urgent mitochondrial and metabolic workup.",
+      "text_zh": "卒中样发作伴乳酸酸中毒需要紧急线粒体与代谢评估。"
+    },
+    {
+      "id": "R41",
+      "kind": "red_flag",
+      "disease_id": null,
+      "disease_key": null,
+      "weight": 0.0,
+      "premises": [
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000084"
+          ]
+        },
+        {
+          "pred": "Symptom",
+          "args": [
+            "?p",
+            "HP:0000081"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R41"
+        ]
+      },
+      "name_en": "Bleeding tendency with anemia is a hematology red flag",
+      "name_zh": "出血倾向伴贫血是血液红旗",
+      "text_en": "Bleeding tendency with anemia requires urgent coagulation studies and blood counts.",
+      "text_zh": "出血倾向伴贫血需要紧急凝血功能与血常规检查。"
+    },
+    {
+      "id": "R42",
+      "kind": "conflict",
+      "disease_id": "RD-025",
+      "disease_key": "pku",
+      "weight": 0.2,
+      "premises": [
+        {
+          "pred": "AgeBand",
+          "args": [
+            "?p",
+            "older"
+          ]
+        }
+      ],
+      "conclusion": {
+        "pred": "RuleFired",
+        "args": [
+          "?p",
+          "R42"
+        ]
+      },
+      "name_en": "Late presentation without newborn screening argues against untreated PKU",
+      "name_zh": "未经新生儿筛查的晚发表现不支持未治疗苯丙酮尿症",
+      "text_en": "Untreated classic PKU usually presents in infancy; adult onset without screening is less likely.",
+      "text_zh": "未治疗的经典型苯丙酮尿症多在婴儿期表现，成人首发且无筛查史的可能性较低。"
+    }
+  ]
+}

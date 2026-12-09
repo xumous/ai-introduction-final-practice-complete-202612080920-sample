@@ -1,0 +1,40 @@
+{
+  "num": 2,
+  "folder": "02_PaperReader",
+  "app_name": "PaperReader",
+  "app_id": "paper_reader",
+  "title_en": "Academic Paper Reader",
+  "title_zh": "学术论文阅读助手",
+  "tagline_en": "Turns dense AI papers into a clear summary, method map, and mind map.",
+  "tagline_zh": "把晦涩的 AI 顶刊论文提炼成通俗摘要、方法脉络与思维导图。",
+  "port": 47103,
+  "accent": "#0F766E",
+  "brand": "PR",
+  "domain": "education",
+  "default_view": "reader",
+  "summary_en": "Paste or upload a paper. The system segments sections, extracts contributions with TF-IDF and TextRank, builds a concept mind map, and produces a plain-language Chinese/English digest with evidence quotes.",
+  "summary_zh": "粘贴或上传论文，系统自动分节、用 TF-IDF 与 TextRank 提炼贡献与方法，生成概念思维导图，并输出带原文引用的通俗中英文摘要。",
+  "features_en": [
+    "Section segmentation and keyword extraction",
+    "Contribution & methodology extraction",
+    "Interactive mind map",
+    "Plain-language bilingual summary",
+    "Evidence quotes with confidence",
+    "Library of processed papers"
+  ],
+  "features_zh": [
+    "章节切分与关键词抽取",
+    "核心贡献与方法论提炼",
+    "交互式思维导图",
+    "中英双语通俗摘要",
+    "带置信度的原文引用",
+    "论文资料库"
+  ],
+  "ai_methods": [
+    "TF-IDF",
+    "Latent Semantic Analysis (LSA/SVD)",
+    "TextRank graph ranking",
+    "N-gram language model",
+    "Extractive summarization"
+  ]
+}

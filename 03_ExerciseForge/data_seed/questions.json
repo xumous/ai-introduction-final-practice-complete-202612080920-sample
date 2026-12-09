@@ -1,0 +1,847 @@
+[
+  {
+    "id": "cnn_pool_01",
+    "type": "mcq",
+    "topic": "cnn",
+    "level": 1,
+    "b": -1.05,
+    "a": 1.2,
+    "stem_en": "Which common CNN layer has no learnable parameters?",
+    "stem_zh": "下列常见的 CNN 层中，哪一层没有可学习参数？",
+    "options_en": [
+      "Convolutional layer",
+      "Max-pooling layer",
+      "Fully connected layer",
+      "Batch-normalization layer"
+    ],
+    "options_zh": [
+      "卷积层",
+      "最大池化层",
+      "全连接层",
+      "批归一化层"
+    ],
+    "answer": "B",
+    "explanation_en": "Max-pooling only selects the largest value in each window, so it has no weights to learn. A convolution has kernel weights and a bias, a fully connected layer has a weight matrix, and batch normalization learns a scale gamma and a shift beta.",
+    "explanation_zh": "最大池化只是在每个窗口里取最大值，没有任何权重需要学习。卷积层有卷积核与偏置，全连接层有权重矩阵，批归一化也会学习缩放参数 gamma 与平移参数 beta。",
+    "hint_en": "Ask which layer only rearranges or selects values.",
+    "hint_zh": "想一想哪一层只是对数值做选择或重排。"
+  },
+  {
+    "id": "cnn_receptive_02",
+    "type": "mcq",
+    "topic": "cnn",
+    "level": 2,
+    "b": 0.05,
+    "a": 1.25,
+    "stem_en": "Two stacked 3x3 convolutions (stride 1, no padding between them) have an effective receptive field of:",
+    "stem_zh": "两个串联的 3x3 卷积（步幅 1、中间无填充）的有效感受野是：",
+    "options_en": [
+      "3x3",
+      "5x5",
+      "7x7",
+      "9x9"
+    ],
+    "options_zh": [
+      "3x3",
+      "5x5",
+      "7x7",
+      "9x9"
+    ],
+    "answer": "B",
+    "explanation_en": "The second convolution looks at a 3x3 window of the first layer's outputs, and each of those outputs already covers 3x3 input pixels. The overlap adds 2, so the receptive field is 3 + (3 - 1) = 5. Stacking small kernels therefore grows the receptive field while using fewer parameters than one large kernel.",
+    "explanation_zh": "第二层卷积在上一层输出的 3x3 窗口上取特征，而上一层的每个输出已经覆盖了输入中 3x3 的区域，重叠部分再加 2，因此感受野为 3 + (3 - 1) = 5。多个小卷积核堆叠可以在参数更少的情况下获得大感受野。",
+    "hint_en": "Each extra 3x3 layer extends the field by kernel_size - 1.",
+    "hint_zh": "每多一层 3x3 卷积，感受野增加“核大小 - 1”。"
+  },
+  {
+    "id": "rnn_lstm_03",
+    "type": "mcq",
+    "topic": "rnn",
+    "level": 1,
+    "b": -1.1,
+    "a": 1.15,
+    "stem_en": "What is the main purpose of the gates in an LSTM?",
+    "stem_zh": "LSTM 中门控机制的主要目的是什么？",
+    "options_en": [
+      "To increase the number of parameters",
+      "To control how information flows and reduce vanishing gradients",
+      "To replace the softmax output layer",
+      "To make the network bidirectional"
+    ],
+    "options_zh": [
+      "增加参数数量",
+      "控制信息流动并缓解梯度消失",
+      "替代 softmax 输出层",
+      "让网络变成双向结构"
+    ],
+    "answer": "B",
+    "explanation_en": "The input, forget and output gates decide what enters, stays in and leaves the cell state. Because the cell state is updated additively through the forget gate, gradients can flow across many time steps, which mitigates the vanishing gradient problem of a vanilla RNN.",
+    "explanation_zh": "输入门、遗忘门与输出门分别决定写入、保留与输出细胞状态的内容。细胞状态的更新以加法为主，梯度可以沿时间步长距离传播，从而缓解普通 RNN 的梯度消失问题。",
+    "hint_en": "Think about what would happen to memory over long sequences without gates.",
+    "hint_zh": "想一想没有门控时，长序列中的记忆会发生什么。"
+  },
+  {
+    "id": "rnn_bidir_04",
+    "type": "mcq",
+    "topic": "rnn",
+    "level": 2,
+    "b": 0.0,
+    "a": 1.2,
+    "stem_en": "A bidirectional RNN is appropriate when:",
+    "stem_zh": "双向 RNN 适合下列哪种场景？",
+    "options_en": [
+      "The whole sequence is available, so future context can be used",
+      "The model must answer token by token in real time",
+      "The dataset contains no padding",
+      "You want fewer parameters than a unidirectional RNN"
+    ],
+    "options_zh": [
+      "整段序列都可见，因此可以利用未来上下文",
+      "模型必须在实时场景中逐词输出",
+      "数据集中没有填充",
+      "希望比单向 RNN 使用更少的参数"
+    ],
+    "answer": "A",
+    "explanation_en": "A bidirectional RNN runs a forward and a backward pass, so every position sees both past and future tokens. That helps tasks such as sentence classification or tagging, but it cannot be used for strict left-to-right streaming because the future is unknown. It also roughly doubles the parameters instead of reducing them.",
+    "explanation_zh": "双向 RNN 同时做前向与后向扫描，因此每个位置都能看到过去与未来的词。它适合句子分类、序列标注等任务；但在严格的实时逐词生成中不可用，因为未来尚未出现。它的参数通常约为单向的两倍，而不是更少。",
+    "hint_en": "Ask whether the model can wait for the end of the sentence.",
+    "hint_zh": "判断这个模型能否等到整句话结束再输出。"
+  },
+  {
+    "id": "attn_scale_05",
+    "type": "mcq",
+    "topic": "attention",
+    "level": 2,
+    "b": 0.1,
+    "a": 1.3,
+    "stem_en": "Why does scaled dot-product attention divide QK^T by sqrt(d_k)?",
+    "stem_zh": "缩放点积注意力为什么要将 QK^T 除以 sqrt(d_k)？",
+    "options_en": [
+      "To reduce the number of parameters",
+      "To keep the logits from growing with dimension and saturating the softmax",
+      "To make the attention weights sum to d_k",
+      "To avoid using the value matrix"
+    ],
+    "options_zh": [
+      "减少参数数量",
+      "防止 logits 随维度增大而过强，导致 softmax 饱和",
+      "让注意力权重之和等于 d_k",
+      "避免使用 value 矩阵"
+    ],
+    "answer": "B",
+    "explanation_en": "If queries and keys are independent with unit variance, their dot product has variance d_k, so the logits grow like sqrt(d_k). Large logits push softmax into a saturated regime with tiny gradients. Dividing by sqrt(d_k) keeps the variance near one, which stabilises training.",
+    "explanation_zh": "若 query 与 key 各维独立且方差为 1，则点积的方差为 d_k，logits 的量级会随 sqrt(d_k) 增长。过大的 logits 会让 softmax 进入饱和区，梯度变得极小。除以 sqrt(d_k) 可把方差拉回 1 附近，使训练更稳定。",
+    "hint_en": "Consider the variance of a dot product of random vectors.",
+    "hint_zh": "从随机向量点积的方差角度考虑。"
+  },
+  {
+    "id": "loss_ce_06",
+    "type": "mcq",
+    "topic": "loss",
+    "level": 1,
+    "b": -1.15,
+    "a": 1.1,
+    "stem_en": "Multi-class cross-entropy is normally paired with which output activation?",
+    "stem_zh": "多分类交叉熵通常与哪种输出激活函数搭配？",
+    "options_en": [
+      "ReLU",
+      "Sigmoid",
+      "Softmax",
+      "Tanh"
+    ],
+    "options_zh": [
+      "ReLU",
+      "Sigmoid",
+      "Softmax",
+      "Tanh"
+    ],
+    "answer": "C",
+    "explanation_en": "Softmax turns a vector of logits into a probability distribution over the classes, and cross-entropy compares that distribution with the one-hot target. Their combination has the clean gradient p - y. Sigmoid is used with binary cross-entropy, while ReLU and tanh are hidden-layer activations rather than probability outputs.",
+    "explanation_zh": "Softmax 把 logits 转成各类别的概率分布，交叉熵再将它与 one-hot 标签比较，两者组合的梯度非常简洁，为 p - y。Sigmoid 常与二分类交叉熵搭配，而 ReLU 与 tanh 是隐藏层激活函数，不负责输出概率。",
+    "hint_en": "Which function outputs numbers that sum to one?",
+    "hint_zh": "哪个函数输出的各类概率之和为 1？"
+  },
+  {
+    "id": "opt_adam_07",
+    "type": "mcq",
+    "topic": "optimization",
+    "level": 2,
+    "b": 0.0,
+    "a": 1.2,
+    "stem_en": "Adam can be described as a combination of:",
+    "stem_zh": "Adam 优化器可以看作下列哪两者的结合？",
+    "options_en": [
+      "Momentum and RMSProp (adaptive second moments)",
+      "Dropout and batch normalization",
+      "Bagging and boosting",
+      "L1 and L2 regularisation"
+    ],
+    "options_zh": [
+      "动量法与 RMSProp（自适应二阶矩）",
+      "Dropout 与批归一化",
+      "Bagging 与 Boosting",
+      "L1 与 L2 正则化"
+    ],
+    "answer": "A",
+    "explanation_en": "Adam keeps a running average of gradients (the first moment, like momentum) and a running average of squared gradients (the second moment, as in RMSProp), then divides the step by the square root of the second moment. Bias correction at the start prevents the estimates from being too small.",
+    "explanation_zh": "Adam 同时维护梯度的一阶矩（类似动量）与梯度平方的二阶矩（类似 RMSProp），再用二阶矩的平方根对步长做归一化。训练初期还会做偏差修正，避免矩估计偏小。",
+    "hint_en": "The name comes from adaptive moment estimation.",
+    "hint_zh": "它的名字来自“自适应矩估计”。"
+  },
+  {
+    "id": "reg_dropout_08",
+    "type": "mcq",
+    "topic": "regularization",
+    "level": 1,
+    "b": -0.95,
+    "a": 1.15,
+    "stem_en": "During training, dropout randomly sets activations to zero. At inference time:",
+    "stem_zh": "训练时 Dropout 会把部分激活随机置零，那么在推理时应该：",
+    "options_en": [
+      "All units are kept, with scaling already handled (inverted dropout)",
+      "The same random mask is reused",
+      "Every other layer is removed",
+      "All weights are doubled and then zeroed"
+    ],
+    "options_zh": [
+      "保留全部单元，缩放已在训练时处理（反向 Dropout）",
+      "复用同一个随机掩码",
+      "删除每隔一层的网络层",
+      "把所有权重先加倍再置零"
+    ],
+    "answer": "A",
+    "explanation_en": "At inference the full network is used to get a low-variance prediction. In inverted dropout, activations are divided by (1 - p) during training, so no extra scaling is needed at test time. Reusing the random mask would make predictions stochastic and inconsistent.",
+    "explanation_zh": "推理时使用完整网络，以获得方差更小的预测。反向 Dropout 在训练阶段就把激活除以 (1 - p)，因此测试阶段无需再缩放。若复用随机掩码，预测会带有随机性且不一致。",
+    "hint_en": "Dropout is a training-time regulariser only.",
+    "hint_zh": "Dropout 只是训练阶段的技巧。"
+  },
+  {
+    "id": "reg_l2_09",
+    "type": "mcq",
+    "topic": "regularization",
+    "level": 3,
+    "b": 1.05,
+    "a": 1.3,
+    "stem_en": "L2 weight decay corresponds to which probabilistic view?",
+    "stem_zh": "L2 权重衰减对应哪种概率解释？",
+    "options_en": [
+      "A Gaussian prior on the weights (MAP estimation)",
+      "A uniform prior on the labels",
+      "A Dirichlet prior on the outputs",
+      "No prior at all"
+    ],
+    "options_zh": [
+      "权重服从高斯先验（最大后验估计）",
+      "标签服从均匀先验",
+      "输出服从 Dirichlet 先验",
+      "完全没有先验"
+    ],
+    "answer": "A",
+    "explanation_en": "Maximising the log posterior equals minimising the negative log likelihood plus the negative log prior. A zero-mean Gaussian prior contributes a term proportional to the squared norm of the weights, which is exactly L2 regularisation. L1 regularisation corresponds to a Laplace prior.",
+    "explanation_zh": "最大化对数后验等价于最小化负对数似然加上负对数先验。零均值高斯先验会贡献一个与权重平方范数成正比的项，这正是 L2 正则化。L1 正则化则对应 Laplace 先验。",
+    "hint_en": "Write the negative log of a Gaussian density.",
+    "hint_zh": "写出高斯密度取负对数后的形式。"
+  },
+  {
+    "id": "loss_mse_10",
+    "type": "mcq",
+    "topic": "loss",
+    "level": 1,
+    "b": -1.2,
+    "a": 1.1,
+    "stem_en": "Which loss is the standard choice for a regression task with real-valued targets?",
+    "stem_zh": "目标是实数值的回归任务，通常选择哪种损失函数？",
+    "options_en": [
+      "Cross-entropy",
+      "Mean squared error",
+      "Hinge loss",
+      "KL divergence"
+    ],
+    "options_zh": [
+      "交叉熵",
+      "均方误差",
+      "合页损失",
+      "KL 散度"
+    ],
+    "answer": "B",
+    "explanation_en": "Mean squared error penalises the squared difference between prediction and target, which matches a Gaussian noise assumption and gives a smooth gradient proportional to the residual. Cross-entropy and hinge loss are designed for classification, and KL divergence compares distributions rather than point estimates.",
+    "explanation_zh": "均方误差惩罚预测值与目标值之差的平方，对应高斯噪声假设，其梯度与残差成正比且平滑。交叉熵与合页损失面向分类任务，KL 散度比较的是分布而不是点估计。",
+    "hint_en": "Regression predicts a number, not a class.",
+    "hint_zh": "回归预测的是数值，而不是类别。"
+  },
+  {
+    "id": "opt_sgd_11",
+    "type": "mcq",
+    "topic": "optimization",
+    "level": 3,
+    "b": 1.0,
+    "a": 1.25,
+    "stem_en": "Why can a very large learning rate make the training loss diverge?",
+    "stem_zh": "为什么学习率过大会让训练损失发散？",
+    "options_en": [
+      "It makes all gradients exactly zero",
+      "Each step overshoots the minimum, so parameters oscillate or blow up",
+      "It increases the number of network layers",
+      "It disables back-propagation"
+    ],
+    "options_zh": [
+      "它会让所有梯度恰好变为零",
+      "每一步都越过极小值点，参数来回振荡甚至爆炸",
+      "它会增加网络层数",
+      "它会让反向传播失效"
+    ],
+    "answer": "B",
+    "explanation_en": "Gradient descent moves by -lr * gradient. If the step is larger than the curvature allows, the parameter jumps to the other side of the valley with an even larger gradient, and the loss grows geometrically instead of decreasing. A small enough learning rate keeps each update inside the locally quadratic region.",
+    "explanation_zh": "梯度下降按 -lr * 梯度 更新参数。若步长超过曲率允许的范围，参数会跳到谷底另一侧并产生更大的梯度，损失呈几何级增长而不是下降。只有学习率足够小，更新才停留在局部二次近似有效的区域内。",
+    "hint_en": "Think about stepping past the bottom of a valley.",
+    "hint_zh": "想想一步跨过山谷底部会发生什么。"
+  },
+  {
+    "id": "cnn_bn_12",
+    "type": "mcq",
+    "topic": "cnn",
+    "level": 3,
+    "b": 1.1,
+    "a": 1.25,
+    "stem_en": "What does batch normalization do during training?",
+    "stem_zh": "批归一化在训练阶段做了什么？",
+    "options_en": [
+      "Normalises activations with the mini-batch mean and variance, then applies a learnable scale and shift",
+      "Randomly removes neurons",
+      "Computes attention weights between channels",
+      "Quantises weights to 8-bit integers"
+    ],
+    "options_zh": [
+      "用当前小批量的均值与方差归一化激活，再做可学习的缩放与平移",
+      "随机删除神经元",
+      "计算通道之间的注意力权重",
+      "把权重量化为 8 位整数"
+    ],
+    "answer": "A",
+    "explanation_en": "Batch normalization standardises each channel using the mean and variance of the current mini-batch, then applies learnable gamma and beta so the network can recover any needed scale. At inference it uses running averages collected during training, because a single sample has no batch statistics.",
+    "explanation_zh": "批归一化用当前小批量的均值与方差对每个通道做标准化，再通过可学习的 gamma 与 beta 恢复所需的尺度。推理阶段使用训练期间累积的滑动平均值，因为单条样本无法计算批量统计量。",
+    "hint_en": "The name says which statistics are used.",
+    "hint_zh": "名字已经说明了使用的是哪种统计量。"
+  },
+  {
+    "id": "cnn_params_fill",
+    "type": "fill",
+    "topic": "cnn",
+    "level": 1,
+    "b": -1.0,
+    "a": 1.1,
+    "stem_en": "A Conv2d layer takes 3 input channels and produces 32 output channels with 3x3 kernels and a bias. How many trainable parameters does it have?",
+    "stem_zh": "一个 Conv2d 层输入 3 个通道、输出 32 个通道，卷积核为 3x3，并带偏置。它有多少个可训练参数？",
+    "answers": [
+      "896",
+      "896.0"
+    ],
+    "explanation_en": "Each of the 32 output channels has 3 * 3 * 3 = 27 kernel weights, which gives 32 * 27 = 864, plus one bias per output channel (32), for 896 parameters in total.",
+    "explanation_zh": "每个输出通道有 3 * 3 * 3 = 27 个卷积核权重，共 32 * 27 = 864 个，再加上每个输出通道 1 个偏置（共 32 个），合计 896 个参数。",
+    "hint_en": "Weights = out_channels * in_channels * k * k, then add the bias.",
+    "hint_zh": "权重数 = 输出通道 × 输入通道 × 核高 × 核宽，最后加上偏置。",
+    "placeholder_en": "Enter a number, e.g. 128",
+    "placeholder_zh": "输入一个数字，例如 128"
+  },
+  {
+    "id": "cnn_outsize_fill",
+    "type": "fill",
+    "topic": "cnn",
+    "level": 2,
+    "b": -0.05,
+    "a": 1.2,
+    "stem_en": "Input height is 32, kernel size 5, padding 2 and stride 1. What is the output height?",
+    "stem_zh": "输入高度为 32，卷积核为 5，填充为 2，步幅为 1。输出高度是多少？",
+    "answers": [
+      "32"
+    ],
+    "explanation_en": "The output size is floor((H + 2p - k) / s) + 1 = (32 + 4 - 5) / 1 + 1 = 32. Padding 2 with a 5x5 kernel keeps the spatial size unchanged, which is why 'same' padding is p = (k - 1) / 2 for odd kernels.",
+    "explanation_zh": "输出尺寸为 floor((H + 2p - k) / s) + 1 = (32 + 4 - 5) / 1 + 1 = 32。对于 5x5 卷积核，填充 2 可以保持空间尺寸不变，这也是奇数核 “same” 填充取 p = (k - 1) / 2 的原因。",
+    "hint_en": "Use (H + 2p - k) / s + 1 with integer division.",
+    "hint_zh": "使用公式 (H + 2p - k) / s + 1，并做整数除法。",
+    "placeholder_en": "Enter a number",
+    "placeholder_zh": "输入一个数字"
+  },
+  {
+    "id": "rnn_hidden_fill",
+    "type": "fill",
+    "topic": "rnn",
+    "level": 1,
+    "b": -1.05,
+    "a": 1.1,
+    "stem_en": "In a vanilla RNN, information from previous time steps is carried by the ____ state.",
+    "stem_zh": "在普通 RNN 中，来自先前时间步的信息由 ____ 状态携带。",
+    "answers": [
+      "hidden",
+      "hidden state",
+      "隐藏状态",
+      "隐状态"
+    ],
+    "explanation_en": "The hidden state h_t is computed from the current input x_t and the previous hidden state h_{t-1}, and it is passed forward to the next time step. That recurrence is exactly what gives an RNN memory.",
+    "explanation_zh": "隐藏状态 h_t 由当前输入 x_t 与上一时刻的隐藏状态 h_{t-1} 计算得到，并继续传给下一时刻。正是这种递归结构让 RNN 具有记忆能力。",
+    "hint_en": "It is the state that is not directly observed.",
+    "hint_zh": "它是不会被直接观测到的那个状态。",
+    "placeholder_en": "Type the missing term",
+    "placeholder_zh": "输入缺失的术语"
+  },
+  {
+    "id": "loss_bce_fill",
+    "type": "fill",
+    "topic": "loss",
+    "level": 1,
+    "b": -1.1,
+    "a": 1.1,
+    "stem_en": "For binary classification, the standard loss is binary cross-____.",
+    "stem_zh": "二分类任务的标准损失是二元交叉____。",
+    "answers": [
+      "entropy",
+      "熵"
+    ],
+    "explanation_en": "Binary cross-entropy is -(y log p + (1 - y) log(1 - p)). It heavily penalises confident wrong predictions, which is why it is paired with a sigmoid output.",
+    "explanation_zh": "二元交叉熵为 -(y log p + (1 - y) log(1 - p))。它对“自信但错误”的预测惩罚很大，因此常与 sigmoid 输出搭配。",
+    "hint_en": "It measures the difference between two probability distributions.",
+    "hint_zh": "它衡量两个概率分布之间的差异。",
+    "placeholder_en": "Type the missing word",
+    "placeholder_zh": "输入缺失的单词"
+  },
+  {
+    "id": "opt_lr_fill",
+    "type": "fill",
+    "topic": "optimization",
+    "level": 2,
+    "b": 0.0,
+    "a": 1.15,
+    "stem_en": "In the update theta <- theta - eta * grad, eta is called the ____ rate.",
+    "stem_zh": "在更新式 theta <- theta - eta * grad 中，eta 被称为 ____ 率。",
+    "answers": [
+      "learning",
+      "学习"
+    ],
+    "explanation_en": "Eta controls how far each step moves along the negative gradient. Too small and training is slow; too large and the loss can oscillate or diverge.",
+    "explanation_zh": "eta 控制每一步沿负梯度方向移动的距离。太小会导致训练缓慢，太大则可能让损失振荡甚至发散。",
+    "hint_en": "It controls the step size.",
+    "hint_zh": "它控制步长大小。",
+    "placeholder_en": "Type the missing word",
+    "placeholder_zh": "输入缺失的单词"
+  },
+  {
+    "id": "attn_softmax_fill",
+    "type": "fill",
+    "topic": "attention",
+    "level": 2,
+    "b": 0.05,
+    "a": 1.2,
+    "stem_en": "Attention scores are turned into weights that sum to one by the ____ function.",
+    "stem_zh": "注意力分数通过 ____ 函数转换成总和为 1 的权重。",
+    "answers": [
+      "softmax"
+    ],
+    "explanation_en": "Softmax exponentiates each score and divides by the sum of exponentials, producing a probability distribution over the keys. The weighted sum of values then gives the attention output.",
+    "explanation_zh": "Softmax 先对每个分数取指数，再除以指数之和，从而在 key 上得到概率分布。用这些权重对 value 加权求和即可得到注意力输出。",
+    "hint_en": "It is the same function used for multi-class outputs.",
+    "hint_zh": "它和多分类输出层使用的是同一个函数。",
+    "placeholder_en": "Type the function name",
+    "placeholder_zh": "输入函数名"
+  },
+  {
+    "id": "reg_dropout_fill",
+    "type": "fill",
+    "topic": "regularization",
+    "level": 1,
+    "b": -0.9,
+    "a": 1.1,
+    "stem_en": "____ randomly drops units during training to prevent co-adaptation.",
+    "stem_zh": "____ 在训练时随机丢弃单元，以防止特征之间过度共适应。",
+    "answers": [
+      "dropout",
+      "Dropout"
+    ],
+    "explanation_en": "Dropout samples a random binary mask and zeros some activations, so a unit cannot rely on a specific partner always being present. This acts like training an ensemble of sub-networks and reduces overfitting.",
+    "explanation_zh": "Dropout 采样一个随机二值掩码并把部分激活置零，使某个单元无法依赖固定的伙伴单元。这相当于训练许多子网络的集成，从而降低过拟合。",
+    "hint_en": "The technique is named after what it does.",
+    "hint_zh": "这项技术的名字就是它在做的事。",
+    "placeholder_en": "Type the technique name",
+    "placeholder_zh": "输入技术名称"
+  },
+  {
+    "id": "rnn_lstm_fill",
+    "type": "fill",
+    "topic": "rnn",
+    "level": 3,
+    "b": 1.0,
+    "a": 1.25,
+    "stem_en": "An LSTM cell is controlled by three gates: the input gate, the forget gate and the ____ gate.",
+    "stem_zh": "LSTM 单元由三个门控制：输入门、遗忘门和 ____ 门。",
+    "answers": [
+      "output",
+      "输出"
+    ],
+    "explanation_en": "The output gate decides how much of the cell state is exposed as the hidden state at this time step. The input gate writes new information and the forget gate keeps or discards old information.",
+    "explanation_zh": "输出门决定当前时刻有多少细胞状态会作为隐藏状态输出。输入门负责写入新信息，遗忘门负责保留或丢弃旧信息。",
+    "hint_en": "The hidden state is the visible part of the cell state.",
+    "hint_zh": "隐藏状态是细胞状态对外可见的部分。",
+    "placeholder_en": "Type the missing word",
+    "placeholder_zh": "输入缺失的单词"
+  },
+  {
+    "id": "reg_l1_fill",
+    "type": "fill",
+    "topic": "regularization",
+    "level": 3,
+    "b": 1.05,
+    "a": 1.25,
+    "stem_en": "Compared with L2, L1 regularisation tends to produce ____ weight vectors.",
+    "stem_zh": "与 L2 相比，L1 正则化倾向于产生 ____ 的权重向量。",
+    "answers": [
+      "sparse",
+      "稀疏"
+    ],
+    "explanation_en": "The L1 penalty is the sum of absolute values, whose gradient is constant and pushes small weights exactly to zero. That yields sparse solutions and can be used for feature selection.",
+    "explanation_zh": "L1 惩罚是绝对值之和，其梯度为常数，会把较小的权重直接压到 0，因此得到稀疏解，也可用于特征选择。",
+    "hint_en": "Many entries become exactly zero.",
+    "hint_zh": "很多分量会恰好变成 0。",
+    "placeholder_en": "Type an adjective",
+    "placeholder_zh": "输入一个形容词"
+  },
+  {
+    "id": "loss_entropy_fill",
+    "type": "fill",
+    "topic": "loss",
+    "level": 2,
+    "b": 0.1,
+    "a": 1.15,
+    "stem_en": "Cross-entropy is H(p, q) = -sum_x p(x) ____ q(x), where q is the predicted distribution.",
+    "stem_zh": "交叉熵为 H(p, q) = -sum_x p(x) ____ q(x)，其中 q 是预测分布。",
+    "answers": [
+      "log",
+      "ln",
+      "log2"
+    ],
+    "explanation_en": "The entropy term multiplies the true probability by the log of the predicted probability. Because log(0) is undefined, implementations clip or add a small epsilon inside the logarithm.",
+    "explanation_zh": "熵的定义把真实概率乘以预测概率的对数。由于 log(0) 无定义，实现中通常会对概率做截断或加上一个很小的 epsilon。",
+    "hint_en": "The function that turns products into sums.",
+    "hint_zh": "那个能把乘积变成求和的函数。",
+    "placeholder_en": "Type the missing function",
+    "placeholder_zh": "输入缺失的函数名"
+  },
+  {
+    "id": "code_conv_seq",
+    "type": "code",
+    "topic": "cnn",
+    "level": 1,
+    "b": -1.0,
+    "a": 1.1,
+    "stem_en": "Write a torch.nn.Sequential model that contains Conv2d(3, 16, 3, padding=1), a ReLU activation and MaxPool2d(2).",
+    "stem_zh": "用 torch.nn.Sequential 写一个模型，依次包含 Conv2d(3, 16, 3, padding=1)、ReLU 激活与 MaxPool2d(2)。",
+    "rubric_keywords": [
+      "Conv2d",
+      "ReLU",
+      "MaxPool2d"
+    ],
+    "rubric_en": [
+      "Uses nn.Conv2d with 3 input channels and 16 output channels",
+      "Applies a ReLU activation after the convolution",
+      "Downsamples with nn.MaxPool2d(2)"
+    ],
+    "rubric_zh": [
+      "使用 nn.Conv2d，输入 3 通道、输出 16 通道",
+      "在卷积之后使用 ReLU 激活",
+      "使用 nn.MaxPool2d(2) 进行下采样"
+    ],
+    "answer": "import torch.nn as nn\n\nmodel = nn.Sequential(\n    nn.Conv2d(3, 16, 3, padding=1),\n    nn.ReLU(),\n    nn.MaxPool2d(2),\n)",
+    "explanation_en": "nn.Sequential applies its modules in order. Padding 1 with a 3x3 kernel keeps the height and width unchanged, so MaxPool2d(2) then halves the spatial size while the channel count stays at 16.",
+    "explanation_zh": "nn.Sequential 会按顺序执行各模块。3x3 卷积配 padding=1 保持高宽不变，随后 MaxPool2d(2) 把空间尺寸减半，通道数保持 16。",
+    "hint_en": "List the three layers in the order data flows.",
+    "hint_zh": "按数据流动顺序列出三层即可。",
+    "placeholder_en": "Write PyTorch code; the rubric checks Conv2d, ReLU and MaxPool2d.",
+    "placeholder_zh": "编写 PyTorch 代码；评分点检查 Conv2d、ReLU 与 MaxPool2d。"
+  },
+  {
+    "id": "code_conv_out",
+    "type": "code",
+    "topic": "cnn",
+    "level": 2,
+    "b": 0.0,
+    "a": 1.2,
+    "stem_en": "Write conv_output_size(size, kernel, padding, stride) that returns the output length of a 1-D convolution using integer division.",
+    "stem_zh": "编写函数 conv_output_size(size, kernel, padding, stride)，用整数除法返回一维卷积的输出长度。",
+    "rubric_keywords": [
+      "def",
+      "//",
+      "stride"
+    ],
+    "rubric_en": [
+      "Defines a function with the four arguments",
+      "Uses integer division rather than float division",
+      "Uses the formula (size + 2*padding - kernel) / stride + 1"
+    ],
+    "rubric_zh": [
+      "定义接受四个参数的函数",
+      "使用整除而不是浮点除法",
+      "使用公式 (size + 2*padding - kernel) / stride + 1"
+    ],
+    "answer": "def conv_output_size(size, kernel, padding, stride):\n    return (size + 2 * padding - kernel) // stride + 1",
+    "explanation_en": "The kernel must fit completely inside the padded input, so only floor((size + 2p - k) / s) positions are valid, and the +1 counts the first position. Integer division avoids an off-by-one error from rounding.",
+    "explanation_zh": "卷积核必须完全落在填充后的输入内，因此只有 floor((size + 2p - k) / s) 个起点，最后再加 1 表示第一个位置。使用整除可以避免四舍五入造成的一格误差。",
+    "hint_en": "Remember to add one after the integer division.",
+    "hint_zh": "整除之后别忘了加一。",
+    "placeholder_en": "Write Python code",
+    "placeholder_zh": "编写 Python 代码"
+  },
+  {
+    "id": "code_rnn_step",
+    "type": "code",
+    "topic": "rnn",
+    "level": 2,
+    "b": 0.05,
+    "a": 1.2,
+    "stem_en": "Implement one vanilla RNN step in NumPy: h = tanh(x @ Wx + h_prev @ Wh + b).",
+    "stem_zh": "用 NumPy 实现一个普通 RNN 单步：h = tanh(x @ Wx + h_prev @ Wh + b)。",
+    "rubric_keywords": [
+      "tanh",
+      "h_prev",
+      "@"
+    ],
+    "rubric_en": [
+      "Computes the input projection x @ Wx",
+      "Adds the recurrent projection h_prev @ Wh and the bias",
+      "Applies the tanh non-linearity"
+    ],
+    "rubric_zh": [
+      "计算输入投影 x @ Wx",
+      "加上循环投影 h_prev @ Wh 与偏置",
+      "使用 tanh 非线性"
+    ],
+    "answer": "import numpy as np\n\ndef rnn_step(x, h_prev, Wx, Wh, b):\n    return np.tanh(x @ Wx + h_prev @ Wh + b)",
+    "explanation_en": "The current input and the previous hidden state are projected by two separate weight matrices, summed with the bias, then squashed by tanh into (-1, 1). tanh is used instead of ReLU because the hidden state should be able to represent negative values.",
+    "explanation_zh": "当前输入与上一隐藏状态分别由两个权重矩阵投影，与偏置相加后用 tanh 压缩到 (-1, 1)。这里用 tanh 而不是 ReLU，是因为隐藏状态需要能够表示负值。",
+    "hint_en": "Two matrix products, one sum, one activation.",
+    "hint_zh": "两次矩阵乘法、一次求和、一次激活。",
+    "placeholder_en": "Write NumPy code",
+    "placeholder_zh": "编写 NumPy 代码"
+  },
+  {
+    "id": "code_attention",
+    "type": "code",
+    "topic": "attention",
+    "level": 3,
+    "b": 1.0,
+    "a": 1.3,
+    "stem_en": "Implement scaled dot-product attention: scores = Q @ K.T / sqrt(d_k), weights = softmax(scores), output = weights @ V.",
+    "stem_zh": "实现缩放点积注意力：scores = Q @ K.T / sqrt(d_k)，weights = softmax(scores)，输出 = weights @ V。",
+    "rubric_keywords": [
+      "softmax",
+      "sqrt",
+      "@"
+    ],
+    "rubric_en": [
+      "Computes Q @ K^T and divides by sqrt(d_k)",
+      "Normalises the scores with softmax over the key axis",
+      "Multiplies the attention weights by V"
+    ],
+    "rubric_zh": [
+      "计算 Q @ K^T 并除以 sqrt(d_k)",
+      "在 key 维度上用 softmax 归一化分数",
+      "用注意力权重乘以 V"
+    ],
+    "answer": "import numpy as np\n\ndef attention(Q, K, V):\n    d_k = Q.shape[-1]\n    scores = Q @ K.T / np.sqrt(d_k)\n    scores = scores - scores.max(axis=-1, keepdims=True)\n    weights = np.exp(scores) / np.exp(scores).sum(axis=-1, keepdims=True)\n    return weights @ V",
+    "explanation_en": "The scaling keeps the logits at a stable magnitude, and the max-subtraction makes softmax numerically safe. Each query then receives a convex combination of the value rows, so the output keeps the value dimension.",
+    "explanation_zh": "缩放让 logits 的量级保持稳定，减去最大值则使 softmax 在数值上更安全。每个 query 得到 value 各行的凸组合，因此输出维度与 value 相同。",
+    "hint_en": "Do not forget the scaling factor and the softmax axis.",
+    "hint_zh": "不要忘记缩放因子和 softmax 的作用维度。",
+    "placeholder_en": "Write NumPy code",
+    "placeholder_zh": "编写 NumPy 代码"
+  },
+  {
+    "id": "code_mse",
+    "type": "code",
+    "topic": "loss",
+    "level": 1,
+    "b": -1.1,
+    "a": 1.1,
+    "stem_en": "Write mse(pred, target) in NumPy that returns the mean squared error.",
+    "stem_zh": "用 NumPy 编写 mse(pred, target)，返回均方误差。",
+    "rubric_keywords": [
+      "mean",
+      "**2",
+      "-"
+    ],
+    "rubric_en": [
+      "Computes the element-wise difference between prediction and target",
+      "Squares the difference",
+      "Averages over all elements"
+    ],
+    "rubric_zh": [
+      "计算预测值与目标值的逐元素差",
+      "对差值求平方",
+      "对所有元素取平均"
+    ],
+    "answer": "import numpy as np\n\ndef mse(pred, target):\n    diff = pred - target\n    return (diff ** 2).mean()",
+    "explanation_en": "Squaring makes all errors positive and penalises large errors more strongly. The mean converts the total into a per-element scale that does not depend on the batch size.",
+    "explanation_zh": "平方使所有误差为正，并对大误差给予更强惩罚。取平均把总和转换成与批量大小无关的逐元素尺度。",
+    "hint_en": "Difference, square, mean.",
+    "hint_zh": "先作差，再平方，最后取平均。",
+    "placeholder_en": "Write NumPy code",
+    "placeholder_zh": "编写 NumPy 代码"
+  },
+  {
+    "id": "code_cross_entropy",
+    "type": "code",
+    "topic": "loss",
+    "level": 3,
+    "b": 1.05,
+    "a": 1.3,
+    "stem_en": "Write cross_entropy(y, p) for one-hot targets, using a small epsilon to avoid log(0).",
+    "stem_zh": "为一热编码标签编写 cross_entropy(y, p)，使用一个小 epsilon 避免 log(0)。",
+    "rubric_keywords": [
+      "clip",
+      "log",
+      "sum"
+    ],
+    "rubric_en": [
+      "Clips or offsets the probabilities to avoid log(0)",
+      "Takes the logarithm of the predicted probabilities",
+      "Sums over classes and averages over samples"
+    ],
+    "rubric_zh": [
+      "对概率做截断或加偏移，避免 log(0)",
+      "对预测概率取对数",
+      "在类别维求和并对样本取平均"
+    ],
+    "answer": "import numpy as np\n\ndef cross_entropy(y, p, eps=1e-12):\n    p = np.clip(p, eps, 1.0)\n    return -np.sum(y * np.log(p)) / len(y)",
+    "explanation_en": "Only the true class contributes to the sum because the other entries of y are zero. Clipping prevents an infinite loss when a predicted probability is exactly zero, and dividing by the number of samples makes the value comparable across batch sizes.",
+    "explanation_zh": "由于 y 中其他类别为 0，只有真实类别对求和有贡献。截断可以避免预测概率恰为 0 时损失变成无穷大，除以样本数则使不同批量大小下的损失可比。",
+    "hint_en": "Use y as a mask over the log probabilities.",
+    "hint_zh": "把 y 当作对数概率上的掩码。",
+    "placeholder_en": "Write NumPy code",
+    "placeholder_zh": "编写 NumPy 代码"
+  },
+  {
+    "id": "code_gd_step",
+    "type": "code",
+    "topic": "optimization",
+    "level": 1,
+    "b": -1.05,
+    "a": 1.1,
+    "stem_en": "Write gd_step(w, grad, lr) that performs one gradient-descent update.",
+    "stem_zh": "编写 gd_step(w, grad, lr)，执行一次梯度下降更新。",
+    "rubric_keywords": [
+      "lr",
+      "grad",
+      "-"
+    ],
+    "rubric_en": [
+      "Uses the learning rate lr",
+      "Moves in the negative gradient direction",
+      "Returns the updated parameter"
+    ],
+    "rubric_zh": [
+      "使用学习率 lr",
+      "沿负梯度方向移动",
+      "返回更新后的参数"
+    ],
+    "answer": "def gd_step(w, grad, lr):\n    return w - lr * grad",
+    "explanation_en": "The gradient points uphill, so subtracting it moves toward lower loss. The learning rate scales how far the update travels, trading off speed against stability.",
+    "explanation_zh": "梯度指向上升最快的方向，减去它就朝损失更低处移动。学习率决定更新步长，在收敛速度与稳定性之间权衡。",
+    "hint_en": "Gradient descent is a subtraction, not an addition.",
+    "hint_zh": "梯度下降是减法，不是加法。",
+    "placeholder_en": "Write Python code",
+    "placeholder_zh": "编写 Python 代码"
+  },
+  {
+    "id": "code_dropout",
+    "type": "code",
+    "topic": "regularization",
+    "level": 2,
+    "b": 0.1,
+    "a": 1.2,
+    "stem_en": "Implement inverted dropout in NumPy: zero activations with probability p and rescale the survivors by 1/(1-p).",
+    "stem_zh": "用 NumPy 实现反向 Dropout：以概率 p 将激活置零，并把保留下来的激活按 1/(1-p) 缩放。",
+    "rubric_keywords": [
+      "random",
+      "mask",
+      "p"
+    ],
+    "rubric_en": [
+      "Samples a random mask for every element",
+      "Keeps elements whose random value exceeds p",
+      "Rescales the kept activations by 1/(1-p)"
+    ],
+    "rubric_zh": [
+      "为每个元素采样随机掩码",
+      "保留随机值大于 p 的元素",
+      "把保留的激活按 1/(1-p) 缩放"
+    ],
+    "answer": "import numpy as np\n\ndef dropout(x, p, training=True):\n    if not training:\n        return x\n    mask = (np.random.rand(*x.shape) > p) / (1.0 - p)\n    return x * mask",
+    "explanation_en": "Each element is kept with probability 1-p, so dividing by 1-p keeps the expected activation unchanged. Because the scaling happens during training, inference simply uses the full network without any extra correction.",
+    "explanation_zh": "每个元素以 1-p 的概率被保留，因此除以 1-p 可以让期望激活保持不变。由于缩放已在训练时完成，推理阶段直接使用完整网络即可，无需额外修正。",
+    "hint_en": "The mask must be scaled, not just boolean.",
+    "hint_zh": "掩码不只是布尔值，还需要缩放。",
+    "placeholder_en": "Write NumPy code",
+    "placeholder_zh": "编写 NumPy 代码"
+  },
+  {
+    "id": "code_minibatch",
+    "type": "code",
+    "topic": "optimization",
+    "level": 2,
+    "b": 0.0,
+    "a": 1.15,
+    "stem_en": "Write batches(n, batch_size) that yields (start, end) index pairs covering all n samples.",
+    "stem_zh": "编写 batches(n, batch_size)，产出覆盖全部 n 个样本的 (start, end) 下标对。",
+    "rubric_keywords": [
+      "batch_size",
+      "range",
+      "yield"
+    ],
+    "rubric_en": [
+      "Iterates with range(0, n, batch_size)",
+      "Computes the end index with min to handle the last partial batch",
+      "Yields or returns the index pairs"
+    ],
+    "rubric_zh": [
+      "使用 range(0, n, batch_size) 迭代",
+      "用 min 计算结束下标，处理最后一个不足批量的批次",
+      "产出或返回下标对"
+    ],
+    "answer": "def batches(n, batch_size):\n    for start in range(0, n, batch_size):\n        yield start, min(start + batch_size, n)",
+    "explanation_en": "range with a step produces the start of every full batch, and min clips the final batch so the end never exceeds n. Using a generator avoids allocating a list of all batches when the dataset is large.",
+    "explanation_zh": "带步长的 range 产生每个完整批次的起点，min 把最后一批的终点截断到 n 以内。使用生成器可以避免在数据集很大时一次性分配所有批次。",
+    "hint_en": "The last batch is often shorter than batch_size.",
+    "hint_zh": "最后一批通常不足 batch_size。",
+    "placeholder_en": "Write Python code",
+    "placeholder_zh": "编写 Python 代码"
+  },
+  {
+    "id": "code_softmax",
+    "type": "code",
+    "topic": "attention",
+    "level": 1,
+    "b": -0.95,
+    "a": 1.1,
+    "stem_en": "Write a numerically stable softmax over the last axis in NumPy.",
+    "stem_zh": "用 NumPy 编写一个在最后一维上数值稳定的 softmax。",
+    "rubric_keywords": [
+      "exp",
+      "sum",
+      "max"
+    ],
+    "rubric_en": [
+      "Subtracts the maximum for numerical stability",
+      "Exponentiates the shifted logits",
+      "Divides by the sum of exponentials"
+    ],
+    "rubric_zh": [
+      "减去最大值以保证数值稳定",
+      "对平移后的 logits 取指数",
+      "除以指数之和"
+    ],
+    "answer": "import numpy as np\n\ndef softmax(z):\n    z = z - z.max(axis=-1, keepdims=True)\n    e = np.exp(z)\n    return e / e.sum(axis=-1, keepdims=True)",
+    "explanation_en": "Subtracting the row maximum does not change the softmax result mathematically, but it prevents exp from overflowing for large logits. Dividing by the sum makes each row a valid probability distribution.",
+    "explanation_zh": "减去每行最大值在数学上不会改变 softmax 的结果，却能避免大 logits 让 exp 溢出。除以总和后，每一行都成为合法的概率分布。",
+    "hint_en": "Shift before exponentiating, normalise after.",
+    "hint_zh": "先平移再取指数，最后归一化。",
+    "placeholder_en": "Write NumPy code",
+    "placeholder_zh": "编写 NumPy 代码"
+  }
+]

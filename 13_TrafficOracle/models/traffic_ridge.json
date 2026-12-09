@@ -1,0 +1,846 @@
+{
+  "name": "traffic_ridge_ar3",
+  "version": "1.0.0",
+  "trained_at": "2026-12-08T02:27:34+08:00",
+  "algorithm": "Ridge Regression (closed form) with AR(3) temporal lags",
+  "alpha": 0.8,
+  "seed": 20261208,
+  "features": [
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "lag1",
+    "lag2",
+    "lag3",
+    "rain",
+    "incident",
+    "edge_base",
+    "edge_amp"
+  ],
+  "weights": [
+    -0.016826,
+    -0.04331,
+    -0.007693,
+    0.005451,
+    -0.005124,
+    0.250445,
+    -0.123238,
+    -0.007123,
+    0.022621,
+    0.002929,
+    0.015164,
+    0.000644
+  ],
+  "intercept": 0.29045,
+  "mean": [
+    -0.010397,
+    0.018008,
+    -0.066539,
+    -0.159446,
+    0.340426,
+    0.288101,
+    0.287466,
+    0.289472,
+    0.099291,
+    0.000324,
+    0.292322,
+    0.503129
+  ],
+  "std": [
+    0.710448,
+    0.703443,
+    0.734367,
+    0.656395,
+    0.473852,
+    0.201095,
+    0.200636,
+    0.201651,
+    0.299052,
+    0.009027,
+    0.039271,
+    0.090809
+  ],
+  "samples": {
+    "train": 8883,
+    "test": 1512,
+    "edges": 63,
+    "hours": 168
+  },
+  "test_window": "last 24 hours of each edge",
+  "metrics": {
+    "mae": 0.0531,
+    "rmse": 0.0661,
+    "r2": 0.8145,
+    "persistence_mae": 0.0768,
+    "seasonal_mae": 0.1561,
+    "improvement_vs_persistence": 30.8
+  },
+  "per_edge": [
+    {
+      "edge_id": "e28",
+      "name_en": "Tiyuchang Rd (Huanglong-Wulin)",
+      "name_zh": "体育场路（黄龙—武林）",
+      "mae": 0.0695,
+      "rmse": 0.0822,
+      "samples": 24
+    },
+    {
+      "edge_id": "e08",
+      "name_en": "West Lake Ave (Yan'an-Zhonghe)",
+      "name_zh": "西湖大道（延安—中河）",
+      "mae": 0.0675,
+      "rmse": 0.0787,
+      "samples": 24
+    },
+    {
+      "edge_id": "e20",
+      "name_en": "Genshan West Rd (Genshan-Pengbu)",
+      "name_zh": "艮山西路（艮山—彭埠）",
+      "mae": 0.0655,
+      "rmse": 0.0879,
+      "samples": 24
+    },
+    {
+      "edge_id": "e56",
+      "name_en": "Zhongshan North Rd (Wulin-Zhonghe)",
+      "name_zh": "中山北路（武林—中河）",
+      "mae": 0.0647,
+      "rmse": 0.0812,
+      "samples": 24
+    },
+    {
+      "edge_id": "e18",
+      "name_en": "Zhonghe Elevated (Zhonghe-Genshan)",
+      "name_zh": "中河高架（中河—艮山）",
+      "mae": 0.0646,
+      "rmse": 0.0773,
+      "samples": 24
+    },
+    {
+      "edge_id": "e48",
+      "name_en": "Qianjiang 3rd Bridge (CBD-Binjiang)",
+      "name_zh": "钱江三桥（钱江新城—滨江）",
+      "mae": 0.0634,
+      "rmse": 0.0728,
+      "samples": 24
+    },
+    {
+      "edge_id": "e02",
+      "name_en": "Yan'an Rd (Hubin-Fengqi)",
+      "name_zh": "延安路（湖滨—凤起）",
+      "mae": 0.0617,
+      "rmse": 0.0672,
+      "samples": 24
+    },
+    {
+      "edge_id": "e05",
+      "name_en": "Qingchun Rd (Hubin-Yan'an)",
+      "name_zh": "庆春路（湖滨—延安）",
+      "mae": 0.0616,
+      "rmse": 0.0756,
+      "samples": 24
+    },
+    {
+      "edge_id": "e23",
+      "name_en": "Desheng East Rd (Pengbu-Dongxin)",
+      "name_zh": "德胜东路（彭埠—东新）",
+      "mae": 0.0609,
+      "rmse": 0.079,
+      "samples": 24
+    },
+    {
+      "edge_id": "e04",
+      "name_en": "Fengqi Rd (Wulin-Zhonghe)",
+      "name_zh": "凤起路（武林广场—中河）",
+      "mae": 0.0607,
+      "rmse": 0.071,
+      "samples": 24
+    },
+    {
+      "edge_id": "e07",
+      "name_en": "West Lake Ave (Hubin-Yan'an)",
+      "name_zh": "西湖大道（湖滨—延安）",
+      "mae": 0.0607,
+      "rmse": 0.0754,
+      "samples": 24
+    },
+    {
+      "edge_id": "e63",
+      "name_en": "Fengqi East Rd (Fengqi-Zhonghe)",
+      "name_zh": "凤起东路（凤起—中河）",
+      "mae": 0.0607,
+      "rmse": 0.0715,
+      "samples": 24
+    },
+    {
+      "edge_id": "e29",
+      "name_en": "Huanglong Rd (Huanglong-Tianmushan)",
+      "name_zh": "黄龙路（黄龙—天目山路）",
+      "mae": 0.0601,
+      "rmse": 0.0794,
+      "samples": 24
+    },
+    {
+      "edge_id": "e60",
+      "name_en": "Wenyi West Rd (Xixi-Xiangfu)",
+      "name_zh": "文一西路（西溪—祥符）",
+      "mae": 0.0593,
+      "rmse": 0.0696,
+      "samples": 24
+    },
+    {
+      "edge_id": "e16",
+      "name_en": "Jianguo North Rd (Fengqi-Jianguo)",
+      "name_zh": "建国北路（凤起—建国）",
+      "mae": 0.0591,
+      "rmse": 0.0713,
+      "samples": 24
+    },
+    {
+      "edge_id": "e38",
+      "name_en": "Shangtang Elevated (Daguan-Wulin)",
+      "name_zh": "上塘高架（大关—武林）",
+      "mae": 0.059,
+      "rmse": 0.0718,
+      "samples": 24
+    },
+    {
+      "edge_id": "e03",
+      "name_en": "Fengqi Rd (Yan'an-Zhonghe)",
+      "name_zh": "凤起路（延安路—中河）",
+      "mae": 0.0575,
+      "rmse": 0.0695,
+      "samples": 24
+    },
+    {
+      "edge_id": "e33",
+      "name_en": "Wenyi West Rd (Xixi-Gudun)",
+      "name_zh": "文一西路（西溪—古墩）",
+      "mae": 0.0574,
+      "rmse": 0.0728,
+      "samples": 24
+    },
+    {
+      "edge_id": "e13",
+      "name_en": "Qianjiang Rd (Sijiqing-CBD)",
+      "name_zh": "钱江路（四季青—钱江新城）",
+      "mae": 0.0571,
+      "rmse": 0.072,
+      "samples": 24
+    },
+    {
+      "edge_id": "e50",
+      "name_en": "Fengqing Ave (Binjiang-Xiaoshan)",
+      "name_zh": "风情大道（滨江—萧山）",
+      "mae": 0.0571,
+      "rmse": 0.0659,
+      "samples": 24
+    },
+    {
+      "edge_id": "e11",
+      "name_en": "Wangjiang Rd (Chenghan-Wangjiang)",
+      "name_zh": "望江路（城站—望江）",
+      "mae": 0.057,
+      "rmse": 0.0699,
+      "samples": 24
+    },
+    {
+      "edge_id": "e01",
+      "name_en": "Wulin Rd (Hubin-Wulin)",
+      "name_zh": "武林路（湖滨—武林广场）",
+      "mae": 0.0569,
+      "rmse": 0.0703,
+      "samples": 24
+    },
+    {
+      "edge_id": "e12",
+      "name_en": "Qiutao Rd (Wangjiang-Sijiqing)",
+      "name_zh": "秋涛路（望江—四季青）",
+      "mae": 0.0567,
+      "rmse": 0.0677,
+      "samples": 24
+    },
+    {
+      "edge_id": "e06",
+      "name_en": "Qingchun Rd (Yan'an-Zhonghe)",
+      "name_zh": "庆春路（延安—中河）",
+      "mae": 0.0558,
+      "rmse": 0.0628,
+      "samples": 24
+    },
+    {
+      "edge_id": "e55",
+      "name_en": "Wangjiang Rd (Wangjiang-Zhonghe)",
+      "name_zh": "望江路（望江—中河）",
+      "mae": 0.0556,
+      "rmse": 0.065,
+      "samples": 24
+    },
+    {
+      "edge_id": "e54",
+      "name_en": "Fuxing Rd (West Lake Ave-Zhijiang)",
+      "name_zh": "复兴路（西湖大道—之江）",
+      "mae": 0.0553,
+      "rmse": 0.0694,
+      "samples": 24
+    },
+    {
+      "edge_id": "e09",
+      "name_en": "Qingtai St (West Lake Ave-Chenghan)",
+      "name_zh": "清泰街（西湖大道—城站）",
+      "mae": 0.0549,
+      "rmse": 0.0633,
+      "samples": 24
+    },
+    {
+      "edge_id": "e19",
+      "name_en": "Huancheng North Rd (Wulin-Genshan)",
+      "name_zh": "环城北路（武林—艮山）",
+      "mae": 0.0546,
+      "rmse": 0.0706,
+      "samples": 24
+    },
+    {
+      "edge_id": "e24",
+      "name_en": "Beishan St (Hubin-West Lake)",
+      "name_zh": "北山街（湖滨—西湖）",
+      "mae": 0.0545,
+      "rmse": 0.0654,
+      "samples": 24
+    },
+    {
+      "edge_id": "e14",
+      "name_en": "Qingchun East Rd (Sijiqing-Jianguo)",
+      "name_zh": "庆春东路（四季青—建国）",
+      "mae": 0.0543,
+      "rmse": 0.066,
+      "samples": 24
+    },
+    {
+      "edge_id": "e17",
+      "name_en": "Qingchun Rd (Zhonghe-Jianguo)",
+      "name_zh": "庆春路（中河—建国）",
+      "mae": 0.0539,
+      "rmse": 0.0674,
+      "samples": 24
+    },
+    {
+      "edge_id": "e22",
+      "name_en": "Qiutao North Rd (Pengbu-Jianguo)",
+      "name_zh": "秋涛北路（彭埠—建国）",
+      "mae": 0.0538,
+      "rmse": 0.0639,
+      "samples": 24
+    },
+    {
+      "edge_id": "e30",
+      "name_en": "Tianmushan Rd (Tianmushan-Xixi)",
+      "name_zh": "天目山路（天目山—西溪）",
+      "mae": 0.0538,
+      "rmse": 0.0664,
+      "samples": 24
+    },
+    {
+      "edge_id": "e27",
+      "name_en": "Shuguang Rd (West Lake-Huanglong)",
+      "name_zh": "曙光路（西湖—黄龙）",
+      "mae": 0.0532,
+      "rmse": 0.0647,
+      "samples": 24
+    },
+    {
+      "edge_id": "e10",
+      "name_en": "Huancheng East Rd (Chenghan-Zhonghe)",
+      "name_zh": "环城东路（城站—中河）",
+      "mae": 0.0528,
+      "rmse": 0.0634,
+      "samples": 24
+    },
+    {
+      "edge_id": "e53",
+      "name_en": "Zhijiang Bridge (Zhijiang-Binjiang)",
+      "name_zh": "之江大桥（之江—滨江）",
+      "mae": 0.0528,
+      "rmse": 0.0729,
+      "samples": 24
+    },
+    {
+      "edge_id": "e47",
+      "name_en": "Dongxin Rd (Dongxin-Chengbei)",
+      "name_zh": "东新路（东新—城北）",
+      "mae": 0.0527,
+      "rmse": 0.0672,
+      "samples": 24
+    },
+    {
+      "edge_id": "e62",
+      "name_en": "Tianmushan Rd (Tianmushan-Gudun)",
+      "name_zh": "天目山路（天目山—古墩）",
+      "mae": 0.0527,
+      "rmse": 0.062,
+      "samples": 24
+    },
+    {
+      "edge_id": "e25",
+      "name_en": "Lingyin Rd (West Lake-Lingyin)",
+      "name_zh": "灵隐路（西湖—灵隐）",
+      "mae": 0.0523,
+      "rmse": 0.0658,
+      "samples": 24
+    },
+    {
+      "edge_id": "e21",
+      "name_en": "Qianjiang Rd (Pengbu-CBD)",
+      "name_zh": "钱江路（彭埠—钱江新城）",
+      "mae": 0.0508,
+      "rmse": 0.0703,
+      "samples": 24
+    },
+    {
+      "edge_id": "e15",
+      "name_en": "Xinye Rd (CBD-Jianguo)",
+      "name_zh": "新业路（钱江新城—建国）",
+      "mae": 0.0507,
+      "rmse": 0.0648,
+      "samples": 24
+    },
+    {
+      "edge_id": "e49",
+      "name_en": "Zhonghe Elevated (Binjiang-Wangjiang)",
+      "name_zh": "中河高架（滨江—望江）",
+      "mae": 0.0505,
+      "rmse": 0.0631,
+      "samples": 24
+    },
+    {
+      "edge_id": "e44",
+      "name_en": "Desheng East Rd (Qiaosi-Jiubao)",
+      "name_zh": "德胜东路（乔司—九堡）",
+      "mae": 0.0503,
+      "rmse": 0.0662,
+      "samples": 24
+    },
+    {
+      "edge_id": "e51",
+      "name_en": "Airport Expressway (Xiaoshan-CBD)",
+      "name_zh": "机场高速（萧山—钱江新城）",
+      "mae": 0.0498,
+      "rmse": 0.0584,
+      "samples": 24
+    },
+    {
+      "edge_id": "e42",
+      "name_en": "Qiushi Elevated (Chengbei-Banshan)",
+      "name_zh": "秋石高架（城北—半山）",
+      "mae": 0.0497,
+      "rmse": 0.0636,
+      "samples": 24
+    },
+    {
+      "edge_id": "e61",
+      "name_en": "Qianjiang Rd (CBD-Wangjiang)",
+      "name_zh": "钱江路（钱江新城—望江）",
+      "mae": 0.0488,
+      "rmse": 0.056,
+      "samples": 24
+    },
+    {
+      "edge_id": "e58",
+      "name_en": "Shixiang West Rd (Sandun-Gudun)",
+      "name_zh": "石祥西路（三墩—古墩）",
+      "mae": 0.048,
+      "rmse": 0.0624,
+      "samples": 24
+    },
+    {
+      "edge_id": "e31",
+      "name_en": "Wener West Rd (Xixi-Gudun)",
+      "name_zh": "文二西路（西溪—古墩）",
+      "mae": 0.0477,
+      "rmse": 0.0631,
+      "samples": 24
+    },
+    {
+      "edge_id": "e26",
+      "name_en": "Longjing Rd (Lingyin-Longjing)",
+      "name_zh": "龙井路（灵隐—龙井）",
+      "mae": 0.0469,
+      "rmse": 0.0589,
+      "samples": 24
+    },
+    {
+      "edge_id": "e34",
+      "name_en": "Wenyi West Rd (Zijingang-Gudun)",
+      "name_zh": "文一西路（紫金港—古墩）",
+      "mae": 0.0454,
+      "rmse": 0.0594,
+      "samples": 24
+    },
+    {
+      "edge_id": "e35",
+      "name_en": "Zijingang Rd (Zijingang-Sandun)",
+      "name_zh": "紫金港路（紫金港—三墩）",
+      "mae": 0.0446,
+      "rmse": 0.0548,
+      "samples": 24
+    },
+    {
+      "edge_id": "e39",
+      "name_en": "Daguan Rd (Daguan-Shaoxing)",
+      "name_zh": "大关路（大关—绍兴路）",
+      "mae": 0.0441,
+      "rmse": 0.0557,
+      "samples": 24
+    },
+    {
+      "edge_id": "e37",
+      "name_en": "Moganshan Rd (Xiangfu-Daguan)",
+      "name_zh": "莫干山路（祥符—大关）",
+      "mae": 0.044,
+      "rmse": 0.0514,
+      "samples": 24
+    },
+    {
+      "edge_id": "e59",
+      "name_en": "Jiuhuan Rd (Jiubao-Dongxin)",
+      "name_zh": "九环路（九堡—东新）",
+      "mae": 0.0439,
+      "rmse": 0.0546,
+      "samples": 24
+    },
+    {
+      "edge_id": "e45",
+      "name_en": "Hanghai Rd (Jiubao-Pengbu)",
+      "name_zh": "杭海路（九堡—彭埠）",
+      "mae": 0.0438,
+      "rmse": 0.0536,
+      "samples": 24
+    },
+    {
+      "edge_id": "e32",
+      "name_en": "Gudun Rd (Wenyi-Wener)",
+      "name_zh": "古墩路（文一西路—文二西路）",
+      "mae": 0.0437,
+      "rmse": 0.0565,
+      "samples": 24
+    },
+    {
+      "edge_id": "e36",
+      "name_en": "Liushi Elevated (Sandun-Xiangfu)",
+      "name_zh": "留石高架（三墩—祥符）",
+      "mae": 0.0433,
+      "rmse": 0.0497,
+      "samples": 24
+    },
+    {
+      "edge_id": "e57",
+      "name_en": "Fengtan Rd (Gudun-Xiangfu)",
+      "name_zh": "丰潭路（古墩—祥符）",
+      "mae": 0.0417,
+      "rmse": 0.0512,
+      "samples": 24
+    },
+    {
+      "edge_id": "e46",
+      "name_en": "Xiangjisi Rd (Dongxin-Shaoxing)",
+      "name_zh": "香积寺路（东新—绍兴路）",
+      "mae": 0.0416,
+      "rmse": 0.0533,
+      "samples": 24
+    },
+    {
+      "edge_id": "e41",
+      "name_en": "Shixiang Rd (Chengbei-Daguan)",
+      "name_zh": "石祥路（城北—大关）",
+      "mae": 0.0408,
+      "rmse": 0.0487,
+      "samples": 24
+    },
+    {
+      "edge_id": "e40",
+      "name_en": "Shaoxing Rd (Shaoxing-Chengbei)",
+      "name_zh": "绍兴路（绍兴—城北）",
+      "mae": 0.0406,
+      "rmse": 0.0533,
+      "samples": 24
+    },
+    {
+      "edge_id": "e52",
+      "name_en": "Zhijiang Rd (Longjing-Zhijiang)",
+      "name_zh": "之江路（龙井—之江）",
+      "mae": 0.0392,
+      "rmse": 0.0527,
+      "samples": 24
+    },
+    {
+      "edge_id": "e43",
+      "name_en": "Lindin Rd (Banshan-Qiaosi)",
+      "name_zh": "临丁路（半山—乔司）",
+      "mae": 0.0352,
+      "rmse": 0.0457,
+      "samples": 24
+    }
+  ],
+  "edge_stats": {
+    "e01": {
+      "base": 0.3473,
+      "amp": 0.6405
+    },
+    "e02": {
+      "base": 0.3675,
+      "amp": 0.6734
+    },
+    "e03": {
+      "base": 0.3163,
+      "amp": 0.5698
+    },
+    "e04": {
+      "base": 0.3427,
+      "amp": 0.6285
+    },
+    "e05": {
+      "base": 0.3334,
+      "amp": 0.6043
+    },
+    "e06": {
+      "base": 0.3309,
+      "amp": 0.6036
+    },
+    "e07": {
+      "base": 0.357,
+      "amp": 0.6499
+    },
+    "e08": {
+      "base": 0.3272,
+      "amp": 0.5698
+    },
+    "e09": {
+      "base": 0.3013,
+      "amp": 0.5408
+    },
+    "e10": {
+      "base": 0.309,
+      "amp": 0.562
+    },
+    "e11": {
+      "base": 0.3023,
+      "amp": 0.4963
+    },
+    "e12": {
+      "base": 0.3173,
+      "amp": 0.5654
+    },
+    "e13": {
+      "base": 0.3257,
+      "amp": 0.5928
+    },
+    "e14": {
+      "base": 0.3067,
+      "amp": 0.5514
+    },
+    "e15": {
+      "base": 0.2819,
+      "amp": 0.4595
+    },
+    "e16": {
+      "base": 0.3458,
+      "amp": 0.6191
+    },
+    "e17": {
+      "base": 0.2963,
+      "amp": 0.5235
+    },
+    "e18": {
+      "base": 0.3676,
+      "amp": 0.6644
+    },
+    "e19": {
+      "base": 0.3435,
+      "amp": 0.629
+    },
+    "e20": {
+      "base": 0.3078,
+      "amp": 0.5422
+    },
+    "e21": {
+      "base": 0.307,
+      "amp": 0.5425
+    },
+    "e22": {
+      "base": 0.3009,
+      "amp": 0.5244
+    },
+    "e23": {
+      "base": 0.2709,
+      "amp": 0.4679
+    },
+    "e24": {
+      "base": 0.288,
+      "amp": 0.4846
+    },
+    "e25": {
+      "base": 0.2978,
+      "amp": 0.4995
+    },
+    "e26": {
+      "base": 0.2391,
+      "amp": 0.3548
+    },
+    "e27": {
+      "base": 0.3251,
+      "amp": 0.5598
+    },
+    "e28": {
+      "base": 0.3264,
+      "amp": 0.578
+    },
+    "e29": {
+      "base": 0.27,
+      "amp": 0.4762
+    },
+    "e30": {
+      "base": 0.3099,
+      "amp": 0.5201
+    },
+    "e31": {
+      "base": 0.2632,
+      "amp": 0.4405
+    },
+    "e32": {
+      "base": 0.2761,
+      "amp": 0.4687
+    },
+    "e33": {
+      "base": 0.3106,
+      "amp": 0.5456
+    },
+    "e34": {
+      "base": 0.2865,
+      "amp": 0.4869
+    },
+    "e35": {
+      "base": 0.2244,
+      "amp": 0.3512
+    },
+    "e36": {
+      "base": 0.2496,
+      "amp": 0.4053
+    },
+    "e37": {
+      "base": 0.2881,
+      "amp": 0.4699
+    },
+    "e38": {
+      "base": 0.3187,
+      "amp": 0.5531
+    },
+    "e39": {
+      "base": 0.2775,
+      "amp": 0.4526
+    },
+    "e40": {
+      "base": 0.2605,
+      "amp": 0.4325
+    },
+    "e41": {
+      "base": 0.2354,
+      "amp": 0.3841
+    },
+    "e42": {
+      "base": 0.2424,
+      "amp": 0.3918
+    },
+    "e43": {
+      "base": 0.2059,
+      "amp": 0.3043
+    },
+    "e44": {
+      "base": 0.2352,
+      "amp": 0.3652
+    },
+    "e45": {
+      "base": 0.2586,
+      "amp": 0.4206
+    },
+    "e46": {
+      "base": 0.2633,
+      "amp": 0.4187
+    },
+    "e47": {
+      "base": 0.2611,
+      "amp": 0.4278
+    },
+    "e48": {
+      "base": 0.3402,
+      "amp": 0.6024
+    },
+    "e49": {
+      "base": 0.3182,
+      "amp": 0.5777
+    },
+    "e50": {
+      "base": 0.2938,
+      "amp": 0.5017
+    },
+    "e51": {
+      "base": 0.2815,
+      "amp": 0.4796
+    },
+    "e52": {
+      "base": 0.2315,
+      "amp": 0.3727
+    },
+    "e53": {
+      "base": 0.2653,
+      "amp": 0.4542
+    },
+    "e54": {
+      "base": 0.2721,
+      "amp": 0.4747
+    },
+    "e55": {
+      "base": 0.3076,
+      "amp": 0.5355
+    },
+    "e56": {
+      "base": 0.3308,
+      "amp": 0.5987
+    },
+    "e57": {
+      "base": 0.2357,
+      "amp": 0.3782
+    },
+    "e58": {
+      "base": 0.2289,
+      "amp": 0.3504
+    },
+    "e59": {
+      "base": 0.2095,
+      "amp": 0.3234
+    },
+    "e60": {
+      "base": 0.2729,
+      "amp": 0.4551
+    },
+    "e61": {
+      "base": 0.3148,
+      "amp": 0.5625
+    },
+    "e62": {
+      "base": 0.2632,
+      "amp": 0.4306
+    },
+    "e63": {
+      "base": 0.3309,
+      "amp": 0.5869
+    }
+  },
+  "training_seconds": 0.04,
+  "data": {
+    "start": "2026-12-01T09:00:00+08:00",
+    "end": "2026-12-08T08:00:00+08:00",
+    "hours": 168
+  }
+}

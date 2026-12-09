@@ -1,0 +1,185 @@
+{
+  "profiles": {
+    "wheelchair": {
+      "max_slope": 8.0,
+      "max_steps": 0,
+      "min_width": 0.9,
+      "slope_free": 2.0,
+      "slope_weight": 0.18,
+      "width_penalty": 1.45,
+      "step_penalty": 999.0,
+      "crossing_penalty": 1.05,
+      "crowd_penalty": 1.15,
+      "tactile_discount": 0.95,
+      "surface": {
+        "asphalt": 1.0,
+        "concrete": 1.0,
+        "paved": 1.02,
+        "brick": 1.12,
+        "stone": 1.25,
+        "cobble": 1.45,
+        "gravel": 1.6,
+        "lift": 0.15
+      },
+      "speed": 65.0
+    },
+    "low_vision": {
+      "max_slope": 14.0,
+      "max_steps": 40,
+      "min_width": 0.7,
+      "slope_free": 3.0,
+      "slope_weight": 0.06,
+      "width_penalty": 1.12,
+      "step_penalty": 6.0,
+      "crossing_penalty": 1.25,
+      "crowd_penalty": 1.1,
+      "tactile_discount": 0.85,
+      "surface": {
+        "asphalt": 1.0,
+        "concrete": 1.0,
+        "paved": 1.0,
+        "brick": 1.08,
+        "stone": 1.15,
+        "cobble": 1.25,
+        "gravel": 1.35,
+        "lift": 0.2
+      },
+      "speed": 55.0
+    }
+  },
+  "feature_names": [
+    "slope_excess",
+    "width_deficit",
+    "steps",
+    "surface_excess",
+    "crossing",
+    "crowd",
+    "tactile",
+    "slope_x_width",
+    "slope_x_surface"
+  ],
+  "fits": {
+    "wheelchair": {
+      "r2": 0.9946,
+      "coef": [
+        0.1858,
+        0.525,
+        -0.0,
+        1.0309,
+        0.0903,
+        0.2687,
+        -0.0939,
+        0.0633,
+        0.1989
+      ],
+      "samples": 600
+    },
+    "low_vision": {
+      "r2": 0.9965,
+      "coef": [
+        0.062,
+        0.4558,
+        0.1007,
+        1.0664,
+        0.3445,
+        0.1436,
+        -0.2326,
+        0.0319,
+        0.0557
+      ],
+      "samples": 600
+    }
+  },
+  "table": {
+    "wheelchair": {
+      "slope": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.18,
+        "4": 1.36,
+        "5": 1.54,
+        "6": 1.72,
+        "7": 1.9,
+        "8": 2.08,
+        "9": 2.26,
+        "10": 2.44,
+        "11": 2.62,
+        "12": 2.8,
+        "13": 2.98,
+        "14": 3.16,
+        "15": 3.34
+      },
+      "width": {
+        "0.7": 1.2,
+        "0.8": 1.16,
+        "0.9": 1.12,
+        "1.0": 1.08,
+        "1.1": 1.04,
+        "1.2": 1.0,
+        "1.4": 1.0,
+        "1.6": 1.0,
+        "2.0": 1.0
+      },
+      "steps": {
+        "0": 0.0,
+        "1": 999.0,
+        "3": 2997.0,
+        "5": 4995.0,
+        "8": 7992.0,
+        "12": 11988.0,
+        "20": 19980.0
+      }
+    },
+    "low_vision": {
+      "slope": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.06,
+        "5": 1.12,
+        "6": 1.18,
+        "7": 1.24,
+        "8": 1.3,
+        "9": 1.36,
+        "10": 1.42,
+        "11": 1.48,
+        "12": 1.54,
+        "13": 1.6,
+        "14": 1.66,
+        "15": 1.72
+      },
+      "width": {
+        "0.7": 1.2,
+        "0.8": 1.16,
+        "0.9": 1.12,
+        "1.0": 1.08,
+        "1.1": 1.04,
+        "1.2": 1.0,
+        "1.4": 1.0,
+        "1.6": 1.0,
+        "2.0": 1.0
+      },
+      "steps": {
+        "0": 0.0,
+        "1": 6.0,
+        "3": 18.0,
+        "5": 30.0,
+        "8": 48.0,
+        "12": 72.0,
+        "20": 120.0
+      }
+    }
+  },
+  "classes": [
+    "clear",
+    "stairs",
+    "construction",
+    "scooter",
+    "uneven",
+    "crowd"
+  ],
+  "formula": "cost = distance * surface * slope_factor * width_factor + steps * step_penalty + crossing + crowd - tactile_discount",
+  "generated_at": "2026-12-07T18:59:18Z"
+}

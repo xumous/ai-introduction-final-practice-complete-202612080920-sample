@@ -1,0 +1,6581 @@
+[
+  {
+    "id": "su_causeway",
+    "name_en": "Su Causeway (Spring Dawn)",
+    "name_zh": "苏堤春晓",
+    "category": "west_lake",
+    "district": "Xihu",
+    "lat": 30.2452,
+    "lng": 120.1405,
+    "duration_min": 90,
+    "price": 0,
+    "popularity": 0.95,
+    "crowd_base": 0.72,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "scenic",
+      "walking",
+      "photo",
+      "nature",
+      "couple"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "Walk the northern half in the early morning; benches are frequent and the path is flat.",
+    "tips_zh": "清晨走北段最舒适，沿途长椅多、路面平坦，适合老人慢走。",
+    "desc_en": "The three-kilometre causeway crosses West Lake with six bridges and ten scenic spots.",
+    "desc_zh": "三公里长堤横跨西湖，六桥烟柳，是西湖十景之首。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.4191,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5331,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6212,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6719,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6816,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6551,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6033,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5407,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4809,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4335,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4018,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3827,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3682,
+          "level": "moderate"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.4968,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6108,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6989,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7496,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7593,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7328,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.681,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6184,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5586,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5112,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4795,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4604,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.446,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5393,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6532,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7413,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.792,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.8018,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7752,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7234,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6608,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.601,
+          "level": "high"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5536,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5219,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.5029,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4884,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "quyuan_fenghe",
+    "name_en": "Quyuan Fenghe (Lotus Breeze)",
+    "name_zh": "曲院风荷",
+    "category": "west_lake",
+    "district": "Xihu",
+    "lat": 30.2505,
+    "lng": 120.135,
+    "duration_min": 60,
+    "price": 0,
+    "popularity": 0.82,
+    "crowd_base": 0.58,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "scenic",
+      "photo",
+      "nature",
+      "quiet",
+      "couple"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "Lotus season peaks in July; shaded paths make it a good midday rest stop.",
+    "tips_zh": "七月荷花最盛；林荫步道适合中午避晒休息。",
+    "desc_en": "Lotus ponds, pavilions and shaded walkways on the north-west shore of West Lake.",
+    "desc_zh": "西湖西北岸的荷塘与亭台，夏日风荷连绵。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.3803,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4943,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5823,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.633,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6428,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6162,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5645,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5018,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.442,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3946,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.363,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3439,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3294,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.458,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.572,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6601,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7108,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7205,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.694,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6422,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5796,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5198,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4724,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4407,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4216,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4071,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5004,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6144,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7025,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7532,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.763,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7364,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6846,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.622,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5622,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5148,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4831,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.464,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4496,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pinghu_qiuyue",
+    "name_en": "Pinghu Qiuyue (Autumn Moon)",
+    "name_zh": "平湖秋月",
+    "category": "west_lake",
+    "district": "Xihu",
+    "lat": 30.2535,
+    "lng": 120.141,
+    "duration_min": 45,
+    "price": 0,
+    "popularity": 0.78,
+    "crowd_base": 0.55,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "scenic",
+      "photo",
+      "quiet",
+      "night",
+      "couple"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "evening",
+    "tips_en": "Best after sunset when the lake reflects the moon; the terrace is step-free.",
+    "tips_zh": "日落后湖面映月最美，观景平台无台阶。",
+    "desc_en": "A lakeside terrace on the Bai Causeway famous for moonlit views.",
+    "desc_zh": "白堤旁的临湖平台，以秋夜月色闻名。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.372,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4859,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.574,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6247,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6345,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6079,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5561,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4935,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4337,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3863,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3546,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3356,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3211,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.4497,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5637,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6517,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7025,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7122,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6856,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6339,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5712,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5114,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.464,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4324,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4133,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3988,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.4921,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6061,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6942,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7449,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7546,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7281,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6763,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6137,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5539,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5065,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4748,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4557,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4412,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "broken_bridge",
+    "name_en": "Broken Bridge (Lingering Snow)",
+    "name_zh": "断桥残雪",
+    "category": "west_lake",
+    "district": "Xihu",
+    "lat": 30.2588,
+    "lng": 120.149,
+    "duration_min": 40,
+    "price": 0,
+    "popularity": 0.92,
+    "crowd_base": 0.76,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "scenic",
+      "photo",
+      "walking",
+      "couple"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "The bridge is busiest from 10:00 to 16:00; come before 09:00 for clean photos.",
+    "tips_zh": "上午10点到下午4点最拥挤，9点前到更容易拍照。",
+    "desc_en": "The white bridge at the north end of the Bai Causeway, linked to the legend of the White Snake.",
+    "desc_zh": "白堤北端的单孔石桥，白蛇传故事的发生地。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.4302,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5442,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6323,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.683,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6927,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6661,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6144,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5518,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4919,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4445,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4129,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3938,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3793,
+          "level": "moderate"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.5079,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6219,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.71,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7607,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7704,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7439,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6921,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6295,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5697,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5223,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4906,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4715,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.457,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5503,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6643,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7524,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.8031,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.8129,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7863,
+          "level": "very_high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7345,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6719,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.6121,
+          "level": "high"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5647,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.533,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.514,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4995,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "liulang_wenying",
+    "name_en": "Liulang Wenying (Orioles Singing)",
+    "name_zh": "柳浪闻莺",
+    "category": "west_lake",
+    "district": "Xihu",
+    "lat": 30.2405,
+    "lng": 120.159,
+    "duration_min": 50,
+    "price": 0,
+    "popularity": 0.7,
+    "crowd_base": 0.5,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "scenic",
+      "nature",
+      "quiet",
+      "walking",
+      "elderly"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "A quiet willow park with level paths and plenty of seats; ideal for elderly visitors.",
+    "tips_zh": "柳荫公园地势平坦、座椅充足，非常适合老人。",
+    "desc_en": "A lakeside park of weeping willows and birdsong on the south-east shore.",
+    "desc_zh": "西湖东南岸的柳树公园，鸟鸣阵阵、步道平缓。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.3581,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4721,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5602,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6109,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6206,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.594,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5423,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4797,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4198,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3724,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3408,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3217,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3072,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.4358,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5498,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6379,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6886,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6983,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6718,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.62,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5574,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4976,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4502,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4185,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3994,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3849,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.4782,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5922,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6803,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.731,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7408,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7142,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6624,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5998,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.54,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4926,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4609,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4419,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4274,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "huagang_guanyu",
+    "name_en": "Huagang Guanyu (Fish Viewing)",
+    "name_zh": "花港观鱼",
+    "category": "west_lake",
+    "district": "Xihu",
+    "lat": 30.23,
+    "lng": 120.14,
+    "duration_min": 55,
+    "price": 0,
+    "popularity": 0.8,
+    "crowd_base": 0.62,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "scenic",
+      "children",
+      "nature",
+      "photo",
+      "walking"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "afternoon",
+    "tips_en": "Feeding the koi is the highlight for children; arrive before 15:00.",
+    "tips_zh": "孩子最喜欢的环节是喂锦鲤，建议15点前到。",
+    "desc_en": "A garden park with koi ponds, peonies and a view of Su Causeway.",
+    "desc_zh": "以红鱼池、牡丹园和长堤景观闻名的湖畔公园。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.3914,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5053,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5934,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6441,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6539,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6273,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5756,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5129,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4531,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4057,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3741,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.355,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3405,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.4691,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5831,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6712,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7219,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7316,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.705,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6533,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5907,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5308,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4834,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4518,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4327,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4182,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5115,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6255,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7136,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7643,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.774,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7475,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6957,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6331,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5733,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5259,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4942,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4751,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4607,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "leifeng_pagoda",
+    "name_en": "Leifeng Pagoda (Evening Glow)",
+    "name_zh": "雷峰塔（雷峰夕照）",
+    "category": "pagoda",
+    "district": "Xihu",
+    "lat": 30.2315,
+    "lng": 120.147,
+    "duration_min": 80,
+    "price": 40,
+    "popularity": 0.93,
+    "crowd_base": 0.7,
+    "open": 8,
+    "close": 20,
+    "tags": [
+      "scenic",
+      "photo",
+      "history",
+      "couple",
+      "night"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "medium",
+    "indoor": true,
+    "best_time": "evening",
+    "tips_en": "An elevator reaches the top; go 90 minutes before sunset to see the lake glow.",
+    "tips_zh": "塔内有电梯直达顶层；日落前90分钟登塔最壮观。",
+    "desc_en": "A five-storey pagoda rebuilt over the ancient ruins, with panoramic lake views.",
+    "desc_zh": "重建于古塔遗址之上的五层宝塔，可俯瞰西湖全景。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.4156,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5296,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6177,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6684,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6781,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6516,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5998,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5372,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4774,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.43,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3983,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3792,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3647,
+          "level": "moderate"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.4933,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6073,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6954,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7461,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7559,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7293,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6775,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6149,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5551,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5077,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.476,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4569,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4425,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5358,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6497,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7378,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7885,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7983,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7717,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.72,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6573,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5975,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5501,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5185,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4994,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4849,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shuangfeng_chayun",
+    "name_en": "Shuangfeng Chayun (Twin Peaks)",
+    "name_zh": "双峰插云",
+    "category": "west_lake",
+    "district": "Xihu",
+    "lat": 30.245,
+    "lng": 120.117,
+    "duration_min": 45,
+    "price": 0,
+    "popularity": 0.55,
+    "crowd_base": 0.32,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "scenic",
+      "quiet",
+      "nature",
+      "photo"
+    ],
+    "wheelchair": false,
+    "elderly": false,
+    "children": true,
+    "intensity": "medium",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "A short uphill walk; the viewpoint is quieter than the lakeside spots.",
+    "tips_zh": "需要短程上坡，观景点比湖边安静很多。",
+    "desc_en": "A viewpoint between the northern and southern peaks, often wrapped in mist.",
+    "desc_zh": "南北高峰之间的观景点，云雾缭绕时最有意境。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.3082,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4222,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5102,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5609,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5707,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5441,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4924,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4297,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3699,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3225,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2909,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2718,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2573,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.3859,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4999,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.588,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6387,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6484,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6219,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5701,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5075,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4477,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4002,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3686,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3495,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.335,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.4283,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5423,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6304,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6811,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6909,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6643,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6125,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5499,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4901,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4427,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.411,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3919,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3775,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nanping_wanzhong",
+    "name_en": "Nanping Evening Bell (Jingci Temple)",
+    "name_zh": "南屏晚钟（净慈寺）",
+    "category": "temple",
+    "district": "Xihu",
+    "lat": 30.231,
+    "lng": 120.152,
+    "duration_min": 60,
+    "price": 10,
+    "popularity": 0.66,
+    "crowd_base": 0.45,
+    "open": 7,
+    "close": 17,
+    "tags": [
+      "culture",
+      "history",
+      "quiet",
+      "elderly",
+      "temple"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": true,
+    "best_time": "afternoon",
+    "tips_en": "The evening bell rings around 16:00; courtyards are flat and shaded.",
+    "tips_zh": "傍晚16点左右敲钟，院落平坦且有树荫。",
+    "desc_en": "A Zen temple at the foot of Nanping Hill, famous for its evening bell.",
+    "desc_zh": "南屏山麓的禅寺，以“南屏晚钟”闻名。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.3853,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4993,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5874,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6381,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6478,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6213,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5695,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5069,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4471,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3997,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.368,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3489,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3345,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.463,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.577,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6651,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7158,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7256,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.699,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6472,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5846,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5248,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4774,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4457,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4267,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4122,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5055,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6195,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7075,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7582,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.768,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7414,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6897,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.627,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5672,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5198,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4882,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4691,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4546,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "santan_yinyue",
+    "name_en": "Three Pools Mirroring the Moon",
+    "name_zh": "三潭印月",
+    "category": "west_lake",
+    "district": "Xihu",
+    "lat": 30.244,
+    "lng": 120.144,
+    "duration_min": 90,
+    "price": 55,
+    "popularity": 0.88,
+    "crowd_base": 0.6,
+    "open": 8,
+    "close": 17,
+    "tags": [
+      "scenic",
+      "boat",
+      "photo",
+      "couple",
+      "children"
+    ],
+    "wheelchair": false,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "Reached by boat; the island paths are level but boarding needs a short step.",
+    "tips_zh": "需乘船上岛，岛上平缓，但登船有一小段台阶。",
+    "desc_en": "An island in West Lake with three stone pagodas and a moonlit reflection.",
+    "desc_zh": "西湖中的小瀛洲，三座石塔与月影相映成趣。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.3858,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4998,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5879,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6386,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6483,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6218,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.57,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5074,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4476,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4002,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3685,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3494,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.335,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.4635,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5775,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6656,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7163,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7261,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6995,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6477,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5851,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5253,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4779,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4462,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4272,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4127,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.506,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.62,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.708,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7588,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7685,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7419,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6902,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6275,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5677,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5203,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4887,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4696,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4551,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lingyin_temple",
+    "name_en": "Lingyin Temple",
+    "name_zh": "灵隐寺",
+    "category": "temple",
+    "district": "Xihu",
+    "lat": 30.241,
+    "lng": 120.101,
+    "duration_min": 120,
+    "price": 75,
+    "popularity": 0.96,
+    "crowd_base": 0.78,
+    "open": 6.5,
+    "close": 18,
+    "tags": [
+      "culture",
+      "history",
+      "temple",
+      "photo",
+      "elderly"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "medium",
+    "indoor": true,
+    "best_time": "morning",
+    "tips_en": "Arrive at opening (06:30) to avoid tour groups; the main halls are step-free.",
+    "tips_zh": "开门（6:30）即到可避开旅行团，主殿区域无台阶。",
+    "desc_en": "One of China's most important Buddhist temples, founded in 328 CE.",
+    "desc_zh": "中国最重要的佛教寺院之一，始建于东晋咸和元年。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.4768,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5908,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6789,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7296,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7394,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7128,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.661,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5984,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5386,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4912,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4595,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4404,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.426,
+          "level": "moderate"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.5546,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6685,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7566,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.8073,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.8171,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7905,
+          "level": "very_high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7387,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6761,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.6163,
+          "level": "high"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5689,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5372,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.5182,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.5037,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.597,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.711,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7991,
+          "level": "very_high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.8498,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.8595,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.8329,
+          "level": "very_high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7812,
+          "level": "very_high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.7186,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.6587,
+          "level": "high"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.6113,
+          "level": "high"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5797,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.5606,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.5461,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "songcheng",
+    "name_en": "Songcheng Theme Park",
+    "name_zh": "宋城",
+    "category": "theme_park",
+    "district": "Zhijiang",
+    "lat": 30.169,
+    "lng": 120.094,
+    "duration_min": 180,
+    "price": 320,
+    "popularity": 0.9,
+    "crowd_base": 0.68,
+    "open": 9,
+    "close": 21.5,
+    "tags": [
+      "children",
+      "show",
+      "culture",
+      "family",
+      "night"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "medium",
+    "indoor": false,
+    "best_time": "afternoon",
+    "tips_en": "The Romance of Song Dynasty show is the highlight; book the 19:00 slot and arrive 30 minutes early.",
+    "tips_zh": "《宋城千古情》是核心演出，建议预订19点场并提前30分钟入场。",
+    "desc_en": "A Song-dynasty themed park with street shows and a large indoor theatre.",
+    "desc_zh": "以南宋文化为主题的乐园，含大型室内演出《宋城千古情》。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.4777,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5917,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6798,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7305,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7402,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7137,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6619,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5993,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5395,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4921,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4604,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4413,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4268,
+          "level": "moderate"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.5554,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6694,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7575,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.8082,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.8179,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7914,
+          "level": "very_high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7396,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.677,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.6172,
+          "level": "high"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5698,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5381,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.519,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.5046,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5979,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.7118,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7999,
+          "level": "very_high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.8506,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.8604,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.8338,
+          "level": "very_high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.782,
+          "level": "very_high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.7194,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.6596,
+          "level": "high"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.6122,
+          "level": "high"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5805,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.5615,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.547,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "xixi_wetland",
+    "name_en": "Xixi National Wetland Park",
+    "name_zh": "西溪湿地",
+    "category": "wetland",
+    "district": "Xihu",
+    "lat": 30.267,
+    "lng": 120.07,
+    "duration_min": 150,
+    "price": 80,
+    "popularity": 0.84,
+    "crowd_base": 0.5,
+    "open": 7.5,
+    "close": 17.5,
+    "tags": [
+      "nature",
+      "quiet",
+      "boat",
+      "children",
+      "photo"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "The electric boat saves walking; the eastern zone is the easiest loop for families.",
+    "tips_zh": "电瓶船可省去大量步行，东区环线最适合家庭。",
+    "desc_en": "A network of waterways, reed beds and villages, best explored by boat.",
+    "desc_zh": "河港交错、芦荡成片的城市湿地，乘船游览最佳。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2906,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4046,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4927,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5434,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5531,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5265,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4748,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4122,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3523,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3049,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2733,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2542,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2397,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.3683,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4823,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5704,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6211,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6308,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6043,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5525,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4899,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4301,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3827,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.351,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3319,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3174,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.4107,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5247,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6128,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6635,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6733,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6467,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5949,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5323,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4725,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4251,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3934,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3744,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3599,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hefang_street",
+    "name_en": "Hefang Street",
+    "name_zh": "河坊街",
+    "category": "street",
+    "district": "Shangcheng",
+    "lat": 30.242,
+    "lng": 120.17,
+    "duration_min": 75,
+    "price": 0,
+    "popularity": 0.85,
+    "crowd_base": 0.8,
+    "open": 9,
+    "close": 22,
+    "tags": [
+      "food",
+      "shopping",
+      "history",
+      "night",
+      "family"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "evening",
+    "tips_en": "Come after 17:30 for lanterns and snacks; the street is flat but crowded at weekends.",
+    "tips_zh": "17:30后灯笼亮起、小吃齐全；街道平坦但周末人多。",
+    "desc_en": "A restored Qing-era shopping street with snacks, silk and traditional pharmacies.",
+    "desc_zh": "清河坊历史街区，集小吃、丝绸与老字号于一体。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.4534,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5673,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6554,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7061,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7159,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6893,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6375,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5749,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5151,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4677,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.436,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.417,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4025,
+          "level": "moderate"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.5311,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6451,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7332,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7839,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7936,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.767,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7153,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6526,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5928,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5454,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5138,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4947,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4802,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5735,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6875,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7756,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.8263,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.836,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.8095,
+          "level": "very_high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7577,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6951,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.6353,
+          "level": "high"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5879,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5562,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.5371,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.5226,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "longjing_village",
+    "name_en": "Longjing Tea Village",
+    "name_zh": "龙井村",
+    "category": "tea",
+    "district": "Xihu",
+    "lat": 30.221,
+    "lng": 120.106,
+    "duration_min": 100,
+    "price": 0,
+    "popularity": 0.72,
+    "crowd_base": 0.38,
+    "open": 8,
+    "close": 18,
+    "tags": [
+      "tea",
+      "nature",
+      "quiet",
+      "culture",
+      "couple"
+    ],
+    "wheelchair": false,
+    "elderly": false,
+    "children": true,
+    "intensity": "medium",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "Tea houses charge by the cup; ask for a tasting before buying. Paths are sloped.",
+    "tips_zh": "茶馆按杯计价，先品后买；村内道路有坡度。",
+    "desc_en": "Terraced tea fields and farmhouses producing West Lake Longjing tea.",
+    "desc_zh": "层层茶田与农家小院，是西湖龙井的核心产区。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2142,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3282,
+          "level": "low"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4163,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.467,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.4767,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.4501,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.3984,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3358,
+          "level": "low"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.2759,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2285,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.1969,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.1778,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.1633,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.2919,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4059,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.494,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5447,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5544,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5279,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4761,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4135,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3537,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3063,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2746,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2555,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.241,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3343,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4483,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5364,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5871,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5969,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5703,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5185,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4559,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3961,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3487,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.317,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.298,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2835,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "grand_canal",
+    "name_en": "Grand Canal (Gongchen Bridge)",
+    "name_zh": "京杭大运河（拱宸桥）",
+    "category": "canal",
+    "district": "Gongshu",
+    "lat": 30.32,
+    "lng": 120.145,
+    "duration_min": 75,
+    "price": 0,
+    "popularity": 0.68,
+    "crowd_base": 0.42,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "history",
+      "walking",
+      "photo",
+      "quiet",
+      "couple"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "evening",
+    "tips_en": "The riverside promenade is flat; night cruises leave from the Wulinmen wharf.",
+    "tips_zh": "运河边步道平坦；夜游船从武林门码头出发。",
+    "desc_en": "The southern end of the UNESCO-listed Grand Canal, with the historic Gongchen Bridge.",
+    "desc_zh": "世界文化遗产京杭大运河的南端，拱宸桥横跨两岸。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2518,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3658,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4539,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5046,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5143,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.4878,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.436,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3734,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3136,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2662,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2345,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2154,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2009,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.3295,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4435,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5316,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5823,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.592,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5655,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5137,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4511,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3913,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3439,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3122,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2931,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2787,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.372,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4859,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.574,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6247,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6345,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6079,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5561,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4935,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4337,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3863,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3546,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3356,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3211,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "liangzhu",
+    "name_en": "Liangzhu Ancient City Ruins",
+    "name_zh": "良渚古城遗址公园",
+    "category": "historic",
+    "district": "Yuhang",
+    "lat": 30.393,
+    "lng": 120.003,
+    "duration_min": 150,
+    "price": 60,
+    "popularity": 0.62,
+    "crowd_base": 0.3,
+    "open": 9,
+    "close": 17,
+    "tags": [
+      "history",
+      "culture",
+      "children",
+      "quiet",
+      "museum"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "Shuttle buses connect the gates; bring sun protection as shade is limited.",
+    "tips_zh": "园区有接驳车，遮阴较少，注意防晒。",
+    "desc_en": "The 5,000-year-old Liangzhu city site, a UNESCO World Heritage property.",
+    "desc_zh": "距今约五千年的良渚古城遗址，世界文化遗产。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2102,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3242,
+          "level": "low"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4123,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.463,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.4727,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.4462,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.3944,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3318,
+          "level": "low"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.272,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2246,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.1929,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.1738,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.1593,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.2879,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4019,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.49,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5407,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5504,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5239,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4721,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4095,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3497,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3023,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2706,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2515,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2371,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3304,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4443,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5324,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5831,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5929,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5663,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5146,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4519,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3921,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3447,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.313,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.294,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2795,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "xianghu_lake",
+    "name_en": "Xianghu Lake",
+    "name_zh": "湘湖",
+    "category": "lake",
+    "district": "Xiaoshan",
+    "lat": 30.15,
+    "lng": 120.23,
+    "duration_min": 120,
+    "price": 0,
+    "popularity": 0.6,
+    "crowd_base": 0.32,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "nature",
+      "quiet",
+      "walking",
+      "children",
+      "photo"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "A quiet alternative to West Lake with flat lakeside paths and few crowds.",
+    "tips_zh": "西湖之外的安静选择，环湖步道平坦、人流较少。",
+    "desc_en": "A scenic lake in Xiaoshan with bridges, wetlands and the Kuahuqiao site.",
+    "desc_zh": "萧山的山水湖泊，有跨湖桥遗址与湿地景观。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2161,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3301,
+          "level": "low"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4182,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.4689,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.4787,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.4521,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4003,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3377,
+          "level": "low"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.2779,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2305,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.1988,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.1797,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.1653,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.2938,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4078,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4959,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5466,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5564,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5298,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.478,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4154,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3556,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3082,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2765,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2575,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.243,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3363,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4503,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5384,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5891,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5988,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5722,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5205,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4578,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.398,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3506,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.319,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2999,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2854,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jiuxi",
+    "name_en": "Jiuxi Streams (Misty Trees)",
+    "name_zh": "九溪烟树",
+    "category": "nature",
+    "district": "Xihu",
+    "lat": 30.2,
+    "lng": 120.11,
+    "duration_min": 110,
+    "price": 0,
+    "popularity": 0.7,
+    "crowd_base": 0.34,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "nature",
+      "walking",
+      "quiet",
+      "photo",
+      "couple"
+    ],
+    "wheelchair": false,
+    "elderly": false,
+    "children": true,
+    "intensity": "high",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "A stream-side trail with stepping stones; not suitable for wheelchairs or frail walkers.",
+    "tips_zh": "溪边步道有汀步石，不适合轮椅与行动不便者。",
+    "desc_en": "Nine streams converge in a wooded valley, misty after rain.",
+    "desc_zh": "九条溪流汇入山谷，雨后烟雾迷蒙。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2249,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3389,
+          "level": "low"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.427,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.4777,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.4875,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.4609,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4091,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3465,
+          "level": "low"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.2867,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2393,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2076,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.1886,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.1741,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.3027,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4166,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5047,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5554,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5652,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5386,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4869,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4242,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3644,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.317,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2854,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2663,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2518,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3451,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4591,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5472,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5979,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6076,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5811,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5293,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4667,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4069,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3595,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3278,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3087,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2942,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "liuhe_pagoda",
+    "name_en": "Liuhe Pagoda",
+    "name_zh": "六和塔",
+    "category": "pagoda",
+    "district": "Xihu",
+    "lat": 30.199,
+    "lng": 120.129,
+    "duration_min": 70,
+    "price": 20,
+    "popularity": 0.64,
+    "crowd_base": 0.36,
+    "open": 8,
+    "close": 17.5,
+    "tags": [
+      "history",
+      "photo",
+      "culture",
+      "quiet",
+      "elderly"
+    ],
+    "wheelchair": false,
+    "elderly": true,
+    "children": true,
+    "intensity": "medium",
+    "indoor": true,
+    "best_time": "afternoon",
+    "tips_en": "The pagoda stairs are steep; the riverside garden below is flat and free to walk.",
+    "tips_zh": "塔内台阶较陡；塔下江边园林平坦，可免费散步。",
+    "desc_en": "A Song-dynasty brick-and-wood pagoda overlooking the Qiantang River.",
+    "desc_zh": "钱塘江畔的宋代砖木古塔，登塔可望江。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.3213,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4353,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5234,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5741,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5838,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5573,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5055,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4429,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3831,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3357,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.304,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2849,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2705,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.399,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.513,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6011,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6518,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6616,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.635,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5832,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5206,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4608,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4134,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3817,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3627,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3482,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.4415,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5555,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6435,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6943,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.704,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6774,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6257,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.563,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5032,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4558,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4242,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4051,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3906,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zhejiang_museum",
+    "name_en": "Zhejiang Provincial Museum",
+    "name_zh": "浙江省博物馆（孤山馆区）",
+    "category": "museum",
+    "district": "Xihu",
+    "lat": 30.253,
+    "lng": 120.136,
+    "duration_min": 100,
+    "price": 0,
+    "popularity": 0.7,
+    "crowd_base": 0.4,
+    "open": 9,
+    "close": 17,
+    "tags": [
+      "museum",
+      "culture",
+      "history",
+      "indoor",
+      "children",
+      "elderly"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": true,
+    "best_time": "afternoon",
+    "tips_en": "Free entry with reservation; excellent rainy-day option with lifts and seating.",
+    "tips_zh": "免费预约入馆，有电梯与休息区，是雨天的最佳选择。",
+    "desc_en": "Zhejiang's flagship museum on Gushan Island, strong in celadon and calligraphy.",
+    "desc_zh": "孤山之上的省级博物馆，青瓷与书画藏品丰富。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2751,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3891,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4772,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5279,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5377,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5111,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4593,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3967,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3369,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2895,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2578,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2388,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2243,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.3529,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4668,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5549,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6056,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6154,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5888,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5371,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4744,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4146,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3672,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3356,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3165,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.302,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3953,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5093,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5974,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6481,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6578,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6313,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5795,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5169,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4571,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4097,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.378,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3589,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3444,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "china_academy",
+    "name_en": "China Academy of Art (Nanshan)",
+    "name_zh": "中国美术学院（南山校区）",
+    "category": "museum",
+    "district": "Shangcheng",
+    "lat": 30.231,
+    "lng": 120.155,
+    "duration_min": 60,
+    "price": 0,
+    "popularity": 0.58,
+    "crowd_base": 0.3,
+    "open": 9,
+    "close": 17,
+    "tags": [
+      "culture",
+      "photo",
+      "quiet",
+      "couple",
+      "indoor"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": true,
+    "best_time": "afternoon",
+    "tips_en": "Exhibitions change each term; check the open studios along Nanshan Road.",
+    "tips_zh": "展览每学期轮换，南山路沿线的开放工作室值得一看。",
+    "desc_en": "A leading art school beside West Lake with rotating free exhibitions.",
+    "desc_zh": "西湖畔的顶尖美术院校，常设免费展览。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2474,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3614,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4495,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5002,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5099,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.4834,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4316,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.369,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3092,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2618,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2301,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.211,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.1965,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.3251,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4391,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5272,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5779,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5877,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5611,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5093,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4467,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3869,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3395,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3078,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2888,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2743,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3676,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4815,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5696,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6203,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6301,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6035,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5518,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4891,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4293,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3819,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3503,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3312,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3167,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "song_imperial_street",
+    "name_en": "Southern Song Imperial Street",
+    "name_zh": "南宋御街",
+    "category": "street",
+    "district": "Shangcheng",
+    "lat": 30.244,
+    "lng": 120.169,
+    "duration_min": 60,
+    "price": 0,
+    "popularity": 0.74,
+    "crowd_base": 0.66,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "history",
+      "walking",
+      "food",
+      "photo",
+      "family"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "evening",
+    "tips_en": "The paved pedestrian street connects to Hefang Street; combine them in one walk.",
+    "tips_zh": "石板步行街与河坊街相连，可安排在一起逛。",
+    "desc_en": "The ancient imperial avenue of the Southern Song capital, now a pedestrian street.",
+    "desc_zh": "南宋都城的中轴御道，如今是步行商业街。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.4145,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5285,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6166,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6673,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6771,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6505,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5987,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5361,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4763,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4289,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3972,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3782,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3637,
+          "level": "moderate"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.4923,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6062,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6943,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.745,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7548,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7282,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6764,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6138,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.554,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5066,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4749,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4559,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4414,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5347,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6487,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7368,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.7875,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7972,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7706,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7189,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6563,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5965,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.549,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5174,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4983,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4838,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qiantang_river",
+    "name_en": "Qiantang River Promenade",
+    "name_zh": "钱塘江（之江路观潮）",
+    "category": "river",
+    "district": "Zhijiang",
+    "lat": 30.2,
+    "lng": 120.2,
+    "duration_min": 60,
+    "price": 0,
+    "popularity": 0.62,
+    "crowd_base": 0.35,
+    "open": 0,
+    "close": 24,
+    "tags": [
+      "scenic",
+      "walking",
+      "night",
+      "photo",
+      "couple"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "evening",
+    "tips_en": "The tidal bore appears around the 18th day of the lunar month; stay behind the railings.",
+    "tips_zh": "农历十八前后可观潮，务必站在护栏内。",
+    "desc_en": "A broad riverside promenade with skyline views and the famous tidal bore.",
+    "desc_zh": "宽阔的江畔步道，可看城市天际线与钱塘潮。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.22,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.334,
+          "level": "low"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4221,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.4728,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.4826,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.456,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4042,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3416,
+          "level": "low"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.2818,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2344,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2027,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.1837,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.1692,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.2978,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4117,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4998,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5505,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5603,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5337,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.482,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4193,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3595,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3121,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2805,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2614,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2469,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3402,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4542,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5423,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.593,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6027,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5762,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5244,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4618,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.402,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3546,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3229,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3038,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2893,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qiandao_lake",
+    "name_en": "Qiandao Lake",
+    "name_zh": "千岛湖",
+    "category": "lake",
+    "district": "Chun'an",
+    "lat": 29.6,
+    "lng": 119.02,
+    "duration_min": 240,
+    "price": 130,
+    "popularity": 0.75,
+    "crowd_base": 0.45,
+    "open": 8,
+    "close": 17,
+    "tags": [
+      "nature",
+      "boat",
+      "photo",
+      "children",
+      "quiet"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "medium",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "About 2.5 hours by car from downtown; only practical for trips of three days or more.",
+    "tips_zh": "距市区约2.5小时车程，仅适合三天以上的行程。",
+    "desc_en": "An archipelago of over a thousand islands in clean blue water.",
+    "desc_zh": "碧水之上千余座岛屿组成的湖泊景区。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2522,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3662,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4542,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.505,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5147,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.4881,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4364,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3737,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3139,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2665,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2349,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2158,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2013,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.3299,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4439,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.532,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5827,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5924,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5659,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5141,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4515,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3917,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3443,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3126,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2935,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.279,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3723,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4863,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5744,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6251,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6349,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6083,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5565,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4939,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4341,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3867,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.355,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.336,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3215,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tangqi_town",
+    "name_en": "Tangqi Ancient Town",
+    "name_zh": "塘栖古镇",
+    "category": "historic",
+    "district": "Linping",
+    "lat": 30.43,
+    "lng": 120.19,
+    "duration_min": 120,
+    "price": 0,
+    "popularity": 0.55,
+    "crowd_base": 0.4,
+    "open": 0,
+    "close": 22,
+    "tags": [
+      "history",
+      "food",
+      "walking",
+      "quiet",
+      "family"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "The seven-arch Guangji Bridge and canal-side snack street are the highlights.",
+    "tips_zh": "七孔广济桥与运河边的小吃街是亮点。",
+    "desc_en": "A canal town north of Hangzhou known for its Ming-Qing bridge and local cakes.",
+    "desc_zh": "杭州北部的运河古镇，以广济桥与糕点闻名。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2379,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3519,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.44,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.4907,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5005,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.4739,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4221,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3595,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.2997,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2523,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2206,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2016,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.1871,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.3157,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4296,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5177,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5684,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.5782,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5516,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4998,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4372,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3774,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.33,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2983,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2793,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2648,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3581,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4721,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5602,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6109,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6206,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.594,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5423,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4797,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4198,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3724,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3408,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3217,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3072,
+          "level": "low"
+        }
+      ]
+    }
+  },
+  {
+    "id": "wulin_night_market",
+    "name_en": "Wulin Night Market",
+    "name_zh": "武林夜市",
+    "category": "street",
+    "district": "Gongshu",
+    "lat": 30.272,
+    "lng": 120.163,
+    "duration_min": 60,
+    "price": 0,
+    "popularity": 0.66,
+    "crowd_base": 0.75,
+    "open": 17,
+    "close": 23,
+    "tags": [
+      "food",
+      "shopping",
+      "night",
+      "family",
+      "couple"
+    ],
+    "wheelchair": true,
+    "elderly": true,
+    "children": true,
+    "intensity": "low",
+    "indoor": false,
+    "best_time": "evening",
+    "tips_en": "Busiest from 19:00 to 21:00; go early for a seat at the snack stalls.",
+    "tips_zh": "19点到21点最挤，早点去才有小吃摊座位。",
+    "desc_en": "A lively downtown night market with street food and handicrafts.",
+    "desc_zh": "市中心热闹的夜市，小吃与手工艺品云集。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.4395,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.5535,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.6416,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6923,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.702,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.6754,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.6237,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.5611,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.5013,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.4538,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4222,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4031,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.3886,
+          "level": "moderate"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.5172,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6312,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7193,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.77,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.7797,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7532,
+          "level": "high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7014,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6388,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.579,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.5316,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.4999,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.4808,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.4663,
+          "level": "moderate"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.5596,
+          "level": "moderate"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.6736,
+          "level": "high"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.7617,
+          "level": "high"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.8124,
+          "level": "very_high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.8222,
+          "level": "very_high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.7956,
+          "level": "very_high"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.7438,
+          "level": "high"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.6812,
+          "level": "high"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.6214,
+          "level": "high"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.574,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.5423,
+          "level": "moderate"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.5233,
+          "level": "moderate"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.5088,
+          "level": "moderate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hupao_spring",
+    "name_en": "Hupao Dreaming of the Tiger Spring",
+    "name_zh": "虎跑梦泉",
+    "category": "nature",
+    "district": "Xihu",
+    "lat": 30.208,
+    "lng": 120.126,
+    "duration_min": 70,
+    "price": 15,
+    "popularity": 0.6,
+    "crowd_base": 0.35,
+    "open": 6,
+    "close": 18,
+    "tags": [
+      "nature",
+      "quiet",
+      "tea",
+      "elderly",
+      "photo"
+    ],
+    "wheelchair": false,
+    "elderly": true,
+    "children": true,
+    "intensity": "medium",
+    "indoor": false,
+    "best_time": "morning",
+    "tips_en": "Bring a bottle for the spring water; the path has gentle slopes and many steps at the top.",
+    "tips_zh": "可带瓶子接泉水；步道缓坡，顶部台阶较多。",
+    "desc_en": "A wooded spring park where locals collect water for Longjing tea.",
+    "desc_zh": "林木葱郁的泉园，当地人常来取水泡龙井。",
+    "crowd_curves": {
+      "weekday": [
+        {
+          "hour": 8,
+          "crowd": 0.2277,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.3417,
+          "level": "low"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.4298,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.4805,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.4902,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.4637,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4119,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.3493,
+          "level": "low"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.2895,
+          "level": "low"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.2421,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2104,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.1913,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.1769,
+          "level": "low"
+        }
+      ],
+      "weekend": [
+        {
+          "hour": 8,
+          "crowd": 0.3054,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4194,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5075,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.5582,
+          "level": "moderate"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.568,
+          "level": "moderate"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5414,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.4896,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.427,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.3672,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3198,
+          "level": "low"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.2881,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.2691,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.2546,
+          "level": "low"
+        }
+      ],
+      "holiday": [
+        {
+          "hour": 8,
+          "crowd": 0.3479,
+          "level": "low"
+        },
+        {
+          "hour": 9,
+          "crowd": 0.4619,
+          "level": "moderate"
+        },
+        {
+          "hour": 10,
+          "crowd": 0.5499,
+          "level": "moderate"
+        },
+        {
+          "hour": 11,
+          "crowd": 0.6007,
+          "level": "high"
+        },
+        {
+          "hour": 12,
+          "crowd": 0.6104,
+          "level": "high"
+        },
+        {
+          "hour": 13,
+          "crowd": 0.5838,
+          "level": "moderate"
+        },
+        {
+          "hour": 14,
+          "crowd": 0.5321,
+          "level": "moderate"
+        },
+        {
+          "hour": 15,
+          "crowd": 0.4694,
+          "level": "moderate"
+        },
+        {
+          "hour": 16,
+          "crowd": 0.4096,
+          "level": "moderate"
+        },
+        {
+          "hour": 17,
+          "crowd": 0.3622,
+          "level": "moderate"
+        },
+        {
+          "hour": 18,
+          "crowd": 0.3306,
+          "level": "low"
+        },
+        {
+          "hour": 19,
+          "crowd": 0.3115,
+          "level": "low"
+        },
+        {
+          "hour": 20,
+          "crowd": 0.297,
+          "level": "low"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "num": 11,
+  "folder": "11_HangzhouPlanner",
+  "app_name": "HangzhouPlanner",
+  "app_id": "hangzhou_planner",
+  "title_en": "Hangzhou Journey Designer",
+  "title_zh": "杭州文旅规划师",
+  "tagline_en": "Plans elder-friendly or family-friendly West Lake itineraries that avoid crowds.",
+  "tagline_zh": "为“带老人游西湖”“亲子游宋城”等需求规划避峰最优路线与图文行程单。",
+  "port": 47121,
+  "accent": "#C2410C",
+  "brand": "HP",
+  "domain": "travel",
+  "default_view": "planner",
+  "summary_en": "A constraint-aware itinerary planner. A* and 2-opt optimize the route, a regression model predicts crowd levels by hour, and a generator writes a rich day plan with maps, tips, and citations from the attraction database.",
+  "summary_zh": "带约束的行程规划器：A* 与 2-opt 优化路线，回归模型预测各时段拥挤度，生成器结合景点数据库输出图文并茂的一日行程与贴士。",
+  "features_en": [
+    "Preference and mobility constraints",
+    "A* + 2-opt route optimization",
+    "Hourly crowd prediction",
+    "Timed itinerary with map",
+    "Budget and duration estimate",
+    "Shareable/printable plan"
+  ],
+  "features_zh": [
+    "偏好与行动能力约束",
+    "A* + 2-opt 路线优化",
+    "分时段拥挤度预测",
+    "带地图的时间轴行程",
+    "预算与时长估算",
+    "可分享/打印行程单"
+  ],
+  "ai_methods": [
+    "A* heuristic search",
+    "2-opt local search",
+    "Ridge Regression for crowd prediction",
+    "Constraint satisfaction",
+    "Template + retrieval itinerary generation"
+  ]
+}

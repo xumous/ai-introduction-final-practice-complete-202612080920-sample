@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- index.html —— Travel Translator 单页应用入口。所有资源本地化，离线可用。 -->
+<html data-theme="dark" lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <!-- 移动端适配 -->
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <!-- 页面标题（app.js 会再次更新） -->
+    <title>Travel Translator</title>
+    <!-- 站点图标 -->
+    <link href="/favicon.ico" rel="icon"/>
+    <!-- 共用设计系统 -->
+    <link href="/static/base.css" rel="stylesheet"/>
+    <!-- 项目专属样式 -->
+    <link href="/static/style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- Vue 挂载点 -->
+<div id="app">
+    <!-- 首屏占位 -->
+    <div style="min-height:100vh;display:grid;place-items:center;color:#8fa1ba;font-family:Segoe UI,sans-serif">
+        Loading…
+    </div>
+</div>
+<!-- Vue 3 生产版（本地） -->
+<script src="/static/vue.global.prod.js"></script>
+<!-- 共用工具库 -->
+<script src="/static/ui.js"></script>
+<!-- 项目逻辑 -->
+<script src="/static/app.js"></script>
+</body>
+</html>

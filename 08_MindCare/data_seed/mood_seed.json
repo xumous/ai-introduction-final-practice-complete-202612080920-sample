@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "note": "Demo mood history for the demo account. days_ago is relative to the first startup, so the trend chart always has recent points.",
+  "entries": [
+    {
+      "days_ago": 20,
+      "mood": 3,
+      "anxiety": 8,
+      "sleep": 5.0,
+      "tags": [
+        "academic",
+        "sleep"
+      ],
+      "note": "Deadline week. 截止日期周，睡得很浅。"
+    },
+    {
+      "days_ago": 18,
+      "mood": 4,
+      "anxiety": 7,
+      "sleep": 5.5,
+      "tags": [
+        "academic"
+      ],
+      "note": "Busy but manageable. 忙，但还撑得住。"
+    },
+    {
+      "days_ago": 17,
+      "mood": 4,
+      "anxiety": 7,
+      "sleep": 6.0,
+      "tags": [
+        "sleep",
+        "anxiety"
+      ],
+      "note": "Woke up at 3 a.m. 凌晨三点醒了。"
+    },
+    {
+      "days_ago": 15,
+      "mood": 5,
+      "anxiety": 6,
+      "sleep": 6.5,
+      "tags": [
+        "general"
+      ],
+      "note": "A short walk helped. 散步有点用。"
+    },
+    {
+      "days_ago": 14,
+      "mood": 5,
+      "anxiety": 6,
+      "sleep": 6.5,
+      "tags": [
+        "academic"
+      ],
+      "note": "Finished one task. 完成了一件任务。"
+    },
+    {
+      "days_ago": 12,
+      "mood": 4,
+      "anxiety": 7,
+      "sleep": 6.0,
+      "tags": [
+        "relationships"
+      ],
+      "note": "Argument with a friend. 和朋友吵了一架。"
+    },
+    {
+      "days_ago": 11,
+      "mood": 5,
+      "anxiety": 6,
+      "sleep": 7.0,
+      "tags": [
+        "relationships"
+      ],
+      "note": "Talked it through. 后来聊开了。"
+    },
+    {
+      "days_ago": 9,
+      "mood": 6,
+      "anxiety": 5,
+      "sleep": 7.0,
+      "tags": [
+        "general"
+      ],
+      "note": "Slept better. 睡得好一些。"
+    },
+    {
+      "days_ago": 8,
+      "mood": 6,
+      "anxiety": 5,
+      "sleep": 7.5,
+      "tags": [
+        "academic"
+      ],
+      "note": "Presentation went okay. 汇报还行。"
+    },
+    {
+      "days_ago": 6,
+      "mood": 7,
+      "anxiety": 4,
+      "sleep": 7.5,
+      "tags": [
+        "general"
+      ],
+      "note": "Calmer afternoon. 下午比较平静。"
+    },
+    {
+      "days_ago": 5,
+      "mood": 6,
+      "anxiety": 5,
+      "sleep": 7.0,
+      "tags": [
+        "sleep"
+      ],
+      "note": "Late night again. 又熬夜了。"
+    },
+    {
+      "days_ago": 3,
+      "mood": 7,
+      "anxiety": 4,
+      "sleep": 8.0,
+      "tags": [
+        "general"
+      ],
+      "note": "Used the breathing exercise. 用了呼吸练习。"
+    },
+    {
+      "days_ago": 2,
+      "mood": 7,
+      "anxiety": 3,
+      "sleep": 8.0,
+      "tags": [
+        "academic"
+      ],
+      "note": "Good progress. 进展不错。"
+    },
+    {
+      "days_ago": 1,
+      "mood": 8,
+      "anxiety": 3,
+      "sleep": 8.0,
+      "tags": [
+        "general"
+      ],
+      "note": "Felt more like myself. 更像原来的自己了。"
+    }
+  ]
+}

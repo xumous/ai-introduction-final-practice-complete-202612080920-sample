@@ -1,0 +1,65 @@
+{
+  "input_size": 48,
+  "classes": [
+    {
+      "key": "clear",
+      "label_en": "Clear path",
+      "label_zh": "路面畅通",
+      "severity": "none",
+      "severity_score": 0,
+      "color": "#059669",
+      "advice_en": "No obstruction detected. Continue on this side of the pavement and keep the tactile strip on your right.",
+      "advice_zh": "未检测到障碍。请继续沿人行道这一侧前行，并让盲道保持在右侧。"
+    },
+    {
+      "key": "stairs",
+      "label_en": "Stairs ahead",
+      "label_zh": "前方台阶",
+      "severity": "high",
+      "severity_score": 3,
+      "color": "#dc2626",
+      "advice_en": "Stairs block wheelchair users. Switch to the wheelchair profile and use the ramp or lift route instead.",
+      "advice_zh": "台阶对轮椅使用者不可通行。请切换到轮椅画像，改走坡道或电梯路线。"
+    },
+    {
+      "key": "construction",
+      "label_en": "Construction work",
+      "label_zh": "施工围挡",
+      "severity": "high",
+      "severity_score": 3,
+      "color": "#ea580c",
+      "advice_en": "Construction barriers narrow the path. Cross to the opposite side and watch for moving equipment.",
+      "advice_zh": "施工围挡使道路变窄。请到对面一侧通行，并注意移动的施工设备。"
+    },
+    {
+      "key": "scooter",
+      "label_en": "Parked scooter",
+      "label_zh": "停放滑板车",
+      "severity": "medium",
+      "severity_score": 2,
+      "color": "#0d9488",
+      "advice_en": "A parked scooter blocks part of the pavement. Pass on the kerb side and report it if the gap is under 0.9 m.",
+      "advice_zh": "停放的滑板车占据了部分人行道。请靠路缘一侧通过；若剩余宽度不足 0.9 米，请上报。"
+    },
+    {
+      "key": "uneven",
+      "label_en": "Uneven pavement",
+      "label_zh": "路面不平",
+      "severity": "medium",
+      "severity_score": 2,
+      "color": "#b45309",
+      "advice_en": "Cracks and patches can catch small front wheels. Slow down and follow the smoother strip.",
+      "advice_zh": "裂缝与修补路面可能卡住小前轮。请减速并沿较平整的一侧通行。"
+    },
+    {
+      "key": "crowd",
+      "label_en": "Crowd",
+      "label_zh": "人群拥挤",
+      "severity": "low",
+      "severity_score": 1,
+      "color": "#7c3aed",
+      "advice_en": "The pavement is crowded. Reduce speed, announce your approach, and use the tactile strip as a guide.",
+      "advice_zh": "人行道人群密集。请减速、提前出声示意，并以盲道作为引导。"
+    }
+  ]
+}

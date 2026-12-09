@@ -1,0 +1,6 @@
+2026-12-08 00:44:42,070 [INFO] seeded account: admin
+2026-12-08 00:44:42,130 [INFO] seeded account: student
+2026-12-08 00:44:42,137 [INFO] launching Travel Translator on 17842
+2026-12-08 00:44:42,139 [INFO] starting Travel Translator v1.0.0
+2026-12-08 00:44:42,516 [INFO] http server serving on 0.0.0.0:17842
+2026-12-08 00:44:42,598 [INFO] ready at http://127.0.0.1:17842/ (LAN: http://10.133.87.111:17842/)

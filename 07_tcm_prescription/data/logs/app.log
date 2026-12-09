@@ -1,0 +1,18 @@
+2026-12-08 00:47:06,666 [INFO] seeded account: admin
+2026-12-08 00:47:06,751 [INFO] seeded account: student
+2026-12-08 00:47:06,760 [INFO] launching TCM Prescription Checker on 17837
+2026-12-08 00:47:06,761 [INFO] starting TCM Prescription Checker v1.0.0
+2026-12-08 00:47:07,147 [INFO] http server serving on 0.0.0.0:17837
+2026-12-08 00:47:07,220 [INFO] ready at http://127.0.0.1:17837/ (LAN: http://10.133.87.111:17837/)
+2026-12-08 00:50:24,690 [INFO] launching TCM Prescription Checker on 17837
+2026-12-08 00:50:24,691 [INFO] starting TCM Prescription Checker v1.0.0
+2026-12-08 00:50:25,054 [INFO] http server serving on 0.0.0.0:17837
+2026-12-08 00:50:25,099 [INFO] ready at http://127.0.0.1:17837/ (LAN: http://10.133.87.111:17837/)
+2026-12-08 00:54:12,025 [INFO] launching TCM Prescription Checker on 17837
+2026-12-08 00:54:12,026 [INFO] starting TCM Prescription Checker v1.0.0
+2026-12-08 00:54:12,410 [INFO] http server serving on 0.0.0.0:17837
+2026-12-08 00:54:12,484 [INFO] ready at http://127.0.0.1:17837/ (LAN: http://10.133.87.111:17837/)
+2026-12-08 00:55:53,725 [INFO] launching TCM Prescription Checker on 17837
+2026-12-08 00:55:53,726 [INFO] starting TCM Prescription Checker v1.0.0
+2026-12-08 00:55:54,107 [INFO] http server serving on 0.0.0.0:17837
+2026-12-08 00:55:54,153 [INFO] ready at http://127.0.0.1:17837/ (LAN: http://10.133.87.111:17837/)

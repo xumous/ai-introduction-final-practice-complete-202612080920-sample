@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "title_en": "Traffic operations knowledge base",
+    "title_zh": "交通运行知识库",
+    "updated_at": "2026-12-08T08:00:00+08:00"
+  },
+  "documents": [
+    {
+      "id": "doc_network",
+      "title_en": "How the Hangzhou-style network is modelled",
+      "title_zh": "杭州风格路网如何建模",
+      "tags": [
+        "network",
+        "graph",
+        "simulation"
+      ],
+      "text_en": "Thirty-five junctions and sixty-three road segments form an undirected weighted graph. Every segment stores a length in kilometres, a lane count, a free-flow speed and a base load. Coordinates are a 100 by 100 schematic grid where one unit is about 250 metres, so the map stays readable while A* can still use straight-line distance as an admissible heuristic.",
+      "text_zh": "路网由 35 个路口和 63 条路段组成无向加权图。每条路段记录长度、车道数、自由流速度与基础负荷。坐标使用 100×100 的示意网格，一格约 250 米，既能保证地图清晰，又能让 A* 用直线距离作为可采纳的启发函数。"
+    },
+    {
+      "id": "doc_history",
+      "title_en": "Seven days of synthetic but realistic congestion",
+      "title_zh": "七天合成但真实感强的拥堵数据",
+      "tags": [
+        "data",
+        "history",
+        "rain"
+      ],
+      "text_en": "The history file contains 168 hourly snapshots ending at 08:00 on 8 December 2026. Each edge follows a double-peak weekday curve, a flatter weekend curve, a small edge-specific phase shift, rain episodes and four recorded incidents. Values are congestion indices between 0 and 1 and never drop below 0.03, because a completely empty arterial is unrealistic in a city centre.",
+      "text_zh": "历史文件包含 168 个整点快照，截止到 2026 年 12 月 8 日 08:00。每条路段遵循工作日双峰曲线、较平缓的周末曲线、路段专属的小幅相位偏移、降雨时段以及四次记录在案的事件。取值是 0 到 1 的拥堵指数，最低不低于 0.03，因为市中心主干道完全空旷并不真实。"
+    },
+    {
+      "id": "doc_ridge",
+      "title_en": "Why a Ridge autoregressive model",
+      "title_zh": "为什么选择岭回归自回归模型",
+      "tags": [
+        "ridge",
+        "ar",
+        "forecast"
+      ],
+      "text_en": "The forecaster is a global linear model with an AR(3) structure. Inputs are the previous three congestion values, sine and cosine of the hour, sine and cosine of the weekday, a weekend flag, rain, an incident flag, plus each edge's base load and amplitude. Ridge regularisation keeps the weights stable when lagged values are highly correlated, and the closed-form solution trains in under a second on a laptop.",
+      "text_zh": "预测器是一个带 AR(3) 结构的全局线性模型。输入包括前三个时刻的拥堵值、小时的 sin/cos、星期的 sin/cos、是否周末、降雨、事件标记，以及每条路段的基础负荷与振幅。当滞后值高度相关时，岭回归正则化能稳定权重；闭式解让训练在笔记本上不到一秒完成。"
+    },
+    {
+      "id": "doc_metrics",
+      "title_en": "Reading MAE, RMSE and R squared",
+      "title_zh": "如何阅读 MAE、RMSE 与 R²",
+      "tags": [
+        "metrics",
+        "evaluation"
+      ],
+      "text_en": "MAE is the average absolute difference between predicted and observed congestion in index points, so 0.04 means four points. RMSE punishes large misses more heavily. R squared compares the model with always predicting the mean; values near 0.9 mean the model explains most of the hourly variation. A persistence baseline that simply repeats the last value is reported next to the model, because beating persistence is the real test for a one-hour forecaster.",
+      "text_zh": "MAE 是预测值与真实拥堵指数的平均绝对差，0.04 表示四个点。RMSE 对大的偏差惩罚更重。R² 衡量模型相对“永远预测均值”的提升，接近 0.9 说明模型解释了大部分小时波动。我们同时报告“直接重复上一时刻”的持久化基线，因为对一小时预测来说，超过基线才是真正的考验。"
+    },
+    {
+      "id": "doc_causal",
+      "title_en": "Causal attribution with a structural model",
+      "title_zh": "用结构因果模型做归因",
+      "tags": [
+        "causal",
+        "scm",
+        "attribution"
+      ],
+      "text_en": "Congestion is not only autocorrelation. A small linear structural causal model links rain, incidents, rush-hour demand, road capacity and congestion. By applying do-operators we ask counterfactual questions: how much lower would this segment be if the rain stopped, or if the crash were cleared? The absolute changes are normalised into percentage shares, giving drivers a readable explanation instead of a black-box number.",
+      "text_zh": "拥堵不只是自相关。一个小的线性结构因果模型把降雨、事件、高峰需求、道路容量与拥堵连接起来。通过 do 算子我们可以问反事实问题：如果雨停了、或者事故清除了，这条路段会低多少？把绝对变化归一化成百分比份额，就能给驾驶员一个可读的解释，而不是黑箱数字。"
+    },
+    {
+      "id": "doc_astar",
+      "title_en": "A star rerouting under congestion",
+      "title_zh": "拥堵条件下的 A* 绕行",
+      "tags": [
+        "astar",
+        "reroute",
+        "search"
+      ],
+      "text_en": "Travel time for a segment is free-flow time multiplied by a congestion delay factor. A* minimises the sum of these times, using straight-line distance divided by the maximum network speed as the heuristic. When a segment is avoided, its weight is set to infinity, so the search must leave the blocked corridor. The system compares the baseline route with the detour and reports minutes saved or lost.",
+      "text_zh": "路段通行时间等于自由流时间乘以拥堵延误系数。A* 最小化时间之和，并用“直线距离除以全网最大速度”作为启发函数。当需要避开某条路段时，把它的权重设为无穷大，搜索就被迫离开受阻走廊。系统会对比原路线与绕行路线，并报告节省或损失多少分钟。"
+    },
+    {
+      "id": "doc_incident",
+      "title_en": "Incident simulation and alerts",
+      "title_zh": "事件模拟与告警",
+      "tags": [
+        "incident",
+        "alert",
+        "ops"
+      ],
+      "text_en": "Operators can inject rain, an accident, construction or an event on any segment. The simulator adds the severity to that segment's live congestion, optionally lifts the whole network under rain, and writes an alert. Clearing the incident restores the baseline. Alerts are stored with ownership so each account only sees its own simulated operations, while administrators see everything.",
+      "text_zh": "运营人员可以在任意路段注入降雨、事故、施工或大型活动。模拟器把严重度叠加到该路段的实时拥堵上，降雨还可以抬高全网负荷，并写入一条告警。清除事件后恢复基线。告警带有归属信息，普通账号只看到自己的模拟操作，管理员可以看到全部。"
+    },
+    {
+      "id": "doc_limits",
+      "title_en": "Known limits of this demo",
+      "title_zh": "本演示的已知局限",
+      "tags": [
+        "limitations",
+        "ethics"
+      ],
+      "text_en": "The data is synthetic and the map is schematic, so absolute travel times are illustrative. The forecaster is linear and cannot represent shockwaves or gridlock cascades. Causal coefficients are hand-set for teaching, not estimated from real instrumented data. Rerouting assumes selfish travel time and does not model how many drivers would follow the advice, which is exactly why real deployments need traffic assignment and fairness constraints.",
+      "text_zh": "数据是合成的，地图是示意的，因此绝对通行时间只用于说明。预测器是线性的，无法表达冲击波或连锁死锁。因果系数为教学手工设定，并非从真实线圈数据估计。绕行假设驾驶员只追求自身时间最优，没有建模多少人会听从建议——这正是真实部署需要交通分配与公平约束的原因。"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Obstacle SmallCNN",
+  "task": "6-class street obstacle classification",
+  "classes": [
+    "clear",
+    "stairs",
+    "construction",
+    "scooter",
+    "uneven",
+    "crowd"
+  ],
+  "image_size": 48,
+  "channels": 3,
+  "architecture": "Conv(8,3x3)-ReLU-MaxPool-Conv(16,3x3)-ReLU-MaxPool-Dense(64)-Softmax",
+  "parameters": 15222,
+  "samples": 660,
+  "train_samples": 528,
+  "test_samples": 132,
+  "epochs": 8,
+  "batch_size": 16,
+  "learning_rate": 0.01,
+  "optimizer": "momentum SGD (0.9)",
+  "accuracy": 0.9394,
+  "confusion_matrix": [
+    [
+      25,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      15,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      25,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      1,
+      11,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      18
+    ]
+  ],
+  "report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 25
+    },
+    "1": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.9677,
+      "support": 30
+    },
+    "2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15
+    },
+    "3": {
+      "precision": 0.9615,
+      "recall": 1.0,
+      "f1": 0.9804,
+      "support": 25
+    },
+    "4": {
+      "precision": 0.8462,
+      "recall": 0.6471,
+      "f1": 0.7333,
+      "support": 17
+    },
+    "5": {
+      "precision": 0.8571,
+      "recall": 0.9,
+      "f1": 0.878,
+      "support": 20
+    },
+    "accuracy": 0.9394
+  },
+  "loss_history": [
+    1.6311,
+    0.8346,
+    0.508,
+    0.3853,
+    0.2089,
+    0.1949,
+    0.2005,
+    0.0883
+  ],
+  "training_seconds": 17.19,
+  "pca_baseline": {
+    "accuracy": 0.9318,
+    "components": 12,
+    "explained_variance": 0.7315,
+    "feature_dim": 256
+  },
+  "seed": 42,
+  "generated_at": "2026-12-07T18:59:18Z"
+}

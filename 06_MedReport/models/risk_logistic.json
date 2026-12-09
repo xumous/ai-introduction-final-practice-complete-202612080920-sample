@@ -1,0 +1,200 @@
+{
+  "name": "medreport-risk-logistic",
+  "task": "three-band risk estimation",
+  "features": [
+    "nodule_size_mm",
+    "nodule_count",
+    "effusion_mm",
+    "lymph_node_mm",
+    "liver_lesion_mm",
+    "kidney_stone_mm",
+    "appendix_mm",
+    "aortic_deviation_mm",
+    "bone_t_deficit",
+    "calcium_score",
+    "crp_mg_l",
+    "abnormal_count"
+  ],
+  "classes": [
+    "low",
+    "moderate",
+    "high"
+  ],
+  "mean": [
+    5.329818,
+    2.143182,
+    5.665614,
+    9.00217,
+    9.836421,
+    3.167434,
+    5.665826,
+    5.310969,
+    0.210883,
+    82.831528,
+    9.106457,
+    3.165909
+  ],
+  "std": [
+    4.015681,
+    1.864732,
+    5.503485,
+    3.319767,
+    7.790634,
+    2.337048,
+    1.431624,
+    4.299821,
+    0.460799,
+    87.679486,
+    8.998236,
+    2.521448
+  ],
+  "W": [
+    [
+      -0.226289,
+      -0.17155,
+      0.397965
+    ],
+    [
+      -0.751085,
+      -0.041102,
+      0.77287
+    ],
+    [
+      -0.920715,
+      -0.015773,
+      0.934774
+    ],
+    [
+      -0.22942,
+      -0.076841,
+      0.312978
+    ],
+    [
+      -0.439591,
+      -0.065062,
+      0.518525
+    ],
+    [
+      -0.172117,
+      -0.048887,
+      0.208897
+    ],
+    [
+      -0.53038,
+      0.016719,
+      0.519037
+    ],
+    [
+      -0.214544,
+      -0.042584,
+      0.260362
+    ],
+    [
+      -0.599071,
+      0.011124,
+      0.585874
+    ],
+    [
+      -0.371765,
+      -0.039964,
+      0.421827
+    ],
+    [
+      -0.298526,
+      -0.052913,
+      0.361654
+    ],
+    [
+      -2.780599,
+      0.685567,
+      2.102809
+    ]
+  ],
+  "b": [
+    -2.182006,
+    1.441478,
+    0.740529
+  ],
+  "rule_weights": {
+    "nodule": 2.2,
+    "count": 0.35,
+    "effusion": 1.0,
+    "lymph": 0.8,
+    "liver": 0.9,
+    "stone": 0.4,
+    "appendix": 1.6,
+    "aortic": 0.8,
+    "bone": 1.0,
+    "calcium": 1.2,
+    "crp": 1.4,
+    "abnormal": 0.35
+  },
+  "rule_thresholds": {
+    "moderate": 1.0,
+    "high": 2.8
+  },
+  "samples": 2200,
+  "train_samples": 1760,
+  "test_samples": 440,
+  "epochs": 900,
+  "learning_rate": 0.2,
+  "l2": 0.001,
+  "accuracy": 0.8568,
+  "confusion": [
+    [
+      111,
+      11,
+      0
+    ],
+    [
+      23,
+      111,
+      13
+    ],
+    [
+      0,
+      16,
+      155
+    ]
+  ],
+  "report": {
+    "0": {
+      "precision": 0.8284,
+      "recall": 0.9098,
+      "f1": 0.8672,
+      "support": 122
+    },
+    "1": {
+      "precision": 0.8043,
+      "recall": 0.7551,
+      "f1": 0.7789,
+      "support": 147
+    },
+    "2": {
+      "precision": 0.9226,
+      "recall": 0.9064,
+      "f1": 0.9145,
+      "support": 171
+    },
+    "accuracy": 0.8568
+  },
+  "training_seconds": 0.7,
+  "trained_at": "2026-12-07T17:19:11Z",
+  "method": "multinomial logistic regression (softmax, full-batch gradient descent, L2)",
+  "example": {
+    "score": 1.803,
+    "label": "moderate",
+    "nodule_size_mm": 4.65,
+    "nodule_count": 3.0,
+    "effusion_mm": 0.03,
+    "lymph_node_mm": 8.78,
+    "liver_lesion_mm": 3.03,
+    "kidney_stone_mm": 5.02,
+    "appendix_mm": 5.01,
+    "aortic_deviation_mm": 7.46,
+    "bone_t_deficit": 0.0,
+    "calcium_score": 21.53,
+    "crp_mg_l": 19.19,
+    "abnormal_count": 3
+  }
+}

@@ -1,0 +1,686 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-08",
+  "landmarks": [
+    {
+      "key": "leifengta",
+      "name_en": "Leifeng Pagoda",
+      "name_zh": "雷峰塔",
+      "subtitle_en": "The sunset pagoda that watches over West Lake",
+      "subtitle_zh": "守望西湖千年的夕照宝塔",
+      "era_en": "First built in 977 AD · Five Dynasties and Ten Kingdoms",
+      "era_zh": "始建于公元 977 年 · 五代十国",
+      "category": "pagoda",
+      "category_en": "Pagoda",
+      "category_zh": "古塔",
+      "coordinates": {
+        "lat": 30.2315,
+        "lng": 120.1487
+      },
+      "palette": [
+        "#B45309",
+        "#7C2D12",
+        "#F59E0B"
+      ],
+      "pattern": "tiered_pagoda",
+      "history_en": [
+        "King Qian Chu of Wuyue built the pagoda in 977 to enshrine a relic of the Yellow-Robed Buddha and to pray for the safety of his kingdom. The original brick-and-timber tower stood for almost a thousand years before it collapsed in 1924.",
+        "The present five-storey tower was completed in 2002 on the same axis. Its glass floor reveals the excavated Song dynasty foundation, and the name remains inseparable from the Legend of the White Snake, in which the monk Fahai imprisons Lady White Snake beneath the pagoda."
+      ],
+      "history_zh": [
+        "公元 977 年，吴越国王钱俶为供奉佛螺髻发舍利、祈求国泰民安而建雷峰塔。最初的砖木楼阁式塔屹立近千年，于 1924 年倒塌。",
+        "现在的五层新塔于 2002 年在原址中轴线上落成，塔内玻璃地板下可以看到宋代地宫与残存塔基。《白蛇传》中法海将白娘子镇于雷峰塔下的传说，更让这座塔家喻户晓。"
+      ],
+      "architecture_en": [
+        "Five-storey octagonal tower about 71.7 metres tall, with bronze tiles, upturned eaves and a gilded spire.",
+        "A modern steel-and-concrete core carries the outer shell while the Song dynasty brick base is preserved in situ as an underground museum.",
+        "Each storey has an open gallery; the top level frames the classic 'Leifeng at sunset' view across the lake."
+      ],
+      "architecture_zh": [
+        "五层八角楼阁式塔，通高约 71.7 米，使用铜瓦、飞檐与鎏金塔刹。",
+        "现代钢混核心筒承托外壳，宋代砖砌塔基原址保护，并建成地下遗址博物馆。",
+        "每层均设外挑回廊，顶层是观赏“雷峰夕照”的经典机位。"
+      ],
+      "poem": {
+        "title_en": "Leifeng in the Evening Glow",
+        "title_zh": "雷峰夕照",
+        "author_en": "Wang Ying",
+        "author_zh": "王瀛",
+        "dynasty_en": "Ming dynasty",
+        "dynasty_zh": "明代",
+        "lines_zh": [
+          "古塔斜阳红欲滴，",
+          "远山横黛翠如流。"
+        ],
+        "lines_en": [
+          "The old pagoda drips with the red of the setting sun;",
+          "Distant hills flow like dark-green brushstrokes."
+        ],
+        "note_en": "A couplet from one of the classic poems on the Ten Scenes of West Lake.",
+        "note_zh": "录自吟咏“西湖十景”的经典诗作。"
+      },
+      "tips_en": [
+        "Arrive 40 to 60 minutes before sunset; the west-facing gallery fills quickly on clear days.",
+        "Use the escalator at the south entrance if the stairs feel long, then walk down through the ruins museum.",
+        "Allow about 1.5 hours so you can read the excavated foundation and the White Snake exhibits."
+      ],
+      "tips_zh": [
+        "建议日落前 40 至 60 分钟到达；晴天时朝西的回廊很快会站满人。",
+        "南入口有自动扶梯，可先上塔再逐层步行下行，顺路参观遗址博物馆。",
+        "预留约 1.5 小时，才能从容看完地宫遗址与白蛇传主题展陈。"
+      ],
+      "nearby": [
+        "santanyinyue",
+        "duanqiao",
+        "lingyinsi"
+      ],
+      "tags_en": [
+        "sunset",
+        "White Snake",
+        "pagoda",
+        "West Lake"
+      ],
+      "tags_zh": [
+        "夕照",
+        "白蛇传",
+        "古塔",
+        "西湖"
+      ]
+    },
+    {
+      "key": "lingyinsi",
+      "name_en": "Lingyin Temple",
+      "name_zh": "灵隐寺",
+      "subtitle_en": "The Temple of the Soul's Retreat in a forested valley",
+      "subtitle_zh": "深山古刹，梵音千年的灵魂栖息地",
+      "era_en": "Founded in 328 AD · Eastern Jin dynasty",
+      "era_zh": "始建于公元 328 年 · 东晋",
+      "category": "temple",
+      "category_en": "Temple",
+      "category_zh": "寺院",
+      "coordinates": {
+        "lat": 30.2409,
+        "lng": 120.1022
+      },
+      "palette": [
+        "#CA8A04",
+        "#365314",
+        "#7F1D1D"
+      ],
+      "pattern": "temple_hall",
+      "history_en": [
+        "The Indian monk Huili founded the temple in 328 AD and named it Lingyin, meaning 'soul's retreat', because he believed a peak had flown here from India. It grew into one of the most important Chan Buddhist monasteries in China.",
+        "The temple has been destroyed and rebuilt many times. The present halls date mainly from the Qing dynasty, while the limestone carvings of Feilai Feng beside it preserve more than three hundred Buddhist figures from the tenth to fourteenth centuries."
+      ],
+      "history_zh": [
+        "东晋咸和元年（公元 328 年），印度僧人慧理来到杭州，认为飞来峰是“仙灵所隐”，遂建寺并取名“灵隐”，此后逐步成为江南重要的禅宗丛林。",
+        "灵隐寺历经多次毁建，现存殿宇多为清代重建；寺前的飞来峰石灰岩上保存着五代至元代的三百余尊佛教造像，是江南少见的石窟艺术群。"
+      ],
+      "architecture_en": [
+        "A traditional axial courtyard plan: Hall of the Heavenly Kings, Hall of Mahavira and the Library, stepped up the valley slope.",
+        "The Hall of Mahavira uses a double-eaved hip roof and shelters a 24.8-metre camphor-wood statue of Sakyamuni, one of the largest wooden Buddhas in China.",
+        "Yellow walls, dark red columns and deeply curved eaves are framed by tall trees, so the building seems to grow out of the forest."
+      ],
+      "architecture_zh": [
+        "寺院采用传统中轴线院落布局：天王殿、大雄宝殿、藏经楼依山势逐级抬升。",
+        "大雄宝殿为重檐庑殿顶，殿内供奉 24.8 米高的香樟木释迦牟尼像，是国内最大的木雕坐佛之一。",
+        "黄墙、朱柱与深挑飞檐被高树环抱，建筑仿佛从山林中自然生长出来。"
+      ],
+      "poem": {
+        "title_en": "Lingyin Temple",
+        "title_zh": "灵隐寺",
+        "author_en": "Song Zhiwen",
+        "author_zh": "宋之问",
+        "dynasty_en": "Tang dynasty",
+        "dynasty_zh": "唐代",
+        "lines_zh": [
+          "楼观沧海日，",
+          "门对浙江潮。"
+        ],
+        "lines_en": [
+          "From the tower one watches the sun rise over the sea;",
+          "The gate faces the tidal bore of the Zhejiang River."
+        ],
+        "note_en": "The most quoted couplet from Song Zhiwen's poem about the temple.",
+        "note_zh": "宋之问《灵隐寺》中流传最广的一联。"
+      },
+      "tips_en": [
+        "The temple and Feilai Feng require separate tickets; buy the combined ticket at the scenic-area gate.",
+        "Dress modestly and keep voices low inside the halls; photography restrictions are posted at each door.",
+        "Try the vegetarian noodles near the exit and visit in the morning when chanting is more likely."
+      ],
+      "tips_zh": [
+        "灵隐寺与飞来峰需分别购票，可在景区大门购买联票，避免重复排队。",
+        "进入殿内请着装得体、低声交谈；各殿门口均有拍照提示，请遵守规定。",
+        "出口附近的素面值得一试；上午前往更容易遇到僧人早课梵唱。"
+      ],
+      "nearby": [
+        "yuewangmiao",
+        "leifengta",
+        "duanqiao"
+      ],
+      "tags_en": [
+        "Buddhism",
+        "Feilai Feng",
+        "forest",
+        "carvings"
+      ],
+      "tags_zh": [
+        "佛教",
+        "飞来峰",
+        "山林",
+        "造像"
+      ]
+    },
+    {
+      "key": "duanqiao",
+      "name_en": "Broken Bridge (Duanqiao)",
+      "name_zh": "断桥残雪",
+      "subtitle_en": "The arched bridge where snow seems to break the causeway",
+      "subtitle_zh": "雪后桥影若断，白娘子与许仙相遇之处",
+      "era_en": "Bridge first recorded in the Tang dynasty · rebuilt many times",
+      "era_zh": "桥始建于唐代 · 历代多次重修",
+      "category": "bridge",
+      "category_en": "Bridge",
+      "category_zh": "古桥",
+      "coordinates": {
+        "lat": 30.2587,
+        "lng": 120.1503
+      },
+      "palette": [
+        "#E2E8F0",
+        "#94A3B8",
+        "#0EA5E9"
+      ],
+      "pattern": "arch_bridge",
+      "history_en": [
+        "The first bridge here was built in the Tang dynasty and was known as Baosheng Bridge. It links the Bai Causeway with the northern shore of West Lake at the foot of Gushan Hill.",
+        "The name 'Broken Bridge' does not mean the bridge is broken. After snow, the sun melts the snow on the arched deck first, so from a distance the white causeway appears to be cut by a dark line. It is also the legendary meeting place of Xu Xian and Lady White Snake."
+      ],
+      "history_zh": [
+        "断桥始建于唐代，原名宝祐桥，连接白堤与孤山脚下的西湖北岸，是环湖步行的重要节点。",
+        "“断桥”并非桥真的断裂：雪后初晴，拱桥桥面最先融雪，远望白堤仿佛被一道深色线条截断，因而得名。这里也是《白蛇传》中许仙与白娘子借伞定情的地方。"
+      ],
+      "architecture_en": [
+        "A single-arch stone bridge about 21 metres long and 8.8 metres wide, with a low stone balustrade.",
+        "The gentle rise of the arch creates a frame for Baochu Pagoda and the northern hills, a favourite composition for painters.",
+        "The bridge surface is paved with stone slabs; the snowy view is best seen from the Bai Causeway looking north."
+      ],
+      "architecture_zh": [
+        "单孔石拱桥，长约 21 米、宽约 8.8 米，两侧为低矮石栏。",
+        "柔和的拱曲线把保俶塔与北山收入同一个画面，是传统山水画常用的构图。",
+        "桥面以石板铺砌；最佳观雪位置在白堤上由南向北回望。"
+      ],
+      "poem": {
+        "title_en": "Lingering Snow on the Broken Bridge",
+        "title_zh": "断桥残雪",
+        "author_en": "Wang Wei (Song dynasty poet, not the Tang painter)",
+        "author_zh": "王洧",
+        "dynasty_en": "Song dynasty",
+        "dynasty_zh": "宋代",
+        "lines_zh": [
+          "望湖亭外半青山，",
+          "跨水修梁影亦寒。"
+        ],
+        "lines_en": [
+          "Beyond Wanghu Pavilion half the hills are green;",
+          "The long bridge over the water casts a chilly shadow."
+        ],
+        "note_en": "From a set of poems on the Ten Scenes of West Lake.",
+        "note_zh": "录自吟咏“西湖十景”的组诗。"
+      },
+      "tips_en": [
+        "After snowfall, come at sunrise before the causeway fills with visitors; the melting line is strongest in the morning.",
+        "Stand on the Bai Causeway south of the bridge for the classic view towards Baochu Pagoda.",
+        "Avoid weekend afternoons during holidays; the bridge is narrow and very crowded."
+      ],
+      "tips_zh": [
+        "雪后清晨是最佳时机，此时桥面融雪线最清晰，游客也最少。",
+        "站在断桥南侧的白堤上向北看，可以把保俶塔一起收入画面。",
+        "节假日午后桥面非常拥挤，建议错峰或改走北山街一侧。"
+      ],
+      "nearby": [
+        "santanyinyue",
+        "leifengta",
+        "hefangjie"
+      ],
+      "tags_en": [
+        "snow",
+        "White Snake",
+        "causeway",
+        "sunrise"
+      ],
+      "tags_zh": [
+        "残雪",
+        "白蛇传",
+        "白堤",
+        "日出"
+      ]
+    },
+    {
+      "key": "santanyinyue",
+      "name_en": "Three Pools Mirroring the Moon",
+      "name_zh": "三潭印月",
+      "subtitle_en": "Three stone lanterns, one moon, thirty-three reflections",
+      "subtitle_zh": "湖上三塔，月下三十三个月影",
+      "era_en": "Stone markers from 1089 · lanterns rebuilt in the Ming dynasty",
+      "era_zh": "石塔始于 1089 年 · 明代改筑为灯塔",
+      "category": "lake",
+      "category_en": "Lake scene",
+      "category_zh": "湖景",
+      "coordinates": {
+        "lat": 30.24,
+        "lng": 120.1436
+      },
+      "palette": [
+        "#0F766E",
+        "#164E63",
+        "#F8FAFC"
+      ],
+      "pattern": "three_pools",
+      "history_en": [
+        "When Su Shi dredged West Lake in 1089, he set up three stone markers to protect the newly cleared water from being reclaimed for farming. The markers later became the three stone lanterns we see today.",
+        "The small island of Xiaoyingzhou around them was rebuilt in the Ming dynasty. On Mid-Autumn night, candles placed inside the lanterns shine through five round holes, and the lake seems to hold many moons at once."
+      ],
+      "history_zh": [
+        "北宋元祐四年（1089 年），苏轼疏浚西湖，在湖中立三座石塔作为禁种菱藕的界标，后来逐渐演变为今天的三座石灯塔。",
+        "三塔所在的小瀛洲在明代重筑。中秋之夜，塔内点燃蜡烛，光线从五个圆孔透出，水面与天上月影交叠，形成“天上月一轮，湖中影成三”的奇景。"
+      ],
+      "architecture_en": [
+        "Three stone lanterns about two metres tall, each with a spherical body pierced by five round holes and a small pagoda crown.",
+        "Xiaoyingzhou is laid out in a '田' shape with zigzag bridges, pavilions and willow-lined banks.",
+        "The scene is printed on the back of the one-yuan banknote, making it one of the most recognisable views in China."
+      ],
+      "architecture_zh": [
+        "三座石塔高约 2 米，塔身呈球形，各有五个圆孔，顶部为小型塔刹。",
+        "小瀛洲平面呈“田”字形，以九曲桥、亭榭与柳岸分隔水面，形成湖中有岛、岛中有湖的层次。",
+        "这一景致被印在一元人民币背面，是中国最广为人知的西湖画面之一。"
+      ],
+      "poem": {
+        "title_en": "Three Pools Mirroring the Moon",
+        "title_zh": "三潭印月",
+        "author_en": "Wang Wei (Song dynasty poet)",
+        "author_zh": "王洧",
+        "dynasty_en": "Song dynasty",
+        "dynasty_zh": "宋代",
+        "lines_zh": [
+          "塔边分占宿湖船，",
+          "宝鉴开奁水接天。"
+        ],
+        "lines_en": [
+          "Boats moor beside the three towers for the night;",
+          "The lake opens like a jewel box and meets the sky."
+        ],
+        "note_en": "A couplet describing the moonlit lake around the three pools.",
+        "note_zh": "描写三潭月夜的开阔与澄澈。"
+      },
+      "tips_en": [
+        "Take a boat from Huagang Pier or Zhongshan Park Pier; the last return boat leaves before dusk, so check the schedule.",
+        "For the full moon effect, visit on Mid-Autumn Festival or the two nights around it.",
+        "Bring a one-yuan note and compare the printed view with the real island."
+      ],
+      "tips_zh": [
+        "可从花港码头或中山公园码头乘船前往；末班返程船通常在傍晚前发出，务必先看好时刻表。",
+        "想看到“三十三个月影”的效果，最好在中秋节前后两晚前往。",
+        "带一张一元纸币，对照背面图案寻找同角度机位，是很有趣的打卡方式。"
+      ],
+      "nearby": [
+        "leifengta",
+        "duanqiao",
+        "lingyinsi"
+      ],
+      "tags_en": [
+        "moon",
+        "island",
+        "boat",
+        "Mid-Autumn"
+      ],
+      "tags_zh": [
+        "月亮",
+        "小瀛洲",
+        "游船",
+        "中秋"
+      ]
+    },
+    {
+      "key": "liuheta",
+      "name_en": "Six Harmonies Pagoda",
+      "name_zh": "六和塔",
+      "subtitle_en": "A slender pagoda guarding the Qiantang tide",
+      "subtitle_zh": "镇江潮、望钱塘的千年砖木古塔",
+      "era_en": "First built in 970 AD · rebuilt in 1165",
+      "era_zh": "始建于公元 970 年 · 1165 年重建",
+      "category": "pagoda",
+      "category_en": "Pagoda",
+      "category_zh": "古塔",
+      "coordinates": {
+        "lat": 30.1993,
+        "lng": 120.129
+      },
+      "palette": [
+        "#9A3412",
+        "#57534E",
+        "#B45309"
+      ],
+      "pattern": "slender_pagoda",
+      "history_en": [
+        "King Qian Chu of Wuyue built the pagoda in 970 to calm the powerful tidal bore of the Qiantang River and to guide boats at night. Its name comes from the Buddhist idea of six harmonies among body, speech, mind, precepts, views and benefits.",
+        "The wooden outer gallery was destroyed by war and rebuilt in 1165 during the Southern Song. The brick core survives from the original structure, making the pagoda a rare layered record of two dynasties."
+      ],
+      "history_zh": [
+        "吴越国王钱俶于公元 970 年建塔，用以镇压钱塘江汹涌潮患，并为夜航船只指引方向。“六和”取自佛教“身和、口和、意和、戒和、见和、利和”的六和精神。",
+        "塔外木构回廊毁于战火，南宋乾道元年（1165 年）重建；砖砌塔心保存了最初的形制，使六和塔成为少见的同时保存两个朝代营造信息的古塔。"
+      ],
+      "architecture_en": [
+        "Octagonal brick-core pagoda 59.89 metres tall, with thirteen timber eaves outside and seven interior levels.",
+        "One hundred and four iron bells hang from the eaves; on windy days their sound carries across the river.",
+        "The top gallery opens onto a panoramic view of the Qiantang River and the steel arch of Qiantang River Bridge."
+      ],
+      "architecture_zh": [
+        "八角砖心塔，通高 59.89 米，外观十三层木檐、内部七层。",
+        "檐角悬挂一百零四只铁铃，风起时铃声可传至江面。",
+        "顶层回廊可远眺钱塘江与钱塘江大桥钢拱，是杭州少有的江景高点。"
+      ],
+      "poem": {
+        "title_en": "Watching the Tide on the Fifteenth of the Eighth Month",
+        "title_zh": "八月十五日看潮五绝",
+        "author_en": "Su Shi",
+        "author_zh": "苏轼",
+        "dynasty_en": "Song dynasty",
+        "dynasty_zh": "宋代",
+        "lines_zh": [
+          "八月十八潮，",
+          "壮观天下无。"
+        ],
+        "lines_en": [
+          "The tide on the eighteenth of the eighth month",
+          "Is a spectacle without equal under heaven."
+        ],
+        "note_en": "Su Shi wrote this while watching the Qiantang bore near Hangzhou.",
+        "note_zh": "苏轼在杭州观钱塘潮时所作，正与六和塔所镇之潮相呼应。"
+      },
+      "tips_en": [
+        "Climb to the top for the river view, then walk down through the brick core to feel the thickness of the Song structure.",
+        "Combine the visit with a walk on the Zhijiang campus or the riverbank; allow two hours in total.",
+        "During the eighth lunar month, check the tide timetable and arrive early for a safe viewing spot."
+      ],
+      "tips_zh": [
+        "先登顶看江景，再沿砖心逐层下行，能直观感受宋代塔心的厚度与尺度。",
+        "可与之江校区或江边步道串联游览，整体预留约两小时。",
+        "农历八月观潮季请提前查询潮汐时刻，并听从现场安全指引。"
+      ],
+      "nearby": [
+        "hefangjie",
+        "leifengta",
+        "santanyinyue"
+      ],
+      "tags_en": [
+        "tide",
+        "river",
+        "bells",
+        "Song dynasty"
+      ],
+      "tags_zh": [
+        "钱塘潮",
+        "江景",
+        "铁铃",
+        "南宋"
+      ]
+    },
+    {
+      "key": "yuewangmiao",
+      "name_en": "Yue Fei Temple",
+      "name_zh": "岳王庙",
+      "subtitle_en": "A memorial to loyalty beside the West Lake",
+      "subtitle_zh": "青山有幸埋忠骨，西湖之畔的忠烈祠",
+      "era_en": "Founded in 1221 · rebuilt through the Ming and Qing",
+      "era_zh": "始建于 1221 年 · 明清多次重修",
+      "category": "temple",
+      "category_en": "Memorial",
+      "category_zh": "祠庙",
+      "coordinates": {
+        "lat": 30.253,
+        "lng": 120.13
+      },
+      "palette": [
+        "#991B1B",
+        "#7F1D1D",
+        "#EAB308"
+      ],
+      "pattern": "memorial_gate",
+      "history_en": [
+        "The Southern Song court built this memorial in 1221 to honour Yue Fei, the general who fought to recover the north and was executed in 1142 after false accusations. His tomb and that of his son Yue Yun lie in the garden behind the main hall.",
+        "The complex has been rebuilt many times, most recently in the Qing dynasty. Four iron figures of the officials blamed for his death kneel before the tomb, a gesture that has remained controversial for centuries."
+      ],
+      "history_zh": [
+        "南宋嘉定十四年（1221 年），朝廷为纪念抗金名将岳飞建祠。岳飞于 1142 年被以“莫须有”罪名杀害，其墓与长子岳云墓位于大殿后的墓园。",
+        "岳王庙历代多次重修，现存建筑多为清代所建。墓阙前跪着四尊铁铸奸臣像，数百年来一直是人们表达褒贬的历史现场。"
+      ],
+      "architecture_en": [
+        "A memorial complex rather than a Buddhist temple: gate, main hall, tomb garden and stele corridor in sequence.",
+        "Red walls, green glazed roof tiles and Song-style bracket sets create a solemn, formal axis.",
+        "The main hall holds a 4.5-metre statue of Yue Fei, flanked by steles carved with his calligraphy and the Manjianghong poem."
+      ],
+      "architecture_zh": [
+        "岳王庙是纪念性祠庙而非佛寺：门楼、正殿、墓园与碑廊依次展开。",
+        "红墙、绿色琉璃瓦与宋式斗拱构成庄重的轴线空间。",
+        "正殿内有 4.5 米高的岳飞坐像，两侧碑廊保存其书法与《满江红》刻石。"
+      ],
+      "poem": {
+        "title_en": "Manjianghong · The River Runs Red",
+        "title_zh": "满江红",
+        "author_en": "Yue Fei",
+        "author_zh": "岳飞",
+        "dynasty_en": "Southern Song",
+        "dynasty_zh": "南宋",
+        "lines_zh": [
+          "三十功名尘与土，",
+          "八千里路云和月。"
+        ],
+        "lines_en": [
+          "Thirty years of merit are dust and earth;",
+          "Eight thousand li of road, clouds and moon."
+        ],
+        "note_en": "The most famous couplet attributed to Yue Fei, carved on steles in the temple.",
+        "note_zh": "传为岳飞所作的《满江红》名句，庙内碑廊有刻石。"
+      },
+      "tips_en": [
+        "Read the stele corridor before entering the main hall; it explains the historical context of the memorial.",
+        "Keep voices low in the tomb garden; this is an active memorial site, not only a tourist attraction.",
+        "Allow about one hour, then walk to Quyuan Fenghe or the Su Causeway nearby."
+      ],
+      "tips_zh": [
+        "建议先看碑廊再进正殿，了解岳飞生平与历代重修背景，参观会更有层次。",
+        "墓园是仍在使用的纪念场所，请保持安静，不要攀爬石像。",
+        "整体约一小时，之后可步行前往曲院风荷或苏堤继续游览。"
+      ],
+      "nearby": [
+        "lingyinsi",
+        "duanqiao",
+        "leifengta"
+      ],
+      "tags_en": [
+        "history",
+        "loyalty",
+        "stele",
+        "memorial"
+      ],
+      "tags_zh": [
+        "历史",
+        "忠烈",
+        "碑刻",
+        "纪念"
+      ]
+    },
+    {
+      "key": "hefangjie",
+      "name_en": "Hefang Street",
+      "name_zh": "河坊街",
+      "subtitle_en": "Lanterns, pharmacies and snacks on a Song dynasty street",
+      "subtitle_zh": "南宋御街旁，灯笼与老字号交织的市井长街",
+      "era_en": "Imperial street in the Southern Song · restored in 2002",
+      "era_zh": "南宋御街组成部分 · 2002 年修复开放",
+      "category": "street",
+      "category_en": "Historic street",
+      "category_zh": "历史街区",
+      "coordinates": {
+        "lat": 30.2395,
+        "lng": 120.169
+      },
+      "palette": [
+        "#B45309",
+        "#78350F",
+        "#EF4444"
+      ],
+      "pattern": "shophouse_street",
+      "history_en": [
+        "Hefang Street was part of the imperial thoroughfare of the Southern Song capital, close to the palace and the official quarter. For centuries it was the commercial heart of Hangzhou, lined with pharmacies, silk shops, teahouses and snack stalls.",
+        "The street was restored as a pedestrian district in 2002. Historic brands such as the Hu Qing Yu Tang pharmacy and Wang Xing Ji fan shop still operate alongside modern souvenir stores."
+      ],
+      "history_zh": [
+        "河坊街是南宋临安城御街的组成部分，靠近皇城与官署，历代都是杭州的商业中心，药铺、绸庄、茶楼与小吃摊鳞次栉比。",
+        "2002 年河坊街修复为步行街区。胡庆余堂、王星记扇庄等老字号仍在营业，与新的文创商店共同构成今天的市井面貌。"
+      ],
+      "architecture_en": [
+        "Two-storey Qing and Ming style shophouses with grey tiled roofs, timber lattice windows and whitewashed walls.",
+        "Red lanterns hang under the eaves, and stone flagstones run down the centre of the pedestrian street.",
+        "The nearby Hu Qing Yu Tang pharmacy is a preserved late-Qing courtyard complex with a famous spiral staircase and medicine hall."
+      ],
+      "architecture_zh": [
+        "沿街为两层的明清风格商铺：灰瓦屋顶、木格窗与白粉墙。",
+        "檐下悬挂红灯笼，街心铺着石板，形成连续的步行商业界面。",
+        "附近的胡庆余堂是保存完整的晚清院落式药号，拥有著名的螺旋楼梯与百子柜药堂。"
+      ],
+      "poem": {
+        "title_en": "Written on the Wall of Lin'an",
+        "title_zh": "题临安邸",
+        "author_en": "Lin Sheng",
+        "author_zh": "林升",
+        "dynasty_en": "Southern Song",
+        "dynasty_zh": "南宋",
+        "lines_zh": [
+          "山外青山楼外楼，",
+          "西湖歌舞几时休？"
+        ],
+        "lines_en": [
+          "Beyond the hills more hills, beyond the towers more towers;",
+          "When will the singing and dancing by West Lake ever end?"
+        ],
+        "note_en": "A famous critique of the Southern Song court's luxury in Lin'an, today's Hangzhou.",
+        "note_zh": "讽刺南宋临安城偏安享乐的名篇，临安即今天的杭州。"
+      },
+      "tips_en": [
+        "Come after dark when the lanterns are lit; the street is most atmospheric between 18:00 and 21:00.",
+        "Try local snacks such as dingsheng cake and dragon-whisker candy, and compare prices before buying gifts.",
+        "Step into Hu Qing Yu Tang for the courtyard and medicine cabinets; it is a short walk from the main street."
+      ],
+      "tips_zh": [
+        "建议傍晚亮灯后再来，18:00 至 21:00 的灯笼氛围最好。",
+        "可以尝尝定胜糕、龙须糖等本地小吃；购买伴手礼前多比较几家价格。",
+        "不要错过胡庆余堂的院落与百子柜，从主街步行即可到达。"
+      ],
+      "nearby": [
+        "yuewangmiao",
+        "duanqiao",
+        "leifengta"
+      ],
+      "tags_en": [
+        "lanterns",
+        "snacks",
+        "old brands",
+        "pedestrian"
+      ],
+      "tags_zh": [
+        "灯笼",
+        "小吃",
+        "老字号",
+        "步行街"
+      ]
+    },
+    {
+      "key": "liangzhu",
+      "name_en": "Liangzhu Ancient City",
+      "name_zh": "良渚古城",
+      "subtitle_en": "A five-thousand-year-old jade civilisation",
+      "subtitle_zh": "五千年玉器文明与史前水城",
+      "era_en": "Liangzhu culture · about 3300–2300 BC",
+      "era_zh": "良渚文化 · 约公元前 3300—2300 年",
+      "category": "ruins",
+      "category_en": "Archaeological site",
+      "category_zh": "考古遗址",
+      "coordinates": {
+        "lat": 30.3995,
+        "lng": 120.005
+      },
+      "palette": [
+        "#4D7C0F",
+        "#78350F",
+        "#A3E635"
+      ],
+      "pattern": "jade_cong",
+      "history_en": [
+        "Liangzhu was a walled Neolithic city with a sophisticated water-management system of moats, canals and dams. Its people carved ritual jade cong and bi objects and built large earthen platforms long before the Shang dynasty.",
+        "The site was inscribed on the UNESCO World Heritage List in 2019. The Liangzhu Museum, designed by David Chipperfield, presents jade, pottery and the reconstructed hydraulic landscape."
+      ],
+      "history_zh": [
+        "良渚是一座有城墙的新石器时代古城，拥有由壕沟、河道与水坝组成的复杂水利系统。良渚先民在商代之前就已雕刻玉琮、玉璧等礼器，并营建大型土台。",
+        "2019 年，良渚古城遗址列入《世界遗产名录》。由大卫·奇普菲尔德设计的良渚博物院，系统展示玉器、陶器与史前水城格局。"
+      ],
+      "architecture_en": [
+        "Rammed-earth city walls and high platforms form a planned urban core, surrounded by a water network rather than a single defensive wall.",
+        "The jade cong is a square tube with a circular hole, often carved with a mask motif; it is the signature object of Liangzhu ritual life.",
+        "The museum uses low horizontal volumes and local stone, echoing the flat wetland landscape."
+      ],
+      "architecture_zh": [
+        "夯土城墙与高台构成规划严整的城市核心，外围以水网而非单一城墙防御。",
+        "玉琮为外方内圆的管状器，常刻神人兽面纹，是良渚礼制生活的标志性器物。",
+        "良渚博物院采用低矮的水平体量与地方石材，回应平坦的湿地景观。"
+      ],
+      "poem": {
+        "title_en": "Ode to the Ugly Warrior (excerpt)",
+        "title_zh": "诗经·卫风·淇奥（节选）",
+        "author_en": "Classic of Poetry",
+        "author_zh": "《诗经》",
+        "dynasty_en": "Western Zhou to Spring and Autumn",
+        "dynasty_zh": "西周至春秋",
+        "lines_zh": [
+          "有匪君子，",
+          "如切如磋，如琢如磨。"
+        ],
+        "lines_en": [
+          "The noble person is like a work of craft:",
+          "cut, filed, carved and polished."
+        ],
+        "note_en": "The lines compare moral cultivation to the patient shaping of jade, a fitting image for Liangzhu.",
+        "note_zh": "以治玉比喻修养，正与良渚玉器工艺相呼应。"
+      },
+      "tips_en": [
+        "Reserve the museum in advance on weekends and holidays; the archaeological park is a separate visit.",
+        "Allow a full half-day; the site is about 45 minutes by car from West Lake and public transport is slower.",
+        "Bring water and sun protection; the park is open and has little shade."
+      ],
+      "tips_zh": [
+        "周末与节假日建议提前预约博物院；考古遗址公园与博物院是两处不同参观点。",
+        "预留半天时间；从西湖打车约 45 分钟，公共交通耗时更长。",
+        "园区开阔、遮阴较少，请自带饮水并做好防晒。"
+      ],
+      "nearby": [
+        "liuheta",
+        "hefangjie",
+        "yuewangmiao"
+      ],
+      "tags_en": [
+        "UNESCO",
+        "jade",
+        "Neolithic",
+        "museum"
+      ],
+      "tags_zh": [
+        "世界遗产",
+        "玉器",
+        "新石器",
+        "博物院"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,918 @@
+[
+  {
+    "id": "ord_01",
+    "scenario": "ordering",
+    "zh": "你好，请给我看一下菜单。",
+    "pinyin": "Nǐ hǎo, qǐng gěi wǒ kàn yí xià cài dān.",
+    "en": "Hello, could I see the menu, please?",
+    "ja": "こんにちは、メニューを見せてください。",
+    "ko": "안녕하세요, 메뉴를 보여 주세요.",
+    "tags": [
+      "menu",
+      "hello",
+      "菜单",
+      "你好"
+    ]
+  },
+  {
+    "id": "ord_02",
+    "scenario": "ordering",
+    "zh": "我想点这个。",
+    "pinyin": "Wǒ xiǎng diǎn zhè ge.",
+    "en": "I would like to order this.",
+    "ja": "これを注文したいです。",
+    "ko": "이걸로 주문할게요.",
+    "tags": [
+      "order",
+      "this",
+      "点",
+      "这个"
+    ]
+  },
+  {
+    "id": "ord_03",
+    "scenario": "ordering",
+    "zh": "请给我一杯龙井茶。",
+    "pinyin": "Qǐng gěi wǒ yì bēi Lóng jǐng chá.",
+    "en": "A cup of Longjing tea, please.",
+    "ja": "龍井茶を一杯ください。",
+    "ko": "룽징차 한 잔 주세요.",
+    "tags": [
+      "tea",
+      "longjing",
+      "drink",
+      "茶",
+      "龙井"
+    ]
+  },
+  {
+    "id": "ord_04",
+    "scenario": "ordering",
+    "zh": "这道菜辣吗？",
+    "pinyin": "Zhè dào cài là ma?",
+    "en": "Is this dish spicy?",
+    "ja": "この料理は辛いですか。",
+    "ko": "이 요리는 매워요?",
+    "tags": [
+      "spicy",
+      "dish",
+      "辣",
+      "菜"
+    ]
+  },
+  {
+    "id": "ord_05",
+    "scenario": "ordering",
+    "zh": "请不要放辣椒。",
+    "pinyin": "Qǐng bú yào fàng là jiāo.",
+    "en": "Please do not add chili.",
+    "ja": "唐辛子を入れないでください。",
+    "ko": "고추는 넣지 마세요.",
+    "tags": [
+      "chili",
+      "no",
+      "辣椒",
+      "不要"
+    ]
+  },
+  {
+    "id": "ord_06",
+    "scenario": "ordering",
+    "zh": "我对花生过敏。",
+    "pinyin": "Wǒ duì huā shēng guò mǐn.",
+    "en": "I am allergic to peanuts.",
+    "ja": "ピーナッツアレルギーがあります。",
+    "ko": "저는 땅콩 알레르기가 있어요.",
+    "tags": [
+      "allergy",
+      "peanut",
+      "过敏",
+      "花生"
+    ]
+  },
+  {
+    "id": "ord_07",
+    "scenario": "ordering",
+    "zh": "有素食的菜吗？",
+    "pinyin": "Yǒu sù shí de cài ma?",
+    "en": "Do you have vegetarian dishes?",
+    "ja": "ベジタリアン料理はありますか。",
+    "ko": "채식 요리 있어요?",
+    "tags": [
+      "vegetarian",
+      "素食",
+      "菜"
+    ]
+  },
+  {
+    "id": "ord_08",
+    "scenario": "ordering",
+    "zh": "请再来一碗米饭。",
+    "pinyin": "Qǐng zài lái yì wǎn mǐ fàn.",
+    "en": "Another bowl of rice, please.",
+    "ja": "ご飯をもう一杯ください。",
+    "ko": "밥 한 그릇 더 주세요.",
+    "tags": [
+      "rice",
+      "bowl",
+      "米饭",
+      "再来"
+    ]
+  },
+  {
+    "id": "ord_09",
+    "scenario": "ordering",
+    "zh": "我要买单。",
+    "pinyin": "Wǒ yào mǎi dān.",
+    "en": "I would like the bill, please.",
+    "ja": "お会計をお願いします。",
+    "ko": "계산서 주세요.",
+    "tags": [
+      "bill",
+      "check",
+      "买单",
+      "结账"
+    ]
+  },
+  {
+    "id": "ord_10",
+    "scenario": "ordering",
+    "zh": "可以刷卡吗？",
+    "pinyin": "Kě yǐ shuā kǎ ma?",
+    "en": "Can I pay by card?",
+    "ja": "カードは使えますか。",
+    "ko": "카드로 결제할 수 있나요?",
+    "tags": [
+      "card",
+      "pay",
+      "刷卡"
+    ]
+  },
+  {
+    "id": "ord_11",
+    "scenario": "ordering",
+    "zh": "请不要放味精。",
+    "pinyin": "Qǐng bú yào fàng wèi jīng.",
+    "en": "Please do not add MSG.",
+    "ja": "うま味調味料を入れないでください。",
+    "ko": "조미료는 넣지 마세요.",
+    "tags": [
+      "msg",
+      "no",
+      "味精",
+      "不要"
+    ]
+  },
+  {
+    "id": "ord_12",
+    "scenario": "ordering",
+    "zh": "我对海鲜过敏。",
+    "pinyin": "Wǒ duì hǎi xiān guò mǐn.",
+    "en": "I am allergic to seafood.",
+    "ja": "シーフードアレルギーがあります。",
+    "ko": "해산물 알레르기가 있어요.",
+    "tags": [
+      "allergy",
+      "seafood",
+      "过敏",
+      "海鲜"
+    ]
+  },
+  {
+    "id": "ord_13",
+    "scenario": "ordering",
+    "zh": "请少放一点糖。",
+    "pinyin": "Qǐng shǎo fàng yì diǎn táng.",
+    "en": "Please use less sugar.",
+    "ja": "砂糖を少なめにしてください。",
+    "ko": "설탕을 조금만 넣어 주세요.",
+    "tags": [
+      "sugar",
+      "less",
+      "糖",
+      "少"
+    ]
+  },
+  {
+    "id": "ord_14",
+    "scenario": "ordering",
+    "zh": "这附近有推荐的餐厅吗？",
+    "pinyin": "Zhè fù jìn yǒu tuī jiàn de cān tīng ma?",
+    "en": "Is there a recommended restaurant nearby?",
+    "ja": "この近くにおすすめのレストランはありますか。",
+    "ko": "이 근처에 추천할 만한 식당이 있나요?",
+    "tags": [
+      "restaurant",
+      "nearby",
+      "recommend",
+      "附近",
+      "餐厅",
+      "推荐"
+    ]
+  },
+  {
+    "id": "ord_15",
+    "scenario": "ordering",
+    "zh": "请给我一双筷子。",
+    "pinyin": "Qǐng gěi wǒ yì shuāng kuài zi.",
+    "en": "Please give me a pair of chopsticks.",
+    "ja": "お箸を一膳ください。",
+    "ko": "젓가락 한 쌍 주세요.",
+    "tags": [
+      "chopsticks",
+      "筷子"
+    ]
+  },
+  {
+    "id": "ord_16",
+    "scenario": "ordering",
+    "zh": "不要葱和蒜。",
+    "pinyin": "Bú yào cōng hé suàn.",
+    "en": "No scallions or garlic, please.",
+    "ja": "ネギとニンニクは入れないでください。",
+    "ko": "파와 마늘은 빼 주세요.",
+    "tags": [
+      "scallion",
+      "garlic",
+      "葱",
+      "蒜"
+    ]
+  },
+  {
+    "id": "ord_17",
+    "scenario": "ordering",
+    "zh": "这个怎么吃？",
+    "pinyin": "Zhè ge zěn me chī?",
+    "en": "How do I eat this?",
+    "ja": "これはどうやって食べますか。",
+    "ko": "이거 어떻게 먹어요?",
+    "tags": [
+      "how",
+      "eat",
+      "怎么",
+      "吃"
+    ]
+  },
+  {
+    "id": "ord_18",
+    "scenario": "ordering",
+    "zh": "请打包。",
+    "pinyin": "Qǐng dǎ bāo.",
+    "en": "Please pack it to go.",
+    "ja": "持ち帰りでお願いします。",
+    "ko": "포장해 주세요.",
+    "tags": [
+      "takeaway",
+      "pack",
+      "打包"
+    ]
+  },
+  {
+    "id": "dir_01",
+    "scenario": "directions",
+    "zh": "请问洗手间在哪里？",
+    "pinyin": "Qǐng wèn xǐ shǒu jiān zài nǎ lǐ?",
+    "en": "Excuse me, where is the restroom?",
+    "ja": "すみません、トイレはどこですか。",
+    "ko": "실례합니다, 화장실이 어디예요?",
+    "tags": [
+      "restroom",
+      "toilet",
+      "where",
+      "洗手间",
+      "厕所",
+      "哪里"
+    ]
+  },
+  {
+    "id": "dir_02",
+    "scenario": "directions",
+    "zh": "请问地铁站怎么走？",
+    "pinyin": "Qǐng wèn dì tiě zhàn zěn me zǒu?",
+    "en": "Excuse me, how do I get to the subway station?",
+    "ja": "すみません、地下鉄の駅へはどう行きますか。",
+    "ko": "지하철역에 어떻게 가요?",
+    "tags": [
+      "subway",
+      "metro",
+      "station",
+      "地铁",
+      "怎么走"
+    ]
+  },
+  {
+    "id": "dir_03",
+    "scenario": "directions",
+    "zh": "去西湖怎么走？",
+    "pinyin": "Qù Xī hú zěn me zǒu?",
+    "en": "How do I get to West Lake?",
+    "ja": "西湖へはどう行きますか。",
+    "ko": "서호에 어떻게 가요?",
+    "tags": [
+      "westlake",
+      "西湖",
+      "怎么走"
+    ]
+  },
+  {
+    "id": "dir_04",
+    "scenario": "directions",
+    "zh": "离这里远吗？",
+    "pinyin": "Lí zhè lǐ yuǎn ma?",
+    "en": "Is it far from here?",
+    "ja": "ここから遠いですか。",
+    "ko": "여기서 멀어요?",
+    "tags": [
+      "far",
+      "here",
+      "远",
+      "这里"
+    ]
+  },
+  {
+    "id": "dir_05",
+    "scenario": "directions",
+    "zh": "走路要多久？",
+    "pinyin": "Zǒu lù yào duō jiǔ?",
+    "en": "How long does it take on foot?",
+    "ja": "歩いてどのくらいかかりますか。",
+    "ko": "걸어서 얼마나 걸려요?",
+    "tags": [
+      "walk",
+      "how long",
+      "走路",
+      "多久"
+    ]
+  },
+  {
+    "id": "dir_06",
+    "scenario": "directions",
+    "zh": "我迷路了。",
+    "pinyin": "Wǒ mí lù le.",
+    "en": "I am lost.",
+    "ja": "道に迷いました。",
+    "ko": "길을 잃었어요.",
+    "tags": [
+      "lost",
+      "迷路"
+    ]
+  },
+  {
+    "id": "dir_07",
+    "scenario": "directions",
+    "zh": "请在地图上指给我看。",
+    "pinyin": "Qǐng zài dì tú shàng zhǐ gěi wǒ kàn.",
+    "en": "Please show me on the map.",
+    "ja": "地図で指して見せてください。",
+    "ko": "지도에서 가리켜 주세요.",
+    "tags": [
+      "map",
+      "show",
+      "地图",
+      "指"
+    ]
+  },
+  {
+    "id": "dir_08",
+    "scenario": "directions",
+    "zh": "这趟公交车到火车站吗？",
+    "pinyin": "Zhè tàng gōng jiāo chē dào huǒ chē zhàn ma?",
+    "en": "Does this bus go to the train station?",
+    "ja": "このバスは駅まで行きますか。",
+    "ko": "이 버스가 기차역에 가나요?",
+    "tags": [
+      "bus",
+      "train station",
+      "公交车",
+      "火车站"
+    ]
+  },
+  {
+    "id": "dir_09",
+    "scenario": "directions",
+    "zh": "下一站是哪里？",
+    "pinyin": "Xià yí zhàn shì nǎ lǐ?",
+    "en": "What is the next stop?",
+    "ja": "次の駅はどこですか。",
+    "ko": "다음 역이 어디예요?",
+    "tags": [
+      "next stop",
+      "下一站"
+    ]
+  },
+  {
+    "id": "dir_10",
+    "scenario": "directions",
+    "zh": "请在前面的路口左转。",
+    "pinyin": "Qǐng zài qián miàn de lù kǒu zuǒ zhuǎn.",
+    "en": "Please turn left at the intersection ahead.",
+    "ja": "前の交差点を左に曲がってください。",
+    "ko": "앞 사거리에서 왼쪽으로 도세요.",
+    "tags": [
+      "left",
+      "turn",
+      "intersection",
+      "左转",
+      "路口"
+    ]
+  },
+  {
+    "id": "dir_11",
+    "scenario": "directions",
+    "zh": "请一直往前走。",
+    "pinyin": "Qǐng yì zhí wǎng qián zǒu.",
+    "en": "Please go straight ahead.",
+    "ja": "まっすぐ行ってください。",
+    "ko": "쭉 직진해 주세요.",
+    "tags": [
+      "straight",
+      "一直",
+      "往前走"
+    ]
+  },
+  {
+    "id": "dir_12",
+    "scenario": "directions",
+    "zh": "洗手间在二楼吗？",
+    "pinyin": "Xǐ shǒu jiān zài èr lóu ma?",
+    "en": "Is the restroom on the second floor?",
+    "ja": "トイレは二階ですか。",
+    "ko": "화장실이 이층에 있나요?",
+    "tags": [
+      "restroom",
+      "second floor",
+      "洗手间",
+      "二楼"
+    ]
+  },
+  {
+    "id": "dir_13",
+    "scenario": "directions",
+    "zh": "附近有出租车吗？",
+    "pinyin": "Fù jìn yǒu chū zū chē ma?",
+    "en": "Are there taxis nearby?",
+    "ja": "近くにタクシーはありますか。",
+    "ko": "근처에 택시가 있나요?",
+    "tags": [
+      "taxi",
+      "nearby",
+      "出租车",
+      "附近"
+    ]
+  },
+  {
+    "id": "dir_14",
+    "scenario": "directions",
+    "zh": "请带我去这个地址。",
+    "pinyin": "Qǐng dài wǒ qù zhè ge dì zhǐ.",
+    "en": "Please take me to this address.",
+    "ja": "この住所までお願いします。",
+    "ko": "이 주소로 가 주세요.",
+    "tags": [
+      "address",
+      "take me",
+      "地址"
+    ]
+  },
+  {
+    "id": "dir_15",
+    "scenario": "directions",
+    "zh": "请问出口在哪里？",
+    "pinyin": "Qǐng wèn chū kǒu zài nǎ lǐ?",
+    "en": "Excuse me, where is the exit?",
+    "ja": "すみません、出口はどこですか。",
+    "ko": "출구가 어디예요?",
+    "tags": [
+      "exit",
+      "where",
+      "出口"
+    ]
+  },
+  {
+    "id": "dir_16",
+    "scenario": "directions",
+    "zh": "能帮我叫一辆车吗？",
+    "pinyin": "Néng bāng wǒ jiào yí liàng chē ma?",
+    "en": "Could you call a car for me?",
+    "ja": "車を呼んでいただけますか。",
+    "ko": "차를 한 대 불러 주시겠어요?",
+    "tags": [
+      "call a car",
+      "taxi",
+      "叫车"
+    ]
+  },
+  {
+    "id": "shop_01",
+    "scenario": "shopping",
+    "zh": "这个多少钱？",
+    "pinyin": "Zhè ge duō shǎo qián?",
+    "en": "How much is this?",
+    "ja": "これはいくらですか。",
+    "ko": "이거 얼마예요?",
+    "tags": [
+      "price",
+      "how much",
+      "多少钱"
+    ]
+  },
+  {
+    "id": "shop_02",
+    "scenario": "shopping",
+    "zh": "可以便宜一点吗？",
+    "pinyin": "Kě yǐ pián yi yì diǎn ma?",
+    "en": "Could you make it a little cheaper?",
+    "ja": "少し安くしてもらえますか。",
+    "ko": "조금 깎아 주실 수 있어요?",
+    "tags": [
+      "cheaper",
+      "bargain",
+      "便宜"
+    ]
+  },
+  {
+    "id": "shop_03",
+    "scenario": "shopping",
+    "zh": "我只是看看。",
+    "pinyin": "Wǒ zhǐ shì kàn kan.",
+    "en": "I am just looking.",
+    "ja": "見ているだけです。",
+    "ko": "그냥 구경하는 거예요.",
+    "tags": [
+      "just looking",
+      "看看"
+    ]
+  },
+  {
+    "id": "shop_04",
+    "scenario": "shopping",
+    "zh": "请给我试穿一下。",
+    "pinyin": "Qǐng gěi wǒ shì chuān yí xià.",
+    "en": "May I try this on?",
+    "ja": "試着してもいいですか。",
+    "ko": "입어 봐도 될까요?",
+    "tags": [
+      "try on",
+      "试穿"
+    ]
+  },
+  {
+    "id": "shop_05",
+    "scenario": "shopping",
+    "zh": "有大一号的吗？",
+    "pinyin": "Yǒu dà yí hào de ma?",
+    "en": "Do you have a larger size?",
+    "ja": "もう一つ大きいサイズはありますか。",
+    "ko": "한 사이즈 큰 거 있어요?",
+    "tags": [
+      "larger",
+      "size",
+      "大号"
+    ]
+  },
+  {
+    "id": "shop_06",
+    "scenario": "shopping",
+    "zh": "有小一号的吗？",
+    "pinyin": "Yǒu xiǎo yí hào de ma?",
+    "en": "Do you have a smaller size?",
+    "ja": "もう一つ小さいサイズはありますか。",
+    "ko": "한 사이즈 작은 거 있어요?",
+    "tags": [
+      "smaller",
+      "size",
+      "小号"
+    ]
+  },
+  {
+    "id": "shop_07",
+    "scenario": "shopping",
+    "zh": "我可以刷卡吗？",
+    "pinyin": "Wǒ kě yǐ shuā kǎ ma?",
+    "en": "May I pay by card?",
+    "ja": "カードで払えますか。",
+    "ko": "카드로 결제할 수 있나요?",
+    "tags": [
+      "card",
+      "pay",
+      "刷卡"
+    ]
+  },
+  {
+    "id": "shop_08",
+    "scenario": "shopping",
+    "zh": "请给我开发票。",
+    "pinyin": "Qǐng gěi wǒ kāi fā piào.",
+    "en": "Please give me a receipt.",
+    "ja": "領収書をください。",
+    "ko": "영수증 주세요.",
+    "tags": [
+      "receipt",
+      "invoice",
+      "发票"
+    ]
+  },
+  {
+    "id": "shop_09",
+    "scenario": "shopping",
+    "zh": "这个是真丝的吗？",
+    "pinyin": "Zhè ge shì zhēn sī de ma?",
+    "en": "Is this real silk?",
+    "ja": "これは本物のシルクですか。",
+    "ko": "이거 진짜 실크예요?",
+    "tags": [
+      "silk",
+      "真丝"
+    ]
+  },
+  {
+    "id": "shop_10",
+    "scenario": "shopping",
+    "zh": "可以退货吗？",
+    "pinyin": "Kě yǐ tuì huò ma?",
+    "en": "Can I return it?",
+    "ja": "返品できますか。",
+    "ko": "반품할 수 있나요?",
+    "tags": [
+      "return",
+      "refund",
+      "退货"
+    ]
+  },
+  {
+    "id": "shop_11",
+    "scenario": "shopping",
+    "zh": "我要两个。",
+    "pinyin": "Wǒ yào liǎng gè.",
+    "en": "I will take two.",
+    "ja": "二つください。",
+    "ko": "두 개 주세요.",
+    "tags": [
+      "two",
+      "两个"
+    ]
+  },
+  {
+    "id": "shop_12",
+    "scenario": "shopping",
+    "zh": "请帮我包起来。",
+    "pinyin": "Qǐng bāng wǒ bāo qǐ lái.",
+    "en": "Please wrap it up for me.",
+    "ja": "包んでください。",
+    "ko": "포장해 주세요.",
+    "tags": [
+      "wrap",
+      "pack",
+      "包起来"
+    ]
+  },
+  {
+    "id": "shop_13",
+    "scenario": "shopping",
+    "zh": "有别的颜色吗？",
+    "pinyin": "Yǒu bié de yán sè ma?",
+    "en": "Do you have other colors?",
+    "ja": "他の色はありますか。",
+    "ko": "다른 색상 있어요?",
+    "tags": [
+      "color",
+      "颜色"
+    ]
+  },
+  {
+    "id": "shop_14",
+    "scenario": "shopping",
+    "zh": "这个在哪里生产的？",
+    "pinyin": "Zhè ge zài nǎ lǐ shēng chǎn de?",
+    "en": "Where is this made?",
+    "ja": "これはどこで作られていますか。",
+    "ko": "이거 어디에서 만든 거예요?",
+    "tags": [
+      "made",
+      "origin",
+      "生产"
+    ]
+  },
+  {
+    "id": "shop_15",
+    "scenario": "shopping",
+    "zh": "可以微信支付吗？",
+    "pinyin": "Kě yǐ Wēi xìn zhī fù ma?",
+    "en": "Can I pay with WeChat Pay?",
+    "ja": "WeChatペイで払えますか。",
+    "ko": "위챗페이로 결제할 수 있나요?",
+    "tags": [
+      "wechat",
+      "pay",
+      "微信支付"
+    ]
+  },
+  {
+    "id": "emg_01",
+    "scenario": "emergency",
+    "zh": "请帮帮我。",
+    "pinyin": "Qǐng bāng bang wǒ.",
+    "en": "Please help me.",
+    "ja": "助けてください。",
+    "ko": "도와주세요.",
+    "tags": [
+      "help",
+      "帮帮我"
+    ]
+  },
+  {
+    "id": "emg_02",
+    "scenario": "emergency",
+    "zh": "请叫救护车。",
+    "pinyin": "Qǐng jiào jiù hù chē.",
+    "en": "Please call an ambulance.",
+    "ja": "救急車を呼んでください。",
+    "ko": "구급차를 불러 주세요.",
+    "tags": [
+      "ambulance",
+      "救护车"
+    ]
+  },
+  {
+    "id": "emg_03",
+    "scenario": "emergency",
+    "zh": "我需要看医生。",
+    "pinyin": "Wǒ xū yào kàn yī shēng.",
+    "en": "I need to see a doctor.",
+    "ja": "医者に診てもらいたいです。",
+    "ko": "의사를 만나야 해요.",
+    "tags": [
+      "doctor",
+      "医生"
+    ]
+  },
+  {
+    "id": "emg_04",
+    "scenario": "emergency",
+    "zh": "我的护照丢了。",
+    "pinyin": "Wǒ de hù zhào diū le.",
+    "en": "I lost my passport.",
+    "ja": "パスポートをなくしました。",
+    "ko": "여권을 잃어버렸어요.",
+    "tags": [
+      "passport",
+      "lost",
+      "护照"
+    ]
+  },
+  {
+    "id": "emg_05",
+    "scenario": "emergency",
+    "zh": "我的钱包被偷了。",
+    "pinyin": "Wǒ de qián bāo bèi tōu le.",
+    "en": "My wallet was stolen.",
+    "ja": "財布を盗まれました。",
+    "ko": "지갑을 도난당했어요.",
+    "tags": [
+      "wallet",
+      "stolen",
+      "钱包",
+      "偷"
+    ]
+  },
+  {
+    "id": "emg_06",
+    "scenario": "emergency",
+    "zh": "请报警。",
+    "pinyin": "Qǐng bào jǐng.",
+    "en": "Please call the police.",
+    "ja": "警察を呼んでください。",
+    "ko": "경찰을 불러 주세요.",
+    "tags": [
+      "police",
+      "报警"
+    ]
+  },
+  {
+    "id": "emg_07",
+    "scenario": "emergency",
+    "zh": "我身体不舒服。",
+    "pinyin": "Wǒ shēn tǐ bù shū fu.",
+    "en": "I do not feel well.",
+    "ja": "体調が悪いです。",
+    "ko": "몸이 안 좋아요.",
+    "tags": [
+      "sick",
+      "unwell",
+      "不舒服"
+    ]
+  },
+  {
+    "id": "emg_08",
+    "scenario": "emergency",
+    "zh": "最近的医院在哪里？",
+    "pinyin": "Zuì jìn de yī yuàn zài nǎ lǐ?",
+    "en": "Where is the nearest hospital?",
+    "ja": "一番近い病院はどこですか。",
+    "ko": "가장 가까운 병원이 어디예요?",
+    "tags": [
+      "hospital",
+      "nearest",
+      "医院"
+    ]
+  },
+  {
+    "id": "emg_09",
+    "scenario": "emergency",
+    "zh": "我对青霉素过敏。",
+    "pinyin": "Wǒ duì qīng méi sù guò mǐn.",
+    "en": "I am allergic to penicillin.",
+    "ja": "ペニシリンアレルギーがあります。",
+    "ko": "페니실린 알레르기가 있어요.",
+    "tags": [
+      "allergy",
+      "penicillin",
+      "过敏",
+      "青霉素"
+    ]
+  },
+  {
+    "id": "emg_10",
+    "scenario": "emergency",
+    "zh": "我发烧了。",
+    "pinyin": "Wǒ fā shāo le.",
+    "en": "I have a fever.",
+    "ja": "熱があります。",
+    "ko": "열이 나요.",
+    "tags": [
+      "fever",
+      "发烧"
+    ]
+  },
+  {
+    "id": "emg_11",
+    "scenario": "emergency",
+    "zh": "请说慢一点。",
+    "pinyin": "Qǐng shuō màn yì diǎn.",
+    "en": "Please speak more slowly.",
+    "ja": "もう少しゆっくり話してください。",
+    "ko": "조금 천천히 말해 주세요.",
+    "tags": [
+      "slowly",
+      "慢"
+    ]
+  },
+  {
+    "id": "emg_12",
+    "scenario": "emergency",
+    "zh": "你会说英语吗？",
+    "pinyin": "Nǐ huì shuō Yīng yǔ ma?",
+    "en": "Do you speak English?",
+    "ja": "英語を話せますか。",
+    "ko": "영어 할 수 있어요?",
+    "tags": [
+      "english",
+      "speak",
+      "英语"
+    ]
+  },
+  {
+    "id": "emg_13",
+    "scenario": "emergency",
+    "zh": "我需要中国大使馆的电话。",
+    "pinyin": "Wǒ xū yào Zhōng guó dà shǐ guǎn de diàn huà.",
+    "en": "I need the phone number of the Chinese embassy.",
+    "ja": "中国大使館の電話番号が必要です。",
+    "ko": "중국 대사관 전화번호가 필요해요.",
+    "tags": [
+      "embassy",
+      "phone",
+      "大使馆",
+      "电话"
+    ]
+  },
+  {
+    "id": "emg_14",
+    "scenario": "emergency",
+    "zh": "这里有人会说中文吗？",
+    "pinyin": "Zhè lǐ yǒu rén huì shuō Zhōng wén ma?",
+    "en": "Does anyone here speak Chinese?",
+    "ja": "ここに中国語を話せる人はいますか。",
+    "ko": "여기에 중국어 할 수 있는 분이 있어요?",
+    "tags": [
+      "chinese",
+      "speak",
+      "中文"
+    ]
+  },
+  {
+    "id": "emg_15",
+    "scenario": "emergency",
+    "zh": "请帮我打电话给警察。",
+    "pinyin": "Qǐng bāng wǒ dǎ diàn huà gěi jǐng chá.",
+    "en": "Please help me call the police.",
+    "ja": "警察に電話をかけてください。",
+    "ko": "경찰에 전화해 주세요.",
+    "tags": [
+      "police",
+      "call",
+      "警察",
+      "打电话"
+    ]
+  }
+]

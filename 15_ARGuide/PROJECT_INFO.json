@@ -1,0 +1,40 @@
+{
+  "num": 15,
+  "folder": "15_ARGuide",
+  "app_name": "ARGuide",
+  "app_id": "ar_guide",
+  "title_en": "AR Heritage Guide",
+  "title_zh": "历史景点 AR 讲解员",
+  "tagline_en": "Snap a landmark photo and hear its story, poems, and history.",
+  "tagline_zh": "拍下雷峰塔或灵隐寺，自动识别并推送典故、诗词与讲解音频。",
+  "port": 47129,
+  "accent": "#B45309",
+  "brand": "AG",
+  "domain": "travel",
+  "default_view": "guide",
+  "summary_en": "An offline visual landmark guide: a CNN/ResNet recognizes stylized landmark images, a knowledge base supplies history and poems, and browser TTS narrates a curated story card.",
+  "summary_zh": "离线景点视觉讲解：CNN/ResNet 识别风格化景点图片，知识库提供历史典故与诗词，浏览器语音合成朗读讲解卡片。",
+  "features_en": [
+    "Landmark photo recognition",
+    "ResNet-based classifier",
+    "Story cards with poems",
+    "Audio narration",
+    "Nearby landmark suggestions",
+    "Visit collection"
+  ],
+  "features_zh": [
+    "景点照片识别",
+    "基于 ResNet 的分类器",
+    "含诗词的讲解卡片",
+    "语音朗读",
+    "附近景点推荐",
+    "游览收藏"
+  ],
+  "ai_methods": [
+    "Residual Neural Network (ResNet)",
+    "CNN feature extraction",
+    "PCA visualization",
+    "Knowledge retrieval",
+    "Speech synthesis"
+  ]
+}

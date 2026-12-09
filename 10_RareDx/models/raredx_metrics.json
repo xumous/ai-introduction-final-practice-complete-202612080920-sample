@@ -1,0 +1,49 @@
+{
+  "metrics": {
+    "cohort_total": 1800,
+    "train_size": 1440,
+    "val_size": 288,
+    "test_size": 360,
+    "nb_top1": 0.9139,
+    "nb_top3": 0.9917,
+    "lr_top1": 0.9472,
+    "lr_top3": 0.9889,
+    "blend_top1": 0.9194,
+    "blend_top3": 0.9917,
+    "blend_weight_bayes": 0.4,
+    "blend_weight_ranker": 0.6,
+    "logistic_epochs": 320,
+    "logistic_l2": 0.01,
+    "cohort_noise": "8% independent missingness on positive symptoms",
+    "gmm_components": 5,
+    "gmm_iterations": 90,
+    "gmm_final_loglik": 1.535,
+    "pca_explained": [
+      0.1155,
+      0.0898,
+      0.0767,
+      0.0617,
+      0.0568,
+      0.0523,
+      0.0489,
+      0.0458
+    ],
+    "lsa_components": 6,
+    "lsa_singular_values": [
+      1.3956,
+      1.3398,
+      1.1674,
+      1.1248,
+      1.0953,
+      1.0668
+    ]
+  },
+  "knowledge_base": {
+    "symptoms": 114,
+    "diseases": 30,
+    "cases": 20,
+    "rules": 42,
+    "corpus_documents": 35
+  },
+  "trained_at": "2026-12-07T17:52:36Z"
+}

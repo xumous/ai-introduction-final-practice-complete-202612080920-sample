@@ -1,0 +1,201 @@
+{
+  "nodes": [
+    {
+      "id": "syntax",
+      "label_en": "Syntax",
+      "label_zh": "语法",
+      "group": "foundation",
+      "explain_en": "Python must be grammatically valid before it can run. Missing colons, unmatched brackets, and bad keywords stop the parser immediately.",
+      "explain_zh": "Python 必须先通过语法解析才能运行。缺少冒号、括号不匹配、关键字拼错都会让解析器立即停止。"
+    },
+    {
+      "id": "indentation",
+      "label_en": "Indentation blocks",
+      "label_zh": "缩进与代码块",
+      "group": "foundation",
+      "explain_en": "Indentation defines blocks in Python. Lines that belong to the same block must use the same indentation width.",
+      "explain_zh": "Python 用缩进表示代码块；同一代码块中的行必须使用相同的缩进宽度。"
+    },
+    {
+      "id": "variables",
+      "label_en": "Variables and scope",
+      "label_zh": "变量与作用域",
+      "group": "foundation",
+      "explain_en": "A name must be bound before use. Local scope, global scope, and closures decide which binding is visible.",
+      "explain_zh": "名字必须先绑定再使用；局部作用域、全局作用域与闭包决定哪个绑定可见。"
+    },
+    {
+      "id": "types",
+      "label_en": "Types and operators",
+      "label_zh": "类型与运算符",
+      "group": "data",
+      "explain_en": "Operators require compatible types. Adding a string to an integer raises TypeError; convert explicitly with int() or str().",
+      "explain_zh": "运算符要求类型兼容；字符串与整数相加会抛 TypeError，需要显式用 int() 或 str() 转换。"
+    },
+    {
+      "id": "lists",
+      "label_en": "Lists and indexing",
+      "label_zh": "列表与索引",
+      "group": "data",
+      "explain_en": "Valid indices are 0 to len(list)-1. Negative indices count from the end. Check the length before indexing.",
+      "explain_zh": "合法下标是 0 到 len(list)-1；负下标从末尾计数。索引前先检查长度。"
+    },
+    {
+      "id": "dicts",
+      "label_en": "Dictionaries and keys",
+      "label_zh": "字典与键",
+      "group": "data",
+      "explain_en": "Accessing a missing key raises KeyError. Use dict.get(key, default) or check membership with in.",
+      "explain_zh": "访问不存在的键会抛 KeyError；使用 dict.get(key, default) 或用 in 检查成员。"
+    },
+    {
+      "id": "functions",
+      "label_en": "Functions and arguments",
+      "label_zh": "函数与参数",
+      "group": "control",
+      "explain_en": "Arguments are matched by position or name. Return values must be captured. A function without return yields None.",
+      "explain_zh": "参数按位置或名称匹配；返回值要被接收；没有 return 的函数返回 None。"
+    },
+    {
+      "id": "loops",
+      "label_en": "Loops and boundaries",
+      "label_zh": "循环与边界",
+      "group": "control",
+      "explain_en": "Off-by-one errors come from wrong start/end conditions. Trace the loop with a small example and write down each iteration.",
+      "explain_zh": "差一错误通常来自起止条件写错；用一个小例子手动跟踪循环，写下每次迭代的值。"
+    },
+    {
+      "id": "conditionals",
+      "label_en": "Conditions",
+      "label_zh": "条件判断",
+      "group": "control",
+      "explain_en": "Use == for comparison and = for assignment. Conditions must evaluate to a boolean-like value.",
+      "explain_zh": "比较用 ==，赋值用 =；条件表达式应产生布尔值或可判断真假的値。"
+    },
+    {
+      "id": "exceptions",
+      "label_en": "Exceptions",
+      "label_zh": "异常处理",
+      "group": "control",
+      "explain_en": "try/except catches runtime errors. Catch the most specific exception first and never silently swallow errors.",
+      "explain_zh": "try/except 捕获运行时错误；先捕获最具体的异常，不要静默吞掉错误。"
+    },
+    {
+      "id": "imports",
+      "label_en": "Modules and imports",
+      "label_zh": "模块与导入",
+      "group": "runtime",
+      "explain_en": "Import names must match the installed module or file name. Circular imports can be resolved by moving imports inside functions.",
+      "explain_zh": "导入名必须与已安装模块或文件名一致；循环导入可以通过把导入移到函数内部解决。"
+    },
+    {
+      "id": "debugging",
+      "label_en": "Debugging method",
+      "label_zh": "调试方法",
+      "group": "practice",
+      "explain_en": "Read the last line first, locate the reported line, reproduce with the smallest input, then change one thing at a time.",
+      "explain_zh": "先读最后一行错误、定位报行、用最小输入复现，然后一次只改一处。"
+    },
+    {
+      "id": "recursion",
+      "label_en": "Recursion",
+      "label_zh": "递归",
+      "group": "advanced",
+      "explain_en": "Every recursive function needs a base case that returns without calling itself, otherwise recursion never stops.",
+      "explain_zh": "每个递归函数都需要一个不再调用自身的基础情形，否则递归永远不会停止。"
+    },
+    {
+      "id": "files",
+      "label_en": "File I/O",
+      "label_zh": "文件读写",
+      "group": "runtime",
+      "explain_en": "Open files with a context manager (with open(...)) so they are closed even when an exception occurs.",
+      "explain_zh": "用上下文管理器（with open(...)）打开文件，保证即使发生异常也能关闭。"
+    },
+    {
+      "id": "classes",
+      "label_en": "Classes and objects",
+      "label_zh": "类与对象",
+      "group": "advanced",
+      "explain_en": "Instance methods receive self as the first argument. Attributes must exist before access; define them in __init__.",
+      "explain_zh": "实例方法第一个参数是 self；属性在访问前必须存在，通常在 __init__ 中定义。"
+    }
+  ],
+  "edges": [
+    {
+      "source": "syntax",
+      "target": "indentation",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "syntax",
+      "target": "variables",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "variables",
+      "target": "types",
+      "relation": "related"
+    },
+    {
+      "source": "types",
+      "target": "lists",
+      "relation": "related"
+    },
+    {
+      "source": "lists",
+      "target": "dicts",
+      "relation": "related"
+    },
+    {
+      "source": "variables",
+      "target": "functions",
+      "relation": "prerequisite"
+    },
+    {
+      "source": "functions",
+      "target": "loops",
+      "relation": "related"
+    },
+    {
+      "source": "conditionals",
+      "target": "loops",
+      "relation": "related"
+    },
+    {
+      "source": "functions",
+      "target": "recursion",
+      "relation": "related"
+    },
+    {
+      "source": "functions",
+      "target": "classes",
+      "relation": "related"
+    },
+    {
+      "source": "exceptions",
+      "target": "debugging",
+      "relation": "related"
+    },
+    {
+      "source": "files",
+      "target": "exceptions",
+      "relation": "related"
+    },
+    {
+      "source": "imports",
+      "target": "exceptions",
+      "relation": "related"
+    },
+    {
+      "source": "indentation",
+      "target": "exceptions",
+      "relation": "related"
+    },
+    {
+      "source": "debugging",
+      "target": "types",
+      "relation": "related"
+    }
+  ]
+}

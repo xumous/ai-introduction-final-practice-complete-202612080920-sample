@@ -1,0 +1,1669 @@
+{
+  "categories": [
+    {
+      "key": "neurology",
+      "name_en": "Neurology",
+      "name_zh": "神经系统"
+    },
+    {
+      "key": "musculoskeletal",
+      "name_en": "Musculoskeletal",
+      "name_zh": "骨骼肌肉"
+    },
+    {
+      "key": "dermatology",
+      "name_en": "Dermatology",
+      "name_zh": "皮肤"
+    },
+    {
+      "key": "ophthalmology",
+      "name_en": "Ophthalmology",
+      "name_zh": "眼科"
+    },
+    {
+      "key": "cardiology",
+      "name_en": "Cardiology",
+      "name_zh": "心血管"
+    },
+    {
+      "key": "respiratory",
+      "name_en": "Respiratory",
+      "name_zh": "呼吸"
+    },
+    {
+      "key": "gastrointestinal",
+      "name_en": "Gastrointestinal",
+      "name_zh": "消化"
+    },
+    {
+      "key": "renal",
+      "name_en": "Renal",
+      "name_zh": "肾脏"
+    },
+    {
+      "key": "hematology",
+      "name_en": "Hematology",
+      "name_zh": "血液"
+    },
+    {
+      "key": "endocrine",
+      "name_en": "Endocrine",
+      "name_zh": "内分泌"
+    },
+    {
+      "key": "immunology",
+      "name_en": "Immunology",
+      "name_zh": "免疫"
+    },
+    {
+      "key": "ent",
+      "name_en": "Ear, nose, throat",
+      "name_zh": "耳鼻喉"
+    },
+    {
+      "key": "general",
+      "name_en": "General",
+      "name_zh": "全身"
+    }
+  ],
+  "symptoms": [
+    {
+      "id": "HP:0000001",
+      "key": "seizures",
+      "name_en": "Seizures",
+      "name_zh": "癫痫发作",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "seizure",
+        "convulsion",
+        "epilepsy",
+        "抽搐"
+      ]
+    },
+    {
+      "id": "HP:0000002",
+      "key": "developmental_delay",
+      "name_en": "Developmental delay",
+      "name_zh": "发育迟缓",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "developmental delay",
+        "delayed milestones",
+        "发育落后"
+      ]
+    },
+    {
+      "id": "HP:0000003",
+      "key": "cognitive_impairment",
+      "name_en": "Cognitive impairment",
+      "name_zh": "认知障碍",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "cognitive impairment",
+        "intellectual disability",
+        "learning difficulty",
+        "智力低下"
+      ]
+    },
+    {
+      "id": "HP:0000004",
+      "key": "hypotonia",
+      "name_en": "Hypotonia",
+      "name_zh": "肌张力低下",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "hypotonia",
+        "floppy infant",
+        "肌张力低"
+      ]
+    },
+    {
+      "id": "HP:0000005",
+      "key": "muscle_weakness",
+      "name_en": "Muscle weakness",
+      "name_zh": "肌无力",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "muscle weakness",
+        "proximal weakness",
+        "肌无力"
+      ]
+    },
+    {
+      "id": "HP:0000006",
+      "key": "ataxia",
+      "name_en": "Ataxia",
+      "name_zh": "共济失调",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "ataxia",
+        "unsteady gait",
+        "走路不稳"
+      ]
+    },
+    {
+      "id": "HP:0000007",
+      "key": "spasticity",
+      "name_en": "Spasticity",
+      "name_zh": "痉挛",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "spasticity",
+        "stiffness",
+        "肌张力增高"
+      ]
+    },
+    {
+      "id": "HP:0000008",
+      "key": "tremor",
+      "name_en": "Tremor",
+      "name_zh": "震颤",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "tremor",
+        "shaking",
+        "手抖"
+      ]
+    },
+    {
+      "id": "HP:0000009",
+      "key": "dystonia",
+      "name_en": "Dystonia",
+      "name_zh": "肌张力障碍",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "dystonia",
+        "abnormal posture",
+        "姿势异常"
+      ]
+    },
+    {
+      "id": "HP:0000010",
+      "key": "peripheral_neuropathy",
+      "name_en": "Peripheral neuropathy",
+      "name_zh": "周围神经病",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "peripheral neuropathy",
+        "numbness",
+        "tingling",
+        "肢端麻木"
+      ]
+    },
+    {
+      "id": "HP:0000011",
+      "key": "dysarthria",
+      "name_en": "Dysarthria",
+      "name_zh": "构音障碍",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "dysarthria",
+        "slurred speech",
+        "说话不清"
+      ]
+    },
+    {
+      "id": "HP:0000012",
+      "key": "encephalopathy",
+      "name_en": "Encephalopathy",
+      "name_zh": "脑病",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "encephalopathy",
+        "confusion",
+        "altered consciousness",
+        "意识障碍"
+      ]
+    },
+    {
+      "id": "HP:0000013",
+      "key": "chorea",
+      "name_en": "Chorea",
+      "name_zh": "舞蹈症",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "chorea",
+        "involuntary movements",
+        "不自主运动"
+      ]
+    },
+    {
+      "id": "HP:0000014",
+      "key": "stroke_like_episodes",
+      "name_en": "Stroke-like episodes",
+      "name_zh": "卒中样发作",
+      "category": "neurology",
+      "category_en": "Neurology",
+      "category_zh": "神经系统",
+      "synonyms": [
+        "stroke-like episode",
+        "hemiparesis",
+        "偏瘫"
+      ]
+    },
+    {
+      "id": "HP:0000015",
+      "key": "joint_hypermobility",
+      "name_en": "Joint hypermobility",
+      "name_zh": "关节过度活动",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "joint hypermobility",
+        "flexible joints",
+        "关节松弛"
+      ]
+    },
+    {
+      "id": "HP:0000016",
+      "key": "contractures",
+      "name_en": "Contractures",
+      "name_zh": "关节挛缩",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "contracture",
+        "joint contracture",
+        "关节僵硬"
+      ]
+    },
+    {
+      "id": "HP:0000017",
+      "key": "scoliosis",
+      "name_en": "Scoliosis",
+      "name_zh": "脊柱侧弯",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "scoliosis",
+        "curved spine",
+        "脊柱弯曲"
+      ]
+    },
+    {
+      "id": "HP:0000018",
+      "key": "short_stature",
+      "name_en": "Short stature",
+      "name_zh": "身材矮小",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "short stature",
+        "dwarfism",
+        "矮小"
+      ]
+    },
+    {
+      "id": "HP:0000019",
+      "key": "tall_stature",
+      "name_en": "Tall stature",
+      "name_zh": "身材高大",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "tall stature",
+        "excessive height",
+        "身高过高"
+      ]
+    },
+    {
+      "id": "HP:0000020",
+      "key": "bone_pain",
+      "name_en": "Bone pain",
+      "name_zh": "骨痛",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "bone pain",
+        "bone crisis",
+        "骨头痛"
+      ]
+    },
+    {
+      "id": "HP:0000021",
+      "key": "recurrent_fractures",
+      "name_en": "Recurrent fractures",
+      "name_zh": "反复骨折",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "fractures",
+        "brittle bones",
+        "骨折"
+      ]
+    },
+    {
+      "id": "HP:0000022",
+      "key": "limb_deformity",
+      "name_en": "Limb deformity",
+      "name_zh": "肢体畸形",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "limb deformity",
+        "bowing",
+        "肢体弯曲"
+      ]
+    },
+    {
+      "id": "HP:0000023",
+      "key": "myalgia",
+      "name_en": "Myalgia",
+      "name_zh": "肌痛",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "muscle pain",
+        "myalgia",
+        "肌肉酸痛"
+      ]
+    },
+    {
+      "id": "HP:0000024",
+      "key": "calf_pseudohypertrophy",
+      "name_en": "Calf pseudohypertrophy",
+      "name_zh": "腓肠肌假性肥大",
+      "category": "musculoskeletal",
+      "category_en": "Musculoskeletal",
+      "category_zh": "骨骼肌肉",
+      "synonyms": [
+        "calf hypertrophy",
+        "pseudohypertrophy",
+        "小腿粗大"
+      ]
+    },
+    {
+      "id": "HP:0000025",
+      "key": "angiokeratoma",
+      "name_en": "Angiokeratoma",
+      "name_zh": "血管角皮瘤",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "angiokeratoma",
+        "dark red papules",
+        "血管角化瘤"
+      ]
+    },
+    {
+      "id": "HP:0000026",
+      "key": "photosensitivity",
+      "name_en": "Photosensitivity",
+      "name_zh": "光敏感",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "photosensitivity",
+        "sun sensitivity",
+        "日光过敏"
+      ]
+    },
+    {
+      "id": "HP:0000027",
+      "key": "skin_fragility",
+      "name_en": "Skin fragility",
+      "name_zh": "皮肤脆弱",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "skin fragility",
+        "easy tearing",
+        "皮肤易破"
+      ]
+    },
+    {
+      "id": "HP:0000028",
+      "key": "blistering",
+      "name_en": "Blistering",
+      "name_zh": "水疱",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "blistering",
+        "bullae",
+        "水泡"
+      ]
+    },
+    {
+      "id": "HP:0000029",
+      "key": "hyperpigmentation",
+      "name_en": "Hyperpigmentation",
+      "name_zh": "色素沉着",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "hyperpigmentation",
+        "bronzing",
+        "cafe-au-lait",
+        "色素斑"
+      ]
+    },
+    {
+      "id": "HP:0000030",
+      "key": "hypopigmentation",
+      "name_en": "Hypopigmentation",
+      "name_zh": "色素减退",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "hypopigmentation",
+        "white patches",
+        "白斑"
+      ]
+    },
+    {
+      "id": "HP:0000031",
+      "key": "alopecia",
+      "name_en": "Alopecia",
+      "name_zh": "脱发",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "alopecia",
+        "hair loss",
+        "掉发"
+      ]
+    },
+    {
+      "id": "HP:0000032",
+      "key": "skin_nodules",
+      "name_en": "Skin nodules",
+      "name_zh": "皮肤结节",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "nodules",
+        "neurofibroma",
+        "angiofibroma",
+        "结节"
+      ]
+    },
+    {
+      "id": "HP:0000033",
+      "key": "telangiectasia",
+      "name_en": "Telangiectasia",
+      "name_zh": "毛细血管扩张",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "telangiectasia",
+        "spider veins",
+        "毛细血管扩张"
+      ]
+    },
+    {
+      "id": "HP:0000034",
+      "key": "xanthomas",
+      "name_en": "Xanthomas",
+      "name_zh": "黄色瘤",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "xanthoma",
+        "tendon xanthoma",
+        "黄色斑块"
+      ]
+    },
+    {
+      "id": "HP:0000035",
+      "key": "hirsutism",
+      "name_en": "Hirsutism",
+      "name_zh": "多毛",
+      "category": "dermatology",
+      "category_en": "Dermatology",
+      "category_zh": "皮肤",
+      "synonyms": [
+        "hirsutism",
+        "excess hair",
+        "多毛症"
+      ]
+    },
+    {
+      "id": "HP:0000036",
+      "key": "cataract",
+      "name_en": "Cataract",
+      "name_zh": "白内障",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "cataract",
+        "cloudy lens",
+        "晶状体混浊"
+      ]
+    },
+    {
+      "id": "HP:0000037",
+      "key": "glaucoma",
+      "name_en": "Glaucoma",
+      "name_zh": "青光眼",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "glaucoma",
+        "high eye pressure",
+        "眼压高"
+      ]
+    },
+    {
+      "id": "HP:0000038",
+      "key": "retinal_degeneration",
+      "name_en": "Retinal degeneration",
+      "name_zh": "视网膜变性",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "retinal degeneration",
+        "retinopathy",
+        "视网膜病变"
+      ]
+    },
+    {
+      "id": "HP:0000039",
+      "key": "corneal_clouding",
+      "name_en": "Corneal clouding",
+      "name_zh": "角膜混浊",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "corneal clouding",
+        "cloudy cornea",
+        "Kayser-Fleischer",
+        "角膜混浊"
+      ]
+    },
+    {
+      "id": "HP:0000040",
+      "key": "nystagmus",
+      "name_en": "Nystagmus",
+      "name_zh": "眼球震颤",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "nystagmus",
+        "eye shaking",
+        "眼球抖动"
+      ]
+    },
+    {
+      "id": "HP:0000041",
+      "key": "strabismus",
+      "name_en": "Strabismus",
+      "name_zh": "斜视",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "strabismus",
+        "squint",
+        "斜眼"
+      ]
+    },
+    {
+      "id": "HP:0000042",
+      "key": "optic_atrophy",
+      "name_en": "Optic atrophy",
+      "name_zh": "视神经萎缩",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "optic atrophy",
+        "optic glioma",
+        "视神经萎缩"
+      ]
+    },
+    {
+      "id": "HP:0000043",
+      "key": "ptosis",
+      "name_en": "Ptosis",
+      "name_zh": "上睑下垂",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "ptosis",
+        "drooping eyelid",
+        "眼皮下垂"
+      ]
+    },
+    {
+      "id": "HP:0000044",
+      "key": "ectopia_lentis",
+      "name_en": "Ectopia lentis",
+      "name_zh": "晶状体异位",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "ectopia lentis",
+        "lens dislocation",
+        "晶状体脱位"
+      ]
+    },
+    {
+      "id": "HP:0000045",
+      "key": "night_blindness",
+      "name_en": "Night blindness",
+      "name_zh": "夜盲",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "night blindness",
+        "nyctalopia",
+        "夜盲症"
+      ]
+    },
+    {
+      "id": "HP:0000046",
+      "key": "blue_sclerae",
+      "name_en": "Blue sclerae",
+      "name_zh": "蓝巩膜",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "blue sclerae",
+        "blue sclera",
+        "巩膜发蓝"
+      ]
+    },
+    {
+      "id": "HP:0000047",
+      "key": "photophobia",
+      "name_en": "Photophobia",
+      "name_zh": "畏光",
+      "category": "ophthalmology",
+      "category_en": "Ophthalmology",
+      "category_zh": "眼科",
+      "synonyms": [
+        "photophobia",
+        "light sensitivity",
+        "怕光"
+      ]
+    },
+    {
+      "id": "HP:0000048",
+      "key": "cardiomyopathy",
+      "name_en": "Cardiomyopathy",
+      "name_zh": "心肌病",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "cardiomyopathy",
+        "heart muscle disease",
+        "心肌病变"
+      ]
+    },
+    {
+      "id": "HP:0000049",
+      "key": "arrhythmia",
+      "name_en": "Arrhythmia",
+      "name_zh": "心律失常",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "arrhythmia",
+        "irregular heartbeat",
+        "心律不齐"
+      ]
+    },
+    {
+      "id": "HP:0000050",
+      "key": "prolonged_qt",
+      "name_en": "Prolonged QT",
+      "name_zh": "长 QT",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "long QT",
+        "QT prolongation",
+        "QT延长"
+      ]
+    },
+    {
+      "id": "HP:0000051",
+      "key": "aortic_aneurysm",
+      "name_en": "Aortic aneurysm",
+      "name_zh": "主动脉瘤",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "aortic aneurysm",
+        "aortic root dilation",
+        "主动脉扩张"
+      ]
+    },
+    {
+      "id": "HP:0000052",
+      "key": "heart_murmur",
+      "name_en": "Heart murmur",
+      "name_zh": "心脏杂音",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "murmur",
+        "heart murmur",
+        "杂音"
+      ]
+    },
+    {
+      "id": "HP:0000053",
+      "key": "syncope",
+      "name_en": "Syncope",
+      "name_zh": "晕厥",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "syncope",
+        "fainting",
+        "晕倒"
+      ]
+    },
+    {
+      "id": "HP:0000054",
+      "key": "hypertension",
+      "name_en": "Hypertension",
+      "name_zh": "高血压",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "hypertension",
+        "high blood pressure",
+        "血压高"
+      ]
+    },
+    {
+      "id": "HP:0000055",
+      "key": "cyanosis",
+      "name_en": "Cyanosis",
+      "name_zh": "发绀",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "cyanosis",
+        "blue lips",
+        "口唇发紫"
+      ]
+    },
+    {
+      "id": "HP:0000056",
+      "key": "edema",
+      "name_en": "Edema",
+      "name_zh": "水肿",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "edema",
+        "swelling",
+        "浮肿"
+      ]
+    },
+    {
+      "id": "HP:0000057",
+      "key": "claudication",
+      "name_en": "Claudication",
+      "name_zh": "间歇性跛行",
+      "category": "cardiology",
+      "category_en": "Cardiology",
+      "category_zh": "心血管",
+      "synonyms": [
+        "claudication",
+        "leg pain walking",
+        "行走腿痛"
+      ]
+    },
+    {
+      "id": "HP:0000058",
+      "key": "dyspnea",
+      "name_en": "Dyspnea",
+      "name_zh": "呼吸困难",
+      "category": "respiratory",
+      "category_en": "Respiratory",
+      "category_zh": "呼吸",
+      "synonyms": [
+        "dyspnea",
+        "shortness of breath",
+        "气短"
+      ]
+    },
+    {
+      "id": "HP:0000059",
+      "key": "chronic_cough",
+      "name_en": "Chronic cough",
+      "name_zh": "慢性咳嗽",
+      "category": "respiratory",
+      "category_en": "Respiratory",
+      "category_zh": "呼吸",
+      "synonyms": [
+        "chronic cough",
+        "cough",
+        "咳嗽"
+      ]
+    },
+    {
+      "id": "HP:0000060",
+      "key": "bronchiectasis",
+      "name_en": "Bronchiectasis",
+      "name_zh": "支气管扩张",
+      "category": "respiratory",
+      "category_en": "Respiratory",
+      "category_zh": "呼吸",
+      "synonyms": [
+        "bronchiectasis",
+        "dilated airways",
+        "支气管扩张"
+      ]
+    },
+    {
+      "id": "HP:0000061",
+      "key": "hemoptysis",
+      "name_en": "Hemoptysis",
+      "name_zh": "咯血",
+      "category": "respiratory",
+      "category_en": "Respiratory",
+      "category_zh": "呼吸",
+      "synonyms": [
+        "hemoptysis",
+        "coughing blood",
+        "咳血"
+      ]
+    },
+    {
+      "id": "HP:0000062",
+      "key": "recurrent_infections",
+      "name_en": "Recurrent infections",
+      "name_zh": "反复感染",
+      "category": "respiratory",
+      "category_en": "Respiratory",
+      "category_zh": "呼吸",
+      "synonyms": [
+        "recurrent infections",
+        "frequent infections",
+        "反复感染"
+      ]
+    },
+    {
+      "id": "HP:0000063",
+      "key": "pneumothorax",
+      "name_en": "Pneumothorax",
+      "name_zh": "气胸",
+      "category": "respiratory",
+      "category_en": "Respiratory",
+      "category_zh": "呼吸",
+      "synonyms": [
+        "pneumothorax",
+        "collapsed lung",
+        "气胸"
+      ]
+    },
+    {
+      "id": "HP:0000064",
+      "key": "sleep_apnea",
+      "name_en": "Sleep apnea",
+      "name_zh": "睡眠呼吸暂停",
+      "category": "respiratory",
+      "category_en": "Respiratory",
+      "category_zh": "呼吸",
+      "synonyms": [
+        "sleep apnea",
+        "snoring",
+        "打鼾"
+      ]
+    },
+    {
+      "id": "HP:0000065",
+      "key": "clubbing",
+      "name_en": "Clubbing",
+      "name_zh": "杵状指",
+      "category": "respiratory",
+      "category_en": "Respiratory",
+      "category_zh": "呼吸",
+      "synonyms": [
+        "clubbing",
+        "finger clubbing",
+        "杵状指"
+      ]
+    },
+    {
+      "id": "HP:0000066",
+      "key": "abdominal_pain",
+      "name_en": "Abdominal pain",
+      "name_zh": "腹痛",
+      "category": "gastrointestinal",
+      "category_en": "Gastrointestinal",
+      "category_zh": "消化",
+      "synonyms": [
+        "abdominal pain",
+        "belly pain",
+        "肚子痛"
+      ]
+    },
+    {
+      "id": "HP:0000067",
+      "key": "vomiting",
+      "name_en": "Vomiting",
+      "name_zh": "呕吐",
+      "category": "gastrointestinal",
+      "category_en": "Gastrointestinal",
+      "category_zh": "消化",
+      "synonyms": [
+        "vomiting",
+        "emesis",
+        "呕吐"
+      ]
+    },
+    {
+      "id": "HP:0000068",
+      "key": "diarrhea",
+      "name_en": "Diarrhea",
+      "name_zh": "腹泻",
+      "category": "gastrointestinal",
+      "category_en": "Gastrointestinal",
+      "category_zh": "消化",
+      "synonyms": [
+        "diarrhea",
+        "loose stools",
+        "拉肚子"
+      ]
+    },
+    {
+      "id": "HP:0000069",
+      "key": "constipation",
+      "name_en": "Constipation",
+      "name_zh": "便秘",
+      "category": "gastrointestinal",
+      "category_en": "Gastrointestinal",
+      "category_zh": "消化",
+      "synonyms": [
+        "constipation",
+        "便秘"
+      ]
+    },
+    {
+      "id": "HP:0000070",
+      "key": "hepatomegaly",
+      "name_en": "Hepatomegaly",
+      "name_zh": "肝大",
+      "category": "gastrointestinal",
+      "category_en": "Gastrointestinal",
+      "category_zh": "消化",
+      "synonyms": [
+        "hepatomegaly",
+        "enlarged liver",
+        "肝脏肿大"
+      ]
+    },
+    {
+      "id": "HP:0000071",
+      "key": "splenomegaly",
+      "name_en": "Splenomegaly",
+      "name_zh": "脾大",
+      "category": "gastrointestinal",
+      "category_en": "Gastrointestinal",
+      "category_zh": "消化",
+      "synonyms": [
+        "splenomegaly",
+        "enlarged spleen",
+        "脾脏肿大"
+      ]
+    },
+    {
+      "id": "HP:0000072",
+      "key": "jaundice",
+      "name_en": "Jaundice",
+      "name_zh": "黄疸",
+      "category": "gastrointestinal",
+      "category_en": "Gastrointestinal",
+      "category_zh": "消化",
+      "synonyms": [
+        "jaundice",
+        "yellow skin",
+        "皮肤发黄"
+      ]
+    },
+    {
+      "id": "HP:0000073",
+      "key": "dysphagia",
+      "name_en": "Dysphagia",
+      "name_zh": "吞咽困难",
+      "category": "gastrointestinal",
+      "category_en": "Gastrointestinal",
+      "category_zh": "消化",
+      "synonyms": [
+        "dysphagia",
+        "difficulty swallowing",
+        "吞咽困难"
+      ]
+    },
+    {
+      "id": "HP:0000074",
+      "key": "pancreatic_insufficiency",
+      "name_en": "Pancreatic insufficiency",
+      "name_zh": "胰腺功能不全",
+      "category": "gastrointestinal",
+      "category_en": "Gastrointestinal",
+      "category_zh": "消化",
+      "synonyms": [
+        "pancreatic insufficiency",
+        "malabsorption",
+        "胰腺功能不足"
+      ]
+    },
+    {
+      "id": "HP:0000075",
+      "key": "proteinuria",
+      "name_en": "Proteinuria",
+      "name_zh": "蛋白尿",
+      "category": "renal",
+      "category_en": "Renal",
+      "category_zh": "肾脏",
+      "synonyms": [
+        "proteinuria",
+        "protein in urine",
+        "尿蛋白"
+      ]
+    },
+    {
+      "id": "HP:0000076",
+      "key": "hematuria",
+      "name_en": "Hematuria",
+      "name_zh": "血尿",
+      "category": "renal",
+      "category_en": "Renal",
+      "category_zh": "肾脏",
+      "synonyms": [
+        "hematuria",
+        "blood in urine",
+        "尿血"
+      ]
+    },
+    {
+      "id": "HP:0000077",
+      "key": "renal_failure",
+      "name_en": "Renal failure",
+      "name_zh": "肾衰竭",
+      "category": "renal",
+      "category_en": "Renal",
+      "category_zh": "肾脏",
+      "synonyms": [
+        "renal failure",
+        "kidney failure",
+        "肾功能衰竭"
+      ]
+    },
+    {
+      "id": "HP:0000078",
+      "key": "kidney_cysts",
+      "name_en": "Kidney cysts",
+      "name_zh": "肾囊肿",
+      "category": "renal",
+      "category_en": "Renal",
+      "category_zh": "肾脏",
+      "synonyms": [
+        "kidney cysts",
+        "renal cysts",
+        "肾囊肿"
+      ]
+    },
+    {
+      "id": "HP:0000079",
+      "key": "nephrocalcinosis",
+      "name_en": "Nephrocalcinosis",
+      "name_zh": "肾钙质沉着",
+      "category": "renal",
+      "category_en": "Renal",
+      "category_zh": "肾脏",
+      "synonyms": [
+        "nephrocalcinosis",
+        "kidney calcification",
+        "肾钙化"
+      ]
+    },
+    {
+      "id": "HP:0000080",
+      "key": "polyuria",
+      "name_en": "Polyuria",
+      "name_zh": "多尿",
+      "category": "renal",
+      "category_en": "Renal",
+      "category_zh": "肾脏",
+      "synonyms": [
+        "polyuria",
+        "excessive urination",
+        "尿多"
+      ]
+    },
+    {
+      "id": "HP:0000081",
+      "key": "anemia",
+      "name_en": "Anemia",
+      "name_zh": "贫血",
+      "category": "hematology",
+      "category_en": "Hematology",
+      "category_zh": "血液",
+      "synonyms": [
+        "anemia",
+        "low hemoglobin",
+        "贫血"
+      ]
+    },
+    {
+      "id": "HP:0000082",
+      "key": "thrombocytopenia",
+      "name_en": "Thrombocytopenia",
+      "name_zh": "血小板减少",
+      "category": "hematology",
+      "category_en": "Hematology",
+      "category_zh": "血液",
+      "synonyms": [
+        "thrombocytopenia",
+        "low platelets",
+        "血小板低"
+      ]
+    },
+    {
+      "id": "HP:0000083",
+      "key": "easy_bruising",
+      "name_en": "Easy bruising",
+      "name_zh": "容易瘀伤",
+      "category": "hematology",
+      "category_en": "Hematology",
+      "category_zh": "血液",
+      "synonyms": [
+        "easy bruising",
+        "bruising",
+        "淤青"
+      ]
+    },
+    {
+      "id": "HP:0000084",
+      "key": "bleeding_tendency",
+      "name_en": "Bleeding tendency",
+      "name_zh": "出血倾向",
+      "category": "hematology",
+      "category_en": "Hematology",
+      "category_zh": "血液",
+      "synonyms": [
+        "bleeding tendency",
+        "prolonged bleeding",
+        "出血不止"
+      ]
+    },
+    {
+      "id": "HP:0000085",
+      "key": "thrombosis",
+      "name_en": "Thrombosis",
+      "name_zh": "血栓",
+      "category": "hematology",
+      "category_en": "Hematology",
+      "category_zh": "血液",
+      "synonyms": [
+        "thrombosis",
+        "blood clot",
+        "血栓"
+      ]
+    },
+    {
+      "id": "HP:0000086",
+      "key": "neutropenia",
+      "name_en": "Neutropenia",
+      "name_zh": "中性粒细胞减少",
+      "category": "hematology",
+      "category_en": "Hematology",
+      "category_zh": "血液",
+      "synonyms": [
+        "neutropenia",
+        "low neutrophils",
+        "中性粒细胞低"
+      ]
+    },
+    {
+      "id": "HP:0000087",
+      "key": "pallor",
+      "name_en": "Pallor",
+      "name_zh": "苍白",
+      "category": "hematology",
+      "category_en": "Hematology",
+      "category_zh": "血液",
+      "synonyms": [
+        "pallor",
+        "pale",
+        "面色苍白"
+      ]
+    },
+    {
+      "id": "HP:0000088",
+      "key": "diabetes",
+      "name_en": "Diabetes mellitus",
+      "name_zh": "糖尿病",
+      "category": "endocrine",
+      "category_en": "Endocrine",
+      "category_zh": "内分泌",
+      "synonyms": [
+        "diabetes",
+        "high glucose",
+        "糖尿病"
+      ]
+    },
+    {
+      "id": "HP:0000089",
+      "key": "hypoglycemia",
+      "name_en": "Hypoglycemia",
+      "name_zh": "低血糖",
+      "category": "endocrine",
+      "category_en": "Endocrine",
+      "category_zh": "内分泌",
+      "synonyms": [
+        "hypoglycemia",
+        "low glucose",
+        "低血糖"
+      ]
+    },
+    {
+      "id": "HP:0000090",
+      "key": "adrenal_insufficiency",
+      "name_en": "Adrenal insufficiency",
+      "name_zh": "肾上腺功能不全",
+      "category": "endocrine",
+      "category_en": "Endocrine",
+      "category_zh": "内分泌",
+      "synonyms": [
+        "adrenal insufficiency",
+        "肾上腺功能低"
+      ]
+    },
+    {
+      "id": "HP:0000091",
+      "key": "delayed_puberty",
+      "name_en": "Delayed puberty",
+      "name_zh": "青春期延迟",
+      "category": "endocrine",
+      "category_en": "Endocrine",
+      "category_zh": "内分泌",
+      "synonyms": [
+        "delayed puberty",
+        "发育晚"
+      ]
+    },
+    {
+      "id": "HP:0000092",
+      "key": "precocious_puberty",
+      "name_en": "Precocious puberty",
+      "name_zh": "性早熟",
+      "category": "endocrine",
+      "category_en": "Endocrine",
+      "category_zh": "内分泌",
+      "synonyms": [
+        "precocious puberty",
+        "early puberty",
+        "早发育"
+      ]
+    },
+    {
+      "id": "HP:0000093",
+      "key": "hypercalcemia",
+      "name_en": "Hypercalcemia",
+      "name_zh": "高钙血症",
+      "category": "endocrine",
+      "category_en": "Endocrine",
+      "category_zh": "内分泌",
+      "synonyms": [
+        "hypercalcemia",
+        "high calcium",
+        "血钙高"
+      ]
+    },
+    {
+      "id": "HP:0000094",
+      "key": "thyroid_dysfunction",
+      "name_en": "Thyroid dysfunction",
+      "name_zh": "甲状腺功能异常",
+      "category": "endocrine",
+      "category_en": "Endocrine",
+      "category_zh": "内分泌",
+      "synonyms": [
+        "thyroid dysfunction",
+        "hypothyroidism",
+        "甲功异常"
+      ]
+    },
+    {
+      "id": "HP:0000095",
+      "key": "fever",
+      "name_en": "Fever",
+      "name_zh": "发热",
+      "category": "immunology",
+      "category_en": "Immunology",
+      "category_zh": "免疫",
+      "synonyms": [
+        "fever",
+        "pyrexia",
+        "发烧"
+      ]
+    },
+    {
+      "id": "HP:0000096",
+      "key": "lymphadenopathy",
+      "name_en": "Lymphadenopathy",
+      "name_zh": "淋巴结肿大",
+      "category": "immunology",
+      "category_en": "Immunology",
+      "category_zh": "免疫",
+      "synonyms": [
+        "lymphadenopathy",
+        "swollen nodes",
+        "淋巴结大"
+      ]
+    },
+    {
+      "id": "HP:0000097",
+      "key": "autoimmunity",
+      "name_en": "Autoimmunity",
+      "name_zh": "自身免疫",
+      "category": "immunology",
+      "category_en": "Immunology",
+      "category_zh": "免疫",
+      "synonyms": [
+        "autoimmunity",
+        "autoimmune",
+        "自身免疫"
+      ]
+    },
+    {
+      "id": "HP:0000098",
+      "key": "urticaria",
+      "name_en": "Urticaria",
+      "name_zh": "荨麻疹",
+      "category": "immunology",
+      "category_en": "Immunology",
+      "category_zh": "免疫",
+      "synonyms": [
+        "urticaria",
+        "hives",
+        "风团"
+      ]
+    },
+    {
+      "id": "HP:0000099",
+      "key": "immunodeficiency",
+      "name_en": "Immunodeficiency",
+      "name_zh": "免疫缺陷",
+      "category": "immunology",
+      "category_en": "Immunology",
+      "category_zh": "免疫",
+      "synonyms": [
+        "immunodeficiency",
+        "immune deficiency",
+        "免疫缺陷"
+      ]
+    },
+    {
+      "id": "HP:0000100",
+      "key": "epistaxis",
+      "name_en": "Epistaxis",
+      "name_zh": "鼻出血",
+      "category": "immunology",
+      "category_en": "Immunology",
+      "category_zh": "免疫",
+      "synonyms": [
+        "epistaxis",
+        "nosebleeds",
+        "流鼻血"
+      ]
+    },
+    {
+      "id": "HP:0000101",
+      "key": "menorrhagia",
+      "name_en": "Menorrhagia",
+      "name_zh": "月经过多",
+      "category": "immunology",
+      "category_en": "Immunology",
+      "category_zh": "免疫",
+      "synonyms": [
+        "menorrhagia",
+        "heavy periods",
+        "月经量多"
+      ]
+    },
+    {
+      "id": "HP:0000102",
+      "key": "hearing_loss",
+      "name_en": "Hearing loss",
+      "name_zh": "听力下降",
+      "category": "ent",
+      "category_en": "Ear, nose, throat",
+      "category_zh": "耳鼻喉",
+      "synonyms": [
+        "hearing loss",
+        "deafness",
+        "耳聋"
+      ]
+    },
+    {
+      "id": "HP:0000103",
+      "key": "vertigo",
+      "name_en": "Vertigo",
+      "name_zh": "眩晕",
+      "category": "ent",
+      "category_en": "Ear, nose, throat",
+      "category_zh": "耳鼻喉",
+      "synonyms": [
+        "vertigo",
+        "dizziness",
+        "头晕"
+      ]
+    },
+    {
+      "id": "HP:0000104",
+      "key": "tinnitus",
+      "name_en": "Tinnitus",
+      "name_zh": "耳鸣",
+      "category": "ent",
+      "category_en": "Ear, nose, throat",
+      "category_zh": "耳鼻喉",
+      "synonyms": [
+        "tinnitus",
+        "ringing ears",
+        "耳鸣"
+      ]
+    },
+    {
+      "id": "HP:0000105",
+      "key": "fatigue",
+      "name_en": "Fatigue",
+      "name_zh": "疲劳",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "fatigue",
+        "tiredness",
+        "疲倦"
+      ]
+    },
+    {
+      "id": "HP:0000106",
+      "key": "weight_loss",
+      "name_en": "Weight loss",
+      "name_zh": "体重下降",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "weight loss",
+        "消瘦"
+      ]
+    },
+    {
+      "id": "HP:0000107",
+      "key": "failure_to_thrive",
+      "name_en": "Failure to thrive",
+      "name_zh": "生长发育不良",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "failure to thrive",
+        "poor growth",
+        "生长不良"
+      ]
+    },
+    {
+      "id": "HP:0000108",
+      "key": "growth_retardation",
+      "name_en": "Growth retardation",
+      "name_zh": "生长迟缓",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "growth retardation",
+        "生长落后"
+      ]
+    },
+    {
+      "id": "HP:0000109",
+      "key": "macrocephaly",
+      "name_en": "Macrocephaly",
+      "name_zh": "大头畸形",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "macrocephaly",
+        "large head",
+        "头大"
+      ]
+    },
+    {
+      "id": "HP:0000110",
+      "key": "microcephaly",
+      "name_en": "Microcephaly",
+      "name_zh": "小头畸形",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "microcephaly",
+        "small head",
+        "头小"
+      ]
+    },
+    {
+      "id": "HP:0000111",
+      "key": "odor",
+      "name_en": "Abnormal odor",
+      "name_zh": "特殊气味",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "musty odor",
+        "maple syrup odor",
+        "特殊气味"
+      ]
+    },
+    {
+      "id": "HP:0000112",
+      "key": "lactic_acidosis",
+      "name_en": "Lactic acidosis",
+      "name_zh": "乳酸酸中毒",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "lactic acidosis",
+        "high lactate",
+        "乳酸高"
+      ]
+    },
+    {
+      "id": "HP:0000113",
+      "key": "elevated_ck",
+      "name_en": "Elevated creatine kinase",
+      "name_zh": "肌酸激酶升高",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "elevated CK",
+        "high creatine kinase",
+        "肌酶高"
+      ]
+    },
+    {
+      "id": "HP:0000114",
+      "key": "stroke",
+      "name_en": "Stroke",
+      "name_zh": "卒中",
+      "category": "general",
+      "category_en": "General",
+      "category_zh": "全身",
+      "synonyms": [
+        "stroke",
+        "cerebral infarction",
+        "脑梗"
+      ]
+    }
+  ]
+}

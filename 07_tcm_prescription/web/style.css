@@ -1,0 +1,302 @@
+/* style.css —— “中医药方推荐与禁忌核查”专属样式。
+ *
+ * 设计目标：
+ * 1. 推荐台：左侧症状选择（密集小按钮），右侧推荐卡片 + 知识图谱；
+ * 2. 禁忌核查：命中项整行染红，未命中项保持低调，让“哪一条被触犯”一眼可见；
+ * 3. 配色沿用项目主题（--accent 棕、--accent-2 绿），不额外引入装饰色。
+ */
+
+/* ---------- 推荐台布局 ---------- */
+.rec-grid { /* 推荐网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); /* 左窄右宽 */
+    gap: 16px; /* 间距 */
+    align-items: start; /* 顶部对齐 */
+}
+
+.result-col { /* 结果列 */
+    position: sticky; /* 吸顶 */
+    top: 82px; /* 顶栏下方 */
+    max-height: calc(100vh - 104px); /* 限高 */
+    overflow-y: auto; /* 内部滚动 */
+}
+
+/* ---------- 症状选择：小按钮网格，勾选态用强调色 ---------- */
+.symptom-list { /* 症状容器 */
+    display: flex; /* 弹性布局 */
+    flex-wrap: wrap; /* 允许换行 */
+    gap: 7px; /* 间距 */
+}
+
+.sym { /* 症状按钮 */
+    padding: 6px 11px; /* 内边距 */
+    border-radius: 99px; /* 胶囊形 */
+    border: 1px solid var(--line); /* 边框 */
+    background: var(--surface-2); /* 淡底 */
+    color: var(--muted); /* 文字 */
+    font-size: 12px; /* 字号 */
+    cursor: pointer; /* 手型 */
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease; /* 过渡 */
+}
+
+.sym:hover {
+    background: var(--surface-3);
+    color: var(--text);
+}
+
+/* 悬浮 */
+.sym.on {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+}
+
+/* 选中 */
+
+/* ---------- 推荐卡片 ---------- */
+.rec-card { /* 单首方剂 */
+    padding: 12px 14px; /* 内边距 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 12px; /* 圆角 */
+    background: var(--surface-2); /* 淡底 */
+    margin-bottom: 10px; /* 间距 */
+}
+
+.rank { /* 排名徽章 */
+    width: 26px;
+    height: 26px; /* 尺寸 */
+    border-radius: 8px; /* 圆角 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--accent-soft);
+    color: var(--accent); /* 强调色 */
+    font-weight: 700;
+    font-size: 12px; /* 字重字号 */
+}
+
+/* ---------- 知识图谱 ---------- */
+.chart.kg { /* 图谱 SVG */
+    background: var(--bg-2); /* 画布底色 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 12px; /* 圆角 */
+    padding: 6px; /* 内边距 */
+    width: 100%; /* 自适应宽度 */
+    height: auto; /* 高度按比例 */
+}
+
+/* ---------- 配伍核查布局 ---------- */
+.compat-grid { /* 核查网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); /* 两列 */
+    gap: 16px; /* 间距 */
+    align-items: start; /* 顶部对齐 */
+}
+
+.herb-list { /* 药材勾选列表 */
+    max-height: 280px; /* 限高 */
+    overflow-y: auto; /* 滚动 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 6px; /* 内边距 */
+    background: var(--bg-2); /* 底色 */
+}
+
+.herb-option { /* 单个药材选项 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 8px; /* 间距 */
+    padding: 6px 8px; /* 内边距 */
+    border-radius: 7px; /* 圆角 */
+    cursor: pointer; /* 手型 */
+    font-size: 12.5px; /* 字号 */
+}
+
+.herb-option:hover {
+    background: var(--surface-2);
+}
+
+/* 悬浮 */
+.herb-option.on {
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+/* 选中 */
+.herb-option .faint {
+    margin-left: auto;
+}
+
+/* 英文名靠右 */
+
+.chosen-row { /* 已选药材行 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    justify-content: space-between; /* 两端对齐 */
+    gap: 10px; /* 间距 */
+    padding: 8px 0; /* 上下内边距 */
+    border-bottom: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.chosen-row:last-child {
+    border-bottom: none;
+}
+
+/* 最后一行无线 */
+
+/* ---------- 结论横幅 ---------- */
+.verdict { /* 结论块 */
+    padding: 14px 16px; /* 内边距 */
+    border-radius: 12px; /* 圆角 */
+    border-left: 4px solid var(--ok); /* 默认绿色左边框 */
+    background: rgba(47, 191, 113, 0.10); /* 淡绿底 */
+}
+
+.verdict.danger { /* 存在禁忌 */
+    border-left-color: var(--danger); /* 红色左边框 */
+    background: rgba(239, 91, 107, 0.12); /* 淡红底 */
+}
+
+/* ---------- 命中行：整行染红，便于快速定位 ---------- */
+tr.row-hit td { /* 命中行 */
+    background: rgba(239, 91, 107, 0.10); /* 淡红底 */
+    color: var(--text); /* 保持可读 */
+}
+
+/* ---------- 表格式说明 ---------- */
+.table.compact th,
+.table.compact td { /* 紧凑表格 */
+    padding: 7px 10px; /* 内边距 */
+    font-size: 12.5px; /* 字号 */
+}
+
+/* ---------- 警告文字块 ---------- */
+.warn-line { /* 单条警告 */
+    padding: 7px 10px; /* 内边距 */
+    margin-bottom: 6px; /* 间距 */
+    border-left: 3px solid var(--warn); /* 左侧黄线 */
+    background: rgba(240, 180, 41, 0.08); /* 淡黄底 */
+    border-radius: 0 8px 8px 0; /* 圆角 */
+    font-size: 12px; /* 字号 */
+    color: var(--muted); /* 文字 */
+}
+
+/* ---------- 免责声明 ---------- */
+.disclaimer { /* 免责块 */
+    padding: 10px 12px; /* 内边距 */
+    border: 1px dashed var(--line); /* 虚线边框 */
+    border-radius: 10px; /* 圆角 */
+    background: var(--bg-2); /* 底色 */
+    color: var(--muted); /* 文字 */
+    font-size: 11.5px; /* 字号 */
+    line-height: 1.7; /* 行高 */
+}
+
+/* ---------- 方剂卡片 ---------- */
+.formula-card { /* 方剂卡片 */
+    cursor: pointer; /* 可点击 */
+    transition: border-color 0.15s ease, transform 0.08s ease; /* 过渡 */
+}
+
+.formula-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* 悬浮反馈 */
+
+/* ---------- 历史时间线 ---------- */
+.timeline { /* 时间线 */
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* 纵向排列 */
+}
+
+.tl-item { /* 单条记录 */
+    padding: 10px 12px; /* 内边距 */
+    background: var(--surface-2); /* 淡底 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+}
+
+.tl-item .t {
+    font-size: 12px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+/* 时间 */
+.tl-item .c {
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+/* 内容 */
+
+/* ---------- 管理端表格辅助 ---------- */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 头像 + 名字 */
+.user-avatar { /* 头像 */
+    width: 30px;
+    height: 30px;
+    border-radius: 9px; /* 尺寸 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--accent-soft);
+    color: var(--accent); /* 强调底 */
+    font-weight: 700;
+    font-size: 13px;
+    flex: none; /* 字体 */
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+/* 操作按钮 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1180px) {
+    /* 中等屏幕 */
+    .rec-grid, .compat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .result-col {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+
+    /* 取消吸顶 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .symptom-list {
+        gap: 5px;
+    }
+
+    /* 更紧凑 */
+    .sym {
+        padding: 5px 9px;
+        font-size: 11.5px;
+    }
+
+    /* 更小按钮 */
+    .chosen-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 已选行纵向 */
+}

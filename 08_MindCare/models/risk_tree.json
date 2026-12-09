@@ -1,0 +1,324 @@
+{
+  "method": "CART decision tree (Gini impurity)",
+  "labels": [
+    "high",
+    "low",
+    "medium"
+  ],
+  "features": [
+    "lex_crisis",
+    "lex_hopeless",
+    "lex_self_worth",
+    "lex_anxiety",
+    "lex_sadness",
+    "lex_sleep",
+    "lex_isolation",
+    "lex_anger",
+    "lex_positive",
+    "lex_negation",
+    "lex_help_seek",
+    "lex_academic",
+    "lex_physical",
+    "lex_relationships",
+    "derived_distress",
+    "derived_risk_combo",
+    "derived_polarity",
+    "derived_no_signal"
+  ],
+  "tree": {
+    "leaf": false,
+    "feature": 0,
+    "threshold": 0.0,
+    "samples": 317,
+    "left": {
+      "leaf": false,
+      "feature": 9,
+      "threshold": 0.0,
+      "samples": 250,
+      "left": {
+        "leaf": false,
+        "feature": 14,
+        "threshold": 1.0,
+        "samples": 166,
+        "left": {
+          "leaf": false,
+          "feature": 15,
+          "threshold": 0.0,
+          "samples": 156,
+          "left": {
+            "leaf": false,
+            "feature": 17,
+            "threshold": 0.0,
+            "samples": 147,
+            "left": {
+              "leaf": false,
+              "feature": 6,
+              "threshold": 0.0,
+              "samples": 63,
+              "left": {
+                "leaf": false,
+                "feature": 8,
+                "threshold": 0.0,
+                "samples": 59,
+                "left": {
+                  "leaf": false,
+                  "feature": 11,
+                  "threshold": 0.0,
+                  "samples": 33,
+                  "left": {
+                    "leaf": true,
+                    "value": "low",
+                    "samples": 26,
+                    "distribution": {
+                      "low": 24,
+                      "medium": 2
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "low",
+                    "samples": 7,
+                    "distribution": {
+                      "low": 7
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": false,
+                  "feature": 13,
+                  "threshold": 0.0,
+                  "samples": 26,
+                  "left": {
+                    "leaf": true,
+                    "value": "low",
+                    "samples": 20,
+                    "distribution": {
+                      "high": 5,
+                      "low": 15
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "low",
+                    "samples": 6,
+                    "distribution": {
+                      "low": 6
+                    }
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "medium",
+                "samples": 4,
+                "distribution": {
+                  "medium": 4
+                }
+              }
+            },
+            "right": {
+              "leaf": false,
+              "feature": 11,
+              "threshold": 0.0,
+              "samples": 84,
+              "left": {
+                "leaf": false,
+                "feature": 5,
+                "threshold": 0.0,
+                "samples": 77,
+                "left": {
+                  "leaf": false,
+                  "feature": 13,
+                  "threshold": 0.0,
+                  "samples": 63,
+                  "left": {
+                    "leaf": true,
+                    "value": "high",
+                    "samples": 56,
+                    "distribution": {
+                      "high": 25,
+                      "low": 18,
+                      "medium": 13
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "low",
+                    "samples": 7,
+                    "distribution": {
+                      "low": 4,
+                      "medium": 3
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "low",
+                  "samples": 14,
+                  "distribution": {
+                    "low": 11,
+                    "medium": 3
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "low",
+                "samples": 7,
+                "distribution": {
+                  "low": 7
+                }
+              }
+            }
+          },
+          "right": {
+            "leaf": true,
+            "value": "medium",
+            "samples": 9,
+            "distribution": {
+              "medium": 9
+            }
+          }
+        },
+        "right": {
+          "leaf": true,
+          "value": "medium",
+          "samples": 10,
+          "distribution": {
+            "medium": 10
+          }
+        }
+      },
+      "right": {
+        "leaf": false,
+        "feature": 14,
+        "threshold": 0.0,
+        "samples": 84,
+        "left": {
+          "leaf": false,
+          "feature": 8,
+          "threshold": 0.0,
+          "samples": 38,
+          "left": {
+            "leaf": false,
+            "feature": 10,
+            "threshold": 0.0,
+            "samples": 35,
+            "left": {
+              "leaf": false,
+              "feature": 11,
+              "threshold": 0.0,
+              "samples": 33,
+              "left": {
+                "leaf": false,
+                "feature": 9,
+                "threshold": 1.0,
+                "samples": 30,
+                "left": {
+                  "leaf": true,
+                  "value": "high",
+                  "samples": 18,
+                  "distribution": {
+                    "high": 12,
+                    "medium": 6
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "high",
+                  "samples": 12,
+                  "distribution": {
+                    "high": 6,
+                    "medium": 6
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "medium",
+                "samples": 3,
+                "distribution": {
+                  "medium": 3
+                }
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "low",
+              "samples": 2,
+              "distribution": {
+                "low": 2
+              }
+            }
+          },
+          "right": {
+            "leaf": true,
+            "value": "low",
+            "samples": 3,
+            "distribution": {
+              "low": 3
+            }
+          }
+        },
+        "right": {
+          "leaf": true,
+          "value": "medium",
+          "samples": 46,
+          "distribution": {
+            "medium": 46
+          }
+        }
+      }
+    },
+    "right": {
+      "leaf": true,
+      "value": "high",
+      "samples": 67,
+      "distribution": {
+        "high": 67
+      }
+    }
+  },
+  "accuracy": 0.8354,
+  "train_accuracy": 0.8233,
+  "report": {
+    "high": {
+      "precision": 0.7179,
+      "recall": 0.9655,
+      "f1": 0.8235,
+      "support": 29
+    },
+    "low": {
+      "precision": 0.875,
+      "recall": 0.6087,
+      "f1": 0.7179,
+      "support": 23
+    },
+    "medium": {
+      "precision": 1.0,
+      "recall": 0.8889,
+      "f1": 0.9412,
+      "support": 27
+    },
+    "accuracy": 0.8354
+  },
+  "confusion": [
+    [
+      28,
+      1,
+      0
+    ],
+    [
+      9,
+      14,
+      0
+    ],
+    [
+      2,
+      1,
+      24
+    ]
+  ],
+  "samples": 396,
+  "trained_at": "2026-12-07T17:57:29Z"
+}

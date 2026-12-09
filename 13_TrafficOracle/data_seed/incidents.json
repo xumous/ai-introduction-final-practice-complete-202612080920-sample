@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "updated_at": "2026-12-08T08:00:00+08:00",
+    "note": "Incident presets for the simulator plus the incidents injected into the 7-day history."
+  },
+  "scenarios": [
+    {
+      "id": "acc_zhonghe",
+      "edge_id": "e18",
+      "type": "accident",
+      "severity": 0.30,
+      "duration_hours": 2,
+      "title_en": "Two-car crash on Zhonghe Elevated",
+      "title_zh": "中河高架两车追尾",
+      "desc_en": "A rear-end collision blocks one lane near Genshan, adding roughly 30 congestion points.",
+      "desc_zh": "艮山附近两车追尾占用一条车道，拥堵指数约增加 30 个点。"
+    },
+    {
+      "id": "cons_wenyi",
+      "edge_id": "e30",
+      "type": "construction",
+      "severity": 0.18,
+      "duration_hours": 6,
+      "title_en": "Night paving on Tianmushan Road",
+      "title_zh": "天目山路夜间施工",
+      "desc_en": "Lane closure for repaving slows the corridor during the morning peak.",
+      "desc_zh": "道路翻修封闭一条车道，早高峰通行明显变慢。"
+    },
+    {
+      "id": "event_hubin",
+      "edge_id": "e07",
+      "type": "event",
+      "severity": 0.25,
+      "duration_hours": 3,
+      "title_en": "Concert crowd near Hubin",
+      "title_zh": "湖滨演出人流聚集",
+      "desc_en": "A large evening event near West Lake Avenue raises demand and blocks kerbside lanes.",
+      "desc_zh": "西湖大道附近大型演出带来额外客流，并占用路侧车道。"
+    },
+    {
+      "id": "acc_bridge",
+      "edge_id": "e48",
+      "type": "accident",
+      "severity": 0.32,
+      "duration_hours": 2,
+      "title_en": "Breakdown on Qianjiang Third Bridge",
+      "title_zh": "钱江三桥车辆抛锚",
+      "desc_en": "A stalled truck narrows the bridge approach and creates a queue into the CBD.",
+      "desc_zh": "货车抛锚导致桥面收窄，排队一直延伸到钱江新城。"
+    },
+    {
+      "id": "cons_north",
+      "edge_id": "e42",
+      "type": "construction",
+      "severity": 0.15,
+      "duration_hours": 8,
+      "title_en": "Bridge inspection on Qiushi Elevated",
+      "title_zh": "秋石高架桥梁检测",
+      "desc_en": "A moving inspection crew closes the outer lane for most of the day.",
+      "desc_zh": "桥梁检测队伍占用外侧车道，持续大半天。"
+    },
+    {
+      "id": "event_sijiqing",
+      "edge_id": "e12",
+      "type": "event",
+      "severity": 0.22,
+      "duration_hours": 3,
+      "title_en": "Wholesale market rush in Sijiqing",
+      "title_zh": "四季青市场进货高峰",
+      "desc_en": "Early morning logistics around the garment market overloads Qiutao Road.",
+      "desc_zh": "服装市场清晨集中进货，秋涛路负荷骤增。"
+    }
+  ],
+  "history": [
+    {
+      "edge_id": "e18",
+      "start": "2026-12-03T17:00:00+08:00",
+      "hours": 4,
+      "type": "accident",
+      "severity": 0.30
+    },
+    {
+      "edge_id": "e30",
+      "start": "2026-12-05T07:00:00+08:00",
+      "hours": 5,
+      "type": "construction",
+      "severity": 0.18
+    },
+    {
+      "edge_id": "e49",
+      "start": "2026-12-06T18:00:00+08:00",
+      "hours": 3,
+      "type": "accident",
+      "severity": 0.26
+    },
+    {
+      "edge_id": "e13",
+      "start": "2026-12-08T07:00:00+08:00",
+      "hours": 2,
+      "type": "event",
+      "severity": 0.20
+    }
+  ]
+}

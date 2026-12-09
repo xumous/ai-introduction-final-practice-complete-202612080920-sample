@@ -1,0 +1,1125 @@
+{
+  "version": 1,
+  "description": "Chinese scientists, milestones and organizations used by the gazetteer NER. Aliases are resolved to the canonical name at runtime.",
+  "entities": [
+    {
+      "name": "钱学森",
+      "aliases": [
+        "钱老",
+        "Qian Xuesen"
+      ],
+      "type": "person",
+      "themes": [
+        "tech_nation",
+        "self_reliance",
+        "scientific_integrity"
+      ],
+      "years": [
+        1911,
+        2009
+      ],
+      "role_en": "Founder of China's aerospace program",
+      "role_zh": "中国航天事业奠基人",
+      "summary_en": "Qian Xuesen (1911-2009) was an aerodynamicist who returned to China in 1955 after years of detention in the United States. He led the national missile and spaceflight plan and contributed to the Two Bombs, One Satellite program.",
+      "summary_zh": "钱学森（1911—2009），空气动力学家、中国航天事业奠基人。1955年冲破阻挠回到祖国，主持制定新中国导弹与航天发展规划，参与“两弹一星”事业，被誉为“人民科学家”。",
+      "question_en": "Qian Xuesen gave up a comfortable life abroad to return to a country that was still poor. What does that choice tell you about the relationship between personal achievement and national need?",
+      "question_zh": "钱学森放弃国外的优越条件回到一穷二白的祖国。这个选择让你如何理解个人成就与国家需要之间的关系？",
+      "milestones": [
+        {
+          "year": 1935,
+          "title_en": "Studied aeronautics in the United States",
+          "title_zh": "赴美学习航空与火箭技术",
+          "detail_en": "He studied at MIT and Caltech and became an internationally known aerodynamicist.",
+          "detail_zh": "在麻省理工学院、加州理工学院学习，成为国际知名的空气动力学家。",
+          "match": [
+            "留学",
+            "麻省理工",
+            "加州理工"
+          ]
+        },
+        {
+          "year": 1955,
+          "title_en": "Returned to China",
+          "title_zh": "冲破阻挠回到祖国",
+          "detail_en": "After five years of unjust detention and house arrest, he returned to Beijing.",
+          "detail_zh": "经历无理拘留与长达五年的软禁后，终于回到北京。",
+          "match": [
+            "回国",
+            "归国",
+            "回到祖国",
+            "软禁",
+            "拘留"
+          ]
+        },
+        {
+          "year": 1956,
+          "title_en": "Helped build the Fifth Research Institute",
+          "title_zh": "参与组建国防部第五研究院",
+          "detail_en": "He helped draft the national plan for missiles and spaceflight.",
+          "detail_zh": "参与制定新中国导弹与航天事业发展规划。",
+          "match": [
+            "第五研究院",
+            "导弹",
+            "规划",
+            "航天"
+          ]
+        },
+        {
+          "year": 1964,
+          "title_en": "Witnessed the first atomic bomb test",
+          "title_zh": "参与第一颗原子弹研制",
+          "detail_en": "The first Chinese atomic bomb was detonated on 16 October 1964.",
+          "detail_zh": "1964年10月16日，中国第一颗原子弹爆炸成功。",
+          "match": [
+            "原子弹"
+          ]
+        },
+        {
+          "year": 1970,
+          "title_en": "Dongfanghong-1 reached orbit",
+          "title_zh": "东方红一号卫星发射成功",
+          "detail_en": "China became the fifth country to launch its own satellite.",
+          "detail_zh": "中国成为世界上第五个独立研制并发射卫星的国家。",
+          "match": [
+            "东方红",
+            "卫星"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "邓稼先",
+      "aliases": [
+        "邓稼先院士"
+      ],
+      "type": "person",
+      "themes": [
+        "tech_nation",
+        "perseverance",
+        "teamwork",
+        "scientific_integrity"
+      ],
+      "years": [
+        1924,
+        1986
+      ],
+      "role_en": "Chief designer of China's nuclear weapons",
+      "role_zh": "中国核武器研制工作的主要组织者",
+      "summary_en": "Deng Jiaxian (1924-1986) returned to China in 1950 and joined the secret nuclear weapons program in 1958. He helped organize the theoretical design of the atomic and hydrogen bombs and was posthumously awarded the Two Bombs, One Satellite medal in 1999.",
+      "summary_zh": "邓稼先（1924—1986），核物理学家，“两弹元勋”。1950年回国，1958年起隐姓埋名参加核武器研制，是中国原子弹和氢弹理论设计的主要组织者之一，1999年被追授“两弹一星”功勋奖章。",
+      "question_en": "Deng Jiaxian disappeared from public life for 28 years. What kind of inner strength does it take to work anonymously for a cause larger than yourself?",
+      "question_zh": "邓稼先隐姓埋名二十八年。为了一个比自己更宏大的事业而默默无闻，需要怎样的精神力量？",
+      "milestones": [
+        {
+          "year": 1950,
+          "title_en": "Returned to China with a doctorate",
+          "title_zh": "获得博士学位后回到祖国",
+          "detail_en": "He gave up a promising career in the United States and joined the Chinese Academy of Sciences.",
+          "detail_zh": "放弃国外的发展机会回到祖国，进入中国科学院工作。",
+          "match": [
+            "回国",
+            "归国",
+            "博士"
+          ]
+        },
+        {
+          "year": 1958,
+          "title_en": "Joined the secret nuclear program",
+          "title_zh": "隐姓埋名投身核武器研制",
+          "detail_en": "He told his wife that his life would be dedicated to future work.",
+          "detail_zh": "他对妻子说，我的生命就献给未来的工作了。",
+          "match": [
+            "隐姓埋名",
+            "绝密",
+            "核武器",
+            "九院",
+            "核试验"
+          ]
+        },
+        {
+          "year": 1964,
+          "title_en": "First atomic bomb succeeded",
+          "title_zh": "第一颗原子弹爆炸成功",
+          "detail_en": "The theoretical design team led by Deng provided the core blueprint.",
+          "detail_zh": "邓稼先参与领导的理论设计团队提供了核心方案。",
+          "match": [
+            "原子弹"
+          ]
+        },
+        {
+          "year": 1967,
+          "title_en": "First hydrogen bomb succeeded",
+          "title_zh": "第一颗氢弹试验成功",
+          "detail_en": "China moved from atomic bomb to hydrogen bomb in only two years and eight months.",
+          "detail_zh": "中国从原子弹到氢弹只用了两年零八个月。",
+          "match": [
+            "氢弹"
+          ]
+        },
+        {
+          "year": 1979,
+          "title_en": "Entered the test site after an accident",
+          "title_zh": "核试验事故后进入现场",
+          "detail_en": "He was exposed to severe radiation and continued working until his death in 1986.",
+          "detail_zh": "身体受到严重辐射，仍坚持工作，直到1986年去世。",
+          "match": [
+            "事故",
+            "辐射",
+            "试验"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "华罗庚",
+      "aliases": [
+        "华老",
+        "Hua Luogeng"
+      ],
+      "type": "person",
+      "themes": [
+        "tech_nation",
+        "scientific_integrity",
+        "perseverance",
+        "self_reliance"
+      ],
+      "years": [
+        1910,
+        1985
+      ],
+      "role_en": "People's mathematician",
+      "role_zh": "人民数学家",
+      "summary_en": "Hua Luogeng (1910-1985) was a self-taught mathematician. He returned from the United States in 1950 and spent the 1960s popularizing optimization and scheduling methods in factories and farms across China.",
+      "summary_zh": "华罗庚（1910—1985），数学家。自学成才，1950年从美国回国，倡导数学为国民经济服务，20世纪60年代在全国推广优选法和统筹法，被誉为“人民数学家”。",
+      "question_en": "Hua Luogeng brought advanced mathematics to workshops and farms. Why is it valuable for scientists to explain their work in plain language?",
+      "question_zh": "华罗庚把高深数学带到工厂和田间。科学家用通俗语言把知识讲清楚，为什么同样有价值？",
+      "milestones": [
+        {
+          "year": 1936,
+          "title_en": "Visited Cambridge University",
+          "title_zh": "赴剑桥大学访问",
+          "detail_en": "He studied number theory and published influential papers.",
+          "detail_zh": "研究数论并发表有影响力的论文。",
+          "match": [
+            "剑桥"
+          ]
+        },
+        {
+          "year": 1950,
+          "title_en": "Returned to China",
+          "title_zh": "放弃国外条件回到祖国",
+          "detail_en": "He chose to build mathematics for the new China.",
+          "detail_zh": "选择为新中国建设数学事业。",
+          "match": [
+            "回国",
+            "归国"
+          ]
+        },
+        {
+          "year": 1958,
+          "title_en": "Spread optimization methods",
+          "title_zh": "推广优选法与统筹法",
+          "detail_en": "He toured factories, farms and construction sites to improve efficiency.",
+          "detail_zh": "走遍工厂、农村和建筑工地，帮助普通劳动者提高效率。",
+          "match": [
+            "优选法",
+            "统筹法",
+            "推广"
+          ]
+        },
+        {
+          "year": 1979,
+          "title_en": "Joined the Communist Party of China",
+          "title_zh": "加入中国共产党",
+          "detail_en": "He described his life as a journey of serving the people.",
+          "detail_zh": "他把一生概括为为人民服务的历程。",
+          "match": [
+            "入党",
+            "共产党"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "王选",
+      "aliases": [
+        "王选院士",
+        "当代毕昇"
+      ],
+      "type": "person",
+      "themes": [
+        "self_reliance",
+        "tech_nation",
+        "scientific_integrity",
+        "teamwork"
+      ],
+      "years": [
+        1937,
+        2006
+      ],
+      "role_en": "Inventor of the Chinese laser typesetting system",
+      "role_zh": "汉字激光照排系统创始人",
+      "summary_en": "Wang Xuan (1937-2006) led the development of the Chinese laser typesetting system. The system ended the era of lead type in Chinese printing and earned him the nickname 'contemporary Bi Sheng'.",
+      "summary_zh": "王选（1937—2006），计算机科学家，汉字激光照排系统创始人。他主持研制汉字激光照排系统，使中国印刷业告别铅与火，被誉为“当代毕昇”。",
+      "question_en": "When others said Chinese characters were too complex to computerize, Wang Xuan chose to try. How should we respond when a hard problem is declared impossible?",
+      "question_zh": "当有人认为汉字太复杂、不可能实现计算机排版时，王选选择迎难而上。面对“不可能”的难题，我们应该怎样回应？",
+      "milestones": [
+        {
+          "year": 1958,
+          "title_en": "Graduated from Peking University",
+          "title_zh": "北京大学毕业留校",
+          "detail_en": "He began research on computer hardware and software.",
+          "detail_zh": "开始从事计算机硬件与软件研究。",
+          "match": [
+            "北京大学",
+            "北大",
+            "毕业"
+          ]
+        },
+        {
+          "year": 1975,
+          "title_en": "Launched the laser typesetting project",
+          "title_zh": "主持汉字激光照排研制",
+          "detail_en": "He chose a direct digital typesetting route that bypassed foreign generations of technology.",
+          "detail_zh": "选择直接数字排版路线，绕过国外技术代差。",
+          "match": [
+            "激光照排",
+            "748",
+            "排版",
+            "立项"
+          ]
+        },
+        {
+          "year": 1981,
+          "title_en": "Prototype passed appraisal",
+          "title_zh": "样机通过鉴定",
+          "detail_en": "The team solved compression, storage and restoration of Chinese glyphs.",
+          "detail_zh": "团队攻克汉字字形压缩、存储和还原等难题。",
+          "match": [
+            "样机",
+            "鉴定"
+          ]
+        },
+        {
+          "year": 1987,
+          "title_en": "Adopted by major newspapers",
+          "title_zh": "在《经济日报》等媒体推广",
+          "detail_en": "Chinese printing moved from lead and fire to light and electricity.",
+          "detail_zh": "中国印刷业告别铅与火，进入光与电的时代。",
+          "match": [
+            "经济日报",
+            "推广",
+            "排版"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "于敏",
+      "aliases": [
+        "于敏院士"
+      ],
+      "type": "person",
+      "themes": [
+        "tech_nation",
+        "self_reliance",
+        "perseverance",
+        "teamwork"
+      ],
+      "years": [
+        1926,
+        2019
+      ],
+      "role_en": "Key architect of China's hydrogen bomb",
+      "role_zh": "中国氢弹研制的关键科学家",
+      "summary_en": "Yu Min (1926-2019) switched from nuclear theory to hydrogen bomb research in 1961. His design, later called the Yu Min configuration, made China's hydrogen bomb breakthrough possible.",
+      "summary_zh": "于敏（1926—2019），核物理学家，“氢弹之父”。1961年转向氢弹研究，提出于敏构型，为中国氢弹突破作出决定性贡献。",
+      "question_en": "Yu Min changed his research direction for the national task. When is it right to adjust a personal plan for a collective goal?",
+      "question_zh": "于敏为了国家任务改变自己的研究方向。什么时候应当为了集体目标调整个人规划？",
+      "milestones": [
+        {
+          "year": 1961,
+          "title_en": "Switched to hydrogen bomb research",
+          "title_zh": "转向氢弹理论研究",
+          "detail_en": "He left a promising field to take on a secret national assignment.",
+          "detail_zh": "放下已有积累，承担秘密的国家任务。",
+          "match": [
+            "氢弹",
+            "转向"
+          ]
+        },
+        {
+          "year": 1967,
+          "title_en": "Hydrogen bomb test succeeded",
+          "title_zh": "氢弹试验成功",
+          "detail_en": "The Yu Min configuration was central to the design.",
+          "detail_zh": "于敏构型在设计中发挥核心作用。",
+          "match": [
+            "氢弹",
+            "试验"
+          ]
+        },
+        {
+          "year": 1988,
+          "title_en": "Identity made public",
+          "title_zh": "身份逐渐公开",
+          "detail_en": "His name became known after decades of secret work.",
+          "detail_zh": "经过数十年隐姓埋名，他的名字才逐渐为公众所知。",
+          "match": [
+            "公开",
+            "解密",
+            "隐姓埋名"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "郭永怀",
+      "aliases": [
+        "郭永怀院士"
+      ],
+      "type": "person",
+      "themes": [
+        "tech_nation",
+        "perseverance",
+        "scientific_integrity",
+        "teamwork"
+      ],
+      "years": [
+        1909,
+        1968
+      ],
+      "role_en": "Aerodynamicist and Two Bombs martyr",
+      "role_zh": "力学家、“两弹一星”烈士",
+      "summary_en": "Guo Yonghuai (1909-1968) returned to China in 1956 and worked on the Two Bombs, One Satellite program. He died in a plane crash in 1968 while protecting classified data, and was posthumously awarded the Two Bombs, One Satellite medal.",
+      "summary_zh": "郭永怀（1909—1968），力学家、空气动力学家。1956年回国，参与“两弹一星”研制，1968年因飞机失事牺牲，是唯一以烈士身份被追授“两弹一星”功勋奖章的科学家。",
+      "question_en": "Guo Yonghuai protected research data with his life. What does this tell us about the responsibility that comes with knowledge?",
+      "question_zh": "郭永怀在生命最后一刻保护科研资料。这让你如何理解知识分子的责任？",
+      "milestones": [
+        {
+          "year": 1956,
+          "title_en": "Returned to China",
+          "title_zh": "回到祖国",
+          "detail_en": "He joined the force working on nuclear and space technology.",
+          "detail_zh": "投身核武器与航天技术研究。",
+          "match": [
+            "回国",
+            "归国"
+          ]
+        },
+        {
+          "year": 1968,
+          "title_en": "Died protecting research materials",
+          "title_zh": "飞机失事中保护资料牺牲",
+          "detail_en": "Rescuers found him holding classified documents with his colleague.",
+          "detail_zh": "救援人员发现他与同事用身体护住了机密资料。",
+          "match": [
+            "牺牲",
+            "飞机",
+            "资料",
+            "失事"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "孙家栋",
+      "aliases": [
+        "孙家栋院士"
+      ],
+      "type": "person",
+      "themes": [
+        "tech_nation",
+        "teamwork",
+        "perseverance"
+      ],
+      "years": [
+        1929,
+        2026
+      ],
+      "role_en": "Chief designer of Dongfanghong-1 and the lunar program",
+      "role_zh": "东方红一号与探月工程总设计师",
+      "summary_en": "Sun Jiadong (born 1929) was chief designer of China's first satellite and later of the lunar exploration program. He received the Medal of the Republic in 2019.",
+      "summary_zh": "孙家栋（1929— ），航天技术专家，东方红一号卫星、嫦娥探月工程总设计师，中国科学院院士，“共和国勋章”获得者。",
+      "question_en": "Sun Jiadong spent his life turning a satellite program from zero into a global capability. Why does long-term commitment matter in science?",
+      "question_zh": "孙家栋把卫星事业从零做到世界一流。为什么科学研究需要长期坚守？",
+      "milestones": [
+        {
+          "year": 1967,
+          "title_en": "Led the Dongfanghong-1 overall design",
+          "title_zh": "担任东方红一号总体设计",
+          "detail_en": "He coordinated the satellite's system design at a very young age.",
+          "detail_zh": "在很年轻的年纪就承担卫星总体设计协调工作。",
+          "match": [
+            "东方红",
+            "卫星",
+            "总体"
+          ]
+        },
+        {
+          "year": 2004,
+          "title_en": "Chief designer of the lunar program",
+          "title_zh": "担任探月工程总设计师",
+          "detail_en": "He led the Chang'e lunar orbiter program.",
+          "detail_zh": "主持嫦娥探月工程。",
+          "match": [
+            "探月",
+            "嫦娥"
+          ]
+        },
+        {
+          "year": 2019,
+          "title_en": "Received the Medal of the Republic",
+          "title_zh": "获授“共和国勋章”",
+          "detail_en": "The award recognized his lifetime contribution to aerospace.",
+          "detail_zh": "表彰他为航天事业作出的毕生贡献。",
+          "match": [
+            "共和国勋章",
+            "勋章"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "黄旭华",
+      "aliases": [
+        "黄旭华院士"
+      ],
+      "type": "person",
+      "themes": [
+        "tech_nation",
+        "perseverance",
+        "self_reliance"
+      ],
+      "years": [
+        1926,
+        2025
+      ],
+      "role_en": "Chief designer of China's first nuclear submarine",
+      "role_zh": "中国第一代核潜艇总设计师",
+      "summary_en": "Huang Xuhua (born 1926) led the design of China's first nuclear submarine and lived anonymously for thirty years. He took part in a deep-dive test at the age of 62.",
+      "summary_zh": "黄旭华（1926— ），核潜艇总体设计专家，中国第一代核潜艇总设计师，隐姓埋名三十年，被誉为“中国核潜艇之父”。",
+      "question_en": "Huang Xuhua kept his work secret from his family for thirty years. How do we balance family life with a demanding public mission?",
+      "question_zh": "黄旭华对家人隐瞒工作三十年。我们应如何平衡家庭生活与重大的公共使命？",
+      "milestones": [
+        {
+          "year": 1958,
+          "title_en": "Joined the nuclear submarine program",
+          "title_zh": "参与核潜艇研制",
+          "detail_en": "He began a secret career that lasted three decades.",
+          "detail_zh": "开始长达三十年的隐姓埋名生涯。",
+          "match": [
+            "核潜艇"
+          ]
+        },
+        {
+          "year": 1970,
+          "title_en": "First nuclear submarine launched",
+          "title_zh": "第一艘核潜艇下水",
+          "detail_en": "China became the fifth country with a nuclear submarine.",
+          "detail_zh": "中国成为世界上第五个拥有核潜艇的国家。",
+          "match": [
+            "核潜艇",
+            "下水"
+          ]
+        },
+        {
+          "year": 1988,
+          "title_en": "Took part in the deep-dive test",
+          "title_zh": "亲自参加极限深潜试验",
+          "detail_en": "At 62 he dived with the crew to prove the design.",
+          "detail_zh": "62岁时随艇下潜，用实践检验设计。",
+          "match": [
+            "深潜",
+            "试验"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "两弹一星",
+      "aliases": [
+        "两弹一星精神",
+        "Two Bombs One Satellite"
+      ],
+      "type": "event",
+      "themes": [
+        "tech_nation",
+        "self_reliance",
+        "teamwork",
+        "perseverance"
+      ],
+      "years": [
+        1964,
+        1970
+      ],
+      "role_en": "National defense science program",
+      "role_zh": "新中国国防科技重大工程",
+      "summary_en": "The Two Bombs, One Satellite program refers to the atomic bomb, missile and artificial satellite projects. Its successes between 1964 and 1970 marked a historic breakthrough in China's defense science.",
+      "summary_zh": "“两弹一星”指原子弹、导弹和人造地球卫星。1964年原子弹爆炸成功、1967年氢弹试验成功、1970年东方红一号卫星发射成功，标志着中国国防科技实现历史性突破。",
+      "milestones": [
+        {
+          "year": 1964,
+          "title_en": "First atomic bomb",
+          "title_zh": "第一颗原子弹爆炸成功",
+          "detail_en": "Detonated at Lop Nur on 16 October 1964.",
+          "detail_zh": "1964年10月16日在罗布泊爆炸成功。",
+          "match": [
+            "原子弹"
+          ]
+        },
+        {
+          "year": 1967,
+          "title_en": "First hydrogen bomb",
+          "title_zh": "第一颗氢弹试验成功",
+          "detail_en": "China crossed the hydrogen bomb threshold in two years and eight months.",
+          "detail_zh": "中国仅用两年零八个月实现氢弹突破。",
+          "match": [
+            "氢弹"
+          ]
+        },
+        {
+          "year": 1970,
+          "title_en": "First satellite",
+          "title_zh": "东方红一号发射成功",
+          "detail_en": "China entered the space age on 24 April 1970.",
+          "detail_zh": "1970年4月24日，中国进入航天时代。",
+          "match": [
+            "东方红",
+            "卫星"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "原子弹",
+      "aliases": [
+        "第一颗原子弹"
+      ],
+      "type": "event",
+      "themes": [
+        "tech_nation",
+        "self_reliance",
+        "teamwork"
+      ],
+      "years": [
+        1964,
+        1964
+      ],
+      "role_en": "First Chinese atomic bomb test",
+      "role_zh": "中国第一颗原子弹",
+      "summary_en": "On 16 October 1964 China detonated its first atomic bomb at Lop Nur, becoming the fifth nuclear-weapon state.",
+      "summary_zh": "1964年10月16日，中国第一颗原子弹在新疆罗布泊爆炸成功，中国成为世界上第五个拥有核武器的国家。",
+      "milestones": [
+        {
+          "year": 1964,
+          "title_en": "Atomic bomb detonated",
+          "title_zh": "原子弹爆炸成功",
+          "detail_en": "The test marked a turning point in national defense.",
+          "detail_zh": "这次试验成为国防科技的历史性转折点。",
+          "match": [
+            "原子弹",
+            "罗布泊",
+            "1964"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "氢弹",
+      "aliases": [
+        "第一颗氢弹"
+      ],
+      "type": "event",
+      "themes": [
+        "tech_nation",
+        "self_reliance",
+        "teamwork",
+        "perseverance"
+      ],
+      "years": [
+        1967,
+        1967
+      ],
+      "role_en": "First Chinese hydrogen bomb test",
+      "role_zh": "中国第一颗氢弹",
+      "summary_en": "On 17 June 1967 China successfully tested its first hydrogen bomb, only two years and eight months after the atomic bomb.",
+      "summary_zh": "1967年6月17日，中国第一颗氢弹空爆试验成功，从原子弹到氢弹仅用两年零八个月。",
+      "milestones": [
+        {
+          "year": 1967,
+          "title_en": "Hydrogen bomb test succeeded",
+          "title_zh": "氢弹试验成功",
+          "detail_en": "The Yu Min configuration was a decisive contribution.",
+          "detail_zh": "于敏构型作出决定性贡献。",
+          "match": [
+            "氢弹",
+            "试验"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "东方红一号",
+      "aliases": [
+        "东方红",
+        "Dongfanghong-1"
+      ],
+      "type": "event",
+      "themes": [
+        "tech_nation",
+        "self_reliance",
+        "teamwork"
+      ],
+      "years": [
+        1970,
+        1970
+      ],
+      "role_en": "China's first artificial satellite",
+      "role_zh": "中国第一颗人造地球卫星",
+      "summary_en": "Dongfanghong-1 was launched on 24 April 1970, making China the fifth country to independently build and launch a satellite.",
+      "summary_zh": "1970年4月24日，中国第一颗人造地球卫星东方红一号发射成功，中国成为世界上第五个独立研制并发射卫星的国家。",
+      "milestones": [
+        {
+          "year": 1970,
+          "title_en": "Satellite reached orbit",
+          "title_zh": "卫星发射成功",
+          "detail_en": "The mission announced China's entry into the space age.",
+          "detail_zh": "这次任务宣告中国进入航天时代。",
+          "match": [
+            "东方红",
+            "卫星",
+            "1970"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "银河机",
+      "aliases": [
+        "银河一号",
+        "银河-I",
+        "银河I",
+        "银河二号",
+        "银河三号"
+      ],
+      "type": "event",
+      "themes": [
+        "self_reliance",
+        "teamwork",
+        "tech_nation",
+        "perseverance"
+      ],
+      "years": [
+        1983,
+        1997
+      ],
+      "role_en": "Chinese supercomputer series",
+      "role_zh": "中国自主巨型计算机系列",
+      "summary_en": "The Yinhe (Galaxy) series were China's independently developed supercomputers. Yinhe-1 ran 100 million operations per second in 1983, breaking the foreign technology blockade.",
+      "summary_zh": "银河机是中国自主研制的巨型计算机系列。1983年银河一号每秒运算一亿次，此后银河二号、银河三号不断刷新纪录，打破了国外的技术封锁。",
+      "milestones": [
+        {
+          "year": 1983,
+          "title_en": "Yinhe-1 achieved 100 million operations per second",
+          "title_zh": "银河一号每秒运算一亿次",
+          "detail_en": "It was developed at the National University of Defense Technology.",
+          "detail_zh": "由国防科技大学研制成功。",
+          "match": [
+            "银河",
+            "巨型",
+            "亿次",
+            "国防科技"
+          ]
+        },
+        {
+          "year": 1992,
+          "title_en": "Yinhe-2 reached one billion operations per second",
+          "title_zh": "银河二号达到每秒十亿次",
+          "detail_en": "The series kept pace with the world frontier.",
+          "detail_zh": "中国巨型机继续向世界前沿迈进。",
+          "match": [
+            "银河",
+            "十亿"
+          ]
+        },
+        {
+          "year": 1997,
+          "title_en": "Yinhe-3 entered the world top class",
+          "title_zh": "银河三号进入世界先进行列",
+          "detail_en": "The team mastered parallel architecture and system software.",
+          "detail_zh": "团队掌握了并行体系结构与系统软件。",
+          "match": [
+            "银河",
+            "百亿",
+            "并行"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "龙芯",
+      "aliases": [
+        "龙芯一号",
+        "龙芯1号",
+        "龙芯二号",
+        "龙芯三号",
+        "龙芯3号",
+        "龙架构",
+        "LoongArch"
+      ],
+      "type": "event",
+      "themes": [
+        "self_reliance",
+        "perseverance",
+        "teamwork",
+        "tech_nation"
+      ],
+      "years": [
+        2002,
+        2022
+      ],
+      "role_en": "China's self-developed general-purpose CPU family",
+      "role_zh": "中国自主通用处理器系列",
+      "summary_en": "Loongson is China's self-developed general-purpose processor family. Loongson-1 appeared in 2002, and the team later built the independent LoongArch instruction set and ecosystem.",
+      "summary_zh": "龙芯是中国自主研制的通用处理器系列。2002年龙芯一号问世，此后龙芯团队坚持自主指令集与微体系结构，形成龙架构，推动关键领域国产化替代。",
+      "milestones": [
+        {
+          "year": 2002,
+          "title_en": "Loongson-1 released",
+          "title_zh": "龙芯一号问世",
+          "detail_en": "The first general-purpose CPU designed by the Institute of Computing Technology, CAS.",
+          "detail_zh": "中国科学院计算技术研究所研制出我国第一款通用CPU。",
+          "match": [
+            "龙芯",
+            "通用",
+            "处理器",
+            "CPU"
+          ]
+        },
+        {
+          "year": 2006,
+          "title_en": "Loongson-2 entered embedded systems",
+          "title_zh": "龙芯二号走向嵌入式应用",
+          "detail_en": "The chip family expanded into industry and education.",
+          "detail_zh": "芯片系列扩展到工业与教育领域。",
+          "match": [
+            "龙芯",
+            "嵌入式"
+          ]
+        },
+        {
+          "year": 2020,
+          "title_en": "Loongson 3A5000 with LoongArch",
+          "title_zh": "龙芯3A5000采用龙架构",
+          "detail_en": "The independent instruction set reduced dependence on foreign architectures.",
+          "detail_zh": "自主指令集降低了对国外架构的依赖。",
+          "match": [
+            "龙芯",
+            "龙架构",
+            "指令集",
+            "3A5000"
+          ]
+        },
+        {
+          "year": 2022,
+          "title_en": "LoongArch ecosystem expanded",
+          "title_zh": "龙架构生态持续扩展",
+          "detail_en": "Operating systems and applications were adapted for key sectors.",
+          "detail_zh": "操作系统与应用软件在关键领域完成适配。",
+          "match": [
+            "龙架构",
+            "生态",
+            "国产化"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汉字激光照排",
+      "aliases": [
+        "激光照排",
+        "汉字照排"
+      ],
+      "type": "event",
+      "themes": [
+        "self_reliance",
+        "scientific_integrity",
+        "tech_nation",
+        "teamwork"
+      ],
+      "years": [
+        1975,
+        1987
+      ],
+      "role_en": "Chinese laser typesetting system",
+      "role_zh": "汉字激光照排系统",
+      "summary_en": "The Chinese laser typesetting system was led by Wang Xuan. It moved Chinese printing from lead type to digital phototypesetting and was widely adopted from 1987.",
+      "summary_zh": "汉字激光照排系统由王选主持研制，1975年立项，1981年样机通过鉴定，1987年起在《经济日报》等媒体推广，使中国印刷业告别铅与火。",
+      "milestones": [
+        {
+          "year": 1975,
+          "title_en": "Project launched",
+          "title_zh": "项目立项",
+          "detail_en": "Wang Xuan proposed a direct digital approach.",
+          "detail_zh": "王选提出直接数字排版的技术路线。",
+          "match": [
+            "激光照排",
+            "立项",
+            "748"
+          ]
+        },
+        {
+          "year": 1981,
+          "title_en": "Prototype approved",
+          "title_zh": "样机通过鉴定",
+          "detail_en": "The team solved Chinese glyph compression and restoration.",
+          "detail_zh": "团队攻克汉字字形压缩与还原。",
+          "match": [
+            "样机",
+            "鉴定"
+          ]
+        },
+        {
+          "year": 1987,
+          "title_en": "Large-scale adoption",
+          "title_zh": "大规模推广应用",
+          "detail_en": "Newspapers such as Economic Daily switched to the system.",
+          "detail_zh": "《经济日报》等报纸开始使用这一系统排版。",
+          "match": [
+            "经济日报",
+            "推广"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "神舟五号",
+      "aliases": [
+        "神舟",
+        "神舟飞船"
+      ],
+      "type": "event",
+      "themes": [
+        "tech_nation",
+        "teamwork",
+        "perseverance"
+      ],
+      "years": [
+        2003,
+        2003
+      ],
+      "role_en": "China's first crewed spaceflight",
+      "role_zh": "中国首次载人航天飞行",
+      "summary_en": "Shenzhou-5 launched on 15 October 2003. Yang Liwei became China's first astronaut and China the third country to master crewed spaceflight independently.",
+      "summary_zh": "2003年10月15日，神舟五号载人飞船发射成功，杨利伟成为中国第一位进入太空的航天员，中国成为第三个独立掌握载人航天技术的国家。",
+      "milestones": [
+        {
+          "year": 2003,
+          "title_en": "Shenzhou-5 crewed flight",
+          "title_zh": "神舟五号载人飞行",
+          "detail_en": "China joined the small group of crewed spaceflight nations.",
+          "detail_zh": "中国进入独立掌握载人航天技术的国家行列。",
+          "match": [
+            "神舟",
+            "载人",
+            "航天员"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "北斗导航",
+      "aliases": [
+        "北斗",
+        "北斗一号",
+        "北斗二号",
+        "北斗三号"
+      ],
+      "type": "event",
+      "themes": [
+        "self_reliance",
+        "teamwork",
+        "tech_nation"
+      ],
+      "years": [
+        1994,
+        2020
+      ],
+      "role_en": "China's global satellite navigation system",
+      "role_zh": "中国自主卫星导航系统",
+      "summary_en": "The Beidou navigation system was approved in 1994 and completed global networking in 2020, making China the third country with an independent global navigation system.",
+      "summary_zh": "北斗卫星导航系统1994年立项，2020年北斗三号全球组网完成，中国成为世界上第三个独立拥有全球卫星导航系统的国家。",
+      "milestones": [
+        {
+          "year": 1994,
+          "title_en": "Beidou-1 project approved",
+          "title_zh": "北斗一号立项",
+          "detail_en": "China began building its own satellite navigation capability.",
+          "detail_zh": "中国开始建设自主卫星导航能力。",
+          "match": [
+            "北斗",
+            "立项"
+          ]
+        },
+        {
+          "year": 2020,
+          "title_en": "Global networking completed",
+          "title_zh": "北斗三号全球组网",
+          "detail_en": "Beidou became a global navigation service.",
+          "detail_zh": "北斗成为覆盖全球的导航服务系统。",
+          "match": [
+            "北斗",
+            "全球",
+            "组网"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中国科学院",
+      "aliases": [
+        "中科院",
+        "CAS"
+      ],
+      "type": "org",
+      "themes": [
+        "tech_nation",
+        "scientific_integrity",
+        "self_reliance"
+      ],
+      "years": [
+        1949,
+        2026
+      ],
+      "role_en": "National natural science academy",
+      "role_zh": "国家自然科学最高学术机构",
+      "summary_en": "The Chinese Academy of Sciences is China's national natural science academy. Qian Xuesen, Hua Luogeng and Deng Jiaxian all worked there.",
+      "summary_zh": "中国科学院是国家自然科学最高学术机构，钱学森、华罗庚、邓稼先等科学家都曾在这里工作，是新中国科技事业的重要策源地。"
+    },
+    {
+      "name": "中国工程物理研究院",
+      "aliases": [
+        "九院",
+        "中物院"
+      ],
+      "type": "org",
+      "themes": [
+        "teamwork",
+        "perseverance",
+        "tech_nation"
+      ],
+      "years": [
+        1958,
+        2026
+      ],
+      "role_en": "Main nuclear weapons research base",
+      "role_zh": "我国核武器研制的主要基地",
+      "summary_en": "The China Academy of Engineering Physics, known as Ninth Academy, is the main base for China's nuclear weapons research. Deng Jiaxian, Yu Min and Guo Yonghuai worked there.",
+      "summary_zh": "中国工程物理研究院（九院）是我国核武器研制的主要基地，邓稼先、于敏、郭永怀等曾长期在此工作。"
+    },
+    {
+      "name": "航天五院",
+      "aliases": [
+        "中国空间技术研究院"
+      ],
+      "type": "org",
+      "themes": [
+        "teamwork",
+        "tech_nation",
+        "self_reliance"
+      ],
+      "years": [
+        1968,
+        2026
+      ],
+      "role_en": "Main spacecraft development institute",
+      "role_zh": "我国空间飞行器研制主力单位",
+      "summary_en": "The China Academy of Space Technology is the main developer of Chinese spacecraft, including Dongfanghong-1, Shenzhou and Beidou satellites.",
+      "summary_zh": "航天五院（中国空间技术研究院）是我国空间飞行器研制的主力单位，东方红一号、神舟飞船、北斗卫星等均与其密切相关。"
+    },
+    {
+      "name": "北京大学",
+      "aliases": [
+        "北大",
+        "Peking University"
+      ],
+      "type": "org",
+      "themes": [
+        "scientific_integrity",
+        "self_reliance",
+        "tech_nation"
+      ],
+      "years": [
+        1898,
+        2026
+      ],
+      "role_en": "Comprehensive research university",
+      "role_zh": "中国近代第一所国立综合性大学",
+      "summary_en": "Peking University is one of China's leading research universities. Wang Xuan developed the laser typesetting system here.",
+      "summary_zh": "北京大学是中国近代第一所国立综合性大学，王选长期在此从事计算机科学研究，汉字激光照排系统在这里诞生。"
+    },
+    {
+      "name": "龙芯中科",
+      "aliases": [
+        "龙芯中科技术股份有限公司"
+      ],
+      "type": "org",
+      "themes": [
+        "self_reliance",
+        "teamwork",
+        "tech_nation"
+      ],
+      "years": [
+        2010,
+        2026
+      ],
+      "role_en": "Loongson industrialization company",
+      "role_zh": "龙芯处理器产业化企业",
+      "summary_en": "Loongson Technology was incubated by the Institute of Computing Technology, CAS, and leads the industrialization of Loongson processors.",
+      "summary_zh": "龙芯中科技术股份有限公司由中国科学院计算技术研究所孵化，负责龙芯处理器的产业化与生态建设。"
+    },
+    {
+      "name": "国防科技大学",
+      "aliases": [
+        "国防科大",
+        "NUDT"
+      ],
+      "type": "org",
+      "themes": [
+        "self_reliance",
+        "teamwork",
+        "tech_nation"
+      ],
+      "years": [
+        1953,
+        2026
+      ],
+      "role_en": "National defense science and technology university",
+      "role_zh": "国防科技人才培养与高性能计算基地",
+      "summary_en": "The National University of Defense Technology developed the Yinhe supercomputer series and trains defense technology talent.",
+      "summary_zh": "国防科技大学是我国高性能计算与国防科技人才培养的重要基地，银河系列巨型计算机在这里研制成功。"
+    },
+    {
+      "name": "国防部第五研究院",
+      "aliases": [
+        "第五研究院",
+        "老五院"
+      ],
+      "type": "org",
+      "themes": [
+        "tech_nation",
+        "self_reliance",
+        "teamwork"
+      ],
+      "years": [
+        1956,
+        2026
+      ],
+      "role_en": "First missile and space research institute",
+      "role_zh": "新中国导弹与航天事业的组织机构",
+      "summary_en": "The Fifth Research Institute of the Ministry of National Defense was founded in 1956 with Qian Xuesen as its first director.",
+      "summary_zh": "国防部第五研究院成立于1956年，是新中国导弹与航天事业的组织机构，钱学森任首任院长。"
+    }
+  ]
+}

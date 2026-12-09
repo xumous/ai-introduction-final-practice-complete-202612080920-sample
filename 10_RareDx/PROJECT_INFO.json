@@ -1,0 +1,40 @@
+{
+  "num": 10,
+  "folder": "10_RareDx",
+  "app_name": "RareDx",
+  "app_id": "rare_dx",
+  "title_en": "Rare Disease Assistant",
+  "title_zh": "罕见病辅助诊断分析",
+  "tagline_en": "Connects atypical symptoms to rare-disease hypotheses with evidence.",
+  "tagline_zh": "把非典型症状与罕见病假设连接起来，并给出证据链。",
+  "port": 47119,
+  "accent": "#6D28D9",
+  "brand": "RD",
+  "domain": "medical",
+  "default_view": "diagnosis",
+  "summary_en": "Enter atypical symptoms; a rare-disease knowledge graph retrieves candidates, Bayesian inference ranks hypotheses, and a predicate-logic rule layer explains supporting and conflicting evidence.",
+  "summary_zh": "输入非典型症状，罕见病知识图谱召回候选，贝叶斯推理排序假设，谓词逻辑规则层解释支持与冲突证据。",
+  "features_en": [
+    "Symptom ontology and HPO-style terms",
+    "Candidate disease ranking",
+    "Bayesian differential diagnosis",
+    "Evidence for/against each hypothesis",
+    "Similar case retrieval",
+    "Clinician note export"
+  ],
+  "features_zh": [
+    "症状本体与 HPO 风格术语",
+    "候选疾病排序",
+    "贝叶斯鉴别诊断",
+    "每个假设的支持/反对证据",
+    "相似病例检索",
+    "医生笔记导出"
+  ],
+  "ai_methods": [
+    "Bayesian Network inference",
+    "EM / GMM for phenotype clustering",
+    "Knowledge Graph retrieval",
+    "Predicate logic rules",
+    "LSA similarity"
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "types": [
+    {
+      "key": "ramp",
+      "label_en": "Ramp",
+      "label_zh": "坡道",
+      "icon": "activity"
+    },
+    {
+      "key": "lift",
+      "label_en": "Lift",
+      "label_zh": "电梯",
+      "icon": "upload"
+    },
+    {
+      "key": "accessible_toilet",
+      "label_en": "Accessible toilet",
+      "label_zh": "无障碍卫生间",
+      "icon": "user"
+    },
+    {
+      "key": "tactile_paving",
+      "label_en": "Tactile paving",
+      "label_zh": "盲道",
+      "icon": "grid"
+    },
+    {
+      "key": "rest_area",
+      "label_en": "Rest area",
+      "label_zh": "休息区",
+      "icon": "home"
+    },
+    {
+      "key": "parking",
+      "label_en": "Accessible parking",
+      "label_zh": "无障碍停车位",
+      "icon": "file"
+    },
+    {
+      "key": "step_free_entrance",
+      "label_en": "Step-free entrance",
+      "label_zh": "无台阶入口",
+      "icon": "logout"
+    }
+  ],
+  "items": [
+    {
+      "id": "f01",
+      "type": "ramp",
+      "node_id": "ramp_library",
+      "name_en": "Library east ramp",
+      "name_zh": "图书馆东侧坡道",
+      "detail_en": "5 degree ramp, handrails both sides, 1.6 m clear width.",
+      "detail_zh": "5 度坡道，两侧扶手，净宽 1.6 米。",
+      "hours": "07:00-22:00",
+      "floor": "Ground"
+    },
+    {
+      "id": "f02",
+      "type": "ramp",
+      "node_id": "hospital_ramp",
+      "name_en": "Clinic ramp",
+      "name_zh": "门诊坡道",
+      "detail_en": "3 degree ramp from the garden path to the clinic door.",
+      "detail_zh": "由花园小径通往门诊门的 3 度坡道。",
+      "hours": "24 hours",
+      "floor": "Ground"
+    },
+    {
+      "id": "f03",
+      "type": "lift",
+      "node_id": "tower_lift",
+      "name_en": "Tower public lift",
+      "name_zh": "塔楼公共电梯",
+      "detail_en": "Braille buttons and voice floor announcements; serves the deck.",
+      "detail_zh": "盲文按钮与语音报层，直达观景台。",
+      "hours": "08:00-21:00",
+      "floor": "B1 to Deck"
+    },
+    {
+      "id": "f04",
+      "type": "lift",
+      "node_id": "metro_north",
+      "name_en": "Metro lift D",
+      "name_zh": "地铁 D 口电梯",
+      "detail_en": "Street-to-concourse lift, 1.4 m door width.",
+      "detail_zh": "地面至站厅电梯，门宽 1.4 米。",
+      "hours": "05:30-23:30",
+      "floor": "Street to Concourse"
+    },
+    {
+      "id": "f05",
+      "type": "accessible_toilet",
+      "node_id": "hospital_gate",
+      "name_en": "Hospital lobby toilet",
+      "name_zh": "医院大厅卫生间",
+      "detail_en": "Left-hand transfer, grab rails, emergency pull cord.",
+      "detail_zh": "左侧转移空间，抓杆与紧急拉绳。",
+      "hours": "24 hours",
+      "floor": "Lobby"
+    },
+    {
+      "id": "f06",
+      "type": "accessible_toilet",
+      "node_id": "clinic_door",
+      "name_en": "Clinic toilet",
+      "name_zh": "门诊卫生间",
+      "detail_en": "Step-free access, 1.5 m turning circle.",
+      "detail_zh": "无台阶进入，1.5 米回转空间。",
+      "hours": "07:30-20:00",
+      "floor": "Ground"
+    },
+    {
+      "id": "f07",
+      "type": "accessible_toilet",
+      "node_id": "market_square",
+      "name_en": "Market public toilet",
+      "name_zh": "市集公共卫生间",
+      "detail_en": "Public accessible toilet next to the rest area.",
+      "detail_zh": "休息区旁公共无障碍卫生间。",
+      "hours": "06:00-22:00",
+      "floor": "Ground"
+    },
+    {
+      "id": "f08",
+      "type": "tactile_paving",
+      "node_id": "crossing_main",
+      "name_en": "Main crossing tactile guide",
+      "name_zh": "主路口盲道",
+      "detail_en": "Tactile strip plus audible crossing signal.",
+      "detail_zh": "盲道与过街提示音。",
+      "hours": "24 hours",
+      "floor": "Ground"
+    },
+    {
+      "id": "f09",
+      "type": "tactile_paving",
+      "node_id": "plaza_center",
+      "name_en": "Central Plaza guide path",
+      "name_zh": "中心广场引导道",
+      "detail_en": "Continuous tactile path linking the metro and the library ramp.",
+      "detail_zh": "连续盲道连接地铁与图书馆坡道。",
+      "hours": "24 hours",
+      "floor": "Ground"
+    },
+    {
+      "id": "f10",
+      "type": "tactile_paving",
+      "node_id": "plaza_east",
+      "name_en": "East Plaza tactile path",
+      "name_zh": "东广场盲道",
+      "detail_en": "Tactile path to the library ramp and garden gate.",
+      "detail_zh": "通往图书馆坡道与花园入口的盲道。",
+      "hours": "24 hours",
+      "floor": "Ground"
+    },
+    {
+      "id": "f11",
+      "type": "rest_area",
+      "node_id": "cafe",
+      "name_en": "Cafe rest corner",
+      "name_zh": "咖啡角休息区",
+      "detail_en": "Outdoor benches with back support and shade.",
+      "detail_zh": "带靠背与遮阳的户外长椅。",
+      "hours": "08:00-20:00",
+      "floor": "Ground"
+    },
+    {
+      "id": "f12",
+      "type": "rest_area",
+      "node_id": "plaza_center",
+      "name_en": "Central Plaza benches",
+      "name_zh": "中心广场长椅",
+      "detail_en": "Six benches, two with armrests.",
+      "detail_zh": "六张长椅，其中两张带扶手。",
+      "hours": "24 hours",
+      "floor": "Ground"
+    },
+    {
+      "id": "f13",
+      "type": "rest_area",
+      "node_id": "market_square",
+      "name_en": "Market rest point",
+      "name_zh": "市集休息点",
+      "detail_en": "Shaded seating next to the public toilet.",
+      "detail_zh": "公共卫生间旁的遮阳座椅。",
+      "hours": "06:00-22:00",
+      "floor": "Ground"
+    },
+    {
+      "id": "f14",
+      "type": "parking",
+      "node_id": "main_gate",
+      "name_en": "Gate accessible parking",
+      "name_zh": "正门无障碍停车位",
+      "detail_en": "Four bays, 3.5 m wide, 40 m from the step-free gate.",
+      "detail_zh": "四个 3.5 米宽车位，距无台阶入口 40 米。",
+      "hours": "24 hours",
+      "floor": "Ground"
+    },
+    {
+      "id": "f15",
+      "type": "step_free_entrance",
+      "node_id": "library_entrance",
+      "name_en": "Library side entrance",
+      "name_zh": "图书馆侧门",
+      "detail_en": "Automatic doors, level threshold, staff assistance button.",
+      "detail_zh": "自动门、平门槛与求助按钮。",
+      "hours": "08:00-22:00",
+      "floor": "Ground"
+    },
+    {
+      "id": "f16",
+      "type": "step_free_entrance",
+      "node_id": "clinic_door",
+      "name_en": "Clinic automatic door",
+      "name_zh": "门诊自动门",
+      "detail_en": "Sliding automatic door with a 1.2 m clear opening.",
+      "detail_zh": "滑动自动门，净开口 1.2 米。",
+      "hours": "07:30-20:00",
+      "floor": "Ground"
+    },
+    {
+      "id": "f17",
+      "type": "step_free_entrance",
+      "node_id": "school",
+      "name_en": "School main gate",
+      "name_zh": "学校正门",
+      "detail_en": "Wide step-free gate with a guard post.",
+      "detail_zh": "宽阔无台阶大门，设门卫岗。",
+      "hours": "06:30-19:00",
+      "floor": "Ground"
+    }
+  ]
+}

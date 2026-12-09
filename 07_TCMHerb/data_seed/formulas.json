@@ -1,0 +1,1813 @@
+{
+  "formulas": [
+    {
+      "id": "mahuang_tang",
+      "name_zh": "麻黄汤",
+      "name_en": "Ephedra Decoction",
+      "pinyin": "Ma Huang Tang",
+      "category": "解表剂",
+      "category_en": "Exterior-releasing formula",
+      "source": "《伤寒论》",
+      "source_en": "Treatise on Cold Damage (Shang Han Lun)",
+      "indications_zh": "外感风寒表实证。恶寒发热，头身疼痛，无汗而喘，舌淡苔白，脉浮紧。",
+      "indications_en": "Wind-cold exterior excess pattern: chills and fever, headache and body ache, no sweating, wheezing, pale tongue with white coating and a floating tight pulse.",
+      "symptoms": [
+        "chills",
+        "fever",
+        "no_sweat",
+        "headache",
+        "body_ache",
+        "cough",
+        "wheezing",
+        "nasal_congestion",
+        "white_phlegm"
+      ],
+      "tongue": "tongue_pale_white",
+      "pulse": "pulse_floating_tight",
+      "ingredients": [
+        {
+          "herb_id": "mahuang",
+          "name_zh": "麻黄",
+          "name_en": "Ephedra",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "guizhi",
+          "name_zh": "桂枝",
+          "name_en": "Cassia Twig",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "xingren",
+          "name_zh": "苦杏仁",
+          "name_en": "Bitter Apricot Seed",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服。先煎麻黄去上沫，再入余药同煎，分三次温服；服后覆被取微汗，以遍身微汗为度，不可大汗淋漓。",
+      "decoction_en": "Decoct in water and take warm. Boil ephedra first and skim the foam, then add the other herbs. Take in three warm doses and cover with a blanket for a mild sweat; avoid profuse sweating.",
+      "course_zh": "一般连服 2-3 剂，中病即止。",
+      "course_en": "Usually 2-3 doses, stopping once the pattern resolves.",
+      "cautions_zh": "表虚自汗、体虚外感、心悸失眠及高血压患者慎用；麻黄用量不宜过大。",
+      "cautions_en": "Use with caution in spontaneous sweating, deficient exterior patterns, palpitations, insomnia and hypertension; keep the ephedra dose moderate.",
+      "keywords": [
+        "wind-cold",
+        "exterior excess",
+        "no sweat"
+      ]
+    },
+    {
+      "id": "guizhi_tang",
+      "name_zh": "桂枝汤",
+      "name_en": "Cassia Twig Decoction",
+      "pinyin": "Gui Zhi Tang",
+      "category": "解表剂",
+      "category_en": "Exterior-releasing formula",
+      "source": "《伤寒论》",
+      "source_en": "Treatise on Cold Damage (Shang Han Lun)",
+      "indications_zh": "外感风寒表虚证。头痛发热，汗出恶风，鼻鸣干呕，苔白不渴，脉浮缓。",
+      "indications_en": "Wind-cold exterior deficiency pattern: headache, fever, sweating, aversion to wind, nasal congestion, dry heaves, white coating and a floating moderate pulse.",
+      "symptoms": [
+        "chills",
+        "fever",
+        "spontaneous_sweating",
+        "aversion_to_wind",
+        "headache",
+        "body_ache",
+        "nasal_congestion"
+      ],
+      "tongue": "tongue_thin_white",
+      "pulse": "pulse_floating_slow",
+      "ingredients": [
+        {
+          "herb_id": "guizhi",
+          "name_zh": "桂枝",
+          "name_en": "Cassia Twig",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "baishao",
+          "name_zh": "白芍",
+          "name_en": "White Peony Root",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "shengjiang",
+          "name_zh": "生姜",
+          "name_en": "Fresh Ginger",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "dazao",
+          "name_zh": "大枣",
+          "name_en": "Jujube",
+          "dose_g": 12,
+          "dose_text": "4 pieces (about 12 g)",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服，服后啜热稀粥一小碗，温覆约两小时，以遍身微汗为佳；汗出病解即停后服。",
+      "decoction_en": "Decoct and take warm. Afterwards drink a small bowl of warm rice porridge and cover for about two hours until a mild whole-body sweat appears. Stop once the pattern resolves.",
+      "course_zh": "一般 2-3 剂，服后观察汗出与症状变化。",
+      "course_en": "Usually 2-3 doses, observing sweating and symptom change.",
+      "cautions_zh": "表实无汗、温病初起、里热炽盛者不宜；服药期间避免吹风受凉。",
+      "cautions_en": "Not for exterior excess without sweating, early warm disease or intense interior heat; avoid wind and cold exposure while taking it.",
+      "keywords": [
+        "wind-cold",
+        "exterior deficiency",
+        "sweating"
+      ]
+    },
+    {
+      "id": "yinqiao_san",
+      "name_zh": "银翘散",
+      "name_en": "Honeysuckle and Forsythia Powder",
+      "pinyin": "Yin Qiao San",
+      "category": "解表剂",
+      "category_en": "Exterior-releasing formula",
+      "source": "《温病条辨》",
+      "source_en": "Systematic Differentiation of Warm Diseases (Wen Bing Tiao Bian)",
+      "indications_zh": "温病初起。发热，微恶风寒，头痛口渴，咳嗽咽痛，舌尖红，苔薄白或薄黄，脉浮数。",
+      "indications_en": "Early warm disease: fever, mild aversion to wind-cold, headache, thirst, cough, sore throat, red tongue tip and a floating rapid pulse.",
+      "symptoms": [
+        "fever",
+        "chills",
+        "sore_throat",
+        "cough",
+        "thirst",
+        "headache",
+        "nasal_congestion"
+      ],
+      "tongue": "tongue_red_tip",
+      "pulse": "pulse_floating_fast",
+      "ingredients": [
+        {
+          "herb_id": "jinyinhua",
+          "name_zh": "金银花",
+          "name_en": "Honeysuckle Flower",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "lianqiao",
+          "name_zh": "连翘",
+          "name_en": "Forsythia Fruit",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "jiegeng",
+          "name_zh": "桔梗",
+          "name_en": "Platycodon Root",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "bohe",
+          "name_zh": "薄荷",
+          "name_en": "Peppermint",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "zhuye",
+          "name_zh": "淡竹叶",
+          "name_en": "Lophatherum Leaf",
+          "dose_g": 4,
+          "dose_text": "4 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "jingjie",
+          "name_zh": "荆芥穗",
+          "name_en": "Schizonepeta Spike",
+          "dose_g": 5,
+          "dose_text": "5 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "dandouchi",
+          "name_zh": "淡豆豉",
+          "name_en": "Fermented Soybean",
+          "dose_g": 5,
+          "dose_text": "5 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "niubangzi",
+          "name_zh": "牛蒡子",
+          "name_en": "Burdock Fruit",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "生甘草",
+          "name_en": "Raw Licorice",
+          "dose_g": 5,
+          "dose_text": "5 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "共为粗末，每次取六钱，用鲜芦根汤煎服；现代多水煎服，薄荷后下，香气大出即取服，不可久煎。",
+      "decoction_en": "Grind into a coarse powder and decoct each six-qian dose with fresh reed rhizome. In modern practice decoct in water, adding peppermint near the end; stop heating once the aroma is strong.",
+      "course_zh": "每日 1 剂，分 2-3 次服，连用 2-3 日。",
+      "course_en": "One dose per day in 2-3 divided servings for 2-3 days.",
+      "cautions_zh": "风寒表证、湿热重症不宜；脾胃虚寒者慎用。",
+      "cautions_en": "Not for wind-cold exterior patterns or severe damp-heat; use cautiously in spleen-stomach deficiency cold.",
+      "keywords": [
+        "wind-heat",
+        "sore throat",
+        "early warm disease"
+      ]
+    },
+    {
+      "id": "baihu_tang",
+      "name_zh": "白虎汤",
+      "name_en": "White Tiger Decoction",
+      "pinyin": "Bai Hu Tang",
+      "category": "清热剂",
+      "category_en": "Heat-clearing formula",
+      "source": "《伤寒论》",
+      "source_en": "Treatise on Cold Damage (Shang Han Lun)",
+      "indications_zh": "气分热盛证。壮热面赤，烦渴引饮，汗出恶热，脉洪大有力。",
+      "indications_en": "Intense qi-level heat: high fever, flushed face, irritability, profuse thirst, sweating and aversion to heat with a surging pulse.",
+      "symptoms": [
+        "high_fever",
+        "red_face",
+        "thirst",
+        "spontaneous_sweating",
+        "irritability",
+        "dry_mouth",
+        "headache"
+      ],
+      "tongue": "tongue_red_yellow_dry",
+      "pulse": "pulse_surging",
+      "ingredients": [
+        {
+          "herb_id": "shigao",
+          "name_zh": "生石膏",
+          "name_en": "Gypsum",
+          "dose_g": 30,
+          "dose_text": "30 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "zhimu",
+          "name_zh": "知母",
+          "name_en": "Anemarrhena Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "jingmi",
+          "name_zh": "粳米",
+          "name_en": "Japonica Rice",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "石膏先煎，再入余药，米熟汤成为度，去滓温服。",
+      "decoction_en": "Decoct gypsum first, then add the other herbs until the rice is cooked; strain and take warm.",
+      "course_zh": "每日 1 剂，热退即止，不宜久服。",
+      "course_en": "One dose daily; stop once the fever subsides and avoid prolonged use.",
+      "cautions_zh": "表证未解、无汗恶寒、脉浮细或沉者禁用；脾胃虚寒者慎用。",
+      "cautions_en": "Contraindicated when the exterior pattern is unresolved, without sweating, with chills, or with a floating thin or deep pulse; use cautiously in spleen-stomach deficiency cold.",
+      "keywords": [
+        "qi-level heat",
+        "high fever",
+        "surging pulse"
+      ]
+    },
+    {
+      "id": "xiaochaihu_tang",
+      "name_zh": "小柴胡汤",
+      "name_en": "Minor Bupleurum Decoction",
+      "pinyin": "Xiao Chai Hu Tang",
+      "category": "和解剂",
+      "category_en": "Harmonizing formula",
+      "source": "《伤寒论》",
+      "source_en": "Treatise on Cold Damage (Shang Han Lun)",
+      "indications_zh": "少阳证。寒热往来，胸胁苦满，默默不欲饮食，心烦喜呕，口苦咽干，目眩，脉弦。",
+      "indications_en": "Shaoyang pattern: alternating chills and fever, hypochondriac fullness, poor appetite, irritability, nausea, bitter taste, dry throat, dizziness and a wiry pulse.",
+      "symptoms": [
+        "alternating_chills_fever",
+        "hypochondriac_pain",
+        "bitter_taste",
+        "dry_mouth",
+        "nausea",
+        "poor_appetite",
+        "dizziness",
+        "irritability"
+      ],
+      "tongue": "tongue_thin_white",
+      "pulse": "pulse_wiry",
+      "ingredients": [
+        {
+          "herb_id": "chaihu",
+          "name_zh": "柴胡",
+          "name_en": "Bupleurum Root",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "huangqin",
+          "name_zh": "黄芩",
+          "name_en": "Scutellaria Root",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "banxia",
+          "name_zh": "法半夏",
+          "name_en": "Pinellia Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "renshen",
+          "name_zh": "人参",
+          "name_en": "Ginseng",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "shengjiang",
+          "name_zh": "生姜",
+          "name_en": "Fresh Ginger",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "dazao",
+          "name_zh": "大枣",
+          "name_en": "Jujube",
+          "dose_g": 12,
+          "dose_text": "4 pieces (about 12 g)",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎去滓，再煎浓缩，分三次温服。",
+      "decoction_en": "Decoct, strain, then re-boil the liquid to concentrate it; take in three warm doses.",
+      "course_zh": "每日 1 剂，连服 3-5 日观察寒热变化。",
+      "course_en": "One dose daily for 3-5 days while observing the alternating chills and fever.",
+      "cautions_zh": "阴虚血少、肝阳上亢者慎用；方中半夏孕妇慎用。",
+      "cautions_en": "Use cautiously in yin deficiency with less blood or liver yang rising; pinellia in the formula requires caution during pregnancy.",
+      "keywords": [
+        "shaoyang",
+        "alternating chills",
+        "bitter taste"
+      ]
+    },
+    {
+      "id": "sijunzi_tang",
+      "name_zh": "四君子汤",
+      "name_en": "Four Gentlemen Decoction",
+      "pinyin": "Si Jun Zi Tang",
+      "category": "补益剂",
+      "category_en": "Tonifying formula",
+      "source": "《太平惠民和剂局方》",
+      "source_en": "Taiping Huimin Heji Ju Fang",
+      "indications_zh": "脾胃气虚证。面色萎白，语声低微，气短乏力，食少便溏，舌淡苔白，脉虚弱。",
+      "indications_en": "Spleen-stomach qi deficiency: pale complexion, weak voice, shortness of breath, fatigue, poor appetite, loose stools, pale tongue and a weak pulse.",
+      "symptoms": [
+        "fatigue",
+        "poor_appetite",
+        "loose_stools",
+        "pale_complexion",
+        "weak_voice",
+        "abdominal_bloating",
+        "shortness_of_breath"
+      ],
+      "tongue": "tongue_pale_white",
+      "pulse": "pulse_weak",
+      "ingredients": [
+        {
+          "herb_id": "renshen",
+          "name_zh": "人参",
+          "name_en": "Ginseng",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "baizhu",
+          "name_zh": "白术",
+          "name_en": "Atractylodes Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "fuling",
+          "name_zh": "茯苓",
+          "name_en": "Poria",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服，每日 1 剂，分两次服。",
+      "decoction_en": "Decoct and take warm, one dose daily in two servings.",
+      "course_zh": "连续 1-2 周，配合饮食调养。",
+      "course_en": "Continue for 1-2 weeks together with dietary adjustment.",
+      "cautions_zh": "实热、湿热内盛者不宜；感冒发热期间暂停。",
+      "cautions_en": "Not for excess heat or damp-heat; pause during febrile colds.",
+      "keywords": [
+        "qi deficiency",
+        "spleen",
+        "fatigue"
+      ]
+    },
+    {
+      "id": "liuwei_dihuang_wan",
+      "name_zh": "六味地黄丸",
+      "name_en": "Six-Ingredient Rehmannia Pill",
+      "pinyin": "Liu Wei Di Huang Wan",
+      "category": "补益剂",
+      "category_en": "Tonifying formula",
+      "source": "《小儿药证直诀》",
+      "source_en": "Key to Therapeutics of Children's Diseases",
+      "indications_zh": "肾阴虚证。腰膝酸软，头晕目眩，耳鸣耳聋，盗汗遗精，五心烦热，舌红少苔，脉细数。",
+      "indications_en": "Kidney yin deficiency: sore lower back and knees, dizziness, tinnitus, night sweats, five-palm heat, red tongue with little coating and a thin rapid pulse.",
+      "symptoms": [
+        "lower_back_pain",
+        "dizziness",
+        "tinnitus",
+        "night_sweats",
+        "five_palm_heat",
+        "dry_mouth",
+        "poor_memory"
+      ],
+      "tongue": "tongue_red_less_coat",
+      "pulse": "pulse_thin_fast",
+      "ingredients": [
+        {
+          "herb_id": "shudihuang",
+          "name_zh": "熟地黄",
+          "name_en": "Prepared Rehmannia",
+          "dose_g": 24,
+          "dose_text": "24 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "shanzhuyu",
+          "name_zh": "山茱萸",
+          "name_en": "Cornus Fruit",
+          "dose_g": 12,
+          "dose_text": "12 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "shanyao",
+          "name_zh": "山药",
+          "name_en": "Chinese Yam",
+          "dose_g": 12,
+          "dose_text": "12 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "zexie",
+          "name_zh": "泽泻",
+          "name_en": "Alisma Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "mudanpi",
+          "name_zh": "牡丹皮",
+          "name_en": "Moutan Cortex",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "fuling",
+          "name_zh": "茯苓",
+          "name_en": "Poria",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        }
+      ],
+      "decoction_zh": "可作汤剂水煎服，亦可制丸，每次 6-9 g，每日 2 次，淡盐汤送服。",
+      "decoction_en": "Decoct as a soup, or make into pills and take 6-9 g twice daily with lightly salted warm water.",
+      "course_zh": "丸剂常连服 2-4 周，汤剂 1-2 周。",
+      "course_en": "Pills are often continued for 2-4 weeks; decoction for 1-2 weeks.",
+      "cautions_zh": "脾虚便溏、湿盛腹胀者慎用；感冒期间暂停。",
+      "cautions_en": "Use cautiously with spleen deficiency, loose stools or dampness with distension; pause during colds.",
+      "keywords": [
+        "kidney yin deficiency",
+        "night sweats",
+        "tinnitus"
+      ]
+    },
+    {
+      "id": "xiaoyao_san",
+      "name_zh": "逍遥散",
+      "name_en": "Free and Easy Wanderer Powder",
+      "pinyin": "Xiao Yao San",
+      "category": "和解剂",
+      "category_en": "Harmonizing formula",
+      "source": "《太平惠民和剂局方》",
+      "source_en": "Taiping Huimin Heji Ju Fang",
+      "indications_zh": "肝郁血虚脾弱证。两胁作痛，头痛目眩，口燥咽干，神疲食少，月经不调，乳房胀痛，脉弦而虚。",
+      "indications_en": "Liver qi stagnation with blood deficiency and spleen weakness: rib-side pain, headache, dizziness, dry mouth and throat, fatigue, poor appetite, irregular menstruation and breast distension.",
+      "symptoms": [
+        "irritability",
+        "hypochondriac_pain",
+        "poor_appetite",
+        "fatigue",
+        "irregular_menstruation",
+        "dizziness",
+        "breast_distension",
+        "headache"
+      ],
+      "tongue": "tongue_thin_white",
+      "pulse": "pulse_wiry_weak",
+      "ingredients": [
+        {
+          "herb_id": "chaihu",
+          "name_zh": "柴胡",
+          "name_en": "Bupleurum Root",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "danggui",
+          "name_zh": "当归",
+          "name_en": "Angelica Sinensis",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "baishao",
+          "name_zh": "白芍",
+          "name_en": "White Peony Root",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "baizhu",
+          "name_zh": "白术",
+          "name_en": "Atractylodes Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "fuling",
+          "name_zh": "茯苓",
+          "name_en": "Poria",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "bohe",
+          "name_zh": "薄荷",
+          "name_en": "Peppermint",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "shengjiang",
+          "name_zh": "生姜",
+          "name_en": "Fresh Ginger",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服，每日 1 剂，分两次服；薄荷后下。",
+      "decoction_en": "Decoct and take warm, one dose daily in two servings; add peppermint near the end.",
+      "course_zh": "连续 1-2 周，情绪与月经周期需同步观察。",
+      "course_en": "Continue for 1-2 weeks while monitoring mood and the menstrual cycle.",
+      "cautions_zh": "阴虚火旺、肝阳上亢者慎用；孕妇需在医师指导下使用。",
+      "cautions_en": "Use cautiously in yin deficiency with fire or liver yang rising; pregnancy requires professional supervision.",
+      "keywords": [
+        "liver qi stagnation",
+        "irregular menstruation",
+        "stress"
+      ]
+    },
+    {
+      "id": "erchen_tang",
+      "name_zh": "二陈汤",
+      "name_en": "Two-Cured Decoction",
+      "pinyin": "Er Chen Tang",
+      "category": "祛痰剂",
+      "category_en": "Phlegm-resolving formula",
+      "source": "《太平惠民和剂局方》",
+      "source_en": "Taiping Huimin Heji Ju Fang",
+      "indications_zh": "湿痰证。咳嗽痰多，色白易咯，胸膈痞闷，恶心呕吐，肢体困重，舌苔白腻，脉滑。",
+      "indications_en": "Damp-phlegm pattern: cough with abundant white phlegm, chest oppression, nausea, heaviness of limbs, white greasy coating and a slippery pulse.",
+      "symptoms": [
+        "cough",
+        "abundant_phlegm",
+        "white_phlegm",
+        "chest_oppression",
+        "nausea",
+        "dizziness",
+        "poor_appetite"
+      ],
+      "tongue": "tongue_greasy_white",
+      "pulse": "pulse_slippery",
+      "ingredients": [
+        {
+          "herb_id": "banxia",
+          "name_zh": "法半夏",
+          "name_en": "Pinellia Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "chenpi",
+          "name_zh": "陈皮",
+          "name_en": "Aged Tangerine Peel",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "fuling",
+          "name_zh": "茯苓",
+          "name_en": "Poria",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "shengjiang",
+          "name_zh": "生姜",
+          "name_en": "Fresh Ginger",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "wumei",
+          "name_zh": "乌梅",
+          "name_en": "Smoked Plum",
+          "dose_g": 6,
+          "dose_text": "1 piece (about 6 g)",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 5,
+          "dose_text": "5 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服，每日 1 剂，分 2-3 次服。",
+      "decoction_en": "Decoct and take warm, one dose daily in 2-3 servings.",
+      "course_zh": "3-5 剂为一疗程，痰减后减量。",
+      "course_en": "A course of 3-5 doses, reducing once the phlegm decreases.",
+      "cautions_zh": "燥痰、阴虚咳嗽者不宜；半夏孕妇慎用。",
+      "cautions_en": "Not for dry phlegm or yin-deficiency cough; pinellia requires caution in pregnancy.",
+      "keywords": [
+        "damp phlegm",
+        "white phlegm",
+        "greasy coating"
+      ]
+    },
+    {
+      "id": "lizhong_tang",
+      "name_zh": "理中汤",
+      "name_en": "Middle-Regulating Decoction",
+      "pinyin": "Li Zhong Tang",
+      "category": "温里剂",
+      "category_en": "Interior-warming formula",
+      "source": "《伤寒论》",
+      "source_en": "Treatise on Cold Damage (Shang Han Lun)",
+      "indications_zh": "脾胃虚寒证。脘腹绵绵作痛，喜温喜按，呕吐便溏，畏寒肢冷，舌淡苔白，脉沉迟。",
+      "indications_en": "Spleen-stomach deficiency cold: dull abdominal pain relieved by warmth and pressure, vomiting, loose stools, cold limbs, pale tongue and a deep slow pulse.",
+      "symptoms": [
+        "cold_limbs",
+        "abdominal_pain",
+        "diarrhea",
+        "vomiting",
+        "poor_appetite",
+        "fatigue",
+        "loose_stools"
+      ],
+      "tongue": "tongue_pale_white",
+      "pulse": "pulse_deep_slow",
+      "ingredients": [
+        {
+          "herb_id": "renshen",
+          "name_zh": "人参",
+          "name_en": "Ginseng",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "ganjiang",
+          "name_zh": "干姜",
+          "name_en": "Dried Ginger",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "baizhu",
+          "name_zh": "白术",
+          "name_en": "Atractylodes Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服，每日 1 剂，分两次服；服后宜温热饮食。",
+      "decoction_en": "Decoct and take warm, one dose daily in two servings; keep food warm afterwards.",
+      "course_zh": "3-7 剂，症状缓解后改为丸剂巩固。",
+      "course_en": "3-7 doses, then switch to pills once symptoms improve.",
+      "cautions_zh": "湿热内盛、实热腹痛者禁用；阴虚内热者慎用。",
+      "cautions_en": "Contraindicated in damp-heat or excess-heat abdominal pain; use cautiously in yin deficiency with internal heat.",
+      "keywords": [
+        "spleen deficiency cold",
+        "diarrhea",
+        "cold limbs"
+      ]
+    },
+    {
+      "id": "huoxiang_zhengqi_san",
+      "name_zh": "藿香正气散",
+      "name_en": "Agastache Qi-Correcting Powder",
+      "pinyin": "Huo Xiang Zheng Qi San",
+      "category": "祛湿剂",
+      "category_en": "Dampness-resolving formula",
+      "source": "《太平惠民和剂局方》",
+      "source_en": "Taiping Huimin Heji Ju Fang",
+      "indications_zh": "外感风寒，内伤湿滞证。恶寒发热，头痛，胸膈满闷，脘腹疼痛，恶心呕吐，肠鸣泄泻，舌苔白腻。",
+      "indications_en": "Exterior wind-cold with internal dampness: chills and fever, headache, chest fullness, abdominal pain, nausea, vomiting, borborygmus, diarrhea and a white greasy coating.",
+      "symptoms": [
+        "chills",
+        "fever",
+        "headache",
+        "nausea",
+        "vomiting",
+        "diarrhea",
+        "abdominal_bloating",
+        "body_ache"
+      ],
+      "tongue": "tongue_greasy_white",
+      "pulse": "pulse_floating_slippery",
+      "ingredients": [
+        {
+          "herb_id": "huoxiang",
+          "name_zh": "藿香",
+          "name_en": "Agastache",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "zisu",
+          "name_zh": "紫苏叶",
+          "name_en": "Perilla Leaf",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "baizhi",
+          "name_zh": "白芷",
+          "name_en": "Angelica Dahurica",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "banxia",
+          "name_zh": "法半夏",
+          "name_en": "Pinellia Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "chenpi",
+          "name_zh": "陈皮",
+          "name_en": "Aged Tangerine Peel",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "baizhu",
+          "name_zh": "白术",
+          "name_en": "Atractylodes Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "fuling",
+          "name_zh": "茯苓",
+          "name_en": "Poria",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "houpo",
+          "name_zh": "厚朴",
+          "name_en": "Magnolia Bark",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "jiegeng",
+          "name_zh": "桔梗",
+          "name_en": "Platycodon Root",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "dafupi",
+          "name_zh": "大腹皮",
+          "name_en": "Areca Pericarp",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服，每日 1 剂，分两次服；亦可制散，每次 6 g，姜汤送服。",
+      "decoction_en": "Decoct and take warm, one dose daily in two servings; alternatively take 6 g of the powder with ginger decoction.",
+      "course_zh": "2-3 剂，吐泻缓解后停用。",
+      "course_en": "2-3 doses, stopping once vomiting and diarrhea resolve.",
+      "cautions_zh": "湿热霍乱、阴虚津亏者不宜；孕妇慎用（含半夏）。",
+      "cautions_en": "Not for damp-heat cholera-like illness or yin deficiency with fluid depletion; caution in pregnancy because of pinellia.",
+      "keywords": [
+        "summer dampness",
+        "vomiting",
+        "diarrhea"
+      ]
+    },
+    {
+      "id": "xuefu_zhuyu_tang",
+      "name_zh": "血府逐瘀汤",
+      "name_en": "Blood Mansion Stasis-Expelling Decoction",
+      "pinyin": "Xue Fu Zhu Yu Tang",
+      "category": "理血剂",
+      "category_en": "Blood-regulating formula",
+      "source": "《医林改错》",
+      "source_en": "Corrections on Errors in Medical Classics (Yi Lin Gai Cuo)",
+      "indications_zh": "胸中血瘀证。胸痛头痛，痛如针刺而有定处，或呃逆日久不止，心悸失眠，入暮潮热，唇暗，舌紫暗，脉涩。",
+      "indications_en": "Blood stasis in the chest: fixed stabbing chest or head pain, chronic hiccup, palpitations, insomnia, evening fever, dark lips, purple tongue and a choppy pulse.",
+      "symptoms": [
+        "chest_pain",
+        "fixed_pain",
+        "insomnia",
+        "irritability",
+        "dark_lips",
+        "palpitations",
+        "headache"
+      ],
+      "tongue": "tongue_purple_dark",
+      "pulse": "pulse_wiry_choppy",
+      "ingredients": [
+        {
+          "herb_id": "taoren",
+          "name_zh": "桃仁",
+          "name_en": "Peach Seed",
+          "dose_g": 12,
+          "dose_text": "12 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "honghua",
+          "name_zh": "红花",
+          "name_en": "Safflower",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "danggui",
+          "name_zh": "当归",
+          "name_en": "Angelica Sinensis",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "shengdihuang",
+          "name_zh": "生地黄",
+          "name_en": "Raw Rehmannia",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "chuanxiong",
+          "name_zh": "川芎",
+          "name_en": "Ligusticum Chuanxiong",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "chishao",
+          "name_zh": "赤芍",
+          "name_en": "Red Peony Root",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "niuxi",
+          "name_zh": "牛膝",
+          "name_en": "Achyranthes Root",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "jiegeng",
+          "name_zh": "桔梗",
+          "name_en": "Platycodon Root",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "chaihu",
+          "name_zh": "柴胡",
+          "name_en": "Bupleurum Root",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "zhiqiao",
+          "name_zh": "枳壳",
+          "name_en": "Bitter Orange",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "甘草",
+          "name_en": "Licorice Root",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服，每日 1 剂，分两次服。",
+      "decoction_en": "Decoct and take warm, one dose daily in two servings.",
+      "course_zh": "7 剂为一疗程，需观察出血倾向。",
+      "course_en": "A course of 7 doses while monitoring for bleeding tendency.",
+      "cautions_zh": "孕妇禁用；有出血倾向、月经过多者慎用；不可与抗凝药自行联用。",
+      "cautions_en": "Contraindicated in pregnancy; use cautiously with bleeding tendency or heavy menstruation; do not combine with anticoagulants without supervision.",
+      "keywords": [
+        "blood stasis",
+        "fixed chest pain",
+        "purple tongue"
+      ]
+    },
+    {
+      "id": "suanzaoren_tang",
+      "name_zh": "酸枣仁汤",
+      "name_en": "Spiny Date Seed Decoction",
+      "pinyin": "Suan Zao Ren Tang",
+      "category": "安神剂",
+      "category_en": "Spirit-calming formula",
+      "source": "《金匮要略》",
+      "source_en": "Synopsis of the Golden Chamber (Jin Gui Yao Lue)",
+      "indications_zh": "肝血不足，虚热内扰证。虚烦失眠，心悸不安，头目眩晕，咽干口燥，舌红少苔，脉弦细。",
+      "indications_en": "Liver blood deficiency with deficient heat: irritability and insomnia, palpitations, dizziness, dry throat and mouth, red tongue with little coating and a wiry thin pulse.",
+      "symptoms": [
+        "insomnia",
+        "palpitations",
+        "anxiety",
+        "night_sweats",
+        "dry_mouth",
+        "dizziness"
+      ],
+      "tongue": "tongue_red_less_coat",
+      "pulse": "pulse_thin_wiry",
+      "ingredients": [
+        {
+          "herb_id": "suanzaoren",
+          "name_zh": "酸枣仁",
+          "name_en": "Spiny Date Seed",
+          "dose_g": 15,
+          "dose_text": "15 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "fuling",
+          "name_zh": "茯苓",
+          "name_en": "Poria",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "zhimu",
+          "name_zh": "知母",
+          "name_en": "Anemarrhena Rhizome",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "chuanxiong",
+          "name_zh": "川芎",
+          "name_en": "Ligusticum Chuanxiong",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "甘草",
+          "name_en": "Licorice Root",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服，每日 1 剂，睡前 1 小时服一次，余液次日再服。",
+      "decoction_en": "Decoct and take warm, one dose daily; take one serving one hour before sleep and the remainder the next day.",
+      "course_zh": "5-7 剂，配合睡眠卫生。",
+      "course_en": "5-7 doses together with sleep hygiene.",
+      "cautions_zh": "实热失眠、痰热内扰者不宜；服药期间避免浓茶咖啡。",
+      "cautions_en": "Not for excess-heat insomnia or phlegm-heat; avoid strong tea and coffee while taking it.",
+      "keywords": [
+        "insomnia",
+        "deficient heat",
+        "palpitations"
+      ]
+    },
+    {
+      "id": "wuling_san",
+      "name_zh": "五苓散",
+      "name_en": "Five-Ingredient Powder with Poria",
+      "pinyin": "Wu Ling San",
+      "category": "祛湿剂",
+      "category_en": "Dampness-resolving formula",
+      "source": "《伤寒论》",
+      "source_en": "Treatise on Cold Damage (Shang Han Lun)",
+      "indications_zh": "膀胱气化不利之蓄水证。小便不利，头痛微热，烦渴欲饮，甚则水入即吐，水肿泄泻，舌苔白，脉浮。",
+      "indications_en": "Water accumulation due to impaired bladder qi transformation: difficult urination, headache, mild fever, thirst, vomiting after drinking, edema, diarrhea, white coating and a floating pulse.",
+      "symptoms": [
+        "edema",
+        "scanty_urine",
+        "thirst",
+        "vomiting",
+        "diarrhea",
+        "dizziness",
+        "abdominal_bloating"
+      ],
+      "tongue": "tongue_pale_greasy",
+      "pulse": "pulse_floating_slow",
+      "ingredients": [
+        {
+          "herb_id": "zhuling",
+          "name_zh": "猪苓",
+          "name_en": "Polyporus",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "zexie",
+          "name_zh": "泽泻",
+          "name_en": "Alisma Rhizome",
+          "dose_g": 15,
+          "dose_text": "15 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "baizhu",
+          "name_zh": "白术",
+          "name_en": "Atractylodes Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "fuling",
+          "name_zh": "茯苓",
+          "name_en": "Poria",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "guizhi",
+          "name_zh": "桂枝",
+          "name_en": "Cassia Twig",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        }
+      ],
+      "decoction_zh": "可作散剂，每次 6-9 g，每日 2 次，温水送服；亦可水煎服。",
+      "decoction_en": "As a powder take 6-9 g twice daily with warm water; it can also be decocted.",
+      "course_zh": "3-5 日，观察尿量与水肿变化。",
+      "course_en": "3-5 days, observing urine output and edema.",
+      "cautions_zh": "阴虚津伤、小便短赤者不宜；孕妇慎用。",
+      "cautions_en": "Not for yin deficiency with fluid damage or scanty dark urine; caution in pregnancy.",
+      "keywords": [
+        "water accumulation",
+        "edema",
+        "scanty urine"
+      ]
+    },
+    {
+      "id": "yupingfeng_san",
+      "name_zh": "玉屏风散",
+      "name_en": "Jade Windscreen Powder",
+      "pinyin": "Yu Ping Feng San",
+      "category": "补益剂",
+      "category_en": "Tonifying formula",
+      "source": "《医方类聚》",
+      "source_en": "Classified Collection of Medical Formulas (Yi Fang Lei Ju)",
+      "indications_zh": "表虚自汗证。汗出恶风，面色㿠白，舌淡苔薄白，脉浮虚；亦治虚人腠理不固，易感风邪。",
+      "indications_en": "Exterior deficiency with spontaneous sweating: sweating, aversion to wind, pale complexion, pale tongue and a floating weak pulse; also for recurrent colds due to weak defensive qi.",
+      "symptoms": [
+        "spontaneous_sweating",
+        "aversion_to_wind",
+        "fatigue",
+        "frequent_colds",
+        "pale_complexion",
+        "shortness_of_breath"
+      ],
+      "tongue": "tongue_pale_white",
+      "pulse": "pulse_floating_weak",
+      "ingredients": [
+        {
+          "herb_id": "huangqi",
+          "name_zh": "黄芪",
+          "name_en": "Astragalus Root",
+          "dose_g": 18,
+          "dose_text": "18 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "baizhu",
+          "name_zh": "白术",
+          "name_en": "Atractylodes Rhizome",
+          "dose_g": 12,
+          "dose_text": "12 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "fangfeng",
+          "name_zh": "防风",
+          "name_en": "Saposhnikovia Root",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        }
+      ],
+      "decoction_zh": "水煎温服，每日 1 剂；亦可为散，每次 6 g，每日 2 次。",
+      "decoction_en": "Decoct and take warm once daily; or take 6 g of the powder twice daily.",
+      "course_zh": "连服 2-4 周，易感冒者可持续调理。",
+      "course_en": "Continue for 2-4 weeks; those with recurrent colds may use it longer.",
+      "cautions_zh": "外感发热期间暂停；阴虚盗汗者不宜。",
+      "cautions_en": "Pause during acute febrile colds; not for night sweats due to yin deficiency.",
+      "keywords": [
+        "spontaneous sweating",
+        "frequent colds",
+        "defensive qi"
+      ]
+    },
+    {
+      "id": "mahuang_fuzi_xixin_tang",
+      "name_zh": "麻黄附子细辛汤",
+      "name_en": "Ephedra, Aconite and Asarum Decoction",
+      "pinyin": "Ma Huang Fu Zi Xi Xin Tang",
+      "category": "解表剂",
+      "category_en": "Exterior-releasing formula",
+      "source": "《伤寒论》",
+      "source_en": "Treatise on Cold Damage (Shang Han Lun)",
+      "indications_zh": "素体阳虚，外感风寒证。恶寒发热，无汗，头痛，四肢冷，嗜睡，舌淡苔白，脉沉。",
+      "indications_en": "Yang deficiency with wind-cold invasion: chills and fever, no sweating, headache, cold limbs, drowsiness, pale tongue and a deep pulse.",
+      "symptoms": [
+        "chills",
+        "fever",
+        "no_sweat",
+        "headache",
+        "cold_limbs",
+        "drowsiness",
+        "fatigue"
+      ],
+      "tongue": "tongue_pale_white",
+      "pulse": "pulse_deep_slow",
+      "ingredients": [
+        {
+          "herb_id": "mahuang",
+          "name_zh": "麻黄",
+          "name_en": "Ephedra",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "fuzi",
+          "name_zh": "制附子",
+          "name_en": "Prepared Aconite",
+          "dose_g": 9,
+          "dose_text": "9 g (pre-decoct 60 min)",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "xixin",
+          "name_zh": "细辛",
+          "name_en": "Asarum",
+          "dose_g": 6,
+          "dose_text": "6 g (classical dose; modern limit 3 g)",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        }
+      ],
+      "decoction_zh": "附子先煎 60 分钟至口尝无麻舌感，再入麻黄、细辛同煎，去滓温服。",
+      "decoction_en": "Pre-decoct aconite for 60 minutes until no tingling remains on tasting, then add ephedra and asarum, decoct, strain and take warm.",
+      "course_zh": "1-2 剂，中病即止。",
+      "course_en": "1-2 doses, stopping once the pattern resolves.",
+      "cautions_zh": "细辛按现代药典用量应不超过 3 g；附子有毒，必须久煎；高血压、心脏病患者慎用。",
+      "cautions_en": "Modern pharmacopoeia limits asarum to 3 g; aconite is toxic and must be decocted long; use cautiously in hypertension and heart disease.",
+      "keywords": [
+        "yang deficiency",
+        "wind-cold",
+        "drowsiness"
+      ]
+    },
+    {
+      "id": "gansui_banxia_tang",
+      "name_zh": "甘遂半夏汤",
+      "name_en": "Kansui and Pinellia Decoction",
+      "pinyin": "Gan Sui Ban Xia Tang",
+      "category": "泻下剂",
+      "category_en": "Purgative formula",
+      "source": "《金匮要略》",
+      "source_en": "Synopsis of the Golden Chamber (Jin Gui Yao Lue)",
+      "indications_zh": "留饮欲去证。心下坚满，自利，利后反快，虽利心下续坚满，脉沉弦。",
+      "indications_en": "Retained rheum that is about to move: hard full epigastrium, diarrhea that brings relief yet fullness returns, and a deep wiry pulse.",
+      "symptoms": [
+        "edema",
+        "abdominal_bloating",
+        "chest_oppression",
+        "nausea",
+        "scanty_urine",
+        "abdominal_pain"
+      ],
+      "tongue": "tongue_greasy_white",
+      "pulse": "pulse_deep_wiry",
+      "ingredients": [
+        {
+          "herb_id": "gansui",
+          "name_zh": "甘遂",
+          "name_en": "Kansui Root",
+          "dose_g": 1.5,
+          "dose_text": "1.5 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "banxia",
+          "name_zh": "法半夏",
+          "name_en": "Pinellia Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "baishao",
+          "name_zh": "白芍",
+          "name_en": "White Peony Root",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "甘遂与半夏先煎，去滓，入芍药、甘草再煎；本方属峻下逐水剂，现代临床须严格辨证与监护。",
+      "decoction_en": "Decoct kansui and pinellia first, strain, then add peony and licorice and decoct again. This is a harsh water-driving formula requiring strict modern supervision.",
+      "course_zh": "一般 1 剂，得下即停。",
+      "course_en": "Usually a single dose, stopping after purgation.",
+      "cautions_zh": "本方含甘遂与甘草，属“十八反”配伍，现代多禁用或仅作文献研究；孕妇、体虚、消化道溃疡者禁用。",
+      "cautions_en": "Contains kansui and licorice, an eighteen-incompatibility pair; modern practice generally prohibits it or uses it only for research. Contraindicated in pregnancy, weakness and peptic ulcer.",
+      "keywords": [
+        "retained rheum",
+        "eighteen incompatibilities",
+        "restricted formula"
+      ]
+    },
+    {
+      "id": "haizao_yuhu_tang",
+      "name_zh": "海藻玉壶汤",
+      "name_en": "Sargassum Jade Flask Decoction",
+      "pinyin": "Hai Zao Yu Hu Tang",
+      "category": "祛痰剂",
+      "category_en": "Phlegm-resolving formula",
+      "source": "《外科正宗》",
+      "source_en": "Orthodox Manual of External Medicine (Wai Ke Zheng Zong)",
+      "indications_zh": "瘿瘤初起。颈部肿块，质地较软，胸闷，痰多，舌苔薄白，脉弦滑。",
+      "indications_en": "Early goiter or neck masses: soft neck swelling, chest oppression, abundant phlegm, thin white coating and a wiry pulse.",
+      "symptoms": [
+        "neck_mass",
+        "chest_oppression",
+        "abundant_phlegm",
+        "hypochondriac_pain",
+        "fatigue"
+      ],
+      "tongue": "tongue_thin_white",
+      "pulse": "pulse_wiry",
+      "ingredients": [
+        {
+          "herb_id": "haizao",
+          "name_zh": "海藻",
+          "name_en": "Sargassum",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "kunbu",
+          "name_zh": "昆布",
+          "name_en": "Kelp",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "haidai",
+          "name_zh": "海带",
+          "name_en": "Seaweed",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "banxia",
+          "name_zh": "法半夏",
+          "name_en": "Pinellia Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "chenpi",
+          "name_zh": "陈皮",
+          "name_en": "Aged Tangerine Peel",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "qingpi",
+          "name_zh": "青皮",
+          "name_en": "Green Tangerine Peel",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "lianqiao",
+          "name_zh": "连翘",
+          "name_en": "Forsythia Fruit",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "zhebeimu",
+          "name_zh": "浙贝母",
+          "name_en": "Zhejiang Fritillary",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "danggui",
+          "name_zh": "当归",
+          "name_en": "Angelica Sinensis",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "chuanxiong",
+          "name_zh": "川芎",
+          "name_en": "Ligusticum Chuanxiong",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "duhuo",
+          "name_zh": "独活",
+          "name_en": "Angelica Pubescens",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "甘草",
+          "name_en": "Licorice Root",
+          "dose_g": 3,
+          "dose_text": "3 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎温服，每日 1 剂，分两次服。",
+      "decoction_en": "Decoct and take warm, one dose daily in two servings.",
+      "course_zh": "2-4 周为一疗程，需定期复查甲状腺。",
+      "course_en": "A course of 2-4 weeks with periodic thyroid review.",
+      "cautions_zh": "本方含海藻与甘草，属“十八反”配伍，现代应避免同用或在医师严密监护下使用；孕妇慎用。",
+      "cautions_en": "Contains sargassum and licorice, an eighteen-incompatibility pair; modern practice should avoid the combination or use it only under close supervision. Caution in pregnancy.",
+      "keywords": [
+        "goiter",
+        "neck mass",
+        "eighteen incompatibilities"
+      ]
+    },
+    {
+      "id": "fuzi_lizhong_tang",
+      "name_zh": "附子理中汤",
+      "name_en": "Aconite Middle-Regulating Decoction",
+      "pinyin": "Fu Zi Li Zhong Tang",
+      "category": "温里剂",
+      "category_en": "Interior-warming formula",
+      "source": "《三因极一病证方论》",
+      "source_en": "Treatise on Three Categories of Disease Causes",
+      "indications_zh": "脾胃虚寒，阳气不足证。脘腹冷痛，呕吐泄泻，畏寒肢冷，面色苍白，舌淡苔白，脉沉细。",
+      "indications_en": "Spleen-stomach deficiency cold with insufficient yang: cold abdominal pain, vomiting, diarrhea, cold limbs, pale complexion, pale tongue and a deep thin pulse.",
+      "symptoms": [
+        "cold_limbs",
+        "abdominal_pain",
+        "diarrhea",
+        "vomiting",
+        "fatigue",
+        "pale_complexion",
+        "loose_stools"
+      ],
+      "tongue": "tongue_pale_white",
+      "pulse": "pulse_deep_slow",
+      "ingredients": [
+        {
+          "herb_id": "fuzi",
+          "name_zh": "制附子",
+          "name_en": "Prepared Aconite",
+          "dose_g": 9,
+          "dose_text": "9 g (pre-decoct 60 min)",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "renshen",
+          "name_zh": "人参",
+          "name_en": "Ginseng",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "ganjiang",
+          "name_zh": "干姜",
+          "name_en": "Dried Ginger",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "baizhu",
+          "name_zh": "白术",
+          "name_en": "Atractylodes Rhizome",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "佐",
+          "role_en": "Assistant"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 9,
+          "dose_text": "9 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "附子先煎 60 分钟，再入余药同煎，去滓温服。",
+      "decoction_en": "Pre-decoct aconite for 60 minutes, add the other herbs, decoct, strain and take warm.",
+      "course_zh": "3-7 剂，症状缓解后改为丸剂。",
+      "course_en": "3-7 doses, then switch to pills after improvement.",
+      "cautions_zh": "附子有毒，必须久煎；孕妇禁用；实热证、阴虚火旺者禁用。",
+      "cautions_en": "Aconite is toxic and must be decocted long; contraindicated in pregnancy, excess heat and yin deficiency with fire.",
+      "keywords": [
+        "yang deficiency",
+        "cold pain",
+        "aconite"
+      ]
+    },
+    {
+      "id": "taohe_chengqi_tang",
+      "name_zh": "桃核承气汤",
+      "name_en": "Peach Pit Qi-Attacking Decoction",
+      "pinyin": "Tao He Cheng Qi Tang",
+      "category": "理血剂",
+      "category_en": "Blood-regulating formula",
+      "source": "《伤寒论》",
+      "source_en": "Treatise on Cold Damage (Shang Han Lun)",
+      "indications_zh": "下焦蓄血证。少腹急结，小便自利，其人如狂，甚则谵语，至夜发热，舌紫暗，脉沉涩。",
+      "indications_en": "Lower-jiao blood accumulation: urgent lower abdominal binding, normal urination, restlessness or mania, delirium, night fever, purple tongue and a deep choppy pulse.",
+      "symptoms": [
+        "lower_abdominal_pain",
+        "constipation",
+        "irritability",
+        "amenorrhea",
+        "dark_lips",
+        "night_sweats",
+        "fixed_pain"
+      ],
+      "tongue": "tongue_purple_dark",
+      "pulse": "pulse_deep_choppy",
+      "ingredients": [
+        {
+          "herb_id": "taoren",
+          "name_zh": "桃仁",
+          "name_en": "Peach Seed",
+          "dose_g": 12,
+          "dose_text": "12 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "dahuang",
+          "name_zh": "大黄",
+          "name_en": "Rhubarb",
+          "dose_g": 12,
+          "dose_text": "12 g",
+          "role_zh": "君",
+          "role_en": "Chief"
+        },
+        {
+          "herb_id": "guizhi",
+          "name_zh": "桂枝",
+          "name_en": "Cassia Twig",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "mangxiao",
+          "name_zh": "芒硝",
+          "name_en": "Mirabilite",
+          "dose_g": 6,
+          "dose_text": "6 g (dissolve in strained decoction)",
+          "role_zh": "臣",
+          "role_en": "Deputy"
+        },
+        {
+          "herb_id": "gancao",
+          "name_zh": "炙甘草",
+          "name_en": "Honey-fried Licorice",
+          "dose_g": 6,
+          "dose_text": "6 g",
+          "role_zh": "使",
+          "role_en": "Envoy"
+        }
+      ],
+      "decoction_zh": "水煎去滓，纳芒硝烊化，分三次温服；得下即停。",
+      "decoction_en": "Decoct and strain, dissolve mirabilite in the hot liquid, and take in three warm servings; stop after purgation.",
+      "course_zh": "一般 1-2 剂，不可久服。",
+      "course_en": "Usually 1-2 doses; avoid prolonged use.",
+      "cautions_zh": "孕妇禁用；月经过多、消化道出血、体虚者禁用。",
+      "cautions_en": "Contraindicated in pregnancy, heavy menstruation, gastrointestinal bleeding and weakness.",
+      "keywords": [
+        "lower jiao blood stasis",
+        "constipation",
+        "amenorrhea"
+      ]
+    }
+  ]
+}

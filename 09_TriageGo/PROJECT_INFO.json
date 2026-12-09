@@ -1,0 +1,40 @@
+{
+  "num": 9,
+  "folder": "09_TriageGo",
+  "app_name": "TriageGo",
+  "app_id": "triage_go",
+  "title_en": "Smart Triage Guide",
+  "title_zh": "智能分诊导诊系统",
+  "tagline_en": "Maps symptoms to the right department and estimates the queue.",
+  "tagline_zh": "把症状映射到最合适的科室，并模拟预估排队时间。",
+  "port": 47117,
+  "accent": "#0369A1",
+  "brand": "TG",
+  "domain": "medical",
+  "default_view": "triage",
+  "summary_en": "Describe symptoms; a TF-IDF + MLP classifier ranks departments, a knowledge base explains the match, and an M/M/c queue simulation estimates wait time under current load.",
+  "summary_zh": "描述症状后，TF-IDF + 多层感知机给出科室排序，知识库解释匹配依据，M/M/c 排队模型模拟当前负载下的候诊时间。",
+  "features_en": [
+    "Symptom input with duration/severity",
+    "Department ranking with confidence",
+    "Explainable matching terms",
+    "Queue time simulation",
+    "Department load board",
+    "Visit checklist"
+  ],
+  "features_zh": [
+    "症状输入（病程/严重度）",
+    "带置信度的科室排序",
+    "可解释的匹配词",
+    "排队时间模拟",
+    "科室负载看板",
+    "就诊清单"
+  ],
+  "ai_methods": [
+    "MLP (feedforward neural network)",
+    "TF-IDF + cosine similarity",
+    "Shallow neural network",
+    "Queuing theory (M/M/c simulation)",
+    "Decision rules for red flags"
+  ]
+}

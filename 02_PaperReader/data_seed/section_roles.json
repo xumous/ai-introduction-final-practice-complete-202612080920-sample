@@ -1,0 +1,179 @@
+{
+  "aliases": {
+    "abstract": "abstract",
+    "summary": "abstract",
+    "摘要": "abstract",
+    "introduction": "introduction",
+    "intro": "introduction",
+    "motivation": "introduction",
+    "引言": "introduction",
+    "前言": "introduction",
+    "related work": "related",
+    "related works": "related",
+    "background": "related",
+    "prior work": "related",
+    "literature review": "related",
+    "相关工作": "related",
+    "背景": "related",
+    "method": "method",
+    "methods": "method",
+    "methodology": "method",
+    "approach": "method",
+    "our approach": "method",
+    "model": "method",
+    "architecture": "method",
+    "architectures": "method",
+    "framework": "method",
+    "algorithm": "method",
+    "implementation": "method",
+    "training": "method",
+    "optimization": "method",
+    "方法": "method",
+    "方法ology": "method",
+    "模型": "method",
+    "架构": "method",
+    "experiment": "experiment",
+    "experiments": "experiment",
+    "experimental setup": "experiment",
+    "experimental settings": "experiment",
+    "evaluation setup": "experiment",
+    "evaluation": "experiment",
+    "evaluations": "experiment",
+    "实验": "experiment",
+    "实验设置": "experiment",
+    "results": "results",
+    "result": "results",
+    "findings": "results",
+    "结果": "results",
+    "discussion": "discussion",
+    "analysis": "discussion",
+    "讨论": "discussion",
+    "分析": "discussion",
+    "ablation": "ablation",
+    "ablation study": "ablation",
+    "ablations": "ablation",
+    "消融": "ablation",
+    "消融实验": "ablation",
+    "conclusion": "conclusion",
+    "conclusions": "conclusion",
+    "concluding remarks": "conclusion",
+    "结论": "conclusion",
+    "limitations": "limitations",
+    "limitation": "limitations",
+    "future work": "limitations",
+    "challenges": "limitations",
+    "open challenges": "limitations",
+    "threats to validity": "limitations",
+    "局限性": "limitations",
+    "不足": "limitations",
+    "references": "references",
+    "bibliography": "references",
+    "参考文献": "references",
+    "appendix": "appendix",
+    "appendices": "appendix",
+    "附录": "appendix",
+    "acknowledgements": "appendix",
+    "acknowledgments": "appendix",
+    "致谢": "appendix"
+  },
+  "roles": {
+    "abstract": {
+      "zh": "摘要",
+      "order": 1,
+      "weight": 1.0,
+      "desc_en": "The abstract states the problem, the proposed method, and the headline result in a few sentences.",
+      "desc_zh": "摘要用几句话交代问题、方法与主要结果，是判断论文是否相关的第一站。"
+    },
+    "introduction": {
+      "zh": "引言",
+      "order": 2,
+      "weight": 1.0,
+      "desc_en": "The introduction motivates the problem, positions the work against prior research, and lists the contributions.",
+      "desc_zh": "引言说明研究动机、与已有工作的差异，并列出本文贡献。"
+    },
+    "related": {
+      "zh": "相关工作",
+      "order": 3,
+      "weight": 0.55,
+      "desc_en": "Related work compares the paper with earlier approaches and explains what is still missing.",
+      "desc_zh": "相关工作把本文与已有方法对比，指出尚未解决的问题。"
+    },
+    "method": {
+      "zh": "方法",
+      "order": 4,
+      "weight": 0.95,
+      "desc_en": "The method section describes the model, algorithm, objective, and inference procedure in enough detail to reproduce it.",
+      "desc_zh": "方法部分说明模型、算法、训练目标与推理流程，细节足以复现。"
+    },
+    "experiment": {
+      "zh": "实验设置",
+      "order": 5,
+      "weight": 0.8,
+      "desc_en": "The experimental setup defines datasets, baselines, metrics, and training details.",
+      "desc_zh": "实验设置定义数据集、对比基线、评价指标与训练细节。"
+    },
+    "results": {
+      "zh": "实验结果",
+      "order": 6,
+      "weight": 0.9,
+      "desc_en": "The results report what happened, including numbers, comparisons, and sometimes failure cases.",
+      "desc_zh": "结果部分报告实际发生了什么，包括数值、对比以及失败案例。"
+    },
+    "discussion": {
+      "zh": "讨论",
+      "order": 7,
+      "weight": 0.6,
+      "desc_en": "The discussion interprets the results, explains why the method works, and states assumptions.",
+      "desc_zh": "讨论部分解释结果的成因、方法的适用条件与潜在假设。"
+    },
+    "ablation": {
+      "zh": "消融实验",
+      "order": 8,
+      "weight": 0.75,
+      "desc_en": "An ablation isolates the effect of each component by removing it and measuring the change.",
+      "desc_zh": "消融实验逐一去掉组件，测量每个部分对结果的贡献。"
+    },
+    "conclusion": {
+      "zh": "结论",
+      "order": 9,
+      "weight": 0.9,
+      "desc_en": "The conclusion restates the contribution and summarizes the evidence.",
+      "desc_zh": "结论重申贡献，并概括支撑结论的证据。"
+    },
+    "limitations": {
+      "zh": "局限与展望",
+      "order": 10,
+      "weight": 0.65,
+      "desc_en": "Limitations state where the claim may fail and what future work is needed.",
+      "desc_zh": "局限性说明结论可能失效的条件，以及未来需要补足的工作。"
+    },
+    "references": {
+      "zh": "参考文献",
+      "order": 11,
+      "weight": 0.0,
+      "desc_en": "The reference list identifies prior work but does not contain new contributions.",
+      "desc_zh": "参考文献列出前人工作，本身不包含新的研究贡献。"
+    },
+    "appendix": {
+      "zh": "附录",
+      "order": 12,
+      "weight": 0.3,
+      "desc_en": "The appendix contains supplementary details, proofs, or additional experiments.",
+      "desc_zh": "附录包含补充细节、证明或额外实验。"
+    },
+    "preamble": {
+      "zh": "开篇信息",
+      "order": 0,
+      "weight": 0.4,
+      "desc_en": "Text before the first heading, usually the title and author block.",
+      "desc_zh": "第一个标题之前的文字，通常是标题与作者信息。"
+    },
+    "other": {
+      "zh": "其他章节",
+      "order": 13,
+      "weight": 0.45,
+      "desc_en": "A section whose role could not be identified from its heading.",
+      "desc_zh": "标题无法明确归类到标准结构的章节。"
+    }
+  }
+}

@@ -1,0 +1,324 @@
+/* style.css —— “智能实验报告批改系统”专属样式。
+ *
+ * 设计目标：
+ * 1. 三栏批改台：报告 / 代码在左，结果在右，宽屏下左右并排、窄屏自动堆叠；
+ * 2. 结果区强调“证据感”：引用块用左侧竖线 + 等宽字体，看起来像批注；
+ * 3. 只使用 base.css 的主题变量（--accent / --ok / --warn / --danger），保证深浅色一致。
+ */
+
+/* ---------- 批改台主布局：左右两栏，右侧结果区可独立滚动 ---------- */
+.grade-grid { /* 批改台网格 */
+    display: grid; /* 使用网格布局 */
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); /* 左输入 / 右结果 */
+    gap: 16px; /* 卡片间距 */
+    align-items: start; /* 顶部对齐，避免高度拉伸 */
+}
+
+.result-col { /* 结果卡片 */
+    position: sticky; /* 滚动时吸附，方便对照左侧原文 */
+    top: 82px; /* 顶栏高度 + 间距 */
+    max-height: calc(100vh - 104px); /* 限制高度 */
+    overflow-y: auto; /* 内容过多时内部滚动 */
+}
+
+/* ---------- 输入区：报告用更高的编辑器，代码用等宽字体 ---------- */
+.editor { /* 文本域通用样式 */
+    width: 100%; /* 占满宽度 */
+    min-height: 130px; /* 默认高度 */
+    padding: 11px 12px; /* 内边距 */
+    background: var(--bg-2); /* 深色底，像编辑区 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    color: var(--text); /* 文字颜色 */
+    font-family: var(--mono); /* 等宽，代码对齐 */
+    font-size: 12.5px; /* 字号 */
+    line-height: 1.65; /* 行高 */
+    resize: vertical; /* 允许纵向缩放 */
+    outline: none; /* 自绘焦点 */
+}
+
+.editor:focus { /* 聚焦态 */
+    border-color: var(--accent); /* 强调边框 */
+    box-shadow: 0 0 0 3px var(--accent-soft); /* 柔和光晕 */
+}
+
+.editor.tall {
+    min-height: 260px;
+}
+
+/* 报告正文更高 */
+
+.editor-foot { /* 编辑器脚注 */
+    display: flex; /* 横向排列 */
+    justify-content: space-between; /* 两端对齐 */
+    color: var(--faint); /* 弱文字 */
+    font-size: 11px; /* 小字 */
+    margin-top: 4px; /* 上间距 */
+}
+
+/* ---------- 结果头部：分数环 + 摘要 ---------- */
+.result-head { /* 头部容器 */
+    display: flex; /* 横向排列 */
+    gap: 16px; /* 间距 */
+    align-items: center; /* 垂直居中 */
+}
+
+.result-head h3 { /* 摘要标题 */
+    margin: 0; /* 去掉默认外边距 */
+    font-size: 14.5px; /* 字号 */
+    line-height: 1.55; /* 行高 */
+    font-weight: 600; /* 半粗 */
+}
+
+.score-meta { /* 分数标签行 */
+    display: flex; /* 横向 */
+    flex-wrap: wrap; /* 允许换行 */
+    gap: 6px; /* 间距 */
+}
+
+.grade-badge { /* 等级徽章 */
+    width: 34px; /* 宽度 */
+    height: 34px; /* 高度 */
+    border-radius: 10px; /* 圆角 */
+    display: grid; /* 网格居中 */
+    place-items: center; /* 居中 */
+    font-weight: 800; /* 加粗 */
+    font-size: 16px; /* 字号 */
+    background: var(--surface-3); /* 默认底 */
+    color: var(--text); /* 默认字色 */
+}
+
+.grade-badge.gA {
+    background: rgba(47, 191, 113, 0.18);
+    color: var(--ok);
+}
+
+/* A 绿色 */
+.grade-badge.gB {
+    background: rgba(67, 168, 255, 0.18);
+    color: var(--info);
+}
+
+/* B 蓝色 */
+.grade-badge.gC {
+    background: rgba(240, 180, 41, 0.18);
+    color: var(--warn);
+}
+
+/* C 黄色 */
+.grade-badge.gD,
+.grade-badge.gF {
+    background: rgba(239, 91, 107, 0.18);
+    color: var(--danger);
+}
+
+/* D/F 红色 */
+
+/* ---------- 维度条与证据引用 ---------- */
+.dim { /* 单个维度块 */
+    padding: 12px 0; /* 纵向内边距 */
+    border-bottom: 1px dashed var(--line-soft); /* 虚线分隔 */
+}
+
+.dim:last-child {
+    border-bottom: none;
+}
+
+/* 最后一块无线 */
+
+.evidence { /* 证据引用块 */
+    margin-top: 8px; /* 与上文的间距 */
+    padding: 7px 10px; /* 内边距 */
+    border-left: 3px solid var(--accent); /* 左侧竖线，像批注 */
+    background: var(--surface-2); /* 淡底 */
+    border-radius: 0 8px 8px 0; /* 只右侧圆角 */
+}
+
+.ev-head { /* 证据头 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 8px; /* 间距 */
+    margin-bottom: 4px; /* 下间距 */
+}
+
+.ev-quote { /* 证据正文 */
+    font-family: var(--mono); /* 等宽，便于逐字核对 */
+    font-size: 11.5px; /* 小字号 */
+    color: var(--muted); /* 次要色 */
+    word-break: break-word; /* 长句折行 */
+}
+
+/* ---------- 代码指标与问题列表 ---------- */
+.metric-grid { /* 指标小卡网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 三列 */
+    gap: 8px; /* 间距 */
+}
+
+.mini-stat { /* 小指标卡 */
+    background: var(--surface-2); /* 淡底 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 9px; /* 圆角 */
+    padding: 8px 10px; /* 内边距 */
+}
+
+.mini-stat .k {
+    color: var(--faint);
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+/* 指标名 */
+.mini-stat .v {
+    font-family: var(--mono);
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+/* 指标值 */
+
+.issue { /* 代码问题项 */
+    display: flex; /* 横向 */
+    align-items: flex-start; /* 顶部对齐 */
+    gap: 8px; /* 间距 */
+    padding: 7px 0; /* 上下内边距 */
+    border-bottom: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.issue:last-child {
+    border-bottom: none;
+}
+
+/* 最后一条无线 */
+
+/* ---------- 建议列表 ---------- */
+.suggest { /* 单条建议 */
+    display: flex; /* 横向 */
+    gap: 10px; /* 间距 */
+    align-items: flex-start; /* 顶部对齐 */
+    padding: 9px 0; /* 上下内边距 */
+    border-bottom: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.suggest:last-child {
+    border-bottom: none;
+}
+
+/* 最后一条无线 */
+
+/* ---------- 决策树规则：像代码块一样逐行展示 ---------- */
+.rule-list { /* 规则行 */
+    font-size: 11.5px; /* 小字号 */
+    padding: 6px 10px; /* 内边距 */
+    margin-bottom: 6px; /* 行间距 */
+    white-space: pre-wrap; /* 保留空格并换行 */
+}
+
+/* ---------- 量规编辑器 ---------- */
+.rubric-row { /* 单个维度行 */
+    padding: 12px 0; /* 上下内边距 */
+    border-bottom: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.rubric-row:last-child {
+    border-bottom: none;
+}
+
+/* 最后一行无线 */
+
+/* ---------- 历史时间线 ---------- */
+.timeline { /* 时间线容器 */
+    display: flex; /* 纵向排列 */
+    flex-direction: column; /* 方向 */
+    gap: 10px; /* 间距 */
+}
+
+.tl-item { /* 单条记录 */
+    padding: 10px 12px; /* 内边距 */
+    background: var(--surface-2); /* 淡底 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+}
+
+.tl-item .t {
+    font-size: 12px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+/* 时间行 */
+.tl-item .c {
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+/* 内容行 */
+
+/* ---------- 用户单元格（管理端表格） ---------- */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 头像 + 名字 */
+.user-avatar { /* 头像方块 */
+    width: 30px;
+    height: 30px;
+    border-radius: 9px; /* 尺寸 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--accent-soft);
+    color: var(--accent); /* 强调色底 */
+    font-weight: 700;
+    font-size: 13px;
+    flex: none; /* 字体与不压缩 */
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+/* 操作按钮组 */
+
+/* ---------- 响应式：1080px 时结果区不再吸顶，760px 时全部单列 ---------- */
+@media (max-width: 1180px) {
+    /* 中等屏幕 */
+    .grade-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 改为单列 */
+    .result-col {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+
+    /* 取消吸顶与内部滚动 */
+}
+
+@media (max-width: 760px) {
+    /* 手机屏幕 */
+    .result-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 头部纵向 */
+    .metric-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 指标两列 */
+    .editor.tall {
+        min-height: 200px;
+    }
+
+    /* 降低高度 */
+}

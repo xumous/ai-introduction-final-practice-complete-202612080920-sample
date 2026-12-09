@@ -1,0 +1,800 @@
+{
+  "departments": [
+    {
+      "id": "internal",
+      "name_en": "General Internal Medicine",
+      "name_zh": "内科",
+      "description_en": "First stop for general symptoms such as fever, fatigue and dizziness that do not clearly belong to one organ system.",
+      "description_zh": "发热、乏力、头晕等不明确归属单一器官的全身症状，通常先到内科做初步评估与分诊。",
+      "symptoms_en": [
+        "fever",
+        "low-grade fever",
+        "fatigue",
+        "dizziness",
+        "poor appetite",
+        "body aches",
+        "night sweats",
+        "weight loss"
+      ],
+      "symptoms_zh": [
+        "发热",
+        "低烧",
+        "乏力",
+        "头晕",
+        "食欲不振",
+        "全身酸痛",
+        "盗汗",
+        "体重下降"
+      ],
+      "keywords_en": [
+        "fever",
+        "tired",
+        "tiredness",
+        "weakness",
+        "unwell",
+        "no energy",
+        "feel sick"
+      ],
+      "keywords_zh": [
+        "发烧",
+        "没力气",
+        "浑身难受",
+        "不舒服",
+        "没精神",
+        "全身无力",
+        "低热"
+      ],
+      "floor_en": "Building A, 2F",
+      "floor_zh": "A 栋 2 层",
+      "hours": "08:00-17:30",
+      "load": 8,
+      "arrival_rate": 9.5,
+      "service_rate": 4.0,
+      "doctors": 3,
+      "prep_en": [
+        "Bring a list of current medicines",
+        "Record the highest temperature and when it started"
+      ],
+      "prep_zh": [
+        "带上正在服用的药物清单",
+        "记录最高体温与症状开始时间"
+      ]
+    },
+    {
+      "id": "surgery",
+      "name_en": "General Surgery",
+      "name_zh": "外科",
+      "description_en": "Wounds, cuts, bruises, superficial lumps and minor surgical procedures such as dressing changes or stitch removal.",
+      "description_zh": "伤口、割伤、淤血、皮下肿块，以及换药、拆线等小型外科处理。",
+      "symptoms_en": [
+        "wound redness",
+        "injury",
+        "cut",
+        "abrasion",
+        "lump under the skin",
+        "dressing change",
+        "stitch removal",
+        "hernia",
+        "bruise"
+      ],
+      "symptoms_zh": [
+        "伤口红肿",
+        "外伤",
+        "割伤",
+        "擦伤",
+        "皮下肿块",
+        "换药",
+        "拆线",
+        "疝气",
+        "淤血"
+      ],
+      "keywords_en": [
+        "wound",
+        "bleeding cut",
+        "trauma",
+        "stitches",
+        "dressing",
+        "swelling"
+      ],
+      "keywords_zh": [
+        "伤口",
+        "划伤",
+        "缝针",
+        "撞伤",
+        "肿块",
+        "包扎"
+      ],
+      "floor_en": "Building B, 3F",
+      "floor_zh": "B 栋 3 层",
+      "hours": "08:00-17:00",
+      "load": 5,
+      "arrival_rate": 5.5,
+      "service_rate": 3.2,
+      "doctors": 3,
+      "prep_en": [
+        "Keep the wound covered and clean",
+        "Bring previous dressing records if any"
+      ],
+      "prep_zh": [
+        "保持伤口清洁覆盖",
+        "如在外院处理过，带上换药记录"
+      ]
+    },
+    {
+      "id": "neurology",
+      "name_en": "Neurology",
+      "name_zh": "神经内科",
+      "description_en": "Headache, dizziness, numbness, memory problems and other non-surgical nervous-system symptoms.",
+      "description_zh": "头痛、眩晕、肢体麻木、记忆力下降等非手术类神经系统症状。",
+      "symptoms_en": [
+        "headache",
+        "migraine",
+        "vertigo",
+        "dizziness",
+        "numb hands",
+        "facial numbness",
+        "memory loss",
+        "unsteady walking",
+        "limb numbness",
+        "poor sleep"
+      ],
+      "symptoms_zh": [
+        "头痛",
+        "偏头痛",
+        "眩晕",
+        "头晕",
+        "手麻",
+        "面部麻木",
+        "记忆力下降",
+        "走路不稳",
+        "肢体麻木",
+        "睡眠不好"
+      ],
+      "keywords_en": [
+        "head ache",
+        "tingling",
+        "numbness",
+        "dizzy",
+        "nerve pain",
+        "forgetful"
+      ],
+      "keywords_zh": [
+        "头疼",
+        "头痛",
+        "头晕",
+        "发麻",
+        "麻木",
+        "眩晕",
+        "神经痛",
+        "记性差"
+      ],
+      "floor_en": "Building A, 4F",
+      "floor_zh": "A 栋 4 层",
+      "hours": "08:00-17:00",
+      "load": 7,
+      "arrival_rate": 7.5,
+      "service_rate": 3.0,
+      "doctors": 3,
+      "prep_en": [
+        "Write down when each episode happens",
+        "Bring previous brain imaging or reports"
+      ],
+      "prep_zh": [
+        "记录每次发作的时间与诱因",
+        "带上既往头颅影像或检查报告"
+      ]
+    },
+    {
+      "id": "cardiology",
+      "name_en": "Cardiology",
+      "name_zh": "心内科",
+      "description_en": "Chest discomfort, palpitations, blood-pressure problems and known heart disease follow-up.",
+      "description_zh": "胸闷、心悸、血压异常以及已知心脏疾病的随访。",
+      "symptoms_en": [
+        "chest pain",
+        "palpitations",
+        "racing heart",
+        "chest tightness",
+        "shortness of breath",
+        "high blood pressure",
+        "angina",
+        "leg swelling"
+      ],
+      "symptoms_zh": [
+        "胸痛",
+        "心悸",
+        "心慌",
+        "胸闷",
+        "心跳快",
+        "气短",
+        "高血压",
+        "心绞痛",
+        "下肢水肿"
+      ],
+      "keywords_en": [
+        "heart",
+        "blood pressure",
+        "pulse",
+        "chest pressure",
+        "heartbeat"
+      ],
+      "keywords_zh": [
+        "心脏",
+        "血压高",
+        "心率快",
+        "胸口闷",
+        "心跳不齐"
+      ],
+      "floor_en": "Building A, 3F",
+      "floor_zh": "A 栋 3 层",
+      "hours": "08:00-17:00",
+      "load": 9,
+      "arrival_rate": 8.0,
+      "service_rate": 3.4,
+      "doctors": 3,
+      "prep_en": [
+        "Bring blood-pressure readings from the last week",
+        "List heart medicines and doses"
+      ],
+      "prep_zh": [
+        "带上最近一周的血压记录",
+        "列出正在服用的心脏药物与剂量"
+      ]
+    },
+    {
+      "id": "respiratory",
+      "name_en": "Respiratory Medicine",
+      "name_zh": "呼吸科",
+      "description_en": "Cough, phlegm, wheezing, asthma and other airway or lung symptoms.",
+      "description_zh": "咳嗽、咳痰、气喘、哮喘等气道与肺部症状。",
+      "symptoms_en": [
+        "cough",
+        "phlegm",
+        "wheezing",
+        "breathlessness",
+        "asthma",
+        "bronchitis",
+        "pneumonia",
+        "chronic cough"
+      ],
+      "symptoms_zh": [
+        "咳嗽",
+        "咳痰",
+        "气喘",
+        "呼吸困难",
+        "哮喘",
+        "支气管炎",
+        "肺炎",
+        "长期咳嗽"
+      ],
+      "keywords_en": [
+        "sputum",
+        "coughing",
+        "short of breath",
+        "chest wheeze",
+        "lung"
+      ],
+      "keywords_zh": [
+        "痰",
+        "喘",
+        "气促",
+        "喉咙痒",
+        "老慢支"
+      ],
+      "floor_en": "Building C, 2F",
+      "floor_zh": "C 栋 2 层",
+      "hours": "08:00-17:30",
+      "load": 8,
+      "arrival_rate": 8.5,
+      "service_rate": 3.6,
+      "doctors": 3,
+      "prep_en": [
+        "Bring chest X-ray or CT reports",
+        "Note whether the cough is dry or productive"
+      ],
+      "prep_zh": [
+        "带上胸片或胸部 CT 报告",
+        "说明干咳还是有痰"
+      ]
+    },
+    {
+      "id": "gastroenterology",
+      "name_en": "Gastroenterology",
+      "name_zh": "消化科",
+      "description_en": "Stomach and abdominal pain, reflux, diarrhea, vomiting and bowel-habit changes.",
+      "description_zh": "胃痛、腹痛、反酸、腹泻、呕吐与排便习惯改变。",
+      "symptoms_en": [
+        "stomach pain",
+        "abdominal pain",
+        "diarrhea",
+        "nausea",
+        "vomiting",
+        "acid reflux",
+        "bloating",
+        "indigestion",
+        "constipation",
+        "black stool"
+      ],
+      "symptoms_zh": [
+        "胃痛",
+        "腹痛",
+        "腹泻",
+        "恶心",
+        "呕吐",
+        "反酸",
+        "胃胀",
+        "消化不良",
+        "便秘",
+        "黑便"
+      ],
+      "keywords_en": [
+        "stomach ache",
+        "loose stool",
+        "heartburn",
+        "belly pain",
+        "vomit",
+        "diarrhoea"
+      ],
+      "keywords_zh": [
+        "肚子疼",
+        "拉肚子",
+        "烧心",
+        "胃不舒服",
+        "反胃",
+        "胀气"
+      ],
+      "floor_en": "Building B, 2F",
+      "floor_zh": "B 栋 2 层",
+      "hours": "08:00-17:00",
+      "load": 12,
+      "arrival_rate": 11.0,
+      "service_rate": 4.0,
+      "doctors": 3,
+      "prep_en": [
+        "Note what you ate before the symptoms started",
+        "Bring stool-test or endoscopy reports"
+      ],
+      "prep_zh": [
+        "回想症状出现前吃了什么",
+        "带上大便化验或胃镜报告"
+      ]
+    },
+    {
+      "id": "pediatrics",
+      "name_en": "Pediatrics",
+      "name_zh": "儿科",
+      "description_en": "Fever, cough, rash, diarrhea and feeding or growth concerns in infants, children and teenagers.",
+      "description_zh": "婴幼儿与青少年的发热、咳嗽、皮疹、腹泻、喂养与生长发育问题。",
+      "symptoms_en": [
+        "fever",
+        "cough",
+        "diarrhea",
+        "vomiting",
+        "rash",
+        "poor appetite",
+        "crying",
+        "restless sleep"
+      ],
+      "symptoms_zh": [
+        "发热",
+        "咳嗽",
+        "腹泻",
+        "呕吐",
+        "皮疹",
+        "食欲差",
+        "哭闹",
+        "睡眠不安"
+      ],
+      "keywords_en": [
+        "my child",
+        "my baby",
+        "kid",
+        "toddler",
+        "infant",
+        "son",
+        "daughter",
+        "two-year-old",
+        "three-year-old",
+        "preschooler"
+      ],
+      "keywords_zh": [
+        "宝宝",
+        "孩子",
+        "小孩",
+        "婴儿",
+        "儿童",
+        "幼儿",
+        "小朋友"
+      ],
+      "floor_en": "Building D, 1F",
+      "floor_zh": "D 栋 1 层",
+      "hours": "08:00-21:00",
+      "load": 14,
+      "arrival_rate": 14.0,
+      "service_rate": 4.2,
+      "doctors": 5,
+      "prep_en": [
+        "Bring the child's vaccination record",
+        "Note the child's weight and age in months"
+      ],
+      "prep_zh": [
+        "带上儿童预防接种证",
+        "记录孩子体重与月龄"
+      ]
+    },
+    {
+      "id": "dermatology",
+      "name_en": "Dermatology",
+      "name_zh": "皮肤科",
+      "description_en": "Rash, itching, acne, hair loss and other skin, nail or hair problems.",
+      "description_zh": "皮疹、瘙痒、痤疮、脱发等皮肤、指甲与毛发问题。",
+      "symptoms_en": [
+        "rash",
+        "itching",
+        "red spots",
+        "eczema",
+        "hives",
+        "acne",
+        "hair loss",
+        "skin allergy",
+        "blisters",
+        "shingles"
+      ],
+      "symptoms_zh": [
+        "皮疹",
+        "瘙痒",
+        "红疹",
+        "湿疹",
+        "荨麻疹",
+        "痘痘",
+        "脱发",
+        "皮肤过敏",
+        "水泡",
+        "带状疱疹"
+      ],
+      "keywords_en": [
+        "itchy",
+        "skin",
+        "pimples",
+        "spots",
+        "flaky skin"
+      ],
+      "keywords_zh": [
+        "痒",
+        "皮肤",
+        "起疹",
+        "痘",
+        "红斑",
+        "脱皮"
+      ],
+      "floor_en": "Building C, 3F",
+      "floor_zh": "C 栋 3 层",
+      "hours": "08:00-17:00",
+      "load": 6,
+      "arrival_rate": 6.5,
+      "service_rate": 3.5,
+      "doctors": 3,
+      "prep_en": [
+        "Do not apply new creams before the visit",
+        "Photograph the rash when it changes"
+      ],
+      "prep_zh": [
+        "就诊前不要自行涂抹新药膏",
+        "皮疹变化时拍照记录"
+      ]
+    },
+    {
+      "id": "orthopedics",
+      "name_en": "Orthopedics",
+      "name_zh": "骨科",
+      "description_en": "Fractures, sprains, back pain, joint pain and sports injuries affecting bones or joints.",
+      "description_zh": "骨折、扭伤、腰背痛、关节痛与运动损伤等骨与关节问题。",
+      "symptoms_en": [
+        "fracture",
+        "sprain",
+        "back pain",
+        "lower back pain",
+        "joint pain",
+        "neck pain",
+        "slipped disc",
+        "knee pain",
+        "shoulder pain",
+        "sports injury",
+        "osteoporosis",
+        "leg numbness",
+        "sciatica"
+      ],
+      "symptoms_zh": [
+        "骨折",
+        "扭伤",
+        "腰痛",
+        "下腰痛",
+        "关节痛",
+        "颈椎痛",
+        "腰椎间盘",
+        "膝盖疼",
+        "肩膀痛",
+        "运动损伤",
+        "骨质疏松",
+        "腿麻",
+        "坐骨神经痛"
+      ],
+      "keywords_en": [
+        "bone",
+        "sprained ankle",
+        "lower back",
+        "stiff joint",
+        "cast",
+        "lifting",
+        "bend",
+        "numb"
+      ],
+      "keywords_zh": [
+        "骨头",
+        "崴脚",
+        "腰疼",
+        "腿疼",
+        "石膏",
+        "闪到腰",
+        "搬重物"
+      ],
+      "floor_en": "Building B, 4F",
+      "floor_zh": "B 栋 4 层",
+      "hours": "08:00-17:00",
+      "load": 9,
+      "arrival_rate": 8.4,
+      "service_rate": 3.0,
+      "doctors": 3,
+      "prep_en": [
+        "Bring previous X-ray or MRI films",
+        "Avoid weight-bearing on the injured limb"
+      ],
+      "prep_zh": [
+        "带上既往 X 光或核磁片子",
+        "受伤肢体尽量不要负重"
+      ]
+    },
+    {
+      "id": "ent",
+      "name_en": "Ear, Nose and Throat",
+      "name_zh": "耳鼻喉科",
+      "description_en": "Sore throat, blocked nose, ear pain, tinnitus and hearing changes.",
+      "description_zh": "咽痛、鼻塞、耳痛、耳鸣与听力变化。",
+      "symptoms_en": [
+        "sore throat",
+        "nasal congestion",
+        "runny nose",
+        "tinnitus",
+        "ear pain",
+        "tonsillitis",
+        "hoarse voice",
+        "nosebleed",
+        "middle ear infection"
+      ],
+      "symptoms_zh": [
+        "咽痛",
+        "喉咙痛",
+        "鼻塞",
+        "流鼻涕",
+        "耳鸣",
+        "耳痛",
+        "扁桃体发炎",
+        "声音嘶哑",
+        "鼻出血",
+        "中耳炎"
+      ],
+      "keywords_en": [
+        "throat",
+        "ear",
+        "nose",
+        "hearing loss",
+        "sinus",
+        "sneezing"
+      ],
+      "keywords_zh": [
+        "嗓子",
+        "鼻子",
+        "耳朵",
+        "听力下降",
+        "喷嚏",
+        "鼻痒"
+      ],
+      "floor_en": "Building C, 4F",
+      "floor_zh": "C 栋 4 层",
+      "hours": "08:00-17:00",
+      "load": 7,
+      "arrival_rate": 7.5,
+      "service_rate": 4.0,
+      "doctors": 3,
+      "prep_en": [
+        "Do not use ear drops before the examination",
+        "List any antibiotic allergy"
+      ],
+      "prep_zh": [
+        "检查前不要自行使用滴耳液",
+        "说明是否有抗生素过敏史"
+      ]
+    },
+    {
+      "id": "ophthalmology",
+      "name_en": "Ophthalmology",
+      "name_zh": "眼科",
+      "description_en": "Red or painful eyes, blurred vision, discharge, tearing and foreign bodies in the eye.",
+      "description_zh": "眼红、眼痛、视力模糊、分泌物、流泪与眼内异物。",
+      "symptoms_en": [
+        "red eye",
+        "eye pain",
+        "blurred vision",
+        "eye discharge",
+        "tearing",
+        "dry eyes",
+        "nearsightedness",
+        "stye",
+        "conjunctivitis",
+        "foreign body in eye"
+      ],
+      "symptoms_zh": [
+        "眼睛红",
+        "眼痛",
+        "视力模糊",
+        "眼屎多",
+        "流泪",
+        "干眼",
+        "近视",
+        "麦粒肿",
+        "结膜炎",
+        "眼睛异物"
+      ],
+      "keywords_en": [
+        "eye",
+        "vision",
+        "blurry",
+        "eyelid",
+        "sight"
+      ],
+      "keywords_zh": [
+        "眼",
+        "视力",
+        "看不清",
+        "眼皮",
+        "眼屎",
+        "畏光"
+      ],
+      "floor_en": "Building D, 2F",
+      "floor_zh": "D 栋 2 层",
+      "hours": "08:00-17:00",
+      "load": 4,
+      "arrival_rate": 4.5,
+      "service_rate": 4.5,
+      "doctors": 2,
+      "prep_en": [
+        "Bring current glasses or contact lenses",
+        "Do not rub the eye if something entered it"
+      ],
+      "prep_zh": [
+        "带上目前使用的眼镜或隐形眼镜",
+        "有异物时不要揉眼"
+      ]
+    },
+    {
+      "id": "emergency",
+      "name_en": "Emergency Department",
+      "name_zh": "急诊",
+      "description_en": "Sudden severe symptoms, trauma, loss of consciousness, heavy bleeding, poisoning or any life-threatening change.",
+      "description_zh": "突发剧烈症状、创伤、意识丧失、大出血、中毒等可能危及生命的情况。",
+      "symptoms_en": [
+        "sudden severe pain",
+        "unconsciousness",
+        "heavy bleeding",
+        "seizure",
+        "poisoning",
+        "car accident injury",
+        "persistent high fever",
+        "difficulty breathing",
+        "shock",
+        "feeling of impending doom",
+        "cold sweat",
+        "radiating pain",
+        "left arm pain",
+        "crushing chest pain",
+        "shortness of breath",
+        "sweating"
+      ],
+      "symptoms_zh": [
+        "突发剧痛",
+        "昏迷",
+        "大出血",
+        "抽搐",
+        "中毒",
+        "车祸外伤",
+        "高烧不退",
+        "呼吸困难",
+        "休克",
+        "濒死感",
+        "冷汗",
+        "放射痛",
+        "左臂痛",
+        "压榨性胸痛",
+        "气短",
+        "出汗"
+      ],
+      "keywords_en": [
+        "emergency",
+        "sudden",
+        "severe",
+        "bleeding won't stop",
+        "collapsed",
+        "ambulance"
+      ],
+      "keywords_zh": [
+        "急救",
+        "突然",
+        "剧烈",
+        "血止不住",
+        "晕倒",
+        "叫不醒"
+      ],
+      "floor_en": "Building A, 1F (24 hours)",
+      "floor_zh": "A 栋 1 层（24 小时）",
+      "hours": "24 hours",
+      "load": 9,
+      "arrival_rate": 18.0,
+      "service_rate": 6.0,
+      "doctors": 6,
+      "prep_en": [
+        "Call emergency services if the patient is unstable",
+        "Bring ID and a medication list if someone can fetch them"
+      ],
+      "prep_zh": [
+        "患者情况不稳定时先拨打急救电话",
+        "如有人陪同，带上证件与用药清单"
+      ]
+    }
+  ],
+  "checklist": [
+    {
+      "id": "id_card",
+      "en": "ID card, medical insurance card or hospital card",
+      "zh": "身份证、医保卡或就诊卡"
+    },
+    {
+      "id": "records",
+      "en": "Previous clinic notes, test reports and imaging films",
+      "zh": "既往病历、化验单与影像片子"
+    },
+    {
+      "id": "meds",
+      "en": "A list of medicines you currently take, including doses",
+      "zh": "正在服用的药物清单与剂量"
+    },
+    {
+      "id": "allergy",
+      "en": "Allergy history for medicines and food",
+      "zh": "药物与食物过敏史"
+    },
+    {
+      "id": "fasting",
+      "en": "Ask whether blood tests need fasting before you eat",
+      "zh": "如需抽血，先确认是否需要空腹再进食"
+    },
+    {
+      "id": "companion",
+      "en": "A family member or friend for children and older adults",
+      "zh": "儿童与老人建议由家属或朋友陪同"
+    },
+    {
+      "id": "mask",
+      "en": "A mask and hand sanitiser, especially during flu season",
+      "zh": "口罩与免洗洗手液，流感季节尤其重要"
+    },
+    {
+      "id": "timeline",
+      "en": "Write down when symptoms started and how they changed",
+      "zh": "写下症状开始时间与变化过程"
+    }
+  ],
+  "queue_assumptions": {
+    "en": "Loads are simulated for a teaching demo. The M/M/c model assumes Poisson arrivals, exponential service times, independent patients, no priorities and stable staffing during the estimate window.",
+    "zh": "负载为教学演示用的模拟数据。M/M/c 模型假设到达服从泊松过程、服务时间服从指数分布、患者相互独立、无优先队列，且预估时段内医生数量不变。"
+  }
+}

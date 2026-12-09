@@ -1,0 +1,286 @@
+/* style.css —— 个性化习题生成器（项目 03）专属样式。
+ *
+ * 设计思路：
+ * 1. 复用 base.css 的变量与通用组件（card / btn / chip / table / bar）；
+ * 2. 本项目核心是“答题”——题面要醒目、选项要大、反馈要清楚，所以单独定义 stem / option / code-input；
+ * 3. 生成器面板用一行式布局（宽屏一行，窄屏自动换行）；
+ * 4. 1080px / 760px 断点保证不横向滚动。
+ */
+
+/* ------------------------------------------------------------ 生成器面板 */
+.generator { /* 生成器卡片 */
+    border-color: rgba(245, 158, 11, 0.35); /* 用主色描边，突出“这里是入口” */
+}
+
+.gen-row { /* 一行式表单 */
+    display: flex; /* 横向排列 */
+    align-items: flex-end; /* 底部对齐（标签在控件上方） */
+    gap: 16px; /* 控件间距 */
+    flex-wrap: wrap; /* 窄屏自动换行 */
+}
+
+.gen-row .seg {
+    flex-wrap: wrap;
+}
+
+/* 分段控件也允许换行 */
+
+/* ------------------------------------------------------------ 题面与作答 */
+.q-head { /* 题目头部信息行 */
+    display: flex; /* 横向 */
+    align-items: center; /* 垂直居中 */
+    gap: 8px; /* 间距 */
+    flex-wrap: wrap; /* 允许换行 */
+    margin-bottom: 10px; /* 与进度条的间距 */
+}
+
+.stem { /* 题干 */
+    font-size: 16px; /* 比正文大，便于阅读 */
+    line-height: 1.65; /* 行距 */
+    font-weight: 550; /* 半粗 */
+    margin: 4px 0 18px; /* 上下留白 */
+    max-width: 880px; /* 限制行宽 */
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    max-width: 860px;
+}
+
+/* 选项列表 */
+
+.option { /* 单个选项 */
+    display: flex; /* 图标 + 文本 */
+    align-items: center; /* 垂直居中 */
+    gap: 12px; /* 间距 */
+    padding: 12px 14px; /* 内边距 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    background: var(--surface-2); /* 浅底 */
+    cursor: pointer; /* 手型 */
+    font-size: 13.5px; /* 字号 */
+    transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease; /* 过渡 */
+}
+
+.option:hover { /* 悬停 */
+    border-color: var(--accent); /* 强调色描边 */
+    transform: translateX(2px); /* 轻微右移，暗示可点击 */
+}
+
+.option.on { /* 已选中 */
+    border-color: var(--accent); /* 强调色 */
+    background: var(--accent-soft); /* 淡底 */
+}
+
+.option.correct { /* 判分后：正确项 */
+    border-color: var(--ok); /* 绿色 */
+    background: rgba(47, 191, 113, 0.12); /* 绿色淡底 */
+}
+
+.option.wrong { /* 判分后：选错项 */
+    border-color: var(--danger); /* 红色 */
+    background: rgba(239, 91, 107, 0.12); /* 红色淡底 */
+}
+
+.option .key { /* 选项字母 */
+    flex: none; /* 不压缩 */
+    width: 24px; /* 宽 */
+    height: 24px; /* 高 */
+    border-radius: 7px; /* 圆角 */
+    display: grid; /* 居中 */
+    place-items: center; /* 内容居中 */
+    background: var(--surface-3); /* 底色 */
+    font-size: 11.5px; /* 字号 */
+    font-weight: 700; /* 粗体 */
+    color: var(--muted); /* 文字色 */
+}
+
+.answer-input {
+    max-width: 460px;
+    font-size: 14px;
+}
+
+/* 填空题输入框 */
+
+.code-input { /* 编程题输入框 */
+    width: 100%; /* 占满 */
+    min-height: 92px; /* 至少四行 */
+    padding: 12px 14px; /* 内边距 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    background: var(--bg-2); /* 深一点的底色 */
+    color: var(--text); /* 文字色 */
+    font-family: var(--mono); /* 等宽 */
+    font-size: 13px; /* 字号 */
+    line-height: 1.6; /* 行距 */
+    resize: vertical; /* 可纵向拉伸 */
+}
+
+.code-input:focus, .answer-input:focus {
+    outline: 2px solid var(--accent-soft);
+    outline-offset: 1px;
+}
+
+/* 键盘焦点可见 */
+
+/* ------------------------------------------------------------ 判分反馈 */
+.feedback { /* 判分结果块 */
+    margin-top: 14px; /* 与题干间距 */
+    padding: 14px 16px; /* 内边距 */
+    border: 1px dashed var(--line); /* 虚线分隔，表示“附加信息” */
+    border-radius: 11px; /* 圆角 */
+    background: var(--surface-2); /* 浅底 */
+}
+
+.answer-line {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+/* 标准答案行 */
+
+.explain { /* 解析正文 */
+    font-size: 13px; /* 字号 */
+    line-height: 1.7; /* 行距 */
+    color: var(--muted); /* 次要文字色 */
+    background: var(--surface); /* 白底 */
+    border-left: 3px solid var(--accent); /* 左侧强调线 */
+    padding: 10px 12px; /* 内边距 */
+    border-radius: 0 8px 8px 0; /* 右侧圆角 */
+}
+
+.why { /* “为什么下一题这样变” */
+    margin-top: 10px; /* 间距 */
+    padding: 10px 12px; /* 内边距 */
+    background: var(--accent-soft); /* 强调淡底 */
+    border-radius: 9px; /* 圆角 */
+}
+
+/* ------------------------------------------------------------ 章节卡 */
+.chapter-card { /* 章节卡片 */
+    cursor: pointer; /* 可点击 */
+    transition: border-color 0.15s ease, transform 0.15s ease; /* 过渡 */
+}
+
+.chapter-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+}
+
+/* 悬停 */
+
+.chapter-card.on { /* 已选中 */
+    border-color: var(--accent); /* 强调描边 */
+    box-shadow: 0 0 0 1px var(--accent-soft); /* 外发光 */
+}
+
+.chapter-card .name {
+    font-weight: 650;
+    font-size: 14px;
+}
+
+/* 章节名 */
+
+.chapter-card .desc { /* 章节描述 */
+    color: var(--muted); /* 次要色 */
+    font-size: 12px; /* 小字 */
+    line-height: 1.6; /* 行距 */
+    margin: 6px 0 10px; /* 上下间距 */
+    min-height: 38px; /* 统一高度，避免卡片错落 */
+}
+
+/* ------------------------------------------------------------ 进度与复习 */
+.theta-row { /* θ 行 */
+    display: flex; /* 两端对齐 */
+    justify-content: space-between; /* 左右分布 */
+    padding: 7px 0; /* 上下间距 */
+    border-bottom: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.theta-row:last-child {
+    border-bottom: none;
+}
+
+/* 最后一行无线 */
+
+/* ------------------------------------------------------------ 用户单元格（与 01 保持一致的样式） */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 头像 + 文本 */
+
+.user-avatar { /* 头像方块 */
+    width: 28px;
+    height: 28px;
+    border-radius: 8px; /* 尺寸与圆角 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--accent-soft);
+    color: var(--accent); /* 配色 */
+    font-weight: 700;
+    font-size: 12px;
+    flex: none; /* 字重与不压缩 */
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+/* 表格操作组 */
+
+/* ------------------------------------------------------------ 响应式 */
+@media (max-width: 1080px) {
+    /* 中屏 */
+    .grid.side {
+        grid-template-columns: 1fr;
+    }
+
+    /* 主次栏变单列 */
+    .grid.cols-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 四列变两列 */
+    .grid.cols-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 三列变两列 */
+}
+
+@media (max-width: 760px) {
+    /* 窄屏 */
+    .gen-row > .field {
+        width: 100%;
+    }
+
+    /* 生成器字段占满一行 */
+    .grid.cols-2, .grid.cols-3, .grid.cols-4 {
+        grid-template-columns: 1fr;
+    }
+
+    /* 全部单列 */
+    .stem {
+        font-size: 15px;
+    }
+
+    /* 题干略小 */
+    .option {
+        padding: 10px 12px;
+    }
+
+    /* 选项更紧凑 */
+    .chapter-card .desc {
+        min-height: 0;
+    }
+
+    /* 取消固定高度 */
+}

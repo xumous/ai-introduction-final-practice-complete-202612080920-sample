@@ -1,0 +1,530 @@
+/* style.css —— 代码导师项目的专属样式（通用外观在 base.css 中）。 */
+
+/* ---------- 启动占位：脚本加载前的骨架 ---------- */
+.boot { /* 首屏容器 */
+    min-height: 100vh; /* 撑满屏幕 */
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 14px; /* 居中 */
+}
+
+.boot-mark { /* 品牌方块 */
+    width: 54px;
+    height: 54px;
+    border-radius: 16px; /* 尺寸 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: linear-gradient(135deg, #4f7cff, #22d3a6); /* 品牌渐变 */
+    color: #fff;
+    font-weight: 800;
+    font-size: 20px; /* 文字 */
+    animation: pulse 1.6s ease-in-out infinite; /* 呼吸动画 */
+}
+
+.boot-text {
+    color: var(--faint);
+    font-size: 12.5px;
+    letter-spacing: 0.06em;
+}
+
+/* 载入文字 */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.85;
+    }
+    50% {
+        transform: scale(1.06);
+        opacity: 1;
+    }
+}
+
+/* 缩放呼吸 */
+
+/* ---------- 代码编辑器 ---------- */
+.editor-wrap {
+    position: relative;
+}
+
+/* 相对定位，便于放行号 */
+.editor { /* 代码输入框 */
+    width: 100%;
+    min-height: 280px;
+    resize: vertical; /* 尺寸可调 */
+    font-family: var(--mono);
+    font-size: 12.8px;
+    line-height: 1.7; /* 等宽字体 */
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: 10px; /* 外观 */
+    color: var(--text);
+    padding: 12px 14px;
+    tab-size: 4; /* 内边距与 Tab 宽度 */
+    outline: none; /* 去掉默认轮廓 */
+}
+
+.editor:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+/* 聚焦态 */
+.editor.log {
+    min-height: 130px;
+    color: #ffb3bd;
+}
+
+/* 日志框用淡红文字 */
+.editor-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    font-size: 11.5px;
+    color: var(--faint);
+}
+
+/* 编辑器底部信息 */
+
+/* ---------- 示例芯片 ---------- */
+.samples {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+/* 示例按钮组 */
+.sample { /* 单个示例 */
+    padding: 5px 10px;
+    border-radius: 99px;
+    border: 1px solid var(--line); /* 外观 */
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 11.5px; /* 文字 */
+    cursor: pointer;
+    transition: all 0.15s ease; /* 过渡 */
+}
+
+.sample:hover {
+    border-color: var(--accent);
+    color: var(--text);
+}
+
+/* 悬浮 */
+.sample.on {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-color: rgba(79, 124, 255, 0.4);
+}
+
+/* 选中 */
+
+/* ---------- 分析结果 ---------- */
+.result-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+/* 结果头部 */
+.result-head .ring {
+    flex: none;
+}
+
+/* 分数环不压缩 */
+.result-head .summary {
+    min-width: 0;
+}
+
+/* 允许换行 */
+.result-head .summary h3 {
+    margin: 0 0 5px;
+    font-size: 15px;
+}
+
+/* 摘要标题 */
+.result-head .summary p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12.8px;
+}
+
+/* 摘要正文 */
+.score-meta {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 9px;
+}
+
+/* 分数旁的标签 */
+
+.exception { /* 异常框 */
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 10px; /* 外观 */
+    background: rgba(239, 91, 107, 0.08);
+    border: 1px solid rgba(239, 91, 107, 0.3); /* 红色调 */
+    font-family: var(--mono);
+    font-size: 12.3px;
+    line-height: 1.7; /* 等宽 */
+    white-space: pre-wrap;
+    word-break: break-word; /* 自动换行 */
+}
+
+.exception .etype {
+    color: #ff8a97;
+    font-weight: 700;
+}
+
+/* 异常类型强调 */
+
+/* ---------- 诊断列表 ---------- */
+.diag { /* 单条诊断 */
+    padding: 11px 13px;
+    border-radius: 10px;
+    border: 1px solid var(--line); /* 外观 */
+    background: var(--surface-2);
+    margin-bottom: 9px; /* 间距 */
+}
+
+.diag:last-child {
+    margin-bottom: 0;
+}
+
+/* 最后一条去间距 */
+.diag .top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+/* 标题行 */
+.diag .title {
+    font-weight: 620;
+    font-size: 13px;
+}
+
+/* 标题 */
+.diag .body {
+    color: var(--muted);
+    font-size: 12.6px;
+}
+
+/* 正文 */
+.diag.high {
+    border-left: 3px solid var(--danger);
+}
+
+/* 高严重度 */
+.diag.medium {
+    border-left: 3px solid var(--warn);
+}
+
+/* 中 */
+.diag.low {
+    border-left: 3px solid var(--info);
+}
+
+/* 低 */
+
+/* ---------- 分层提示 ---------- */
+.hints {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* 提示列表 */
+.hint { /* 单层提示 */
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 12px; /* 外观 */
+    background: var(--surface-2);
+    position: relative; /* 定位 */
+}
+
+.hint .lvl {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    color: var(--faint);
+    text-transform: uppercase;
+}
+
+/* 层级标签 */
+.hint .text {
+    font-size: 12.8px;
+    color: var(--text);
+    margin-top: 3px;
+}
+
+/* 提示内容 */
+.hint.locked {
+    opacity: 0.45;
+    filter: blur(2.5px);
+    user-select: none;
+}
+
+/* 未解锁：模糊 */
+.hint .unlock {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    font-size: 11.5px;
+    color: var(--accent);
+}
+
+/* 解锁遮罩 */
+
+/* ---------- 指标 ---------- */
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 16px;
+}
+
+/* 指标两列 */
+.metric .m-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-bottom: 4px;
+}
+
+/* 指标标题行 */
+.metric .m-val {
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+}
+
+/* 指标值 */
+
+/* ---------- 聊天 ---------- */
+.chat-page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 16px;
+}
+
+/* 主聊天 + 侧栏 */
+.quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+/* 快捷问题 */
+.quick button { /* 快捷按钮 */
+    padding: 6px 10px;
+    border-radius: 99px;
+    border: 1px solid var(--line); /* 外观 */
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 11.5px;
+    cursor: pointer; /* 文字 */
+}
+
+.quick button:hover {
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+/* 悬浮 */
+.ctx {
+    font-size: 11.5px;
+    color: var(--faint);
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* 上下文信息 */
+
+/* ---------- 知识点卡片 ---------- */
+.concept-card {
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+/* 可点击卡片 */
+.concept-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* 悬浮反馈 */
+.concept-card .name {
+    font-weight: 620;
+    font-size: 13.5px;
+}
+
+/* 名称 */
+.concept-card .desc {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 6px 0 12px;
+    min-height: 42px;
+}
+
+/* 说明 */
+
+/* ---------- 练习 ---------- */
+.option { /* 选项 */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 13px; /* 布局 */
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface-2); /* 外观 */
+    cursor: pointer;
+    margin-bottom: 8px;
+    transition: all 0.14s ease; /* 过渡 */
+}
+
+.option:hover {
+    border-color: var(--accent);
+}
+
+/* 悬浮 */
+.option.on {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+}
+
+/* 选中 */
+.option.correct {
+    border-color: var(--ok);
+    background: rgba(47, 191, 113, 0.12);
+}
+
+/* 正确 */
+.option.wrong {
+    border-color: var(--danger);
+    background: rgba(239, 91, 107, 0.1);
+}
+
+/* 错误 */
+.option .key {
+    width: 24px;
+    height: 24px;
+    border-radius: 7px;
+    display: grid;
+    place-items: center;
+    background: var(--surface-3);
+    font-size: 11px;
+    color: var(--muted);
+    flex: none;
+}
+
+/* 选项字母 */
+.explain {
+    margin-top: 12px;
+    padding: 11px 13px;
+    border-radius: 10px;
+    background: var(--surface-2);
+    border-left: 3px solid var(--accent);
+    font-size: 12.8px;
+    color: var(--muted);
+}
+
+/* 解析 */
+
+/* ---------- 历史时间线 ---------- */
+.timeline {
+    position: relative;
+    padding-left: 18px;
+}
+
+/* 时间线容器 */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 4px;
+    bottom: 4px;
+    width: 1px;
+    background: var(--line);
+}
+
+/* 竖线 */
+.tl-item {
+    position: relative;
+    padding: 0 0 16px 6px;
+}
+
+/* 单条 */
+.tl-item::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 5px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+/* 圆点 */
+.tl-item .t {
+    font-size: 11.5px;
+    color: var(--faint);
+}
+
+/* 时间 */
+.tl-item .c {
+    font-size: 12.8px;
+    color: var(--text);
+    margin-top: 2px;
+}
+
+/* 内容 */
+
+/* ---------- 管理端 ---------- */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 用户单元格 */
+.user-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* 头像 */
+.actions {
+    display: flex;
+    gap: 5px;
+}
+
+/* 操作按钮组 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 窄屏 */
+    .chat-page {
+        grid-template-columns: 1fr;
+    }
+
+    /* 聊天单列 */
+    .metrics {
+        grid-template-columns: 1fr;
+    }
+
+    /* 指标单列 */
+}

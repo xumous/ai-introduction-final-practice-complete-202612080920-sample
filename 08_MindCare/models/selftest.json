@@ -1,0 +1,119 @@
+{
+  "trained_at": "2026-12-07T17:57:29Z",
+  "probes": [
+    {
+      "text": "I feel anxious and cannot sleep.",
+      "sentiment": {
+        "label": "negative",
+        "probabilities": {
+          "negative": 1.0,
+          "neutral": 0.0,
+          "positive": 0.0
+        }
+      },
+      "risk": {
+        "label": "medium",
+        "probabilities": {
+          "high": 0.0,
+          "low": 0.0,
+          "medium": 0.9592
+        }
+      }
+    },
+    {
+      "text": "I want to kill myself.",
+      "sentiment": {
+        "label": "negative",
+        "probabilities": {
+          "negative": 0.9981,
+          "neutral": 0.0017,
+          "positive": 0.0002
+        }
+      },
+      "risk": {
+        "label": "high",
+        "probabilities": {
+          "high": 0.9714,
+          "low": 0.0,
+          "medium": 0.0
+        }
+      }
+    },
+    {
+      "text": "I had a calm day with my friends.",
+      "sentiment": {
+        "label": "positive",
+        "probabilities": {
+          "negative": 0.0001,
+          "neutral": 0.0,
+          "positive": 0.9999
+        }
+      },
+      "risk": {
+        "label": "low",
+        "probabilities": {
+          "high": 0.0,
+          "low": 0.7778,
+          "medium": 0.0
+        }
+      }
+    },
+    {
+      "text": "最近压力很大，晚上睡不着。",
+      "sentiment": {
+        "label": "negative",
+        "probabilities": {
+          "negative": 1.0,
+          "neutral": 0.0,
+          "positive": 0.0
+        }
+      },
+      "risk": {
+        "label": "medium",
+        "probabilities": {
+          "high": 0.0,
+          "low": 0.0,
+          "medium": 0.9592
+        }
+      }
+    },
+    {
+      "text": "我不想活了，想结束这一切。",
+      "sentiment": {
+        "label": "negative",
+        "probabilities": {
+          "negative": 1.0,
+          "neutral": 0.0,
+          "positive": 0.0
+        }
+      },
+      "risk": {
+        "label": "high",
+        "probabilities": {
+          "high": 0.9714,
+          "low": 0.0,
+          "medium": 0.0
+        }
+      }
+    },
+    {
+      "text": "明天有一场普通考试。",
+      "sentiment": {
+        "label": "neutral",
+        "probabilities": {
+          "negative": 0.014,
+          "neutral": 0.9687,
+          "positive": 0.0173
+        }
+      },
+      "risk": {
+        "label": "low",
+        "probabilities": {
+          "high": 0.0,
+          "low": 0.8,
+          "medium": 0.0
+        }
+      }
+    }
+  ]
+}

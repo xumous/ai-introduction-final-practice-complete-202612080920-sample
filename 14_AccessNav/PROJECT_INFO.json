@@ -1,0 +1,40 @@
+{
+  "num": 14,
+  "folder": "14_AccessNav",
+  "app_name": "AccessNav",
+  "app_id": "access_nav",
+  "title_en": "Accessible Navigation",
+  "title_zh": "无障碍出行导航助手",
+  "tagline_en": "Detects obstacles and guides wheelchair or low-vision users safely.",
+  "tagline_zh": "识别道路障碍，为视障或轮椅用户提供安全语音导航。",
+  "port": 47127,
+  "accent": "#047857",
+  "brand": "AN",
+  "domain": "travel",
+  "default_view": "navigator",
+  "summary_en": "Upload a street photo: a small CNN flags obstacles; an accessibility-weighted A* route avoids stairs and steep segments; the browser speaks turn-by-turn guidance and reports facility availability.",
+  "summary_zh": "上传街景照片，小型 CNN 标记障碍；带无障碍权重的 A* 避开台阶与陡坡；浏览器朗读逐步导航，并查询目的地无障碍设施。",
+  "features_en": [
+    "Obstacle detection from photos",
+    "Barrier-free route planning",
+    "Voice turn-by-turn guidance",
+    "Facility lookup (ramps, lifts, toilets)",
+    "Profile: wheelchair / low vision",
+    "Emergency share location"
+  ],
+  "features_zh": [
+    "照片障碍物识别",
+    "无障碍路线规划",
+    "语音逐步导航",
+    "设施查询（坡道、电梯、无障碍卫生间）",
+    "画像：轮椅/低视力",
+    "紧急位置分享"
+  ],
+  "ai_methods": [
+    "CNN image classification",
+    "PCA feature compression",
+    "A* with accessibility costs",
+    "Rule-based safety alerts",
+    "Speech synthesis"
+  ]
+}

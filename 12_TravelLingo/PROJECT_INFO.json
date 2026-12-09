@@ -1,0 +1,40 @@
+{
+  "num": 12,
+  "folder": "12_TravelLingo",
+  "app_name": "TravelLingo",
+  "app_id": "travel_lingo",
+  "title_en": "Travel Lingo Interpreter",
+  "title_zh": "多语言旅游翻译官",
+  "tagline_en": "Speech in, fluent translation and speech out, fully offline.",
+  "tagline_zh": "语音输入、离线翻译、语音播报，覆盖点餐与问路场景。",
+  "port": 47123,
+  "accent": "#0891B2",
+  "brand": "TL",
+  "domain": "travel",
+  "default_view": "translator",
+  "summary_en": "An offline phrase-level speech translation demo: MFCC features + template matching recognize a curated set of travel utterances, a phrase-table plus n-gram model translates them, and browser speech synthesis speaks the result.",
+  "summary_zh": "离线短语级语音翻译演示：MFCC 特征与模板匹配识别常用旅游语句，短语表 + N-gram 模型翻译，浏览器语音合成朗读结果。",
+  "features_en": [
+    "Audio upload or text input",
+    "MFCC + DTW/template ASR demo",
+    "Chinese-English phrase translation",
+    "Speech synthesis playback",
+    "Scenario phrasebook (ordering, directions)",
+    "Conversation history"
+  ],
+  "features_zh": [
+    "音频上传或文本输入",
+    "MFCC + DTW/模板匹配语音识别演示",
+    "中英短语翻译",
+    "语音合成播放",
+    "场景短语本（点餐、问路）",
+    "对话历史"
+  ],
+  "ai_methods": [
+    "MFCC feature extraction",
+    "Dynamic Time Warping / template matching",
+    "N-gram translation model",
+    "Sequence similarity",
+    "Speech synthesis (browser)"
+  ]
+}

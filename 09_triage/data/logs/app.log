@@ -1,0 +1,6 @@
+2026-12-08 00:53:46,196 [INFO] seeded account: admin
+2026-12-08 00:53:46,259 [INFO] seeded account: student
+2026-12-08 00:53:46,269 [INFO] launching Smart Triage on 17839
+2026-12-08 00:53:46,270 [INFO] starting Smart Triage v1.0.0
+2026-12-08 00:53:46,645 [INFO] http server serving on 0.0.0.0:17839
+2026-12-08 00:53:46,699 [INFO] ready at http://127.0.0.1:17839/ (LAN: http://10.133.87.111:17839/)

@@ -1,0 +1,223 @@
+{
+  "version": "1.0",
+  "scale_max": 100,
+  "title": {
+    "en": "Lab report grading rubric",
+    "zh": "实验报告评分量规"
+  },
+  "description": {
+    "en": "Six weighted criteria blend written-report quality with Python static analysis. Each criterion is scored 0-100 and multiplied by its weight.",
+    "zh": "六个加权维度同时衡量书面报告质量与 Python 静态分析结果；每个维度 0-100 分，再乘以权重。"
+  },
+  "criteria": [
+    {
+      "key": "report_structure",
+      "weight": 0.15,
+      "max": 100,
+      "en": "Report structure",
+      "zh": "报告结构",
+      "desc_en": "Presence of the five expected sections (objective, method, results, analysis, conclusion) plus overall depth.",
+      "desc_zh": "是否包含五个标准章节（实验目的、方法、结果、分析、结论）以及整体篇幅深度。"
+    },
+    {
+      "key": "methodology",
+      "weight": 0.18,
+      "max": 100,
+      "en": "Methodology",
+      "zh": "方法论述",
+      "desc_en": "Coverage of algorithm and experiment vocabulary, blended with semantic similarity to the reference report.",
+      "desc_zh": "算法与实验术语的覆盖程度，并与参考报告做语义相似度融合。"
+    },
+    {
+      "key": "code_correctness",
+      "weight": 0.22,
+      "max": 100,
+      "en": "Code correctness",
+      "zh": "代码正确性",
+      "desc_en": "Syntax validity, required constructs (functions, loops, exception handling, main guard) and high-severity findings.",
+      "desc_zh": "语法是否可解析、必需结构（函数、循环、异常处理、主入口）是否齐全，以及高危静态问题。"
+    },
+    {
+      "key": "code_quality",
+      "weight": 0.15,
+      "max": 100,
+      "en": "Code quality",
+      "zh": "代码质量",
+      "desc_en": "Comment and docstring density, identifier naming, and branch complexity per function.",
+      "desc_zh": "注释与文档字符串密度、标识符命名规范，以及每个函数的分支复杂度。"
+    },
+    {
+      "key": "results_analysis",
+      "weight": 0.15,
+      "max": 100,
+      "en": "Results and analysis",
+      "zh": "结果与分析",
+      "desc_en": "Quantitative evidence (numbers, percentages, metrics) and an explicit results section.",
+      "desc_zh": "是否有量化证据（数字、百分比、指标）以及明确的结果章节。"
+    },
+    {
+      "key": "discussion",
+      "weight": 0.15,
+      "max": 100,
+      "en": "Discussion and reflection",
+      "zh": "讨论与反思",
+      "desc_en": "Limitations, difficulties, lessons learned and future improvements described in the conclusion.",
+      "desc_zh": "结论中是否讨论局限、困难、收获与未来改进方向。"
+    }
+  ],
+  "bands": [
+    {
+      "key": "A",
+      "min": 85,
+      "en": "Excellent",
+      "zh": "优秀"
+    },
+    {
+      "key": "B",
+      "min": 70,
+      "en": "Good",
+      "zh": "良好"
+    },
+    {
+      "key": "C",
+      "min": 55,
+      "en": "Fair",
+      "zh": "合格"
+    },
+    {
+      "key": "D",
+      "min": 0,
+      "en": "Needs work",
+      "zh": "待改进"
+    }
+  ],
+  "required_sections": [
+    {
+      "key": "objective",
+      "en": "Objective",
+      "zh": "实验目的",
+      "patterns": [
+        "objective",
+        "purpose",
+        "aim",
+        "goal",
+        "目的",
+        "目标",
+        "实验要求"
+      ]
+    },
+    {
+      "key": "method",
+      "en": "Method",
+      "zh": "实验方法",
+      "patterns": [
+        "method",
+        "approach",
+        "procedure",
+        "algorithm",
+        "implementation",
+        "方法",
+        "步骤",
+        "算法",
+        "实现"
+      ]
+    },
+    {
+      "key": "results",
+      "en": "Results",
+      "zh": "实验结果",
+      "patterns": [
+        "result",
+        "output",
+        "accuracy",
+        "experiment result",
+        "结果",
+        "输出",
+        "准确率",
+        "实验数据"
+      ]
+    },
+    {
+      "key": "analysis",
+      "en": "Analysis",
+      "zh": "结果分析",
+      "patterns": [
+        "analysis",
+        "discussion",
+        "compare",
+        "分析",
+        "讨论",
+        "对比"
+      ]
+    },
+    {
+      "key": "conclusion",
+      "en": "Conclusion",
+      "zh": "结论与心得",
+      "patterns": [
+        "conclusion",
+        "summary",
+        "conclude",
+        "lesson",
+        "总结",
+        "结论",
+        "心得",
+        "收获"
+      ]
+    }
+  ],
+  "method_keywords": [
+    "algorithm",
+    "model",
+    "function",
+    "loop",
+    "complexity",
+    "accuracy",
+    "dataset",
+    "train",
+    "test",
+    "preprocess",
+    "evaluate",
+    "feature",
+    "distance",
+    "classification",
+    "算法",
+    "模型",
+    "函数",
+    "循环",
+    "复杂度",
+    "准确率",
+    "数据集",
+    "训练",
+    "测试",
+    "预处理",
+    "评估",
+    "特征",
+    "距离",
+    "分类"
+  ],
+  "reflection_keywords": [
+    "limitation",
+    "future",
+    "improve",
+    "learned",
+    "difficulty",
+    "challenge",
+    "next step",
+    "不足",
+    "改进",
+    "收获",
+    "困难",
+    "挑战",
+    "反思",
+    "局限",
+    "未来"
+  ],
+  "complexity": {
+    "max_branches_per_function": 8
+  },
+  "thresholds": {
+    "advice_below": 75,
+    "strong_above": 85
+  }
+}

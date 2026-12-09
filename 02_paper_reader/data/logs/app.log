@@ -1,0 +1,14 @@
+2026-12-08 00:42:50,791 [INFO] seeded account: admin
+2026-12-08 00:42:50,838 [INFO] seeded account: student
+2026-12-08 00:42:50,846 [INFO] launching Paper Reading Assistant on 17832
+2026-12-08 00:42:50,848 [INFO] starting Paper Reading Assistant v1.0.0
+2026-12-08 00:42:51,227 [INFO] http server serving on 0.0.0.0:17832
+2026-12-08 00:42:51,273 [INFO] ready at http://127.0.0.1:17832/ (LAN: http://10.133.87.111:17832/)
+2026-12-08 00:57:01,628 [INFO] launching Paper Reading Assistant on 17832
+2026-12-08 00:57:01,630 [INFO] starting Paper Reading Assistant v1.0.0
+2026-12-08 00:57:02,010 [INFO] http server serving on 0.0.0.0:17832
+2026-12-08 00:57:02,058 [INFO] ready at http://127.0.0.1:17832/ (LAN: http://10.133.87.111:17832/)
+2026-12-08 01:02:04,439 [INFO] launching Paper Reading Assistant on 17832
+2026-12-08 01:02:04,440 [INFO] starting Paper Reading Assistant v1.0.0
+2026-12-08 01:02:04,806 [INFO] http server serving on 0.0.0.0:17832
+2026-12-08 01:02:04,863 [INFO] ready at http://127.0.0.1:17832/ (LAN: http://10.133.87.111:17832/)

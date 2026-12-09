@@ -1,0 +1,492 @@
+{
+  "deep learning": {
+    "en": "Deep learning",
+    "zh": "深度学习",
+    "category": "concept",
+    "plain_en": "Learning multi-layer representations from data with gradient-based optimization.",
+    "plain_zh": "用梯度优化从数据中学习多层表示的方法。"
+  },
+  "machine learning": {
+    "en": "Machine learning",
+    "zh": "机器学习",
+    "category": "concept",
+    "plain_en": "Building models that improve from data rather than hand-written rules.",
+    "plain_zh": "让模型从数据中学习，而不是依赖手写规则。"
+  },
+  "sample complexity": {
+    "en": "Sample complexity",
+    "zh": "样本复杂度",
+    "category": "evaluation",
+    "plain_en": "How much data a method needs before it works reliably.",
+    "plain_zh": "方法达到可靠效果所需的数据量。"
+  },
+  "user study": {
+    "en": "User study",
+    "zh": "用户研究",
+    "category": "evaluation",
+    "plain_en": "An experiment with human participants that measures trust, usability, or comprehension.",
+    "plain_zh": "以真实用户为对象，测量信任、可用性或理解程度的实验。"
+  },
+  "trust": {
+    "en": "Trust",
+    "zh": "信任",
+    "category": "concept",
+    "plain_en": "A reader's willingness to rely on a summary or system.",
+    "plain_zh": "读者愿意依赖某个摘要或系统的程度。"
+  },
+  "grounding": {
+    "en": "Grounding",
+    "zh": "证据落地",
+    "category": "concept",
+    "plain_en": "Linking a generated statement to source text that supports it.",
+    "plain_zh": "把生成的陈述与支持它的原文关联起来。"
+  },
+  "segmentation": {
+    "en": "Segmentation",
+    "zh": "分节",
+    "category": "algorithm",
+    "plain_en": "Splitting a document into structural sections such as abstract, method, and results.",
+    "plain_zh": "把文档切成摘要、方法、结果等结构章节。"
+  },
+  "symbolic regression": {
+    "en": "Symbolic regression",
+    "zh": "符号回归",
+    "category": "model",
+    "plain_en": "A search for a short mathematical expression that fits data and can be read by a human.",
+    "plain_zh": "从数据中搜索出简短、可被人读懂并解释的数学公式。"
+  },
+  "physical laws": {
+    "en": "Physical laws",
+    "zh": "物理定律",
+    "category": "concept",
+    "plain_en": "Compact equations that describe how physical quantities change.",
+    "plain_zh": "用简洁公式描述物理量变化规律的定律。"
+  },
+  "trajectories": {
+    "en": "Trajectories",
+    "zh": "轨迹",
+    "category": "data",
+    "plain_en": "Sequences of positions recorded over time.",
+    "plain_zh": "随时间记录的位置序列。"
+  },
+  "trajectory encoder": {
+    "en": "Trajectory encoder",
+    "zh": "轨迹编码器",
+    "category": "model",
+    "plain_en": "A network that turns a variable-length trajectory into a fixed-size vector.",
+    "plain_zh": "把长度可变的轨迹压缩成固定长度向量的网络。"
+  },
+  "symbolic decoder": {
+    "en": "Symbolic decoder",
+    "zh": "符号解码器",
+    "category": "model",
+    "plain_en": "A generator that emits mathematical expressions token by token.",
+    "plain_zh": "逐词生成数学表达式的生成器。"
+  },
+  "sparsity": {
+    "en": "Sparsity",
+    "zh": "稀疏性",
+    "category": "training",
+    "plain_en": "A preference for short expressions with fewer terms.",
+    "plain_zh": "偏好更短、项数更少的表达式。"
+  },
+  "dimensional analysis": {
+    "en": "Dimensional analysis",
+    "zh": "量纲分析",
+    "category": "concept",
+    "plain_en": "Checking whether the units on both sides of an equation agree.",
+    "plain_zh": "检查等式两边的物理单位是否一致。"
+  },
+  "reconstruction loss": {
+    "en": "Reconstruction loss",
+    "zh": "重建损失",
+    "category": "training",
+    "plain_en": "An error that measures how well a candidate equation reproduces the observations.",
+    "plain_zh": "衡量候选公式还原观测数据好坏的误差。"
+  },
+  "ablation study": {
+    "en": "Ablation study",
+    "zh": "消融实验",
+    "category": "evaluation",
+    "plain_en": "Removing one component at a time to test whether it matters.",
+    "plain_zh": "每次去掉一个组件，检验它是否真正起作用。"
+  },
+  "benchmark": {
+    "en": "Benchmark",
+    "zh": "基准测试",
+    "category": "evaluation",
+    "plain_en": "A shared dataset and protocol that makes results comparable.",
+    "plain_zh": "统一的数据集与评测流程，使不同方法可以公平比较。"
+  },
+  "noise": {
+    "en": "Noise",
+    "zh": "噪声",
+    "category": "data",
+    "plain_en": "Random error in measurements that makes patterns harder to recover.",
+    "plain_zh": "测量中的随机误差，会让规律更难被还原。"
+  },
+  "generalization": {
+    "en": "Generalization",
+    "zh": "泛化",
+    "category": "evaluation",
+    "plain_en": "Doing well on data that was not used during training.",
+    "plain_zh": "在训练时未见过的数据上仍然表现良好。"
+  },
+  "transformer": {
+    "en": "Transformer",
+    "zh": "Transformer 架构",
+    "category": "model",
+    "plain_en": "A network that mixes information across positions with self-attention.",
+    "plain_zh": "用自注意力在序列各位置之间交换信息的网络结构。"
+  },
+  "attention": {
+    "en": "Attention",
+    "zh": "注意力机制",
+    "category": "model",
+    "plain_en": "A weighted average where the weights show which parts of the input matter.",
+    "plain_zh": "按权重对输入加权求和，权重表示各部分的重要程度。"
+  },
+  "self-attention": {
+    "en": "Self-attention",
+    "zh": "自注意力",
+    "category": "model",
+    "plain_en": "Attention where queries, keys, and values all come from the same sequence.",
+    "plain_zh": "查询、键和值都来自同一序列的注意力计算。"
+  },
+  "convolutional": {
+    "en": "Convolutional network",
+    "zh": "卷积网络",
+    "category": "model",
+    "plain_en": "A network that shares small filters across spatial positions.",
+    "plain_zh": "在空间位置上共享小型滤波器的网络。"
+  },
+  "recurrent": {
+    "en": "Recurrent network",
+    "zh": "循环网络",
+    "category": "model",
+    "plain_en": "A network that keeps a hidden state as it reads a sequence.",
+    "plain_zh": "顺序读取序列并维护隐藏状态的网络。"
+  },
+  "encoder": {
+    "en": "Encoder",
+    "zh": "编码器",
+    "category": "model",
+    "plain_en": "The part of a model that turns input into an internal representation.",
+    "plain_zh": "把输入转换成内部表示的模型部分。"
+  },
+  "decoder": {
+    "en": "Decoder",
+    "zh": "解码器",
+    "category": "model",
+    "plain_en": "The part of a model that turns a representation into an output.",
+    "plain_zh": "把内部表示还原为输出的模型部分。"
+  },
+  "latent": {
+    "en": "Latent representation",
+    "zh": "隐表示",
+    "category": "concept",
+    "plain_en": "A compressed internal vector that captures the important factors of the input.",
+    "plain_zh": "压缩后的内部向量，保留了输入中的关键因素。"
+  },
+  "training objective": {
+    "en": "Training objective",
+    "zh": "训练目标",
+    "category": "training",
+    "plain_en": "The loss function that the optimizer tries to minimize.",
+    "plain_zh": "优化器试图最小化的损失函数。"
+  },
+  "loss function": {
+    "en": "Loss function",
+    "zh": "损失函数",
+    "category": "training",
+    "plain_en": "A number that measures how wrong a prediction is.",
+    "plain_zh": "衡量预测偏差大小的数值函数。"
+  },
+  "optimizer": {
+    "en": "Optimizer",
+    "zh": "优化器",
+    "category": "training",
+    "plain_en": "An algorithm that updates parameters using gradients.",
+    "plain_zh": "利用梯度更新模型参数的算法。"
+  },
+  "gradient descent": {
+    "en": "Gradient descent",
+    "zh": "梯度下降",
+    "category": "training",
+    "plain_en": "Repeatedly step in the direction that reduces the loss.",
+    "plain_zh": "沿着使损失下降的方向反复更新参数。"
+  },
+  "adam": {
+    "en": "Adam optimizer",
+    "zh": "Adam 优化器",
+    "category": "training",
+    "plain_en": "An adaptive optimizer that tracks per-parameter moment estimates.",
+    "plain_zh": "为每个参数维护一阶与二阶矩估计的自适应优化器。"
+  },
+  "learning rate": {
+    "en": "Learning rate",
+    "zh": "学习率",
+    "category": "training",
+    "plain_en": "The size of each parameter update step.",
+    "plain_zh": "每次参数更新的步长大小。"
+  },
+  "regularization": {
+    "en": "Regularization",
+    "zh": "正则化",
+    "category": "training",
+    "plain_en": "A preference for simpler models that reduces overfitting.",
+    "plain_zh": "偏好更简单模型、减少过拟合的手段。"
+  },
+  "dropout": {
+    "en": "Dropout",
+    "zh": "Dropout 随机失活",
+    "category": "training",
+    "plain_en": "Randomly removing activations during training to prevent co-adaptation.",
+    "plain_zh": "训练时随机丢弃激活值，防止神经元相互依赖。"
+  },
+  "weight decay": {
+    "en": "Weight decay",
+    "zh": "权重衰减",
+    "category": "training",
+    "plain_en": "A penalty on large parameter values.",
+    "plain_zh": "对过大的参数值施加惩罚。"
+  },
+  "overfitting": {
+    "en": "Overfitting",
+    "zh": "过拟合",
+    "category": "concept",
+    "plain_en": "Memorizing training data instead of learning a transferable pattern.",
+    "plain_zh": "记住训练数据而没有学到可迁移的规律。"
+  },
+  "dataset": {
+    "en": "Dataset",
+    "zh": "数据集",
+    "category": "data",
+    "plain_en": "A collection of examples used for training or evaluation.",
+    "plain_zh": "用于训练或评测的样本集合。"
+  },
+  "data augmentation": {
+    "en": "Data augmentation",
+    "zh": "数据增强",
+    "category": "training",
+    "plain_en": "Creating modified copies of training examples to enlarge the dataset.",
+    "plain_zh": "通过变换生成更多训练样本，扩大数据规模。"
+  },
+  "batch normalization": {
+    "en": "Batch normalization",
+    "zh": "批量归一化",
+    "category": "training",
+    "plain_en": "Normalizing activations so that training is more stable.",
+    "plain_zh": "归一化激活值，使训练更稳定。"
+  },
+  "early stopping": {
+    "en": "Early stopping",
+    "zh": "早停",
+    "category": "training",
+    "plain_en": "Stop training when validation performance stops improving.",
+    "plain_zh": "验证集效果不再提升时停止训练。"
+  },
+  "evaluation": {
+    "en": "Evaluation",
+    "zh": "评测",
+    "category": "evaluation",
+    "plain_en": "Measuring whether a system meets its claimed goal.",
+    "plain_zh": "衡量系统是否达到所声称目标的过程。"
+  },
+  "accuracy": {
+    "en": "Accuracy",
+    "zh": "准确率",
+    "category": "evaluation",
+    "plain_en": "The fraction of predictions that are correct.",
+    "plain_zh": "预测正确的样本所占比例。"
+  },
+  "precision": {
+    "en": "Precision",
+    "zh": "精确率",
+    "category": "evaluation",
+    "plain_en": "The fraction of predicted positives that are truly positive.",
+    "plain_zh": "预测为正的样本中真正为正的比例。"
+  },
+  "recall": {
+    "en": "Recall",
+    "zh": "召回率",
+    "category": "evaluation",
+    "plain_en": "The fraction of real positives that the system found.",
+    "plain_zh": "真正为正的样本中被找出来的比例。"
+  },
+  "f1 score": {
+    "en": "F1 score",
+    "zh": "F1 分数",
+    "category": "evaluation",
+    "plain_en": "The harmonic mean of precision and recall.",
+    "plain_zh": "精确率与召回率的调和平均。"
+  },
+  "confidence interval": {
+    "en": "Confidence interval",
+    "zh": "置信区间",
+    "category": "evaluation",
+    "plain_en": "A range that expresses uncertainty around a measured number.",
+    "plain_zh": "表示测量值不确定性的数值范围。"
+  },
+  "mean average precision": {
+    "en": "Mean average precision",
+    "zh": "平均精度均值",
+    "category": "evaluation",
+    "plain_en": "An average of precision at each relevant rank, used for retrieval.",
+    "plain_zh": "对每个相关结果的排名精度取平均，常用于检索评测。"
+  },
+  "tf-idf": {
+    "en": "TF-IDF",
+    "zh": "词频-逆文档频率",
+    "category": "algorithm",
+    "plain_en": "A word score that balances frequency in a document with rarity across documents.",
+    "plain_zh": "兼顾词在文档中的频率与在整个语料中的稀有程度的分词打分方法。"
+  },
+  "idf": {
+    "en": "Inverse document frequency",
+    "zh": "逆文档频率",
+    "category": "algorithm",
+    "plain_en": "A weight that gives rare words more importance.",
+    "plain_zh": "让稀有词获得更高权重的统计量。"
+  },
+  "cosine similarity": {
+    "en": "Cosine similarity",
+    "zh": "余弦相似度",
+    "category": "algorithm",
+    "plain_en": "A measure of the angle between two vectors, ignoring their length.",
+    "plain_zh": "衡量两个向量夹角、忽略长度差异的相似度。"
+  },
+  "latent semantic analysis": {
+    "en": "Latent semantic analysis",
+    "zh": "潜在语义分析",
+    "category": "algorithm",
+    "plain_en": "Using truncated SVD to compress word vectors into latent topics.",
+    "plain_zh": "用截断 SVD 把词向量压缩为潜在主题。"
+  },
+  "svd": {
+    "en": "Singular value decomposition",
+    "zh": "奇异值分解",
+    "category": "algorithm",
+    "plain_en": "A factorization that ranks the directions of a matrix by importance.",
+    "plain_zh": "按重要性对矩阵方向排序的分解方法。"
+  },
+  "textrank": {
+    "en": "TextRank",
+    "zh": "TextRank 图排序",
+    "category": "algorithm",
+    "plain_en": "A sentence ranking method based on PageRank over a similarity graph.",
+    "plain_zh": "在句子相似度图上运行 PageRank 的句子排序方法。"
+  },
+  "pagerank": {
+    "en": "PageRank",
+    "zh": "PageRank",
+    "category": "algorithm",
+    "plain_en": "A random-walk centrality score for nodes in a graph.",
+    "plain_zh": "通过随机游走计算图中节点中心性的分数。"
+  },
+  "n-gram": {
+    "en": "N-gram language model",
+    "zh": "N 元语言模型",
+    "category": "algorithm",
+    "plain_en": "A model that predicts the next token from the previous few tokens.",
+    "plain_zh": "根据前几个词预测下一个词的语言模型。"
+  },
+  "perplexity": {
+    "en": "Perplexity",
+    "zh": "困惑度",
+    "category": "evaluation",
+    "plain_en": "A measure of how surprised a language model is by a text; lower is better.",
+    "plain_zh": "语言模型对文本的惊讶程度，数值越低越好。"
+  },
+  "retrieval": {
+    "en": "Retrieval",
+    "zh": "检索",
+    "category": "algorithm",
+    "plain_en": "Finding passages that are relevant to a query.",
+    "plain_zh": "找出与查询相关的文本片段。"
+  },
+  "bm25": {
+    "en": "BM25",
+    "zh": "BM25 检索",
+    "category": "algorithm",
+    "plain_en": "A retrieval score with term saturation and document-length normalization.",
+    "plain_zh": "带词频饱和与文档长度归一化的检索打分算法。"
+  },
+  "rag": {
+    "en": "Retrieval-augmented generation",
+    "zh": "检索增强生成",
+    "category": "algorithm",
+    "plain_en": "Generating an answer after retrieving supporting passages.",
+    "plain_zh": "先检索支撑材料，再生成答案的方式。"
+  },
+  "hallucination": {
+    "en": "Hallucination",
+    "zh": "幻觉",
+    "category": "concept",
+    "plain_en": "A confident statement that is not supported by evidence.",
+    "plain_zh": "看似自信但缺乏证据支持的陈述。"
+  },
+  "evidence": {
+    "en": "Evidence",
+    "zh": "证据",
+    "category": "concept",
+    "plain_en": "The source text that supports a claim.",
+    "plain_zh": "支持某个论断的原文内容。"
+  },
+  "extractive summarization": {
+    "en": "Extractive summarization",
+    "zh": "抽取式摘要",
+    "category": "algorithm",
+    "plain_en": "Building a summary from sentences that already exist in the source.",
+    "plain_zh": "直接从原文挑选句子组成摘要。"
+  },
+  "scientific reading": {
+    "en": "Scientific reading",
+    "zh": "论文精读",
+    "category": "concept",
+    "plain_en": "Reading a paper in passes, from relevance to mechanism to evidence.",
+    "plain_zh": "分多轮阅读论文：先判断相关性，再看机制，最后核查证据。"
+  },
+  "reproducibility": {
+    "en": "Reproducibility",
+    "zh": "可复现性",
+    "category": "concept",
+    "plain_en": "The ability of another researcher to obtain the same result.",
+    "plain_zh": "其他研究者能按同样步骤得到同样结果。"
+  },
+  "peer review": {
+    "en": "Peer review",
+    "zh": "同行评审",
+    "category": "concept",
+    "plain_en": "Independent experts checking novelty, correctness, and evidence.",
+    "plain_zh": "由独立专家检查创新性、正确性与证据。"
+  },
+  "contribution": {
+    "en": "Contribution",
+    "zh": "研究贡献",
+    "category": "concept",
+    "plain_en": "What the paper adds that was not known or possible before.",
+    "plain_zh": "论文相对于已有工作新增的知识或能力。"
+  },
+  "limitation": {
+    "en": "Limitation",
+    "zh": "局限性",
+    "category": "concept",
+    "plain_en": "A condition under which the claimed result may not hold.",
+    "plain_zh": "所声称结论可能不成立的条件。"
+  },
+  "inductive bias": {
+    "en": "Inductive bias",
+    "zh": "归纳偏置",
+    "category": "concept",
+    "plain_en": "An assumption built into a model that helps it learn from limited data.",
+    "plain_zh": "模型内置的假设，帮助它在有限数据上学习。"
+  },
+  "distribution shift": {
+    "en": "Distribution shift",
+    "zh": "分布偏移",
+    "category": "concept",
+    "plain_en": "A difference between training data and deployment data.",
+    "plain_zh": "训练数据与实际部署数据之间的差异。"
+  }
+}

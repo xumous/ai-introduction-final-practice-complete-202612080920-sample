@@ -1,0 +1,426 @@
+/* style.css —— 课堂思政内容挖掘工具（项目 04）专属样式。
+ *
+ * 设计思路：
+ * 1. 复用 base.css 的变量与通用组件；本文件只补充“文本挖掘”相关的视觉块；
+ * 2. 实体高亮用 <mark>，按类型给不同底色，图例与表格颜色保持一致；
+ * 3. 时间线用左侧竖线 + 年份列，突出“历史脉络”；
+ * 4. 案例区用大标题 + 小节卡片 + 引用块，便于直接投屏讲解；
+ * 5. 1080px / 760px 断点保证不横向滚动。
+ */
+
+/* ------------------------------------------------------------ 文档输入 */
+.doc-editor { /* 文档正文编辑框 */
+    width: 100%; /* 占满 */
+    min-height: 220px; /* 至少十行 */
+    font-size: 13.5px; /* 中文正文用常规字号 */
+    line-height: 1.8; /* 中文行距略大更易读 */
+    resize: vertical; /* 可纵向拉伸 */
+}
+
+/* ------------------------------------------------------------ 统计条 */
+.stat-strip { /* 一行统计 */
+    display: flex; /* 横向 */
+    flex-wrap: wrap; /* 允许换行 */
+    gap: 20px; /* 间距 */
+    padding: 14px 18px; /* 内边距 */
+    background: var(--surface); /* 卡片底色 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 12px; /* 圆角 */
+}
+
+.stat-mini .k { /* 指标名 */
+    color: var(--faint); /* 弱化 */
+    font-size: 11px; /* 小字 */
+}
+
+.stat-mini .v { /* 指标值 */
+    font-size: 16px; /* 略大 */
+    font-weight: 700; /* 粗体 */
+    font-variant-numeric: tabular-nums; /* 数字等宽 */
+}
+
+/* ------------------------------------------------------------ 标签页 */
+.tabs { /* 结果标签栏 */
+    display: flex; /* 横向 */
+    gap: 4px; /* 间隙 */
+    padding: 4px; /* 内边距 */
+    margin-bottom: 16px; /* 与内容间距 */
+    background: var(--surface-2); /* 底色 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 11px; /* 圆角 */
+    overflow-x: auto; /* 窄屏可滚动 */
+}
+
+.tabs button { /* 单个标签 */
+    flex: none; /* 不压缩 */
+    padding: 7px 16px; /* 内边距 */
+    border: none; /* 无边框 */
+    border-radius: 8px; /* 圆角 */
+    background: transparent; /* 透明 */
+    color: var(--muted); /* 未选中色 */
+    font-size: 13px; /* 字号 */
+    cursor: pointer; /* 手型 */
+}
+
+.tabs button.on { /* 选中态 */
+    background: var(--accent-soft); /* 淡底 */
+    color: var(--accent); /* 强调色 */
+    font-weight: 600; /* 加粗 */
+}
+
+/* ------------------------------------------------------------ 实体高亮 */
+.doc-view { /* 高亮文档容器 */
+    max-height: 460px; /* 限高，内部滚动 */
+    overflow-y: auto; /* 纵向滚动 */
+    padding: 14px 16px; /* 内边距 */
+    background: var(--bg-2); /* 深一点的底 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 11px; /* 圆角 */
+    font-size: 13.5px; /* 字号 */
+    line-height: 1.9; /* 行距 */
+    white-space: normal; /* 正常换行 */
+}
+
+mark.ent { /* 实体高亮 */
+    padding: 0 2px; /* 左右一点内边距 */
+    border-radius: 4px; /* 圆角 */
+    background: transparent; /* 底色由类型决定 */
+    border-bottom: 2px solid currentColor; /* 下划线表示实体 */
+    cursor: pointer; /* 可点击 */
+}
+
+mark.ent:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* 悬停提亮 */
+
+mark.ent.person {
+    color: #e11d48;
+    background: rgba(225, 29, 72, 0.12);
+}
+
+/* 人物 */
+mark.ent.org {
+    color: #f59e0b;
+    background: rgba(245, 158, 11, 0.14);
+}
+
+/* 机构 */
+mark.ent.event {
+    color: #7c5cff;
+    background: rgba(124, 92, 255, 0.14);
+}
+
+/* 事件 */
+mark.ent.year {
+    color: #22d3a6;
+    background: rgba(34, 211, 166, 0.14);
+}
+
+/* 年份 */
+mark.ent.achievement {
+    color: #3b82f6;
+    background: rgba(59, 130, 246, 0.14);
+}
+
+/* 成果 */
+
+/* 表格里的类型标签与高亮同色，形成一致的视觉编码。 */
+.chip.t-person {
+    color: #ff8a97;
+    border-color: rgba(225, 29, 72, 0.4);
+    background: rgba(225, 29, 72, 0.12);
+}
+
+/* 人物 */
+.chip.t-org {
+    color: #f6c667;
+    border-color: rgba(245, 158, 11, 0.4);
+    background: rgba(245, 158, 11, 0.12);
+}
+
+/* 机构 */
+.chip.t-event {
+    color: #b3a1ff;
+    border-color: rgba(124, 92, 255, 0.4);
+    background: rgba(124, 92, 255, 0.12);
+}
+
+/* 事件 */
+.chip.t-year {
+    color: #6ee7c4;
+    border-color: rgba(34, 211, 166, 0.4);
+    background: rgba(34, 211, 166, 0.12);
+}
+
+/* 年份 */
+.chip.t-achievement {
+    color: #93b8ff;
+    border-color: rgba(59, 130, 246, 0.4);
+    background: rgba(59, 130, 246, 0.12);
+}
+
+/* 成果 */
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 11.5px;
+    color: var(--muted);
+}
+
+/* 图例 */
+.legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* 图例项 */
+.legend-item i {
+    width: 9px;
+    height: 9px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+/* 色块 */
+
+tr.focused {
+    background: var(--accent-soft);
+}
+
+/* 聚焦行 */
+
+/* ------------------------------------------------------------ 时间线 */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* 纵向时间线 */
+
+.tl-row { /* 一条时间线记录 */
+    display: grid; /* 年份 + 内容两列 */
+    grid-template-columns: 92px 1fr; /* 年份列固定宽度 */
+    gap: 14px; /* 间距 */
+}
+
+.tl-year { /* 年份 */
+    position: relative; /* 竖线定位 */
+    text-align: right; /* 右对齐贴近竖线 */
+    font-weight: 700; /* 粗体 */
+    color: var(--accent); /* 强调色 */
+    padding: 10px 0; /* 上下间距 */
+    font-variant-numeric: tabular-nums; /* 数字等宽 */
+}
+
+.tl-year::after { /* 竖线与节点 */
+    content: ""; /* 空内容 */
+    position: absolute; /* 绝对定位 */
+    right: -8px; /* 靠近内容一侧 */
+    top: 16px; /* 圆点位置 */
+    width: 8px; /* 宽 */
+    height: 8px; /* 高 */
+    border-radius: 50%; /* 圆点 */
+    background: var(--accent); /* 强调色 */
+    box-shadow: 0 0 0 4px var(--accent-soft); /* 光晕 */
+}
+
+.tl-body { /* 内容列 */
+    border-left: 1px solid var(--line); /* 竖线 */
+    padding: 6px 0 18px 18px; /* 内边距 */
+}
+
+.tl-item {
+    margin-bottom: 10px;
+}
+
+/* 条目间距 */
+.tl-item:last-child {
+    margin-bottom: 0;
+}
+
+/* 最后一条无间距 */
+
+/* ------------------------------------------------------------ 聚类 */
+.cluster-card { /* 簇卡片 */
+    padding: 10px 12px; /* 内边距 */
+    margin-bottom: 10px; /* 间距 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    background: var(--surface-2); /* 浅底 */
+}
+
+/* ------------------------------------------------------------ 教学案例 */
+.case-hero { /* 案例头图 */
+    padding: 20px 22px; /* 内边距 */
+    border-radius: 14px; /* 圆角 */
+    border: 1px solid var(--line); /* 边框 */
+    background: radial-gradient(700px 220px at 10% -20%, var(--accent-soft), transparent 70%), var(--surface); /* 左上光晕 */
+}
+
+.case-title { /* 案例标题 */
+    font-size: 18px; /* 字号 */
+    font-weight: 700; /* 粗体 */
+    margin-bottom: 6px; /* 与副标题间距 */
+}
+
+.objective { /* 教学目标条目 */
+    padding: 10px 12px; /* 内边距 */
+    margin-bottom: 10px; /* 间距 */
+    border-left: 3px solid var(--accent); /* 左侧强调线 */
+    background: var(--surface-2); /* 浅底 */
+    border-radius: 0 9px 9px 0; /* 右侧圆角 */
+}
+
+.plan-row { /* 时间分配行 */
+    display: flex; /* 横向 */
+    justify-content: space-between; /* 两端 */
+    padding: 6px 0; /* 上下间距 */
+    border-bottom: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.plan-row:last-child {
+    border-bottom: none;
+}
+
+/* 最后一行无线 */
+
+.board { /* 板书设计 */
+    margin: 0; /* 去外边距 */
+    padding: 12px 14px; /* 内边距 */
+    background: var(--bg-2); /* 深底 */
+    border: 1px dashed var(--line); /* 虚线框，像黑板边框 */
+    border-radius: 10px; /* 圆角 */
+    color: var(--text); /* 文字色 */
+    font-family: var(--mono); /* 等宽 */
+    font-size: 12px; /* 字号 */
+    line-height: 1.8; /* 行距 */
+    white-space: pre-wrap; /* 保留缩进并换行 */
+    overflow-x: auto; /* 长行可滚动 */
+}
+
+.story { /* 人物故事卡 */
+    padding: 12px 0; /* 上下间距 */
+    border-top: 1px dashed var(--line-soft); /* 分隔线 */
+}
+
+.story:first-of-type {
+    border-top: none;
+}
+
+/* 第一条无线 */
+
+.value-card { /* 价值映射卡 */
+    padding: 10px 12px; /* 内边距 */
+    margin-bottom: 10px; /* 间距 */
+    background: var(--accent-soft); /* 强调淡底 */
+    border-radius: 10px; /* 圆角 */
+}
+
+.quote-small { /* 小引用块 */
+    margin-top: 8px; /* 与上方间距 */
+    padding: 8px 10px; /* 内边距 */
+    border-left: 2px solid var(--accent-2); /* 左侧线 */
+    background: var(--bg-2); /* 深底 */
+    border-radius: 0 7px 7px 0; /* 右侧圆角 */
+    font-size: 12px; /* 字号 */
+    color: var(--muted); /* 次要色 */
+    line-height: 1.7; /* 行距 */
+}
+
+.case-list { /* 讨论题 / 作业列表 */
+    margin: 0; /* 去外边距 */
+    padding-left: 20px; /* 缩进 */
+    font-size: 12.5px; /* 字号 */
+    line-height: 1.8; /* 行距 */
+    color: var(--muted); /* 文字色 */
+}
+
+.md-preview { /* 归档 Markdown 预览 */
+    max-height: 60vh; /* 限高 */
+    overflow: auto; /* 滚动 */
+    margin: 0; /* 去外边距 */
+    padding: 12px; /* 内边距 */
+    background: var(--bg-2); /* 底色 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 9px; /* 圆角 */
+    font-family: var(--mono); /* 等宽 */
+    font-size: 12px; /* 字号 */
+    line-height: 1.7; /* 行距 */
+    white-space: pre-wrap; /* 保留换行 */
+    color: var(--text); /* 文字色 */
+}
+
+/* ------------------------------------------------------------ 用户单元格 */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 头像 + 文字 */
+.user-avatar { /* 头像 */
+    width: 28px;
+    height: 28px;
+    border-radius: 8px; /* 尺寸 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--accent-soft);
+    color: var(--accent); /* 配色 */
+    font-weight: 700;
+    font-size: 12px;
+    flex: none; /* 字重 */
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+/* 操作组 */
+
+/* ------------------------------------------------------------ 响应式 */
+@media (max-width: 1080px) {
+    /* 中屏 */
+    .grid.side {
+        grid-template-columns: 1fr;
+    }
+
+    /* 主次栏变单列 */
+    .grid.cols-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 四列变两列 */
+}
+
+@media (max-width: 760px) {
+    /* 窄屏 */
+    .grid.cols-2, .grid.cols-3, .grid.cols-4 {
+        grid-template-columns: 1fr;
+    }
+
+    /* 全部单列 */
+    .tl-row {
+        grid-template-columns: 64px 1fr;
+    }
+
+    /* 年份列变窄 */
+    .doc-view {
+        max-height: 320px;
+    }
+
+    /* 降低高度 */
+    .stat-strip {
+        gap: 12px;
+    }
+
+    /* 统计更紧凑 */
+}

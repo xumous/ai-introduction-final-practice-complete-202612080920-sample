@@ -1,0 +1,18 @@
+2026-12-08 00:37:53,863 [INFO] seeded account: admin
+2026-12-08 00:37:53,946 [INFO] seeded account: student
+2026-12-08 00:37:53,955 [INFO] launching Lab Report Grader on 17835
+2026-12-08 00:37:53,956 [INFO] starting Lab Report Grader v1.0.0
+2026-12-08 00:37:54,334 [INFO] http server serving on 0.0.0.0:17835
+2026-12-08 00:37:54,425 [INFO] ready at http://127.0.0.1:17835/ (LAN: http://10.133.87.111:17835/)
+2026-12-08 00:47:20,119 [INFO] launching Lab Report Grader on 17835
+2026-12-08 00:47:20,120 [INFO] starting Lab Report Grader v1.0.0
+2026-12-08 00:47:20,502 [INFO] http server serving on 0.0.0.0:17835
+2026-12-08 00:47:20,554 [INFO] ready at http://127.0.0.1:17835/ (LAN: http://10.133.87.111:17835/)
+2026-12-08 00:50:49,329 [INFO] launching Lab Report Grader on 17835
+2026-12-08 00:50:49,331 [INFO] starting Lab Report Grader v1.0.0
+2026-12-08 00:50:49,716 [INFO] http server serving on 0.0.0.0:17835
+2026-12-08 00:50:49,804 [INFO] ready at http://127.0.0.1:17835/ (LAN: http://10.133.87.111:17835/)
+2026-12-08 00:54:00,964 [INFO] launching Lab Report Grader on 17835
+2026-12-08 00:54:00,965 [INFO] starting Lab Report Grader v1.0.0
+2026-12-08 00:54:01,329 [INFO] http server serving on 0.0.0.0:17835
+2026-12-08 00:54:01,385 [INFO] ready at http://127.0.0.1:17835/ (LAN: http://10.133.87.111:17835/)

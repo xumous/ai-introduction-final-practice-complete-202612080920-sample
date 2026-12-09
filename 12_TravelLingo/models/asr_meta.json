@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "created_at": "2026-12-07T18:39:30Z",
+  "sample_rate": 16000,
+  "feature": {
+    "n_mfcc": 13,
+    "n_mels": 26,
+    "frame_seconds": 0.025,
+    "hop_seconds": 0.0125,
+    "include_delta": true,
+    "dimensions": 26,
+    "cmvn": true,
+    "trim_silence": true
+  },
+  "dtw": {
+    "normalization": "accumulated cost / (frames_query + frames_template)",
+    "metric": "euclidean on CMVN MFCC"
+  },
+  "templates": {
+    "count": 128,
+    "phrase_count": 64,
+    "variants_per_phrase": 2,
+    "variants": [
+      {
+        "speed": 1.0,
+        "pitch": 1.0,
+        "noise": 0.0015
+      },
+      {
+        "speed": 0.86,
+        "pitch": 1.03,
+        "noise": 0.0015
+      }
+    ]
+  },
+  "evaluation": {
+    "protocol": "closed-set synthetic benchmark: templates use two speeds, tests use two unseen speeds, unseen pitch and added noise; this is NOT real-microphone accuracy",
+    "test_variants": [
+      {
+        "speed": 0.78,
+        "pitch": 0.94,
+        "noise": 0.0035
+      },
+      {
+        "speed": 1.18,
+        "pitch": 1.07,
+        "noise": 0.0035
+      }
+    ],
+    "total": 128,
+    "top1_accuracy": 1.0,
+    "top3_accuracy": 1.0,
+    "mean_distance_correct": 1.0296,
+    "mean_distance_wrong": 2.1998,
+    "separation_ratio": 2.1366,
+    "separation_definition": "mean distance of the nearest wrong phrase / mean distance of the correct phrase; > 1 means the correct template is closer on average",
+    "phrases_with_both_tests_correct": 64
+  },
+  "samples": [
+    "ord_01.wav",
+    "ord_09.wav",
+    "dir_01.wav",
+    "dir_03.wav",
+    "shop_01.wav",
+    "emg_02.wav"
+  ],
+  "limitations": "Phrase-level template matching over a curated Chinese phrase set. It is not a general speech recognizer and does not handle free-form or out-of-vocabulary speech."
+}

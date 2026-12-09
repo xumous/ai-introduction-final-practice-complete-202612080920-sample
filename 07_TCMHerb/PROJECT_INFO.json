@@ -1,0 +1,40 @@
+{
+  "num": 7,
+  "folder": "07_TCMHerb",
+  "app_name": "TCMHerb",
+  "app_id": "tcm_herb",
+  "title_en": "TCM Prescription & Safety",
+  "title_zh": "中医药方推荐与禁忌核查",
+  "tagline_en": "Recommends classical formulas and automatically checks eighteen incompatibilities.",
+  "tagline_zh": "基于症状推荐经典方剂，并用知识图谱自动核查“十八反”等配伍禁忌。",
+  "port": 47113,
+  "accent": "#166534",
+  "brand": "TC",
+  "domain": "medical",
+  "default_view": "prescription",
+  "summary_en": "A TCM knowledge graph of symptoms, herbs, and formulas. Symptoms map to candidate formulas via Naive Bayes-style scoring; a forward-chaining rule engine checks eighteen incompatibilities and nineteen antagonisms before showing a safe plan.",
+  "summary_zh": "构建症状-药材-方剂知识图谱，用朴素贝叶斯式打分匹配候选方剂，前向推理规则引擎核查“十八反、十九畏”等禁忌后给出安全方案。",
+  "features_en": [
+    "Symptom intake with tongue/pulse options",
+    "Formula recommendation with scores",
+    "Herb interaction knowledge graph",
+    "Eighteen incompatibilities / nineteen antagonisms checks",
+    "Dosage and decoction notes",
+    "Admin formula library"
+  ],
+  "features_zh": [
+    "症状采集（含舌象/脉象）",
+    "带分数的方剂推荐",
+    "药材相互作用知识图谱",
+    "十八反/十九畏核查",
+    "剂量与煎服说明",
+    "管理端方剂库"
+  ],
+  "ai_methods": [
+    "Knowledge Graph",
+    "Predicate logic forward chaining",
+    "Naive Bayes scoring",
+    "Graph shortest path",
+    "Explanation generation"
+  ]
+}

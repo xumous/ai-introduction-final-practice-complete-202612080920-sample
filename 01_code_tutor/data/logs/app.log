@@ -1,0 +1,6 @@
+2026-12-08 00:28:54,270 [INFO] seeded account: admin (admin)
+2026-12-08 00:28:54,326 [INFO] seeded account: student (user)
+2026-12-08 00:28:54,335 [INFO] launching Code Tutor Agent on port 17831 (window=False)
+2026-12-08 00:28:54,336 [INFO] starting Code Tutor Agent v1.0.0
+2026-12-08 00:28:54,701 [INFO] http server serving on 0.0.0.0:17831
+2026-12-08 00:28:54,745 [INFO] ready at http://127.0.0.1:17831/ (LAN: http://10.133.87.111:17831/)

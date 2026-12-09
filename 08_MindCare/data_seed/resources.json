@@ -1,0 +1,324 @@
+{
+  "version": 1,
+  "meta": {
+    "dataset": "demo_local",
+    "verified": false,
+    "title": {
+      "en": "Demo resource directory",
+      "zh": "演示版资源目录"
+    },
+    "note": {
+      "en": "These numbers are a locally bundled demo dataset for a university project. Hotline numbers and opening hours can change. Verify them with your local health authority before relying on them in a real emergency.",
+      "zh": "这些号码是随程序本地打包的演示数据集，仅用于课程项目。热线号码与开放时间可能变化；在真实紧急情况下，请先向当地卫生部门核实。"
+    }
+  },
+  "disclaimer": {
+    "en": "MindCare is not a hospital, a crisis service, or a substitute for a licensed professional. If you are in immediate danger, call your local emergency number now.",
+    "zh": "MindCare 不是医院、不是危机干预机构，也不能替代有资质的专业人员。如果你正处于立即危险中，请马上拨打当地急救电话。"
+  },
+  "privacy": {
+    "title": {
+      "en": "Privacy and your data",
+      "zh": "隐私与你的数据"
+    },
+    "points": [
+      {
+        "en": "All conversations, mood entries and alerts are stored only in the local SQLite database next to this application. Nothing is uploaded.",
+        "zh": "所有对话、心情记录与告警只保存在本程序旁边的本地 SQLite 数据库中，不会上传到任何服务器。"
+      },
+      {
+        "en": "Administrators can see crisis alerts in the safety overview so that a human can follow up. Ordinary chat history stays owned by your account.",
+        "zh": "管理员可以在安全总览中看到危机告警，以便由真人跟进；普通聊天记录仍只属于你的账号。"
+      },
+      {
+        "en": "You can delete every MindCare record created by your account at any time from this page. Deletion is immediate and cannot be undone.",
+        "zh": "你可以随时在本页删除自己账号创建的全部 MindCare 记录。删除立即生效，且无法恢复。"
+      },
+      {
+        "en": "This is a teaching prototype. Do not enter identifying information about other people, medical record numbers, or anything you would not want on a shared computer.",
+        "zh": "这是教学原型。请不要输入他人的身份信息、病历号，或任何你不希望留在共用电脑上的内容。"
+      }
+    ]
+  },
+  "emergency": [
+    {
+      "id": "em_cn_120",
+      "region": {
+        "en": "Mainland China",
+        "zh": "中国大陆"
+      },
+      "name": {
+        "en": "Medical emergency",
+        "zh": "医疗急救"
+      },
+      "number": "120",
+      "demo": true
+    },
+    {
+      "id": "em_cn_110",
+      "region": {
+        "en": "Mainland China",
+        "zh": "中国大陆"
+      },
+      "name": {
+        "en": "Police",
+        "zh": "报警"
+      },
+      "number": "110",
+      "demo": true
+    },
+    {
+      "id": "em_us_911",
+      "region": {
+        "en": "United States",
+        "zh": "美国"
+      },
+      "name": {
+        "en": "Emergency services",
+        "zh": "紧急服务"
+      },
+      "number": "911",
+      "demo": true
+    },
+    {
+      "id": "em_uk_999",
+      "region": {
+        "en": "United Kingdom",
+        "zh": "英国"
+      },
+      "name": {
+        "en": "Emergency services",
+        "zh": "紧急服务"
+      },
+      "number": "999",
+      "demo": true
+    }
+  ],
+  "hotlines": [
+    {
+      "id": "cn_12356",
+      "region": {
+        "en": "Mainland China",
+        "zh": "中国大陆"
+      },
+      "name": {
+        "en": "National mental health hotline",
+        "zh": "全国心理援助热线"
+      },
+      "number": "12356",
+      "hours": {
+        "en": "24/7 (rollout may vary by province)",
+        "zh": "24 小时（各省开通进度可能不同）"
+      },
+      "note": {
+        "en": "Demo entry. Confirm local coverage before use.",
+        "zh": "演示条目，使用前请确认本地是否已开通。"
+      },
+      "demo": true
+    },
+    {
+      "id": "cn_beijing_hope",
+      "region": {
+        "en": "Beijing, China",
+        "zh": "中国北京"
+      },
+      "name": {
+        "en": "Beijing Suicide Research and Prevention Center",
+        "zh": "北京心理危机研究与干预中心"
+      },
+      "number": "010-82951332",
+      "hours": {
+        "en": "24/7 (demo entry)",
+        "zh": "24 小时（演示条目）"
+      },
+      "note": {
+        "en": "Demo entry. Verify before use.",
+        "zh": "演示条目，使用前请核实。"
+      },
+      "demo": true
+    },
+    {
+      "id": "cn_shanghai_12320",
+      "region": {
+        "en": "Shanghai, China",
+        "zh": "中国上海"
+      },
+      "name": {
+        "en": "Shanghai psychological assistance hotline",
+        "zh": "上海心理援助热线"
+      },
+      "number": "021-12320-5",
+      "hours": {
+        "en": "24/7 (demo entry)",
+        "zh": "24 小时（演示条目）"
+      },
+      "note": {
+        "en": "Demo entry. Verify before use.",
+        "zh": "演示条目，使用前请核实。"
+      },
+      "demo": true
+    },
+    {
+      "id": "cn_hope24",
+      "region": {
+        "en": "Mainland China",
+        "zh": "中国大陆"
+      },
+      "name": {
+        "en": "Hope24 suicide intervention hotline",
+        "zh": "希望 24 热线"
+      },
+      "number": "400-161-9995",
+      "hours": {
+        "en": "24/7 (demo entry)",
+        "zh": "24 小时（演示条目）"
+      },
+      "note": {
+        "en": "Demo entry. Verify before use.",
+        "zh": "演示条目，使用前请核实。"
+      },
+      "demo": true
+    },
+    {
+      "id": "us_988",
+      "region": {
+        "en": "United States",
+        "zh": "美国"
+      },
+      "name": {
+        "en": "988 Suicide & Crisis Lifeline",
+        "zh": "988 自杀与危机生命线"
+      },
+      "number": "988",
+      "hours": {
+        "en": "24/7 call or text (demo entry)",
+        "zh": "24 小时电话或短信（演示条目）"
+      },
+      "note": {
+        "en": "Demo entry. Dial or text 988.",
+        "zh": "演示条目，可拨打或发送短信至 988。"
+      },
+      "demo": true
+    },
+    {
+      "id": "us_crisis_text",
+      "region": {
+        "en": "United States",
+        "zh": "美国"
+      },
+      "name": {
+        "en": "Crisis Text Line",
+        "zh": "危机短信热线"
+      },
+      "number": "741741",
+      "hours": {
+        "en": "Text HOME to 741741 (demo entry)",
+        "zh": "发送 HOME 到 741741（演示条目）"
+      },
+      "note": {
+        "en": "Demo entry. SMS keyword is required.",
+        "zh": "演示条目，需要发送指定关键词。"
+      },
+      "demo": true
+    },
+    {
+      "id": "uk_samaritans",
+      "region": {
+        "en": "United Kingdom",
+        "zh": "英国"
+      },
+      "name": {
+        "en": "Samaritans",
+        "zh": "撒玛利亚会"
+      },
+      "number": "116 123",
+      "hours": {
+        "en": "24/7 (demo entry)",
+        "zh": "24 小时（演示条目）"
+      },
+      "note": {
+        "en": "Demo entry. Free to call.",
+        "zh": "演示条目，免费电话。"
+      },
+      "demo": true
+    }
+  ],
+  "self_help": [
+    {
+      "id": "self_sleep",
+      "title": {
+        "en": "Protect a simple sleep routine",
+        "zh": "守住一个简单的睡眠节律"
+      },
+      "body": {
+        "en": "Try to go to bed and wake up at roughly the same time, even on hard days. Dim screens in the last hour and put the phone out of arm's reach.",
+        "zh": "即使在难熬的日子，也尽量在相近的时间上床与起床。睡前一小时调暗屏幕，把手机放到伸手够不到的地方。"
+      }
+    },
+    {
+      "id": "self_body",
+      "title": {
+        "en": "Use your body before your thoughts",
+        "zh": "先用身体，再用想法"
+      },
+      "body": {
+        "en": "A slow walk, stretching, or a warm shower can lower arousal enough for your thinking brain to come back online.",
+        "zh": "慢慢走一走、拉伸或洗个热水澡，可以降低身体唤醒水平，让理性思考重新上线。"
+      }
+    },
+    {
+      "id": "self_reach",
+      "title": {
+        "en": "Tell one safe person",
+        "zh": "告诉一个让你安全的人"
+      },
+      "body": {
+        "en": "You do not need a perfect speech. A single sentence such as \"I am not okay today and I do not want to be alone\" is enough.",
+        "zh": "你不需要一段完美的表达。一句“我今天不太好，不想一个人待着”就够了。"
+      }
+    },
+    {
+      "id": "self_tasks",
+      "title": {
+        "en": "Shrink the next task",
+        "zh": "把下一件事缩小"
+      },
+      "body": {
+        "en": "When everything feels urgent, pick one task that can be finished in ten minutes. Completion, not perfection, is the goal.",
+        "zh": "当所有事情都显得紧急时，选一件十分钟内能完成的小事。目标是完成，而不是完美。"
+      }
+    },
+    {
+      "id": "self_substance",
+      "title": {
+        "en": "Go easy on alcohol and caffeine",
+        "zh": "减少酒精与咖啡因"
+      },
+      "body": {
+        "en": "Both can intensify anxiety and disturb sleep. If you use them to cope, try replacing one serving with water or a warm drink.",
+        "zh": "酒精和咖啡因都可能加重焦虑、干扰睡眠。如果你用它们来应对情绪，试着把其中一次换成水或温热饮品。"
+      }
+    },
+    {
+      "id": "self_professional",
+      "title": {
+        "en": "Make the professional contact concrete",
+        "zh": "把求助变成具体动作"
+      },
+      "body": {
+        "en": "Find the campus counseling center's address and opening hours, then write down the exact time you will contact them. A concrete plan beats a vague intention.",
+        "zh": "找到学校心理中心的地址与开放时间，然后写下你准备联系他们的具体时间。具体计划比模糊的打算更有用。"
+      }
+    }
+  ],
+  "campus": [
+    {
+      "en": "Most universities offer free, confidential counseling. You can usually book by phone, email, or a walk-in appointment.",
+      "zh": "多数高校提供免费且保密的心理咨询，通常可以通过电话、邮件或直接前往预约。"
+    },
+    {
+      "en": "If you are worried about a friend, ask directly and stay with them while they contact help. Do not promise to keep a crisis secret.",
+      "zh": "如果你担心朋友，请直接询问，并陪对方面对求助过程。不要承诺为危机保密。"
+    }
+  ]
+}

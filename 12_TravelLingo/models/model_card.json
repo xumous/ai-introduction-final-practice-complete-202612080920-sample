@@ -1,0 +1,170 @@
+{
+  "app": "TravelLingo",
+  "created_at": "2026-12-07T18:39:31Z",
+  "training_seconds": 48.25,
+  "phrases": 64,
+  "scenarios": [
+    {
+      "id": "ordering",
+      "label": {
+        "en": "Ordering food",
+        "zh": "点餐"
+      },
+      "count": 18
+    },
+    {
+      "id": "directions",
+      "label": {
+        "en": "Asking directions",
+        "zh": "问路"
+      },
+      "count": 16
+    },
+    {
+      "id": "shopping",
+      "label": {
+        "en": "Shopping",
+        "zh": "购物"
+      },
+      "count": 15
+    },
+    {
+      "id": "emergency",
+      "label": {
+        "en": "Emergencies",
+        "zh": "紧急求助"
+      },
+      "count": 15
+    }
+  ],
+  "translation": {
+    "method": "phrase table + character/word n-gram fluency scoring + rule-based composition",
+    "lookup_accuracy": 1.0,
+    "lookup_correct": 128,
+    "lookup_total": 128,
+    "variant_accuracy": 0.9824,
+    "variant_correct": 390,
+    "variant_total": 397,
+    "latency_ms": 3.92
+  },
+  "language_models": {
+    "en": {
+      "order": 3,
+      "tokenizer": "word",
+      "smoothing": "absolute discounting + interpolation",
+      "discount": 0.75,
+      "alpha": 0.2,
+      "train_perplexity": 3.335,
+      "test_perplexity": 40.428,
+      "train_sentences": 117,
+      "test_sentences": 24
+    },
+    "zh": {
+      "order": 3,
+      "tokenizer": "char",
+      "smoothing": "absolute discounting + interpolation",
+      "discount": 0.75,
+      "alpha": 0.2,
+      "train_perplexity": 2.502,
+      "test_perplexity": 26.769,
+      "train_sentences": 110,
+      "test_sentences": 22
+    }
+  },
+  "intent": {
+    "cv_folds": 5,
+    "cv_accuracy": 0.9058,
+    "nb_only_cv_accuracy": 0.4923,
+    "fold_accuracies": [
+      0.8846,
+      0.8846,
+      1.0,
+      0.8846,
+      0.875
+    ],
+    "per_class": {
+      "ordering": {
+        "total": 36,
+        "correct": 32,
+        "recall": 0.8889
+      },
+      "directions": {
+        "total": 32,
+        "correct": 28,
+        "recall": 0.875
+      },
+      "shopping": {
+        "total": 30,
+        "correct": 28,
+        "recall": 0.9333
+      },
+      "emergency": {
+        "total": 30,
+        "correct": 28,
+        "recall": 0.9333
+      }
+    },
+    "confusion": {
+      "ordering": {
+        "ordering": 32,
+        "directions": 1,
+        "shopping": 3,
+        "emergency": 0
+      },
+      "directions": {
+        "ordering": 0,
+        "directions": 28,
+        "shopping": 2,
+        "emergency": 2
+      },
+      "shopping": {
+        "ordering": 2,
+        "directions": 0,
+        "shopping": 28,
+        "emergency": 0
+      },
+      "emergency": {
+        "ordering": 1,
+        "directions": 1,
+        "shopping": 0,
+        "emergency": 28
+      }
+    },
+    "train_docs": 128,
+    "evaluation": "5-fold cross validation grouped by phrase id; prediction = naive Bayes log-likelihood + 5.0 * scenario keyword hits"
+  },
+  "asr": {
+    "protocol": "closed-set synthetic benchmark: templates use two speeds, tests use two unseen speeds, unseen pitch and added noise; this is NOT real-microphone accuracy",
+    "test_variants": [
+      {
+        "speed": 0.78,
+        "pitch": 0.94,
+        "noise": 0.0035
+      },
+      {
+        "speed": 1.18,
+        "pitch": 1.07,
+        "noise": 0.0035
+      }
+    ],
+    "total": 128,
+    "top1_accuracy": 1.0,
+    "top3_accuracy": 1.0,
+    "mean_distance_correct": 1.0296,
+    "mean_distance_wrong": 2.1998,
+    "separation_ratio": 2.1366,
+    "separation_definition": "mean distance of the nearest wrong phrase / mean distance of the correct phrase; > 1 means the correct template is closer on average",
+    "phrases_with_both_tests_correct": 64
+  },
+  "asr_templates": {
+    "count": 128,
+    "max_len": 228,
+    "dim": 26
+  },
+  "limitations": [
+    "ASR is closed-set phrase template matching over the curated Chinese phrases in this project; it is not a general speech recognizer.",
+    "Only PCM WAV is decoded offline with Python's wave module; MP3/AAC are rejected with a clear message.",
+    "Speech synthesis uses the browser SpeechSynthesis API; available voices depend on the operating system.",
+    "Text translation is phrase-table driven; free-form sentences outside the curated table are reported as out of domain."
+  ]
+}

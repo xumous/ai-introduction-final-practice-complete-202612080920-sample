@@ -1,0 +1,40 @@
+{
+  "num": 5,
+  "folder": "05_LabGrader",
+  "app_name": "LabGrader",
+  "app_id": "lab_grader",
+  "title_en": "Lab Report Grader",
+  "title_zh": "智能实验报告批改系统",
+  "tagline_en": "Combines static code analysis with semantic understanding to grade lab reports.",
+  "tagline_zh": "结合代码静态分析与语义理解，自动评分并给出个性化改进建议。",
+  "port": 47109,
+  "accent": "#4338CA",
+  "brand": "LG",
+  "domain": "education",
+  "default_view": "grader",
+  "summary_en": "Submit a report plus code. The system runs AST-based checks, computes rubric feature scores, predicts a grade with a trained regressor, and generates specific, polite improvement advice with evidence.",
+  "summary_zh": "提交实验报告与代码，系统执行 AST 静态检查、计算评分维度特征，用训练好的回归模型预测成绩，并生成有依据的个性化改进建议。",
+  "features_en": [
+    "Code AST checks and lint-style findings",
+    "Rubric feature extraction",
+    "Grade prediction with confidence",
+    "Personalized feedback generator",
+    "Batch grading for teachers",
+    "Grade distribution dashboard"
+  ],
+  "features_zh": [
+    "代码 AST 检查与规范问题",
+    "评分维度特征提取",
+    "带置信度的成绩预测",
+    "个性化反馈生成",
+    "教师批量批改",
+    "成绩分布仪表盘"
+  ],
+  "ai_methods": [
+    "Static AST analysis",
+    "Ridge Regression",
+    "LSA text similarity",
+    "Decision Tree rubric routing",
+    "AdaBoost ensemble for weak signals"
+  ]
+}

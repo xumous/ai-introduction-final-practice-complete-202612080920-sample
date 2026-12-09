@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "note_en": "Lifestyle suggestions are general wellness information. They do not treat any condition and do not replace advice from your clinician.",
+  "note_zh": "生活方式建议属于一般健康信息，不治疗任何疾病，也不能替代医生的建议。",
+  "bands": {
+    "low": {
+      "title_en": "Low estimated risk band",
+      "title_zh": "低风险区间",
+      "items_en": [
+        "Keep a copy of the original images and this report so future scans can be compared.",
+        "Do not start or stop any medication based on this app; follow the plan your clinician gave you.",
+        "Maintain regular sleep, balanced meals and moderate activity that suits your health."
+      ],
+      "items_zh": [
+        "保留原始影像与本报告，方便以后对比复查。",
+        "不要根据本应用自行开始或停止任何药物，请遵循医生给出的方案。",
+        "保持规律睡眠、均衡饮食和适合自身状况的适度运动。"
+      ]
+    },
+    "moderate": {
+      "title_en": "Moderate estimated risk band",
+      "title_zh": "中风险区间",
+      "items_en": [
+        "Book a non-urgent appointment to review the flagged indicators with a clinician.",
+        "Write down new symptoms such as pain, fever, breathlessness or weight loss and report them.",
+        "Avoid smoking and second-hand smoke, and keep any existing follow-up imaging appointment."
+      ],
+      "items_zh": [
+        "预约一次非急诊门诊，请医生复核被标记的指标。",
+        "记录新出现的症状，例如疼痛、发热、气短或体重下降，并告知医生。",
+        "避免吸烟与二手烟，并按时完成已有的影像复查。"
+      ]
+    },
+    "high": {
+      "title_en": "High estimated risk band",
+      "title_zh": "高风险区间",
+      "items_en": [
+        "Contact a clinician promptly today to discuss the red flags listed in this analysis.",
+        "If you have severe pain, breathlessness, fever, confusion or fainting, seek emergency care immediately.",
+        "Bring the original images and this report to the appointment; do not wait for new symptoms to worsen."
+      ],
+      "items_zh": [
+        "今天尽快联系医生，讨论本分析中列出的危急红标。",
+        "如果出现剧烈疼痛、气短、发热、意识模糊或晕厥，请立即急诊就医。",
+        "就诊时携带原始影像与本报告；不要等到症状加重才处理。"
+      ]
+    },
+    "unknown": {
+      "title_en": "Insufficient data",
+      "title_zh": "数据不足",
+      "items_en": [
+        "Paste or correct the report text so the app can find at least one indicator.",
+        "If the image layout is unreadable, type the key measurements manually from the original report.",
+        "Do not guess values; an empty or invented number would make the explanation unsafe."
+      ],
+      "items_zh": [
+        "请粘贴或修正报告文本，让应用至少能识别一项指标。",
+        "如果图片版式无法识别，请从原报告手动输入关键测量值。",
+        "不要猜测数值；空白或编造的数值会让解释变得不安全。"
+      ]
+    }
+  },
+  "general_en": [
+    "Keep all original images and reports; comparisons over time are more informative than a single scan.",
+    "Ask your clinician what the impression means for your personal history and risk factors.",
+    "Use this app as a reading aid and question list, never as a substitute for professional care."
+  ],
+  "general_zh": [
+    "保留所有原始影像与报告；随时间对比比单次扫描更有信息量。",
+    "请医生结合你的病史与危险因素解释印象部分的含义。",
+    "把本应用当作阅读辅助与提问清单，绝不能替代专业医疗。"
+  ]
+}

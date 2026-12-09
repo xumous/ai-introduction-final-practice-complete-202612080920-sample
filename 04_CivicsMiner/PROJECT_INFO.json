@@ -1,0 +1,40 @@
+{
+  "num": 4,
+  "folder": "04_CivicsMiner",
+  "app_name": "CivicsMiner",
+  "app_id": "civics_miner",
+  "title_en": "Civic Value Miner",
+  "title_zh": "课堂思政内容挖掘工具",
+  "tagline_en": "Mines computing history for people and events that carry a civic lesson.",
+  "tagline_zh": "从计算机发展史文档中挖掘关键人物与事件，生成“科技报国”教学案例。",
+  "port": 47107,
+  "accent": "#9A3412",
+  "brand": "CM",
+  "domain": "education",
+  "default_view": "miner",
+  "summary_en": "Upload a history document. Gazetteer-based NER extracts scientists and milestones, a rule engine links them into civic themes, and a case generator produces a ready-to-teach narrative with discussion questions.",
+  "summary_zh": "上传计算机发展史文档，基于词表的命名实体识别提取科学家与里程碑事件，规则引擎关联“科技报国”主题，自动生成可直接授课的教学案例与讨论题。",
+  "features_en": [
+    "Document ingestion and cleaning",
+    "Person/event/org entity extraction",
+    "Civic theme linking",
+    "Case narrative generation",
+    "Timeline visualization",
+    "Export teaching case"
+  ],
+  "features_zh": [
+    "文档导入与清洗",
+    "人物/事件/机构实体抽取",
+    "思政主题关联",
+    "教学案例叙事生成",
+    "时间线可视化",
+    "教学案例导出"
+  ],
+  "ai_methods": [
+    "Gazetteer NER with longest matching",
+    "TF-IDF keyword extraction",
+    "Rule-based event extraction",
+    "TextRank summarization",
+    "Sentiment/attitude analysis"
+  ]
+}

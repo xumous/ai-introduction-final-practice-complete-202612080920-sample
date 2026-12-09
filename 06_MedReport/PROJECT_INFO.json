@@ -1,0 +1,40 @@
+{
+  "num": 6,
+  "folder": "06_MedReport",
+  "app_name": "MedReport",
+  "app_id": "med_report",
+  "title_en": "Medical Report Interpreter",
+  "title_zh": "医疗报告解读助手",
+  "tagline_en": "Explains CT report indicators in plain language, with a strict no-diagnosis boundary.",
+  "tagline_zh": "用通俗语言解释 CT 报告关键指标与风险，并严守“仅供参考”的防幻觉边界。",
+  "port": 47111,
+  "accent": "#0E7490",
+  "brand": "MR",
+  "domain": "medical",
+  "default_view": "interpreter",
+  "summary_en": "Upload a report image or paste text. A small CNN reads the layout, a rule/lexicon parser extracts indicators, logistic regression estimates risk bands, and a guarded generator explains results with disclaimers and lifestyle advice.",
+  "summary_zh": "上传报告图片或粘贴文本：小型 CNN 识别版式，规则与词典解析关键指标，逻辑回归估计风险等级，受约束的生成器给出通俗解释、生活建议与免责声明。",
+  "features_en": [
+    "Image/text report input",
+    "Indicator extraction with units and ranges",
+    "Risk band estimation",
+    "Plain-language explanation",
+    "Hallucination guard and disclaimer",
+    "History and print-friendly view"
+  ],
+  "features_zh": [
+    "图片/文本报告输入",
+    "指标提取（数值、单位、参考范围）",
+    "风险等级估计",
+    "通俗语言解释",
+    "防幻觉约束与免责声明",
+    "历史记录与打印视图"
+  ],
+  "ai_methods": [
+    "CNN (layout/character recognition)",
+    "Logistic Regression risk model",
+    "Rule-based information extraction",
+    "Causal model for risk factors",
+    "Constrained text generation"
+  ]
+}

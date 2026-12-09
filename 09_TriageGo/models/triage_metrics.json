@@ -1,0 +1,433 @@
+{
+  "name": "triage-mlp",
+  "model_type": "MLP (2 hidden layers, ReLU, softmax)",
+  "algorithm": "TF-IDF text features + structured age/severity/duration features -> MLP",
+  "preprocessing": "TF-IDF rows are L2-normalized; structured one-hot features are scaled by 2.0; no per-column standardization (sparse columns would explode z-scores).",
+  "hidden": [
+    64,
+    32
+  ],
+  "epochs": 180,
+  "learning_rate": 0.08,
+  "l2": 0.0001,
+  "batch_size": 32,
+  "seed": 42,
+  "labels": [
+    "internal",
+    "surgery",
+    "neurology",
+    "cardiology",
+    "respiratory",
+    "gastroenterology",
+    "pediatrics",
+    "dermatology",
+    "orthopedics",
+    "ent",
+    "ophthalmology",
+    "emergency"
+  ],
+  "label_names_zh": {
+    "internal": "内科",
+    "surgery": "外科",
+    "neurology": "神经内科",
+    "cardiology": "心内科",
+    "respiratory": "呼吸科",
+    "gastroenterology": "消化科",
+    "pediatrics": "儿科",
+    "dermatology": "皮肤科",
+    "orthopedics": "骨科",
+    "ent": "耳鼻喉科",
+    "ophthalmology": "眼科",
+    "emergency": "急诊"
+  },
+  "label_names_en": {
+    "internal": "General Internal Medicine",
+    "surgery": "General Surgery",
+    "neurology": "Neurology",
+    "cardiology": "Cardiology",
+    "respiratory": "Respiratory Medicine",
+    "gastroenterology": "Gastroenterology",
+    "pediatrics": "Pediatrics",
+    "dermatology": "Dermatology",
+    "orthopedics": "Orthopedics",
+    "ent": "Ear, Nose and Throat",
+    "ophthalmology": "Ophthalmology",
+    "emergency": "Emergency Department"
+  },
+  "vocab_size": 937,
+  "structured_features": 10,
+  "input_dim": 947,
+  "samples": 1920,
+  "train_samples": 1536,
+  "test_samples": 384,
+  "train_accuracy": 1.0,
+  "test_accuracy": 0.9531,
+  "macro_f1": 0.9539,
+  "logreg_test_accuracy": 0.7005,
+  "realistic_sample_accuracy": 1.0,
+  "realistic_samples": [
+    {
+      "key": "cough_fever",
+      "expected": "respiratory",
+      "predicted": "respiratory",
+      "hit": true,
+      "top_probability": 0.9948
+    },
+    {
+      "key": "stomach_pain",
+      "expected": "gastroenterology",
+      "predicted": "gastroenterology",
+      "hit": true,
+      "top_probability": 1.0
+    },
+    {
+      "key": "child_fever",
+      "expected": "pediatrics",
+      "predicted": "pediatrics",
+      "hit": true,
+      "top_probability": 0.9994
+    },
+    {
+      "key": "rash_itch",
+      "expected": "dermatology",
+      "predicted": "dermatology",
+      "hit": true,
+      "top_probability": 0.9929
+    },
+    {
+      "key": "back_pain",
+      "expected": "orthopedics",
+      "predicted": "orthopedics",
+      "hit": true,
+      "top_probability": 0.9996
+    },
+    {
+      "key": "headache_dizzy",
+      "expected": "neurology",
+      "predicted": "neurology",
+      "hit": true,
+      "top_probability": 0.9999
+    },
+    {
+      "key": "chest_pain_emergency",
+      "expected": "emergency",
+      "predicted": "emergency",
+      "hit": true,
+      "top_probability": 1.0
+    }
+  ],
+  "realistic_sample_accuracy_en": 1.0,
+  "realistic_samples_en": [
+    {
+      "key": "cough_fever",
+      "expected": "respiratory",
+      "predicted": "respiratory",
+      "hit": true,
+      "top_probability": 0.9976
+    },
+    {
+      "key": "stomach_pain",
+      "expected": "gastroenterology",
+      "predicted": "gastroenterology",
+      "hit": true,
+      "top_probability": 1.0
+    },
+    {
+      "key": "child_fever",
+      "expected": "pediatrics",
+      "predicted": "pediatrics",
+      "hit": true,
+      "top_probability": 0.9996
+    },
+    {
+      "key": "rash_itch",
+      "expected": "dermatology",
+      "predicted": "dermatology",
+      "hit": true,
+      "top_probability": 0.9987
+    },
+    {
+      "key": "back_pain",
+      "expected": "orthopedics",
+      "predicted": "orthopedics",
+      "hit": true,
+      "top_probability": 0.9999
+    },
+    {
+      "key": "headache_dizzy",
+      "expected": "neurology",
+      "predicted": "neurology",
+      "hit": true,
+      "top_probability": 0.9994
+    },
+    {
+      "key": "chest_pain_emergency",
+      "expected": "emergency",
+      "predicted": "emergency",
+      "hit": true,
+      "top_probability": 0.9871
+    }
+  ],
+  "per_class": {
+    "internal": {
+      "precision": 0.9355,
+      "recall": 0.9062,
+      "f1": 0.9206,
+      "support": 32
+    },
+    "surgery": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 32
+    },
+    "neurology": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 32
+    },
+    "cardiology": {
+      "precision": 0.9697,
+      "recall": 1.0,
+      "f1": 0.9846,
+      "support": 32
+    },
+    "respiratory": {
+      "precision": 0.8485,
+      "recall": 0.875,
+      "f1": 0.8615,
+      "support": 32
+    },
+    "gastroenterology": {
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333,
+      "support": 32
+    },
+    "pediatrics": {
+      "precision": 0.75,
+      "recall": 0.8438,
+      "f1": 0.7941,
+      "support": 32
+    },
+    "dermatology": {
+      "precision": 0.9697,
+      "recall": 1.0,
+      "f1": 0.9846,
+      "support": 32
+    },
+    "orthopedics": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 32
+    },
+    "ent": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 32
+    },
+    "ophthalmology": {
+      "precision": 1.0,
+      "recall": 0.9688,
+      "f1": 0.9841,
+      "support": 32
+    },
+    "emergency": {
+      "precision": 1.0,
+      "recall": 0.9688,
+      "f1": 0.9841,
+      "support": 32
+    }
+  },
+  "confusion_matrix": [
+    [
+      29,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      28,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      28,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      27,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      31,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      31
+    ]
+  ],
+  "confusion_labels": [
+    "internal",
+    "surgery",
+    "neurology",
+    "cardiology",
+    "respiratory",
+    "gastroenterology",
+    "pediatrics",
+    "dermatology",
+    "orthopedics",
+    "ent",
+    "ophthalmology",
+    "emergency"
+  ],
+  "final_loss": 0.0016,
+  "training_seconds": 8.34,
+  "dataset": "synthetic bilingual symptom utterances generated from department symptom templates",
+  "disclaimer": "Teaching prototype; metrics are measured on synthetic held-out data, not on real patients."
+}

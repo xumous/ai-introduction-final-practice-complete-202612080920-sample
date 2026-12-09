@@ -1,0 +1,77 @@
+{
+  "version": "1.0",
+  "note_en": "Synthetic teaching reports written for this demo. Names, dates and values are fictional and must not be treated as medical advice.",
+  "note_zh": "本文件是教学演示用的合成报告，姓名、日期与数值均为虚构，不能作为医疗建议。",
+  "samples": [
+    {
+      "key": "chest_low",
+      "report_type": "chest_ct",
+      "label_en": "Chest CT - small stable nodule (low)",
+      "label_zh": "胸部 CT - 小结节稳定（低风险）",
+      "text_en": "CT CHEST WITHOUT CONTRAST\nIndication: chronic dry cough, routine follow-up.\nTechnique: 1.25 mm axial slices, lung and mediastinal windows.\nFindings:\nLargest pulmonary nodule: 4.0 mm (reference 0-8 mm), right upper lobe, smooth margin.\nNodule count: 1.\nPleural effusion: 0 mm.\nLargest mediastinal lymph node short axis: 7 mm.\nAortic diameter: 33 mm.\nCoronary calcium score: 35.\nC-Reactive Protein: 3.2 mg/L.\nImpression: One small stable pulmonary nodule, no pleural effusion, no enlarged lymph nodes.",
+      "text_zh": "胸部 CT 平扫（无对比剂）\n检查原因：慢性干咳，常规随访。\n检查技术：1.25 mm 轴位薄层，肺窗与纵隔窗。\n影像所见：\n最大肺结节直径 4.0 mm（参考范围 0-8 mm），位于右肺上叶，边缘光滑。\n结节数量 1 个。\n胸腔积液深度 0 mm。\n纵隔淋巴结最大短径 7 mm。\n主动脉直径 33 mm。\n冠脉钙化积分 35。\nC 反应蛋白 3.2 mg/L。\n印象：右肺上叶一枚小结节，未见胸腔积液及淋巴结增大。",
+      "explain_en": "This sample has one small nodule, no effusion and normal inflammatory markers, so the rule and model layers both estimate a low risk band. Follow-up is still decided by a clinician.",
+      "explain_zh": "该示例只有一枚小结节，没有胸腔积液，炎症指标正常，因此规则层与模型层都估计为低风险。是否需要随访仍由医生决定。"
+    },
+    {
+      "key": "chest_high",
+      "report_type": "chest_ct",
+      "label_en": "Chest CT - spiculated nodule + effusion (high)",
+      "label_zh": "胸部 CT - 毛刺结节伴积液（高风险）",
+      "text_en": "CT CHEST WITH CONTRAST\nIndication: weight loss and persistent cough in a current smoker.\nFindings:\nLargest pulmonary nodule: 18.5 mm (reference 0-8 mm), spiculated margin, left lower lobe.\nNodule count: 3.\nPleural effusion depth: 22 mm on the left.\nLargest mediastinal lymph node short axis: 16 mm.\nConsolidation: 31 mm in the left lower lobe.\nC-Reactive Protein: 48.0 mg/L.\nImpression: Enlarging spiculated left lower lobe nodule with mediastinal lymphadenopathy and a moderate left pleural effusion. Urgent specialist review advised.",
+      "text_zh": "胸部 CT 增强\n检查原因：吸烟者，体重下降伴持续咳嗽。\n影像所见：\n最大肺结节直径 18.5 mm（参考范围 0-8 mm），左肺下叶，边缘毛刺。\n结节数量 3 个。\n胸腔积液深度 22 mm（左侧）。\n纵隔淋巴结最大短径 16 mm。\n实变影范围 31 mm（左肺下叶）。\nC 反应蛋白 48.0 mg/L。\n印象：左肺下叶毛刺样结节较前增大，伴纵隔淋巴结增大及中等量左侧胸腔积液，建议尽快专科就诊。",
+      "explain_en": "This sample contains several critical red flags: a nodule above 15 mm, an effusion above 20 mm and an enlarged lymph node. The app therefore surfaces a high risk band and a see-a-doctor message first.",
+      "explain_zh": "该示例包含多个危急红标：结节超过 15 毫米、积液超过 20 毫米、淋巴结增大。因此应用会优先显示高风险与尽快就医提示。"
+    },
+    {
+      "key": "abdomen_moderate",
+      "report_type": "abdominal_ct",
+      "label_en": "Abdominal CT - small liver lesion + stone (moderate)",
+      "label_zh": "腹部 CT - 小肝病灶伴结石（中风险）",
+      "text_en": "CT ABDOMEN AND PELVIS WITH CONTRAST\nIndication: right upper quadrant discomfort.\nFindings:\nLiver lesion: 14 mm (reference 0-10 mm), segment VI, well defined.\nKidney stone: 5 mm in the right kidney.\nLargest lymph node short axis: 11 mm.\nAppendix diameter: 5 mm.\nC-Reactive Protein: 12.4 mg/L.\nImpression: Small liver lesion and a 5 mm right renal stone; borderline mesenteric lymph node.",
+      "text_zh": "腹部及盆腔 CT 增强\n检查原因：右上腹不适。\n影像所见：\n肝脏病灶最大径 14 mm（参考范围 0-10 mm），位于肝 VI 段，边界清楚。\n肾结石最大径 5 mm，位于右肾。\n淋巴结最大短径 11 mm。\n阑尾直径 5 mm。\nC 反应蛋白 12.4 mg/L。\n印象：肝内小病灶，右肾 5 mm 结石；肠系膜淋巴结略增大。",
+      "explain_en": "Three findings are slightly outside the teaching ranges but none is a critical red flag, so the estimated band is moderate. The report still needs a clinician to interpret the liver lesion.",
+      "explain_zh": "有三项指标略超出教学参考范围，但没有危急红标，因此估计为中风险。肝脏病灶的性质仍需医生结合影像判断。"
+    },
+    {
+      "key": "abdomen_high",
+      "report_type": "abdominal_ct",
+      "label_en": "Abdominal CT - appendicitis pattern (high)",
+      "label_zh": "腹部 CT - 阑尾炎表现（高风险）",
+      "text_en": "CT ABDOMEN WITH CONTRAST\nIndication: acute right lower quadrant pain and fever.\nFindings:\nAppendix diameter: 12 mm with wall thickening and fat stranding.\nLiver lesion: 32 mm (reference 0-10 mm), segment VII.\nKidney stone: 3 mm, left kidney.\nC-Reactive Protein: 62 mg/L.\nImpression: Findings suspicious for acute appendicitis; surgical review recommended.",
+      "text_zh": "腹部 CT 增强\n检查原因：急性右下腹痛伴发热。\n影像所见：\n阑尾直径 12 mm，伴壁增厚及周围脂肪间隙模糊。\n肝脏病灶最大径 32 mm（参考范围 0-10 mm），位于肝 VII 段。\n肾结石最大径 3 mm，位于左肾。\nC 反应蛋白 62 mg/L。\n印象：表现可疑急性阑尾炎，建议外科会诊。",
+      "explain_en": "The appendix diameter and CRP are both above the critical thresholds, so the rules force a high risk band and an urgent-care message even before the model output is considered.",
+      "explain_zh": "阑尾直径与 CRP 都超过危急阈值，因此规则层会在模型结果之前直接给出高风险与尽快就医提示。"
+    },
+    {
+      "key": "head_incidental",
+      "report_type": "head_ct",
+      "label_en": "Head CT - incidental bone and calcium findings (moderate)",
+      "label_zh": "头颅 CT - 偶然发现的骨密度与钙化（中风险）",
+      "text_en": "CT HEAD WITHOUT CONTRAST\nIndication: transient dizziness.\nFindings:\nNo acute intracranial hemorrhage or mass effect.\nBone density T-score: -2.6 (reference above -1.0) at the calvarium.\nCoronary calcium score: 210 (incidental).\nC-Reactive Protein: 4.0 mg/L.\nImpression: No acute intracranial abnormality; low bone mass on opportunistic measurement and moderate coronary calcification.",
+      "text_zh": "头颅 CT 平扫（无对比剂）\n检查原因：短暂头晕。\n影像所见：\n未见急性颅内出血或占位效应。\n骨密度 T 值 -2.6（参考范围高于 -1.0，颅骨机会性测量）。\n冠脉钙化积分 210（偶然发现）。\nC 反应蛋白 4.0 mg/L。\n印象：未见急性颅内异常；机会性测量提示骨量减低，冠脉钙化为中等程度。",
+      "explain_en": "The head scan itself is normal, but two incidental measurements are abnormal. The app reports them separately and marks the overall band moderate, not a brain diagnosis.",
+      "explain_zh": "头颅扫描本身未见异常，但两项偶然测量结果异常。应用会分别说明，并把总体风险标为中风险，而不是给出脑部诊断。"
+    },
+    {
+      "key": "chest_moderate",
+      "report_type": "chest_ct",
+      "label_en": "Chest CT - stable nodule + small effusion (moderate)",
+      "label_zh": "胸部 CT - 结节稳定伴少量积液（中风险）",
+      "text_en": "CT CHEST WITHOUT CONTRAST\nIndication: follow-up of a known pulmonary nodule.\nFindings:\nLargest pulmonary nodule: 7.0 mm (reference 0-8 mm), unchanged.\nNodule count: 2.\nPleural effusion: 8 mm on the right.\nLargest mediastinal lymph node short axis: 9 mm.\nAortic diameter: 41 mm.\nC-Reactive Protein: 8.0 mg/L.\nImpression: Stable 7 mm nodule, small right pleural effusion, mildly dilated ascending aorta.",
+      "text_zh": "胸部 CT 平扫（无对比剂）\n检查原因：已知肺结节复查。\n影像所见：\n最大肺结节直径 7.0 mm（参考范围 0-8 mm），较前无变化。\n结节数量 2 个。\n胸腔积液深度 8 mm（右侧）。\n纵隔淋巴结最大短径 9 mm。\n主动脉直径 41 mm。\nC 反应蛋白 8.0 mg/L。\n印象：7 mm 结节稳定，右侧少量胸腔积液，升主动脉轻度增宽。",
+      "explain_en": "The nodule is stable but three measurements sit just outside the teaching ranges, so the band is moderate. Stable size is reassuring but does not replace clinical follow-up.",
+      "explain_zh": "结节稳定，但有三项测量略超出教学参考范围，因此为中风险。大小稳定是好现象，但不能替代医生的随访判断。"
+    },
+    {
+      "key": "chest_infection",
+      "report_type": "chest_ct",
+      "label_en": "Chest CT - consolidation with high CRP (high)",
+      "label_zh": "胸部 CT - 实变伴 CRP 升高（高风险）",
+      "text_en": "CT CHEST WITHOUT CONTRAST\nIndication: fever and productive cough.\nFindings:\nConsolidation: 26 mm (reference 0-20 mm) in the right middle lobe.\nPleural effusion depth: 13 mm on the right.\nLargest mediastinal lymph node short axis: 12 mm.\nC-Reactive Protein: 86 mg/L.\nImpression: Right middle lobe consolidation with a small parapneumonic effusion; repeat imaging after treatment.",
+      "text_zh": "胸部 CT 平扫（无对比剂）\n检查原因：发热伴咳痰。\n影像所见：\n实变影范围 26 mm（参考范围 0-20 mm），位于右肺中叶。\n胸腔积液深度 13 mm（右侧）。\n纵隔淋巴结最大短径 12 mm。\nC 反应蛋白 86 mg/L。\n印象：右肺中叶实变伴少量旁肺炎性积液，建议治疗后复查影像。",
+      "explain_en": "CRP is above the critical threshold and the consolidation is larger than the teaching range, so the app recommends prompt medical review. This is an inflammation pattern, not a diagnosis.",
+      "explain_zh": "CRP 超过危急阈值，实变范围也超出教学参考范围，因此应用建议尽快就医。这属于炎症表现，并不是诊断。"
+    }
+  ]
+}

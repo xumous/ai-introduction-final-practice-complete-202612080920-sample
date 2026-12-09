@@ -1,0 +1,293 @@
+{
+  "red_flags": [
+    {
+      "id": "chest_pain",
+      "severity": "critical",
+      "label_en": "Chest pain with sweating, shortness of breath or pain spreading to the arm",
+      "label_zh": "胸痛伴出汗、气短或疼痛放射到手臂",
+      "any": [],
+      "all": [
+        [
+          "胸痛",
+          "胸口痛",
+          "心前区痛",
+          "胸口压榨",
+          "chest pain",
+          "chest pressure"
+        ],
+        [
+          "出汗",
+          "冷汗",
+          "气短",
+          "呼吸困难",
+          "放射",
+          "左臂",
+          "sweating",
+          "short of breath",
+          "radiating",
+          "left arm"
+        ]
+      ],
+      "advice_en": "Call emergency services now (120 in China). Do not drive yourself. Chew aspirin only if a clinician or emergency dispatcher tells you to.",
+      "advice_zh": "立即拨打急救电话（中国 120），不要自行驾车。仅在急救调度或医生指示下嚼服阿司匹林。",
+      "department": "emergency"
+    },
+    {
+      "id": "stroke_signs",
+      "severity": "critical",
+      "label_en": "Signs of stroke: face drooping, one-sided weakness or slurred speech",
+      "label_zh": "中风征象：口角歪斜、一侧肢体无力或说话不清",
+      "any": [
+        "口角歪斜",
+        "半身不遂",
+        "一侧无力",
+        "说话不清",
+        "言语不清",
+        "face droop",
+        "slurred speech",
+        "one side weak",
+        "facial droop"
+      ],
+      "all": [],
+      "advice_en": "This is a time-critical emergency. Note the time symptoms began and call emergency services immediately.",
+      "advice_zh": "这是争分夺秒的急症。记录症状开始时间，并立即拨打急救电话。",
+      "department": "emergency"
+    },
+    {
+      "id": "severe_bleeding",
+      "severity": "critical",
+      "label_en": "Heavy or uncontrolled bleeding, vomiting blood or coughing blood",
+      "label_zh": "大出血、血流不止、呕血或咯血",
+      "any": [
+        "大出血",
+        "大量出血",
+        "血流不止",
+        "血止不住",
+        "呕血",
+        "咯血",
+        "便血",
+        "heavy bleeding",
+        "bleeding won't stop",
+        "vomiting blood",
+        "coughing blood"
+      ],
+      "all": [],
+      "advice_en": "Apply firm pressure to external wounds, keep the patient warm and call emergency services.",
+      "advice_zh": "外伤口持续用力压迫，注意保暖，并立即拨打急救电话。",
+      "department": "emergency"
+    },
+    {
+      "id": "unconscious",
+      "severity": "critical",
+      "label_en": "Fainting, unresponsiveness or a sudden drop in consciousness",
+      "label_zh": "晕厥、意识不清或突然叫不醒",
+      "any": [
+        "昏迷",
+        "意识不清",
+        "晕厥",
+        "叫不醒",
+        "不省人事",
+        "失去意识",
+        "unconscious",
+        "passed out",
+        "unresponsive",
+        "fainted"
+      ],
+      "all": [],
+      "advice_en": "Check breathing and response. If breathing is abnormal, call emergency services and start CPR if trained.",
+      "advice_zh": "检查呼吸与反应；若呼吸异常，立即拨打急救电话，受过训练者可开始心肺复苏。",
+      "department": "emergency"
+    },
+    {
+      "id": "breathing_difficulty",
+      "severity": "urgent",
+      "label_en": "Severe difficulty breathing, choking or bluish lips",
+      "label_zh": "严重呼吸困难、窒息或口唇发紫",
+      "any": [
+        "喘不上气",
+        "窒息",
+        "嘴唇发紫",
+        "口唇发紫",
+        "cannot breathe",
+        "choking",
+        "blue lips",
+        "severe breathlessness"
+      ],
+      "all": [],
+      "advice_en": "Go to the emergency department immediately or call emergency services if the patient cannot speak or walk.",
+      "advice_zh": "立即前往急诊；若患者无法说话或行走，马上拨打急救电话。",
+      "department": "emergency"
+    },
+    {
+      "id": "seizure",
+      "severity": "critical",
+      "label_en": "A seizure or convulsion, especially the first one",
+      "label_zh": "抽搐或惊厥，尤其是首次发作",
+      "any": [
+        "抽搐",
+        "抽风",
+        "惊厥",
+        "癫痫发作",
+        "seizure",
+        "convulsion",
+        "fitting"
+      ],
+      "all": [],
+      "advice_en": "Protect the patient from injury, do not restrain them or put anything in the mouth, and call emergency services.",
+      "advice_zh": "保护患者避免磕碰，不要强行按压或往嘴里塞东西，并拨打急救电话。",
+      "department": "emergency"
+    },
+    {
+      "id": "poisoning",
+      "severity": "critical",
+      "label_en": "Suspected poisoning, overdose or ingestion of a toxic substance",
+      "label_zh": "疑似中毒、药物过量或误服毒物",
+      "any": [
+        "中毒",
+        "误服",
+        "农药",
+        "毒物",
+        "过量服药",
+        "poisoning",
+        "overdose",
+        "swallowed poison"
+      ],
+      "all": [],
+      "advice_en": "Call emergency services or a poison control centre. Keep the container or remaining substance for the clinical team.",
+      "advice_zh": "立即拨打急救电话或联系中毒咨询机构，保留包装或剩余毒物交给医生。",
+      "department": "emergency"
+    },
+    {
+      "id": "self_harm",
+      "severity": "critical",
+      "label_en": "Thoughts of self-harm or suicide",
+      "label_zh": "自伤或自杀念头",
+      "any": [
+        "自杀",
+        "不想活",
+        "轻生",
+        "自伤",
+        "suicide",
+        "self-harm",
+        "kill myself",
+        "end my life"
+      ],
+      "all": [],
+      "advice_en": "Do not stay alone. Contact emergency services or a crisis line now, and ask someone you trust to stay with you.",
+      "advice_zh": "不要独处。立即联系急救或心理危机热线，并请信任的人陪在身边。",
+      "department": "emergency"
+    },
+    {
+      "id": "infant_high_fever",
+      "severity": "urgent",
+      "label_en": "High fever in a baby under three months, or a child who is drowsy or not drinking",
+      "label_zh": "三个月以下婴儿高热，或孩子嗜睡、拒食",
+      "any": [],
+      "all": [
+        [
+          "婴儿",
+          "宝宝",
+          "新生儿",
+          "三个月",
+          "baby",
+          "infant",
+          "newborn"
+        ],
+        [
+          "高烧",
+          "高热",
+          "39",
+          "40",
+          "very high fever",
+          "high fever",
+          "lethargic",
+          "not drinking"
+        ]
+      ],
+      "advice_en": "Young infants with fever need urgent assessment. Go to the paediatric emergency department now.",
+      "advice_zh": "小婴儿发热需要紧急评估，请立即前往儿科急诊。",
+      "department": "emergency"
+    },
+    {
+      "id": "severe_abdominal_pain",
+      "severity": "urgent",
+      "label_en": "Sudden or severe abdominal pain that makes movement difficult",
+      "label_zh": "突发或剧烈腹痛，痛到无法活动",
+      "any": [
+        "剧烈腹痛",
+        "肚子剧痛",
+        "腹部剧痛",
+        "肚子疼得直不起腰",
+        "severe abdominal pain",
+        "sudden severe stomach pain"
+      ],
+      "all": [],
+      "advice_en": "Do not eat or drink. Go to the emergency department because appendicitis and other surgical emergencies need prompt review.",
+      "advice_zh": "暂禁食禁水，尽快到急诊排查阑尾炎等需要外科处理的急症。",
+      "department": "emergency"
+    },
+    {
+      "id": "pregnancy_bleeding",
+      "severity": "urgent",
+      "label_en": "Bleeding or severe abdominal pain during pregnancy",
+      "label_zh": "孕期出血或剧烈腹痛",
+      "any": [],
+      "all": [
+        [
+          "怀孕",
+          "孕妇",
+          "孕期",
+          "pregnant",
+          "pregnancy"
+        ],
+        [
+          "出血",
+          "见红",
+          "bleeding",
+          "spotting"
+        ]
+      ],
+      "advice_en": "Contact obstetric emergency services immediately. Do not wait for a routine appointment.",
+      "advice_zh": "立即联系产科急诊，不要等待普通门诊。",
+      "department": "emergency"
+    },
+    {
+      "id": "anaphylaxis",
+      "severity": "critical",
+      "label_en": "Allergic reaction with throat swelling, wheezing or collapse",
+      "label_zh": "过敏伴喉咙肿胀、喘鸣或虚脱",
+      "any": [],
+      "all": [
+        [
+          "过敏",
+          "allergy",
+          "allergic",
+          "蜂蜇",
+          "bee sting",
+          "花生",
+          "坚果",
+          "海鲜",
+          "药物过敏"
+        ],
+        [
+          "喉咙肿",
+          "呼吸困难",
+          "喘鸣",
+          "休克",
+          "虚脱",
+          "swelling",
+          "wheeze",
+          "collapse",
+          "shock"
+        ]
+      ],
+      "advice_en": "Use an adrenaline auto-injector if prescribed, then call emergency services immediately.",
+      "advice_zh": "如有肾上腺素自动注射笔请立即使用，随后马上拨打急救电话。",
+      "department": "emergency"
+    }
+  ],
+  "disclaimer": {
+    "en": "Red-flag rules are a safety net, not a diagnosis. When in doubt, seek urgent professional help.",
+    "zh": "红旗规则只是安全网，不是诊断结论；任何不确定情况都应及时寻求专业人员帮助。"
+  }
+}
