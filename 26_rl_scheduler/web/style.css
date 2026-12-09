@@ -1,0 +1,227 @@
+/* style.css —— 项目 26 的专属样式（共用设计系统在 base.css 中，这里只放本项目独有的东西）。 */
+
+/* ---------------------------------------------------------------- 超参数区 */
+.param-grid { /* 超参数网格 */
+    display: grid; /* 网格布局 */
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 三列，窄屏再降 */
+    gap: 4px 16px; /* 行列间距 */
+}
+
+.param-grid .input { /* 数字输入框 */
+    font-variant-numeric: tabular-nums; /* 数字等宽，避免跳动 */
+}
+
+/* ---------------------------------------------------------------- 城市网格 */
+.grid-wrap { /* 网格外层容器 */
+    display: flex; /* 纵向排列 */
+    flex-direction: column; /* 方向 */
+    gap: 4px; /* 元素间距 */
+}
+
+.city-grid { /* 10×10 城市网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: repeat(10, minmax(0, 1fr)); /* 固定十列 */
+    gap: 3px; /* 格子间隙 */
+    width: 100%; /* 占满卡片 */
+    aspect-ratio: 1 / 1; /* 保持正方形 */
+    background: var(--bg-2); /* 底色 */
+    border: 1px solid var(--line-soft); /* 细边 */
+    border-radius: 12px; /* 圆角 */
+    padding: 6px; /* 内边距 */
+}
+
+.city-grid .cell { /* 单个格子 */
+    position: relative; /* 供定位子元素 */
+    border-radius: 5px; /* 小圆角 */
+    background: var(--surface-2); /* 默认底色（畅通） */
+    cursor: pointer; /* 可点击（注入路况） */
+    transition: background 0.18s ease, transform 0.12s ease; /* 平滑过渡 */
+    min-height: 0; /* 允许被网格压缩 */
+}
+
+.city-grid .cell:hover { /* 悬浮反馈 */
+    transform: scale(1.06); /* 轻微放大 */
+    outline: 1px solid var(--accent); /* 高亮边框 */
+}
+
+.city-grid .cell.blocked { /* 建筑 / 封路 */
+    background: repeating-linear-gradient(45deg, var(--surface-3), var(--surface-3) 4px, var(--bg-2) 4px, var(--bg-2) 8px); /* 斜纹表示不可通行 */
+    cursor: not-allowed; /* 禁止点击 */
+    opacity: 0.9; /* 略暗 */
+}
+
+.city-grid .cell.start { /* 起点 */
+    outline: 2px solid var(--accent-2); /* 青绿色边框 */
+    outline-offset: -2px; /* 边框内缩 */
+}
+
+.city-grid .cell.goal { /* 终点 */
+    outline: 2px solid var(--warn); /* 金黄色边框 */
+    outline-offset: -2px; /* 边框内缩 */
+}
+
+.city-grid .cell.path { /* 路径高亮 */
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.55); /* 白色内描边 */
+}
+
+.city-grid .cell.slow { /* 用户注入的突发拥堵 */
+    box-shadow: inset 0 0 0 2px rgba(239, 91, 107, 0.85); /* 红色内描边 */
+}
+
+.city-grid .cell.agent { /* 快递员所在格子 */
+    transform: scale(1.08); /* 放大强调 */
+}
+
+.cell-label { /* 起点 / 终点字母 */
+    position: absolute; /* 绝对定位 */
+    left: 3px; /* 左上角 */
+    top: 2px; /* 上边距 */
+    font-size: 9.5px; /* 小字号 */
+    font-weight: 700; /* 加粗 */
+    color: var(--text); /* 主文字色 */
+    opacity: 0.85; /* 不完全遮盖 */
+}
+
+.agent-dot { /* 快递员圆点 */
+    position: absolute; /* 绝对定位 */
+    left: 50%; /* 水平居中 */
+    top: 50%; /* 垂直居中 */
+    width: 52%; /* 相对格子尺寸 */
+    height: 52%; /* 相对格子尺寸 */
+    margin: -26% 0 0 -26%; /* 反向偏移实现居中 */
+    border-radius: 50%; /* 圆形 */
+    background: var(--accent-2); /* 青绿色 */
+    box-shadow: 0 0 12px var(--accent-2); /* 发光效果 */
+    animation: pulse 1.1s ease-in-out infinite; /* 呼吸动画 */
+}
+
+@keyframes pulse { /* 呼吸动画定义 */
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.95;
+    }
+    /* 起始与结束 */
+    50% {
+        transform: scale(1.18);
+        opacity: 0.7;
+    }
+    /* 中间放大变淡 */
+}
+
+.legend .sw.free {
+    background: var(--surface-2);
+}
+
+/* 图例：畅通 */
+.legend .sw.jam {
+    background: rgba(124, 58, 237, 0.65);
+}
+
+/* 图例：拥堵（紫色） */
+.legend .sw.blocked {
+    background: var(--surface-3);
+}
+
+/* 图例：建筑 */
+.legend .sw.path {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+/* 图例：路径 */
+
+/* ---------------------------------------------------------------- 指标卡 */
+.stat-grid { /* 指标卡两列网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* 两列 */
+    gap: 10px; /* 间距 */
+}
+
+.stat .v.ok {
+    color: var(--ok);
+}
+
+/* 好结果用绿色 */
+.stat .v.warn {
+    color: var(--warn);
+}
+
+/* 一般用黄色 */
+.stat .v.danger {
+    color: var(--danger);
+}
+
+/* 差结果用红色 */
+
+/* ---------------------------------------------------------------- 策略热力图 */
+.policy-grid { /* 策略热力图 */
+    display: grid; /* 网格 */
+    grid-template-columns: repeat(10, minmax(0, 1fr)); /* 十列 */
+    gap: 3px; /* 间隙 */
+    aspect-ratio: 1 / 1; /* 正方形 */
+    background: var(--bg-2); /* 底色 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 12px; /* 圆角 */
+    padding: 6px; /* 内边距 */
+}
+
+.policy-grid .cell { /* 策略格子 */
+    position: relative; /* 供绝对定位 */
+    border-radius: 5px; /* 圆角 */
+    display: flex; /* 居中内容 */
+    flex-direction: column; /* 纵向 */
+    align-items: center; /* 水平居中 */
+    justify-content: center; /* 垂直居中 */
+    font-variant-numeric: tabular-nums; /* 数字等宽 */
+}
+
+.policy-grid .arrow { /* 策略箭头 */
+    font-size: 13px; /* 字号 */
+    line-height: 1; /* 紧凑行高 */
+    color: var(--text); /* 主文字色 */
+}
+
+.policy-grid .value { /* 状态价值数字 */
+    font-size: 8px; /* 很小，避免拥挤 */
+    color: var(--muted); /* 次要文字色 */
+    line-height: 1; /* 紧凑 */
+}
+
+/* ---------------------------------------------------------------- 响应式 */
+@media (max-width: 1080px) {
+    /* 中等宽度 */
+    .param-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 超参数变两列 */
+    .grid.side {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* 主区与侧栏堆叠 */
+}
+
+@media (max-width: 760px) {
+    /* 手机宽度 */
+    .param-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* 单列 */
+    .stat-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* 指标卡单列 */
+    .city-grid, .policy-grid {
+        gap: 2px;
+        padding: 4px;
+    }
+
+    /* 更紧凑 */
+    .policy-grid .value {
+        display: none;
+    }
+
+    /* 隐藏数字，只留箭头 */
+}

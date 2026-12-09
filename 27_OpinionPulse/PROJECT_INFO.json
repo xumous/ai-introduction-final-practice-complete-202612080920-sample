@@ -1,0 +1,40 @@
+{
+  "num": 27,
+  "folder": "27_OpinionPulse",
+  "app_name": "OpinionPulse",
+  "app_id": "opinion_pulse",
+  "title_en": "Opinion Pulse Dashboard",
+  "title_zh": "网络舆情监测仪表盘",
+  "tagline_en": "Streams simulated social posts, reads sentiment, and writes the daily brief.",
+  "tagline_zh": "实时模拟社交媒体讨论，分析情感并生成舆情简报。",
+  "port": 47153,
+  "accent": "#BE185D",
+  "brand": "OP",
+  "domain": "community",
+  "default_view": "pulse",
+  "summary_en": "A public-opinion monitoring dashboard. Simulated posts stream in, a TF-IDF + SVM classifier labels sentiment, K-Means/GMM cluster topics, and an attention-style encoder highlights key phrases for the brief.",
+  "summary_zh": "舆情监测仪表盘：模拟帖子实时流入，TF-IDF + SVM 判定情感，K-Means/GMM 聚类话题，注意力式编码器提取简报关键词。",
+  "features_en": [
+    "Live post stream simulation",
+    "Sentiment trend chart",
+    "Topic clusters and keywords",
+    "Alert thresholds",
+    "Daily brief generator",
+    "Export report"
+  ],
+  "features_zh": [
+    "实时帖子流模拟",
+    "情感趋势图",
+    "话题聚类与关键词",
+    "预警阈值",
+    "每日简报生成",
+    "报告导出"
+  ],
+  "ai_methods": [
+    "SVM sentiment classification",
+    "K-Means clustering",
+    "GMM / EM topic modeling",
+    "Transformer-style attention pooling",
+    "Time-series aggregation"
+  ]
+}

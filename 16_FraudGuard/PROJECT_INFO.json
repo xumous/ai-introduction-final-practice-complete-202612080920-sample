@@ -1,0 +1,40 @@
+{
+  "num": 16,
+  "folder": "16_FraudGuard",
+  "app_name": "FraudGuard",
+  "app_id": "fraud_guard",
+  "title_en": "Fraud Detection Agent",
+  "title_zh": "金融欺诈检测与预警",
+  "tagline_en": "Finds anomalous transactions and writes the investigation report.",
+  "tagline_zh": "识别异常交易模式，自动预警并生成调查报告。",
+  "port": 47131,
+  "accent": "#0F766E",
+  "brand": "FG",
+  "domain": "finance",
+  "default_view": "monitor",
+  "summary_en": "A transaction monitoring console. Isolation-forest-style scoring, K-Means behavior clusters, AdaBoost weak rules, and a reconstruction-error autoencoder combine into a risk score with human-readable reasons.",
+  "summary_zh": "交易监控台：孤立森林式打分、K-Means 行为聚类、AdaBoost 弱规则与自编码器重构误差融合为风险分，并给出可读的触发原因。",
+  "features_en": [
+    "Live-like transaction stream",
+    "Multi-model anomaly scoring",
+    "Risk alerts with reasons",
+    "Investigation report generator",
+    "Analyst review workflow",
+    "Rule and threshold tuning"
+  ],
+  "features_zh": [
+    "准实时交易流",
+    "多模型异常打分",
+    "带原因的风险预警",
+    "调查报告生成",
+    "分析员复核流程",
+    "规则与阈值调节"
+  ],
+  "ai_methods": [
+    "Isolation Forest",
+    "K-Means clustering",
+    "AdaBoost",
+    "Autoencoder (deep neural network)",
+    "LDA for feature projection"
+  ]
+}

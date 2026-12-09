@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "note": "Demo reminder templates imported for the demo account on first launch. Times are local HH:MM.",
+  "schedules": [
+    {
+      "key": "bp_morning",
+      "kind": "medication",
+      "title_en": "Blood pressure medicine",
+      "title_zh": "降压药",
+      "time_hhmm": "08:00",
+      "channel": "voice",
+      "dosage_en": "1 tablet after breakfast",
+      "dosage_zh": "早饭后天 1 片",
+      "notes_en": "Take with a full glass of warm water.",
+      "notes_zh": "用一整杯温水送服。",
+      "repeat_days": "daily"
+    },
+    {
+      "key": "heart_noon",
+      "kind": "medication",
+      "title_en": "Heart medicine",
+      "title_zh": "心脏药",
+      "time_hhmm": "12:30",
+      "channel": "voice",
+      "dosage_en": "1 tablet after lunch",
+      "dosage_zh": "午饭后 1 片",
+      "notes_en": "Do not take on an empty stomach.",
+      "notes_zh": "不要空腹服用。",
+      "repeat_days": "daily"
+    },
+    {
+      "key": "bp_evening",
+      "kind": "medication",
+      "title_en": "Blood pressure medicine",
+      "title_zh": "降压药",
+      "time_hhmm": "20:00",
+      "channel": "call",
+      "dosage_en": "1 tablet after dinner",
+      "dosage_zh": "晚饭后 1 片",
+      "notes_en": "If you feel dizzy, sit down and tell your family.",
+      "notes_zh": "如果头晕，先坐下并告诉家人。",
+      "repeat_days": "daily"
+    },
+    {
+      "key": "clinic_followup",
+      "kind": "appointment",
+      "title_en": "Community clinic follow-up",
+      "title_zh": "社区医院复诊",
+      "time_hhmm": "09:30",
+      "channel": "voice",
+      "dosage_en": "Bring your medicine list and health card",
+      "dosage_zh": "带上用药清单和医保卡",
+      "notes_en": "Nurse Chen will check blood pressure and medicine use.",
+      "notes_zh": "陈护士会检查血压和用药情况。",
+      "repeat_days": "weekly"
+    },
+    {
+      "key": "blood_sugar",
+      "kind": "appointment",
+      "title_en": "Blood sugar check",
+      "title_zh": "测血糖",
+      "time_hhmm": "07:30",
+      "channel": "screen",
+      "dosage_en": "Do not eat before the test",
+      "dosage_zh": "测之前先不要吃东西",
+      "notes_en": "Wash your hands and prepare the test strip.",
+      "notes_zh": "先洗手，准备好试纸。",
+      "repeat_days": "weekly"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+2026-12-08 01:07:11,663 [INFO] seeded account: admin
+2026-12-08 01:07:11,714 [INFO] seeded account: student
+2026-12-08 01:07:11,726 [INFO] launching Agri Price Forecast on 17849
+2026-12-08 01:07:11,727 [INFO] starting Agri Price Forecast v1.0.0
+2026-12-08 01:07:12,098 [INFO] http server serving on 0.0.0.0:17849
+2026-12-08 01:07:12,181 [INFO] ready at http://127.0.0.1:17849/ (LAN: http://10.133.87.111:17849/)

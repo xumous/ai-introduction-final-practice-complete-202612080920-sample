@@ -1,0 +1,267 @@
+{
+  "name": "Crop leaf SmallCNN",
+  "version": 1,
+  "labels": [
+    "rice_blast",
+    "rice_bacterial_blight",
+    "wheat_rust",
+    "corn_leaf_spot",
+    "tomato_early_blight",
+    "grape_downy_mildew",
+    "potato_late_blight",
+    "healthy"
+  ],
+  "classes": [
+    {
+      "key": "rice_blast",
+      "en": "Rice blast",
+      "zh": "稻瘟病"
+    },
+    {
+      "key": "rice_bacterial_blight",
+      "en": "Rice bacterial blight",
+      "zh": "水稻白叶枯病"
+    },
+    {
+      "key": "wheat_rust",
+      "en": "Wheat rust",
+      "zh": "小麦锈病"
+    },
+    {
+      "key": "corn_leaf_spot",
+      "en": "Northern corn leaf blight",
+      "zh": "玉米大斑病"
+    },
+    {
+      "key": "tomato_early_blight",
+      "en": "Tomato early blight",
+      "zh": "番茄早疫病"
+    },
+    {
+      "key": "grape_downy_mildew",
+      "en": "Grape downy mildew",
+      "zh": "葡萄霜霉病"
+    },
+    {
+      "key": "potato_late_blight",
+      "en": "Potato late blight",
+      "zh": "马铃薯晚疫病"
+    },
+    {
+      "key": "healthy",
+      "en": "Healthy leaf",
+      "zh": "健康叶片"
+    }
+  ],
+  "input_shape": [
+    3,
+    48,
+    48
+  ],
+  "conv1": 10,
+  "conv2": 20,
+  "hidden": 64,
+  "epochs": 22,
+  "batch_size": 24,
+  "learning_rate": 0.004,
+  "seed": 42,
+  "per_class": [
+    {
+      "key": "rice_blast",
+      "en": "Rice blast",
+      "zh": "稻瘟病",
+      "precision": 0.92,
+      "recall": 0.9583,
+      "f1": 0.9388,
+      "support": 24
+    },
+    {
+      "key": "rice_bacterial_blight",
+      "en": "Rice bacterial blight",
+      "zh": "水稻白叶枯病",
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091,
+      "support": 24
+    },
+    {
+      "key": "wheat_rust",
+      "en": "Wheat rust",
+      "zh": "小麦锈病",
+      "precision": 0.96,
+      "recall": 1.0,
+      "f1": 0.9796,
+      "support": 24
+    },
+    {
+      "key": "corn_leaf_spot",
+      "en": "Northern corn leaf blight",
+      "zh": "玉米大斑病",
+      "precision": 0.84,
+      "recall": 0.875,
+      "f1": 0.8571,
+      "support": 24
+    },
+    {
+      "key": "tomato_early_blight",
+      "en": "Tomato early blight",
+      "zh": "番茄早疫病",
+      "precision": 0.9048,
+      "recall": 0.7917,
+      "f1": 0.8444,
+      "support": 24
+    },
+    {
+      "key": "grape_downy_mildew",
+      "en": "Grape downy mildew",
+      "zh": "葡萄霜霉病",
+      "precision": 0.92,
+      "recall": 0.9583,
+      "f1": 0.9388,
+      "support": 24
+    },
+    {
+      "key": "potato_late_blight",
+      "en": "Potato late blight",
+      "zh": "马铃薯晚疫病",
+      "precision": 0.8889,
+      "recall": 1.0,
+      "f1": 0.9412,
+      "support": 24
+    },
+    {
+      "key": "healthy",
+      "en": "Healthy leaf",
+      "zh": "健康叶片",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 24
+    }
+  ],
+  "train_samples": 768,
+  "test_samples": 192,
+  "accuracy": 0.9271,
+  "parameters": 25148,
+  "loss_history": [
+    2.075,
+    1.87545,
+    1.6844,
+    1.41126,
+    1.10195,
+    0.89387,
+    0.67156,
+    0.58119,
+    0.45121,
+    0.34524,
+    0.29438,
+    0.22272,
+    0.25375,
+    0.18328,
+    0.17152,
+    0.14445,
+    0.1715,
+    0.08994,
+    0.09859,
+    0.07777,
+    0.05258,
+    0.05728
+  ],
+  "confusion_matrix": [
+    [
+      23,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      20,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      24,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      21,
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      4,
+      19,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      23,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      24,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ]
+  ],
+  "augmentation": [
+    "rotation",
+    "scale",
+    "translation",
+    "flip",
+    "brightness",
+    "contrast",
+    "channel gain",
+    "gaussian noise",
+    "blur"
+  ],
+  "architecture": "Conv3x3+ReLU+MaxPool -> Conv3x3+ReLU+MaxPool -> Flatten -> Dense -> Softmax",
+  "training_seconds": 572.44,
+  "generated_at": "2026-12-07T19:47:15Z",
+  "note": "Trained on procedurally generated leaf images; synthetic data cannot cover every real field condition."
+}

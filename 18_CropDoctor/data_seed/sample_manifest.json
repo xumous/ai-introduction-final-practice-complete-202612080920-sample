@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-07T19:47:15Z",
+  "items": [
+    {
+      "key": "rice_blast",
+      "file": "models/samples/rice_blast.png",
+      "name_en": "Rice blast",
+      "name_zh": "稻瘟病",
+      "true_class": "rice_blast"
+    },
+    {
+      "key": "rice_bacterial_blight",
+      "file": "models/samples/rice_bacterial_blight.png",
+      "name_en": "Rice bacterial blight",
+      "name_zh": "水稻白叶枯病",
+      "true_class": "rice_bacterial_blight"
+    },
+    {
+      "key": "wheat_rust",
+      "file": "models/samples/wheat_rust.png",
+      "name_en": "Wheat rust",
+      "name_zh": "小麦锈病",
+      "true_class": "wheat_rust"
+    },
+    {
+      "key": "corn_leaf_spot",
+      "file": "models/samples/corn_leaf_spot.png",
+      "name_en": "Northern corn leaf blight",
+      "name_zh": "玉米大斑病",
+      "true_class": "corn_leaf_spot"
+    },
+    {
+      "key": "tomato_early_blight",
+      "file": "models/samples/tomato_early_blight.png",
+      "name_en": "Tomato early blight",
+      "name_zh": "番茄早疫病",
+      "true_class": "tomato_early_blight"
+    },
+    {
+      "key": "grape_downy_mildew",
+      "file": "models/samples/grape_downy_mildew.png",
+      "name_en": "Grape downy mildew",
+      "name_zh": "葡萄霜霉病",
+      "true_class": "grape_downy_mildew"
+    },
+    {
+      "key": "potato_late_blight",
+      "file": "models/samples/potato_late_blight.png",
+      "name_en": "Potato late blight",
+      "name_zh": "马铃薯晚疫病",
+      "true_class": "potato_late_blight"
+    },
+    {
+      "key": "healthy",
+      "file": "models/samples/healthy.png",
+      "name_en": "Healthy leaf",
+      "name_zh": "健康叶片",
+      "true_class": "healthy"
+    }
+  ]
+}

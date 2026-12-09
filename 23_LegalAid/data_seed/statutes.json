@@ -1,0 +1,2477 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "jurisdiction": "中华人民共和国",
+    "note_en": "English article text is an unofficial working translation produced for teaching purposes. Only the Chinese text is authoritative.",
+    "note_zh": "英文条文为教学用途的非官方工作译文，以中文条文为准。",
+    "disclaimer_en": "This tool is an educational demo. It is not a law firm, does not create a lawyer-client relationship, and does not replace advice from a qualified lawyer. For urgent matters, contact a local legal aid center, the 12348 hotline, or the labor inspection and arbitration authorities.",
+    "disclaimer_zh": "本工具仅用于教学演示，不构成法律意见，也不建立委托关系，不能替代执业律师的专业判断。情况紧急时，请联系当地法律援助中心、12348 公共法律服务热线，或向劳动监察、劳动人事争议仲裁机构求助。"
+  },
+  "statutes": [
+    {
+      "id": "lcl_7",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第七条",
+      "article_no": 7,
+      "heading_zh": "劳动关系自用工之日起建立",
+      "heading_en": "Employment relationship starts on the first day of work",
+      "text_zh": "用人单位自用工之日起即与劳动者建立劳动关系。用人单位应当建立职工名册备查。",
+      "text_en": "An employer establishes an employment relationship with a worker from the date the worker starts work. The employer shall keep a roster of employees for inspection.",
+      "tags": [
+        "labor",
+        "relationship",
+        "formation"
+      ],
+      "issue_tags": [
+        "labor_general",
+        "labor_contract"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "payslip",
+          "zh": "工资发放记录或银行流水",
+          "en": "Payroll records or bank statements"
+        },
+        {
+          "key": "work_chat",
+          "zh": "工作安排聊天记录",
+          "en": "Work-assignment chat records"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "先确认劳动关系存在，再主张由此产生的各项权利。",
+          "en": "First establish that the employment relationship exists, then claim the rights that follow."
+        }
+      ],
+      "priority": 5
+    },
+    {
+      "id": "lcl_10",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第十条",
+      "article_no": 10,
+      "heading_zh": "应当自用工之日起一个月内订立书面劳动合同",
+      "heading_en": "Written contract within one month of starting work",
+      "text_zh": "建立劳动关系，应当订立书面劳动合同。已建立劳动关系，未同时订立书面劳动合同的，应当自用工之日起一个月内订立书面劳动合同。用人单位与劳动者在用工前订立劳动合同的，劳动关系自用工之日起建立。",
+      "text_en": "An employment relationship shall be evidenced by a written contract. Where work has started without a written contract, the employer shall conclude one within one month from the first day of work. A contract signed before work starts takes effect from the first day of work.",
+      "tags": [
+        "labor",
+        "written_contract",
+        "one_month"
+      ],
+      "issue_tags": [
+        "labor_contract"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "no_written_contract"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "work_chat",
+          "zh": "入职通知、排班或工作安排记录",
+          "en": "Onboarding notice, rosters, or work-assignment records"
+        },
+        {
+          "key": "payslip",
+          "zh": "工资支付记录",
+          "en": "Wage payment records"
+        },
+        {
+          "key": "id_badge",
+          "zh": "工牌、门禁或办公账号记录",
+          "en": "Badge, access-card, or work-account records"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "要求补签书面劳动合同，并保留一个月期限的起算证据。",
+          "en": "Request a written contract and preserve evidence of when the one-month period started."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "lcl_14",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第十四条",
+      "article_no": 14,
+      "heading_zh": "无固定期限劳动合同",
+      "heading_en": "Open-ended employment contracts",
+      "text_zh": "无固定期限劳动合同，是指用人单位与劳动者约定无确定终止时间的劳动合同。有下列情形之一，劳动者提出或者同意续订、订立劳动合同的，除劳动者提出订立固定期限劳动合同外，应当订立无固定期限劳动合同：（一）劳动者在该用人单位连续工作满十年的；（二）用人单位初次实行劳动合同制度或者国有企业改制重新订立劳动合同时，劳动者在该用人单位连续工作满十年且距法定退休年龄不足十年的；（三）连续订立二次固定期限劳动合同，且劳动者没有本法第三十九条和第四十条第一项、第二项规定的情形，续订劳动合同的。",
+      "text_en": "An open-ended contract has no fixed termination date. On the worker's request or agreement to renew, an open-ended contract shall be concluded unless the worker asks for a fixed term, where the worker has ten consecutive years of service, or two consecutive fixed-term contracts have already been concluded without the disqualifying circumstances in Articles 39 and 40(1)(2).",
+      "tags": [
+        "labor",
+        "open_ended",
+        "renewal",
+        "ten_years"
+      ],
+      "issue_tags": [
+        "labor_contract"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [
+          "worked_over_1y"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "contract",
+          "zh": "历次劳动合同",
+          "en": "All previous employment contracts"
+        },
+        {
+          "key": "social_insurance",
+          "zh": "社保缴费记录（证明连续工龄）",
+          "en": "Social-insurance records proving continuous service"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "符合条件时书面提出订立无固定期限劳动合同。",
+          "en": "Make a written request for an open-ended contract when the conditions are met."
+        }
+      ],
+      "priority": 6
+    },
+    {
+      "id": "lcl_19",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第十九条",
+      "article_no": 19,
+      "heading_zh": "试用期期限的上限",
+      "heading_en": "Maximum length of the probation period",
+      "text_zh": "劳动合同期限三个月以上不满一年的，试用期不得超过一个月；劳动合同期限一年以上不满三年的，试用期不得超过二个月；三年以上固定期限和无固定期限的劳动合同，试用期不得超过六个月。同一用人单位与同一劳动者只能约定一次试用期。以完成一定工作任务为期限的劳动合同或者劳动合同期限不满三个月的，不得约定试用期。试用期包含在劳动合同期限内。",
+      "text_en": "Probation may not exceed one month for contracts of three months to under one year, two months for contracts of one to under three years, and six months for contracts of three years or more or open-ended contracts. Only one probation period may be agreed with the same worker. No probation is allowed for task-based contracts or contracts under three months. Probation counts within the contract term.",
+      "tags": [
+        "labor",
+        "probation",
+        "duration"
+      ],
+      "issue_tags": [
+        "labor_probation"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [
+          "probation_too_long"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "contract",
+          "zh": "劳动合同（载明试用期）",
+          "en": "Employment contract stating the probation period"
+        },
+        {
+          "key": "payslip",
+          "zh": "试用期工资记录",
+          "en": "Probation wage records"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "主张超出法定上限的试用期约定无效，并按正式工资标准补足差额。",
+          "en": "Argue that the excessive probation term is invalid and claim the wage difference at the regular rate."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "lcl_20",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第二十条",
+      "article_no": 20,
+      "heading_zh": "试用期工资下限",
+      "heading_en": "Minimum wage during probation",
+      "text_zh": "劳动者在试用期的工资不得低于本单位相同岗位最低档工资或者劳动合同约定工资的百分之八十，并不得低于用人单位所在地的最低工资标准。",
+      "text_en": "Probation wages may not be lower than the lowest wage for the same position in the unit or 80% of the contracted wage, and may not be lower than the local minimum wage.",
+      "tags": [
+        "labor",
+        "probation",
+        "wage_floor"
+      ],
+      "issue_tags": [
+        "labor_probation",
+        "labor_wage"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [
+          "probation_low_wage"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "contract",
+          "zh": "劳动合同约定的工资标准",
+          "en": "Contracted wage standard"
+        },
+        {
+          "key": "payslip",
+          "zh": "试用期工资发放记录",
+          "en": "Probation payroll records"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "要求补足至约定工资的80%且不低于当地最低工资。",
+          "en": "Claim the difference up to 80% of the contracted wage and no less than the local minimum wage."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "lcl_21",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第二十一条",
+      "article_no": 21,
+      "heading_zh": "试用期内解除合同须说明理由",
+      "heading_en": "Dismissal during probation requires reasons",
+      "text_zh": "在试用期中，除劳动者有本法第三十九条和第四十条第一项、第二项规定的情形外，用人单位不得解除劳动合同。用人单位在试用期解除劳动合同的，应当向劳动者说明理由。",
+      "text_en": "During probation the employer may not terminate except for the circumstances in Article 39 and Article 40(1)(2). If it terminates during probation, it shall explain the reasons to the worker.",
+      "tags": [
+        "labor",
+        "probation",
+        "dismissal"
+      ],
+      "issue_tags": [
+        "labor_probation",
+        "labor_termination"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [
+          "probation",
+          "unlawful_termination"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "termination_notice",
+          "zh": "解除通知或辞退聊天记录",
+          "en": "Termination notice or dismissal chat records"
+        },
+        {
+          "key": "contract",
+          "zh": "劳动合同",
+          "en": "Employment contract"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "要求用人单位书面说明解除理由；理由不成立时可主张违法解除赔偿。",
+          "en": "Demand written reasons; if they do not hold, claim compensation for unlawful dismissal."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "lcl_30",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第三十条",
+      "article_no": 30,
+      "heading_zh": "及时足额支付劳动报酬",
+      "heading_en": "Full and timely payment of wages",
+      "text_zh": "用人单位应当按照劳动合同约定和国家规定，向劳动者及时足额支付劳动报酬。用人单位拖欠或者未足额支付劳动报酬的，劳动者可以依法向当地人民法院申请支付令，人民法院应当依法发出支付令。",
+      "text_en": "Employers shall pay wages in full and on time as agreed and as required by law. If wages are delayed or underpaid, the worker may apply to the people's court for a payment order, which the court shall issue according to law.",
+      "tags": [
+        "labor",
+        "wage",
+        "payment_order"
+      ],
+      "issue_tags": [
+        "labor_wage"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "unpaid_wages"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "contract",
+          "zh": "劳动合同或工资约定",
+          "en": "Contract or wage agreement"
+        },
+        {
+          "key": "payslip",
+          "zh": "工资条、银行流水",
+          "en": "Payslips and bank statements"
+        },
+        {
+          "key": "attendance",
+          "zh": "考勤记录",
+          "en": "Attendance records"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "书面催告支付；仍不支付的，申请劳动仲裁或向法院申请支付令。",
+          "en": "Send a written demand; if unpaid, file labor arbitration or apply for a payment order."
+        }
+      ],
+      "priority": 10
+    },
+    {
+      "id": "lcl_31",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第三十一条",
+      "article_no": 31,
+      "heading_zh": "不得强迫加班，加班应支付加班费",
+      "heading_en": "No forced overtime; overtime must be paid",
+      "text_zh": "用人单位应当严格执行劳动定额标准，不得强迫或者变相强迫劳动者加班。用人单位安排加班的，应当按照国家有关规定向劳动者支付加班费。",
+      "text_en": "Employers shall apply lawful work-quota standards and may not force or covertly force overtime. Overtime arranged by the employer shall be paid according to state rules.",
+      "tags": [
+        "labor",
+        "overtime",
+        "work_quota"
+      ],
+      "issue_tags": [
+        "labor_overtime"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "unpaid_overtime"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "attendance",
+          "zh": "考勤、排班、打卡记录",
+          "en": "Attendance, rosters, and clock-in records"
+        },
+        {
+          "key": "work_chat",
+          "zh": "安排加班的聊天或邮件",
+          "en": "Chats or emails arranging overtime"
+        },
+        {
+          "key": "payslip",
+          "zh": "工资条（核对加班费）",
+          "en": "Payslips to check overtime pay"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "主张按工作日150%、休息日200%、法定节假日300%支付加班费。",
+          "en": "Claim overtime at 150% on workdays, 200% on rest days, and 300% on statutory holidays."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "lcl_38",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第三十八条",
+      "article_no": 38,
+      "heading_zh": "劳动者可以被迫解除劳动合同的情形",
+      "heading_en": "Circumstances allowing the worker to terminate",
+      "text_zh": "用人单位有下列情形之一的，劳动者可以解除劳动合同：（一）未按照劳动合同约定提供劳动保护或者劳动条件的；（二）未及时足额支付劳动报酬的；（三）未依法为劳动者缴纳社会保险费的；（四）用人单位的规章制度违反法律、法规的规定，损害劳动者权益的；（五）因本法第二十六条第一款规定的情形致使劳动合同无效的；（六）法律、行政法规规定劳动者可以解除劳动合同的其他情形。用人单位以暴力、威胁或者非法限制人身自由的手段强迫劳动者劳动的，或者用人单位违章指挥、强令冒险作业危及劳动者人身安全的，劳动者可以立即解除劳动合同，不需事先告知用人单位。",
+      "text_en": "The worker may terminate where the employer fails to provide agreed labor protection or conditions, fails to pay wages in full and on time, fails to pay social insurance, uses unlawful rules that harm the worker, causes the contract to be invalid under Article 26(1), or other statutory grounds. Immediate termination without notice is allowed where the employer uses violence, threats, or unlawful restraint, or orders dangerous operations endangering safety.",
+      "tags": [
+        "labor",
+        "forced_resignation",
+        "termination",
+        "social_insurance"
+      ],
+      "issue_tags": [
+        "labor_termination",
+        "labor_insurance",
+        "labor_wage"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "unpaid_wages",
+          "no_social_insurance",
+          "forced_resignation"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "payslip",
+          "zh": "欠薪记录",
+          "en": "Evidence of unpaid wages"
+        },
+        {
+          "key": "social_insurance",
+          "zh": "社保缴费明细（显示断缴）",
+          "en": "Social-insurance records showing gaps"
+        },
+        {
+          "key": "resignation_letter",
+          "zh": "以未付工资/未缴社保为由的解除通知",
+          "en": "Resignation notice citing unpaid wages or insurance"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "以书面形式说明解除理由并送达，保留送达证据，再主张经济补偿。",
+          "en": "State the reasons in writing, serve the notice, keep proof of service, then claim economic compensation."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "lcl_40",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第四十条",
+      "article_no": 40,
+      "heading_zh": "无过失性辞退须提前三十日通知或支付代通知金",
+      "heading_en": "Dismissal without fault requires 30 days' notice or pay in lieu",
+      "text_zh": "有下列情形之一的，用人单位提前三十日以书面形式通知劳动者本人或者额外支付劳动者一个月工资后，可以解除劳动合同：（一）劳动者患病或者非因工负伤，在规定的医疗期满后不能从事原工作，也不能从事由用人单位另行安排的工作的；（二）劳动者不能胜任工作，经过培训或者调整工作岗位，仍不能胜任工作的；（三）劳动合同订立时所依据的客观情况发生重大变化，致使劳动合同无法履行，经用人单位与劳动者协商，未能就变更劳动合同内容达成协议的。",
+      "text_en": "The employer may terminate after 30 days' written notice or one month's pay in lieu where the worker cannot perform the original or reassigned work after medical treatment, remains incompetent after training or reassignment, or a major change in objective circumstances makes performance impossible and no amendment is agreed.",
+      "tags": [
+        "labor",
+        "termination",
+        "notice",
+        "pay_in_lieu"
+      ],
+      "issue_tags": [
+        "labor_termination",
+        "labor_severance"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [
+          "termination_no_notice"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "termination_notice",
+          "zh": "解除通知及送达时间",
+          "en": "Termination notice and proof of date"
+        },
+        {
+          "key": "payslip",
+          "zh": "最后一个月工资记录",
+          "en": "Final month's payroll record"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "若未提前30日书面通知，主张额外一个月工资（代通知金）。",
+          "en": "If no 30-day written notice was given, claim one month's pay in lieu."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "lcl_46",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第四十六条",
+      "article_no": 46,
+      "heading_zh": "应当支付经济补偿的情形",
+      "heading_en": "When economic compensation is payable",
+      "text_zh": "有下列情形之一的，用人单位应当向劳动者支付经济补偿：（一）劳动者依照本法第三十八条规定解除劳动合同的；（二）用人单位依照本法第三十六条规定向劳动者提出解除劳动合同并与劳动者协商一致解除劳动合同的；（三）用人单位依照本法第四十条规定解除劳动合同的；（四）用人单位依照本法第四十一条第一款规定解除劳动合同的；（五）除用人单位维持或者提高劳动合同约定条件续订劳动合同，劳动者不同意续订的情形外，依照本法第四十四条第一项规定终止固定期限劳动合同的；（六）依照本法第四十四条第四项、第五项规定终止劳动合同的；（七）法律、行政法规规定的其他情形。",
+      "text_en": "Economic compensation is payable where the worker terminates under Article 38, the employer proposes and agrees to terminate under Article 36, the employer terminates under Article 40 or 41(1), a fixed-term contract expires under Article 44(1) unless the employer offered equal or better terms, or termination falls under Article 44(4)(5), and in other statutory cases.",
+      "tags": [
+        "labor",
+        "severance",
+        "compensation"
+      ],
+      "issue_tags": [
+        "labor_severance",
+        "labor_termination"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "severance_unpaid",
+          "forced_resignation",
+          "termination_no_notice"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "contract",
+          "zh": "劳动合同及解除时间",
+          "en": "Contract and termination date"
+        },
+        {
+          "key": "termination_notice",
+          "zh": "解除通知",
+          "en": "Termination notice"
+        },
+        {
+          "key": "payslip",
+          "zh": "离职前十二个月工资",
+          "en": "Wages for the 12 months before leaving"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "按工作年限主张经济补偿（每满一年一个月工资）。",
+          "en": "Claim compensation of one month's wage per full year of service."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "lcl_47",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第四十七条",
+      "article_no": 47,
+      "heading_zh": "经济补偿的计算标准",
+      "heading_en": "How economic compensation is calculated",
+      "text_zh": "经济补偿按劳动者在本单位工作的年限，每满一年支付一个月工资的标准向劳动者支付。六个月以上不满一年的，按一年计算；不满六个月的，向劳动者支付半个月工资的经济补偿。劳动者月工资高于用人单位所在直辖市、设区的市级人民政府公布的本地区上年度职工月平均工资三倍的，向其支付经济补偿的标准按职工月平均工资三倍的数额支付，向其支付经济补偿的年限最高不超过十二年。",
+      "text_en": "Compensation is one month's wage per full year of service; six months to under one year counts as one year, and under six months gives half a month's wage. If the monthly wage exceeds three times the local average monthly wage, the base is capped at three times and the counting period at twelve years.",
+      "tags": [
+        "labor",
+        "severance",
+        "calculation"
+      ],
+      "issue_tags": [
+        "labor_severance"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "severance_unpaid"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "social_insurance",
+          "zh": "社保记录（证明工作年限）",
+          "en": "Social-insurance records proving length of service"
+        },
+        {
+          "key": "payslip",
+          "zh": "离职前十二个月平均工资",
+          "en": "Average wage over the last 12 months"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "按“工作年限×月平均工资”计算补偿，并核对三倍上限。",
+          "en": "Compute years × average monthly wage and check the three-times cap."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "lcl_48",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第四十八条",
+      "article_no": 48,
+      "heading_zh": "违法解除的后果",
+      "heading_en": "Consequences of unlawful termination",
+      "text_zh": "用人单位违反本法规定解除或者终止劳动合同，劳动者要求继续履行劳动合同的，用人单位应当继续履行；劳动者不要求继续履行劳动合同或者劳动合同已经不能继续履行的，用人单位应当依照本法第八十七条规定支付赔偿金。",
+      "text_en": "If the employer terminates unlawfully, it shall continue performing the contract when the worker so requests. If the worker does not request continuation or performance is no longer possible, the employer shall pay compensation under Article 87.",
+      "tags": [
+        "labor",
+        "unlawful_termination",
+        "reinstatement"
+      ],
+      "issue_tags": [
+        "labor_termination"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [
+          "unlawful_termination"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "termination_notice",
+          "zh": "解除通知/辞退证明",
+          "en": "Termination notice or dismissal certificate"
+        },
+        {
+          "key": "work_chat",
+          "zh": "解除理由的沟通记录",
+          "en": "Communications stating the reasons"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "可选择要求继续履行，或要求按第八十七条支付二倍赔偿金。",
+          "en": "Choose reinstatement or double compensation under Article 87."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "lcl_82",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第八十二条",
+      "article_no": 82,
+      "heading_zh": "未订立书面劳动合同的二倍工资",
+      "heading_en": "Double wages for failing to sign a written contract",
+      "text_zh": "用人单位自用工之日起超过一个月不满一年未与劳动者订立书面劳动合同的，应当向劳动者每月支付二倍的工资。用人单位违反本法规定不与劳动者订立无固定期限劳动合同的，自应当订立无固定期限劳动合同之日起向劳动者每月支付二倍的工资。",
+      "text_en": "If the employer fails to conclude a written contract for more than one month but less than one year from the first day of work, it shall pay double wages each month. If it unlawfully refuses an open-ended contract, double wages are payable from the date such a contract should have been concluded.",
+      "tags": [
+        "labor",
+        "double_wage",
+        "written_contract",
+        "penalty"
+      ],
+      "issue_tags": [
+        "labor_contract"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [
+          "no_written_contract",
+          "worked_over_1m"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "payslip",
+          "zh": "每月工资记录（计算二倍工资差额）",
+          "en": "Monthly payroll records to compute the double-wage difference"
+        },
+        {
+          "key": "work_chat",
+          "zh": "入职与工作安排记录",
+          "en": "Records of onboarding and work assignments"
+        },
+        {
+          "key": "attendance",
+          "zh": "考勤记录（证明实际用工）",
+          "en": "Attendance records proving actual work"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "主张自用工满一个月次日起至补签前一日（最长11个月）的二倍工资差额。",
+          "en": "Claim the double-wage difference from one month after starting work until the day before signing (up to 11 months)."
+        }
+      ],
+      "priority": 10
+    },
+    {
+      "id": "lcl_84",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第八十四条",
+      "article_no": 84,
+      "heading_zh": "不得扣押证件或收取财物",
+      "heading_en": "No withholding of identity documents or collection of deposits",
+      "text_zh": "用人单位违反本法规定，扣押劳动者居民身份证等证件的，由劳动行政部门责令限期退还劳动者本人，并依照有关法律规定给予处罚。用人单位违反本法规定，以担保或者其他名义向劳动者收取财物的，由劳动行政部门责令限期退还劳动者本人，并以每人五百元以上二千元以下的标准处以罚款；给劳动者造成损害的，应当承担赔偿责任。",
+      "text_en": "Employers may not withhold identity documents; the labor authority shall order their return and impose penalties. Employers may not collect money under the guise of a guarantee; the authority shall order repayment, impose a fine of RMB 500 to 2,000 per person, and require compensation for losses.",
+      "tags": [
+        "labor",
+        "deposit",
+        "id_document",
+        "penalty"
+      ],
+      "issue_tags": [
+        "labor_deposit"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "deposit_collected",
+          "id_withheld"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "payment_record",
+          "zh": "押金/保证金转账或收据",
+          "en": "Transfer records or receipts for the deposit"
+        },
+        {
+          "key": "work_chat",
+          "zh": "要求交纳押金的聊天记录",
+          "en": "Chats demanding the deposit"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "要求全额退还押金或证件，并可向劳动监察投诉。",
+          "en": "Demand full return of the deposit or documents and complain to labor inspection."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "lcl_85",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第八十五条",
+      "article_no": 85,
+      "heading_zh": "责令限期支付及加付赔偿金",
+      "heading_en": "Order to pay and additional compensation",
+      "text_zh": "用人单位有下列情形之一的，由劳动行政部门责令限期支付劳动报酬、加班费或者经济补偿；劳动报酬低于当地最低工资标准的，应当支付其差额部分；逾期不支付的，责令用人单位按应付金额百分之五十以上百分之一百以下的标准向劳动者加付赔偿金：（一）未按照劳动合同的约定或者国家规定及时足额支付劳动者劳动报酬的；（二）低于当地最低工资标准支付劳动者工资的；（三）安排加班不支付加班费的；（四）解除或者终止劳动合同，未依照本法规定向劳动者支付经济补偿的。",
+      "text_en": "Where the employer fails to pay wages, overtime, or economic compensation on time and in full, pays below the local minimum wage, or fails to pay compensation on termination, the labor authority shall order payment within a time limit and, if overdue, order additional compensation of 50% to 100% of the amount due.",
+      "tags": [
+        "labor",
+        "wage",
+        "additional_compensation",
+        "inspection"
+      ],
+      "issue_tags": [
+        "labor_wage",
+        "labor_overtime",
+        "labor_severance"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "unpaid_wages",
+          "unpaid_overtime",
+          "salary_below_minimum",
+          "severance_unpaid"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "payslip",
+          "zh": "工资条与银行流水",
+          "en": "Payslips and bank statements"
+        },
+        {
+          "key": "attendance",
+          "zh": "加班考勤记录",
+          "en": "Overtime attendance records"
+        },
+        {
+          "key": "contract",
+          "zh": "工资标准约定",
+          "en": "Agreed wage standard"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "先向劳动监察投诉，要求责令限期支付；逾期可主张50%-100%加付赔偿金。",
+          "en": "Complain to labor inspection for a payment order; if overdue, claim 50%-100% additional compensation."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "lcl_87",
+      "law": "中华人民共和国劳动合同法",
+      "law_short": "劳动合同法",
+      "law_en": "Labor Contract Law of the PRC",
+      "article": "第八十七条",
+      "article_no": 87,
+      "heading_zh": "违法解除赔偿金为经济补偿的二倍",
+      "heading_en": "Unlawful dismissal compensation is twice the statutory severance",
+      "text_zh": "用人单位违反本法规定解除或者终止劳动合同的，应当依照本法第四十七条规定的经济补偿标准的二倍向劳动者支付赔偿金。",
+      "text_en": "If the employer unlawfully terminates or ends the contract, it shall pay compensation equal to twice the economic compensation standard in Article 47.",
+      "tags": [
+        "labor",
+        "unlawful_termination",
+        "double_compensation"
+      ],
+      "issue_tags": [
+        "labor_termination"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [
+          "unlawful_termination"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "termination_notice",
+          "zh": "解除通知或辞退决定",
+          "en": "Termination notice or dismissal decision"
+        },
+        {
+          "key": "payslip",
+          "zh": "离职前十二个月工资",
+          "en": "Wages for the 12 months before leaving"
+        },
+        {
+          "key": "social_insurance",
+          "zh": "社保记录（工作年限）",
+          "en": "Social-insurance records proving service length"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "按经济补偿标准的二倍主张赔偿金（2N）。",
+          "en": "Claim compensation at twice the statutory severance (2N)."
+        }
+      ],
+      "priority": 10
+    },
+    {
+      "id": "lab_3",
+      "law": "中华人民共和国劳动法",
+      "law_short": "劳动法",
+      "law_en": "Labor Law of the PRC",
+      "article": "第三条",
+      "article_no": 3,
+      "heading_zh": "劳动者享有的基本权利",
+      "heading_en": "Basic rights of workers",
+      "text_zh": "劳动者享有平等就业和选择职业的权利、取得劳动报酬的权利、休息休假的权利、获得劳动安全卫生保护的权利、接受职业技能培训的权利、享受社会保险和福利的权利、提请劳动争议处理的权利以及法律规定的其他劳动权利。",
+      "text_en": "Workers enjoy the rights to equal employment and free choice of occupation, remuneration, rest and leave, occupational safety and health protection, vocational training, social insurance and welfare, and access to labor-dispute resolution, as well as other rights provided by law.",
+      "tags": [
+        "labor",
+        "rights",
+        "general"
+      ],
+      "issue_tags": [
+        "labor_general"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "contract",
+          "zh": "劳动合同或用工证明",
+          "en": "Contract or proof of employment"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "作为权利主张的总纲，与具体条文配合使用。",
+          "en": "Use as the overarching basis together with specific articles."
+        }
+      ],
+      "priority": 4
+    },
+    {
+      "id": "lab_36",
+      "law": "中华人民共和国劳动法",
+      "law_short": "劳动法",
+      "law_en": "Labor Law of the PRC",
+      "article": "第三十六条",
+      "article_no": 36,
+      "heading_zh": "标准工时制度",
+      "heading_en": "Standard working hours",
+      "text_zh": "国家实行劳动者每日工作时间不超过八小时、平均每周工作时间不超过四十四小时的工时制度。",
+      "text_en": "The state applies a working-hour system of no more than eight hours per day and an average of no more than 44 hours per week.",
+      "tags": [
+        "labor",
+        "working_hours",
+        "overtime"
+      ],
+      "issue_tags": [
+        "labor_overtime"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "unpaid_overtime"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "attendance",
+          "zh": "考勤与打卡记录",
+          "en": "Attendance and clock-in records"
+        },
+        {
+          "key": "work_chat",
+          "zh": "排班表或加班通知",
+          "en": "Rosters or overtime notices"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "先判断是否超过法定工时，再计算加班时长。",
+          "en": "First determine whether statutory hours were exceeded, then calculate overtime."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "lab_44",
+      "law": "中华人民共和国劳动法",
+      "law_short": "劳动法",
+      "law_en": "Labor Law of the PRC",
+      "article": "第四十四条",
+      "article_no": 44,
+      "heading_zh": "加班工资的支付标准",
+      "heading_en": "Overtime pay rates",
+      "text_zh": "有下列情形之一的，用人单位应当按照下列标准支付高于劳动者正常工作时间工资的工资报酬：（一）安排劳动者延长工作时间的，支付不低于工资的百分之一百五十的工资报酬；（二）休息日安排劳动者工作又不能安排补休的，支付不低于工资的百分之二百的工资报酬；（三）法定休假日安排劳动者工作的，支付不低于工资的百分之三百的工资报酬。",
+      "text_en": "Overtime shall be paid at no less than 150% of normal wages for extended workdays, 200% for rest days without compensatory leave, and 300% for statutory holidays.",
+      "tags": [
+        "labor",
+        "overtime",
+        "rates"
+      ],
+      "issue_tags": [
+        "labor_overtime"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "unpaid_overtime"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "attendance",
+          "zh": "加班考勤记录",
+          "en": "Overtime attendance records"
+        },
+        {
+          "key": "payslip",
+          "zh": "工资条（是否含加班费）",
+          "en": "Payslips showing whether overtime was paid"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "按150%/200%/300%分档计算加班费差额。",
+          "en": "Calculate the shortfall at the 150%/200%/300% tiers."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "lab_50",
+      "law": "中华人民共和国劳动法",
+      "law_short": "劳动法",
+      "law_en": "Labor Law of the PRC",
+      "article": "第五十条",
+      "article_no": 50,
+      "heading_zh": "工资应当按月支付，不得克扣或无故拖欠",
+      "heading_en": "Wages paid monthly; no unlawful deductions or delay",
+      "text_zh": "工资应当以货币形式按月支付给劳动者本人。不得克扣或者无故拖欠劳动者的工资。",
+      "text_en": "Wages shall be paid to the worker in money on a monthly basis. Wages may not be deducted without cause or delayed without justification.",
+      "tags": [
+        "labor",
+        "wage",
+        "monthly_payment"
+      ],
+      "issue_tags": [
+        "labor_wage"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "unpaid_wages"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "contract",
+          "zh": "工资约定",
+          "en": "Wage agreement"
+        },
+        {
+          "key": "payslip",
+          "zh": "工资条与银行流水",
+          "en": "Payslips and bank statements"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "要求按月足额支付并补发被克扣部分。",
+          "en": "Demand monthly full payment and repayment of unlawful deductions."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "lab_79",
+      "law": "中华人民共和国劳动法",
+      "law_short": "劳动法",
+      "law_en": "Labor Law of the PRC",
+      "article": "第七十九条",
+      "article_no": 79,
+      "heading_zh": "劳动争议的调解与仲裁途径",
+      "heading_en": "Mediation and arbitration channels for labor disputes",
+      "text_zh": "劳动争议发生后，当事人可以向本单位劳动争议调解委员会申请调解；调解不成，当事人一方要求仲裁的，可以向劳动争议仲裁委员会申请仲裁。当事人一方也可以直接向劳动争议仲裁委员会申请仲裁。对仲裁裁决不服的，可以向人民法院提起诉讼。",
+      "text_en": "After a labor dispute arises, a party may apply for mediation by the unit's dispute committee. If mediation fails, or directly, the party may apply to the labor dispute arbitration committee. A party dissatisfied with the award may sue in the people's court.",
+      "tags": [
+        "labor",
+        "procedure",
+        "arbitration",
+        "mediation"
+      ],
+      "issue_tags": [
+        "labor_general"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "notice_letter",
+          "zh": "催告函及送达凭证",
+          "en": "Demand letter and proof of service"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "按“协商—调解—仲裁—诉讼”的顺序推进，仲裁是诉讼前置程序。",
+          "en": "Proceed through negotiation, mediation, arbitration, then litigation; arbitration is a precondition for suit."
+        }
+      ],
+      "priority": 6
+    },
+    {
+      "id": "ldc_2",
+      "law": "中华人民共和国劳动争议调解仲裁法",
+      "law_short": "劳动争议调解仲裁法",
+      "law_en": "Labor Dispute Mediation and Arbitration Law of the PRC",
+      "article": "第二条",
+      "article_no": 2,
+      "heading_zh": "劳动争议的受案范围",
+      "heading_en": "Scope of labor disputes",
+      "text_zh": "中华人民共和国境内的用人单位与劳动者发生的下列劳动争议，适用本法：（一）因确认劳动关系发生的争议；（二）因订立、履行、变更、解除和终止劳动合同发生的争议；（三）因除名、辞退和辞职、离职发生的争议；（四）因工作时间、休息休假、社会保险、福利、培训以及劳动保护发生的争议；（五）因劳动报酬、工伤医疗费、经济补偿或者赔偿金等发生的争议；（六）法律、法规规定的其他劳动争议。",
+      "text_en": "This law applies to disputes over confirming an employment relationship; concluding, performing, amending, terminating, or ending a contract; dismissal, resignation, or leaving; working hours, rest, social insurance, welfare, training, and labor protection; and wages, work-injury medical costs, economic compensation, or damages, plus other statutory labor disputes.",
+      "tags": [
+        "labor",
+        "scope",
+        "arbitration"
+      ],
+      "issue_tags": [
+        "labor_general"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "contract",
+          "zh": "劳动合同或用工证明",
+          "en": "Contract or proof of employment"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "先确认争议属于受案范围，再选择仲裁请求。",
+          "en": "Confirm the dispute is within scope before framing the arbitration request."
+        }
+      ],
+      "priority": 5
+    },
+    {
+      "id": "ldc_5",
+      "law": "中华人民共和国劳动争议调解仲裁法",
+      "law_short": "劳动争议调解仲裁法",
+      "law_en": "Labor Dispute Mediation and Arbitration Law of the PRC",
+      "article": "第五条",
+      "article_no": 5,
+      "heading_zh": "协商、调解、仲裁、诉讼的衔接",
+      "heading_en": "Negotiation, mediation, arbitration, and litigation",
+      "text_zh": "发生劳动争议，当事人不愿协商、协商不成或者达成和解协议后不履行的，可以向调解组织申请调解；不愿调解、调解不成或者达成调解协议后不履行的，可以向劳动争议仲裁委员会申请仲裁；对仲裁裁决不服的，除本法另有规定的外，可以向人民法院提起诉讼。",
+      "text_en": "If negotiation fails or a settlement is not performed, a party may apply to a mediation organization. If mediation fails or is not performed, the party may apply for arbitration. A party dissatisfied with the award may sue unless the law provides otherwise.",
+      "tags": [
+        "labor",
+        "procedure",
+        "arbitration",
+        "litigation"
+      ],
+      "issue_tags": [
+        "labor_general"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "notice_letter",
+          "zh": "协商记录或催告函",
+          "en": "Negotiation records or demand letter"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "保留协商与调解记录；仲裁前置，未经仲裁一般不能直接起诉。",
+          "en": "Keep records of negotiation and mediation; arbitration generally must precede litigation."
+        }
+      ],
+      "priority": 6
+    },
+    {
+      "id": "ldc_6",
+      "law": "中华人民共和国劳动争议调解仲裁法",
+      "law_short": "劳动争议调解仲裁法",
+      "law_en": "Labor Dispute Mediation and Arbitration Law of the PRC",
+      "article": "第六条",
+      "article_no": 6,
+      "heading_zh": "举证责任与用人单位掌握证据的提供义务",
+      "heading_en": "Burden of proof and employer-held evidence",
+      "text_zh": "发生劳动争议，当事人对自己提出的主张，有责任提供证据。与争议事项有关的证据属于用人单位掌握管理的，用人单位应当提供；用人单位不提供的，应当承担不利后果。",
+      "text_en": "A party shall provide evidence for its own claims. Where evidence relevant to the dispute is controlled by the employer, the employer shall provide it; failure to do so results in an adverse inference.",
+      "tags": [
+        "labor",
+        "evidence",
+        "burden_of_proof"
+      ],
+      "issue_tags": [
+        "labor_general"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "work_chat",
+          "zh": "你手中已有的沟通记录",
+          "en": "Communications already in your possession"
+        },
+        {
+          "key": "attendance",
+          "zh": "你能取得的考勤凭证",
+          "en": "Attendance evidence you can obtain"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "在仲裁申请中书面要求用人单位提交考勤、工资表等其掌握的证据。",
+          "en": "Ask in the arbitration application that the employer produce attendance and payroll records it controls."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "ldc_27",
+      "law": "中华人民共和国劳动争议调解仲裁法",
+      "law_short": "劳动争议调解仲裁法",
+      "law_en": "Labor Dispute Mediation and Arbitration Law of the PRC",
+      "article": "第二十七条",
+      "article_no": 27,
+      "heading_zh": "仲裁时效为一年",
+      "heading_en": "One-year arbitration limitation period",
+      "text_zh": "劳动争议申请仲裁的时效期间为一年。仲裁时效期间从当事人知道或者应当知道其权利被侵害之日起计算。前款规定的仲裁时效，因当事人一方向对方当事人主张权利，或者向有关部门请求权利救济，或者对方当事人同意履行义务而中断。从中断时起，仲裁时效期间重新计算。劳动关系存续期间因拖欠劳动报酬发生争议的，劳动者申请仲裁不受本条第一款规定的仲裁时效期间的限制；但是，劳动关系终止的，应当自劳动关系终止之日起一年内提出。",
+      "text_en": "The limitation period for labor arbitration is one year from the date the party knew or should have known of the infringement. It is interrupted by a demand, a request for relief, or the other party's agreement to perform, and restarts from the interruption. Wage claims during an ongoing employment relationship are not limited by the one-year period, but after termination they must be filed within one year of termination.",
+      "tags": [
+        "labor",
+        "limitation",
+        "one_year",
+        "arbitration"
+      ],
+      "issue_tags": [
+        "labor_general",
+        "labor_wage"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "notice_letter",
+          "zh": "催告函与送达记录（证明时效中断）",
+          "en": "Demand letter and proof of service (interruption)"
+        },
+        {
+          "key": "work_chat",
+          "zh": "对方承认欠款或同意履行的记录",
+          "en": "Records of the other side acknowledging or agreeing to pay"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "尽快书面主张权利以中断时效，并在一年内提交仲裁申请。",
+          "en": "Assert the claim in writing to interrupt the limitation period and file within one year."
+        }
+      ],
+      "priority": 10
+    },
+    {
+      "id": "ldc_43",
+      "law": "中华人民共和国劳动争议调解仲裁法",
+      "law_short": "劳动争议调解仲裁法",
+      "law_en": "Labor Dispute Mediation and Arbitration Law of the PRC",
+      "article": "第四十三条",
+      "article_no": 43,
+      "heading_zh": "仲裁审理期限：45日，可延长15日",
+      "heading_en": "Arbitration time limit: 45 days, extendable by 15",
+      "text_zh": "仲裁庭裁决劳动争议案件，应当自劳动争议仲裁委员会受理仲裁申请之日起四十五日内结束。案情复杂需要延期的，经劳动争议仲裁委员会主任批准，可以延期并书面通知当事人，但是延长期限不得超过十五日。逾期未作出仲裁裁决的，当事人可以就该劳动争议事项向人民法院提起诉讼。",
+      "text_en": "The tribunal shall conclude within 45 days of acceptance. Complex cases may be extended by no more than 15 days with written notice. If no award is made in time, a party may sue in the people's court.",
+      "tags": [
+        "labor",
+        "arbitration",
+        "timeline"
+      ],
+      "issue_tags": [
+        "labor_general"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "arbitration_award",
+          "zh": "受理通知书与裁决书",
+          "en": "Acceptance notice and award"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "用受理日推算裁决期限；逾期可直接起诉。",
+          "en": "Compute the deadline from the acceptance date; if overdue, sue directly."
+        }
+      ],
+      "priority": 6
+    },
+    {
+      "id": "ldc_47",
+      "law": "中华人民共和国劳动争议调解仲裁法",
+      "law_short": "劳动争议调解仲裁法",
+      "law_en": "Labor Dispute Mediation and Arbitration Law of the PRC",
+      "article": "第四十七条",
+      "article_no": 47,
+      "heading_zh": "终局裁决的适用范围",
+      "heading_en": "Final awards in certain labor disputes",
+      "text_zh": "下列劳动争议，除本法另有规定的外，仲裁裁决为终局裁决，裁决书自作出之日起发生法律效力：（一）追索劳动报酬、工伤医疗费、经济补偿或者赔偿金，不超过当地月最低工资标准十二个月金额的争议；（二）因执行国家的劳动标准在工作时间、休息休假、社会保险等方面发生的争议。",
+      "text_en": "Awards are final and effective on issuance for claims for wages, work-injury medical costs, economic compensation, or damages not exceeding twelve times the local monthly minimum wage, and for disputes over national labor standards on working hours, rest, leave, and social insurance.",
+      "tags": [
+        "labor",
+        "arbitration",
+        "final_award"
+      ],
+      "issue_tags": [
+        "labor_wage",
+        "labor_overtime",
+        "labor_insurance"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "labor"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "unpaid_wages",
+          "unpaid_overtime",
+          "no_social_insurance",
+          "severance_unpaid"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "payslip",
+          "zh": "争议金额的计算依据",
+          "en": "Basis for calculating the claim amount"
+        },
+        {
+          "key": "arbitration_award",
+          "zh": "裁决书",
+          "en": "Arbitration award"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "终局裁决对用人单位即时生效；劳动者不服仍可在15日内起诉。",
+          "en": "A final award binds the employer immediately; a worker may still sue within 15 days."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "civ_188",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第一百八十八条",
+      "article_no": 188,
+      "heading_zh": "民事诉讼时效为三年",
+      "heading_en": "Three-year civil limitation period",
+      "text_zh": "向人民法院请求保护民事权利的诉讼时效期间为三年。法律另有规定的，依照其规定。诉讼时效期间自权利人知道或者应当知道权利受到损害以及义务人之日起计算。法律另有规定的，依照其规定。但是，自权利受到损害之日起超过二十年的，人民法院不予保护，有特殊情况的，人民法院可以根据权利人的申请决定延长。",
+      "text_en": "The limitation period for protecting civil rights through the courts is three years from the date the right holder knew or should have known of the harm and the obligor, unless otherwise provided. The court will not protect rights more than twenty years after the harm, subject to extension in special circumstances.",
+      "tags": [
+        "rental",
+        "limitation",
+        "three_years",
+        "litigation"
+      ],
+      "issue_tags": [
+        "rental_general"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "chat_records",
+          "zh": "催告与对方回复记录（时效中断）",
+          "en": "Demand and reply records (interruption)"
+        },
+        {
+          "key": "notice_letter",
+          "zh": "书面催告及送达凭证",
+          "en": "Written demand and proof of service"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "在三年内起诉，并通过书面催告中断时效。",
+          "en": "Sue within three years and interrupt the period with written demands."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "civ_509",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第五百零九条",
+      "article_no": 509,
+      "heading_zh": "全面履行与诚信原则",
+      "heading_en": "Full performance and good faith",
+      "text_zh": "当事人应当按照约定全面履行自己的义务。当事人应当遵循诚信原则，根据合同的性质、目的和交易习惯履行通知、协助、保密等义务。当事人在履行合同过程中，应当避免浪费资源、污染环境和破坏生态。",
+      "text_en": "Parties shall fully perform their obligations as agreed. They shall act in good faith and, according to the nature, purpose, and trade usage of the contract, perform duties of notice, assistance, and confidentiality, while avoiding waste, pollution, and ecological harm.",
+      "tags": [
+        "rental",
+        "performance",
+        "good_faith",
+        "general"
+      ],
+      "issue_tags": [
+        "rental_general"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "租赁合同",
+          "en": "Lease contract"
+        },
+        {
+          "key": "chat_records",
+          "zh": "双方沟通记录",
+          "en": "Communications between the parties"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "以合同约定与诚信原则指出对方未履行的义务。",
+          "en": "Identify the unperformed obligation by reference to the contract and good faith."
+        }
+      ],
+      "priority": 5
+    },
+    {
+      "id": "civ_563",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第五百六十三条",
+      "article_no": 563,
+      "heading_zh": "法定解除合同的情形",
+      "heading_en": "Statutory grounds for terminating a contract",
+      "text_zh": "有下列情形之一的，当事人可以解除合同：（一）因不可抗力致使不能实现合同目的；（二）在履行期限届满前，当事人一方明确表示或者以自己的行为表明不履行主要债务；（三）当事人一方迟延履行主要债务，经催告后在合理期限内仍未履行；（四）当事人一方迟延履行债务或者有其他违约行为致使不能实现合同目的；（五）法律规定的其他情形。以持续履行的债务为内容的不定期合同，当事人可以随时解除合同，但是应当在合理期限之前通知对方。",
+      "text_en": "A party may terminate where force majeure defeats the purpose, the other side clearly refuses to perform a principal obligation, a principal obligation remains unperformed after demand and a reasonable period, delayed performance or breach defeats the purpose, or law provides otherwise. Either party may terminate an indefinite continuing contract at any time with reasonable notice.",
+      "tags": [
+        "rental",
+        "termination",
+        "breach",
+        "force_majeure"
+      ],
+      "issue_tags": [
+        "rental_termination"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "landlord_early_termination",
+          "tenant_early_termination"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "租赁合同",
+          "en": "Lease contract"
+        },
+        {
+          "key": "chat_records",
+          "zh": "对方明确表示不履行或迟延履行的记录",
+          "en": "Records showing refusal or delay"
+        },
+        {
+          "key": "notice_letter",
+          "zh": "解除通知及送达凭证",
+          "en": "Termination notice and proof of service"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "先书面催告并给予合理期限，再发出解除通知。",
+          "en": "Demand performance with a reasonable deadline, then send a termination notice."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "civ_566",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第五百六十六条",
+      "article_no": 566,
+      "heading_zh": "合同解除后的法律后果",
+      "heading_en": "Consequences of termination",
+      "text_zh": "合同解除后，尚未履行的，终止履行；已经履行的，根据履行情况和合同性质，当事人可以请求恢复原状或者采取其他补救措施，并有权请求赔偿损失。合同因违约解除的，解除权人可以请求违约方承担违约责任，但是当事人另有约定的除外。",
+      "text_en": "After termination, performance of outstanding obligations stops. For what has been performed, a party may request restoration or other remedies and damages. Where termination results from breach, the terminating party may claim breach liability unless otherwise agreed.",
+      "tags": [
+        "rental",
+        "termination",
+        "restitution",
+        "damages"
+      ],
+      "issue_tags": [
+        "rental_termination",
+        "rental_deposit"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "landlord_early_termination",
+          "tenant_early_termination"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "租赁合同",
+          "en": "Lease contract"
+        },
+        {
+          "key": "handover_list",
+          "zh": "交接清单与房屋现状照片",
+          "en": "Handover list and photos of the property"
+        },
+        {
+          "key": "payment_record",
+          "zh": "租金与押金支付记录",
+          "en": "Rent and deposit payment records"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "要求返还未到期租金与押金，并赔偿因违约造成的损失。",
+          "en": "Claim unexpired rent, the deposit, and damages caused by the breach."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "civ_577",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第五百七十七条",
+      "article_no": 577,
+      "heading_zh": "违约责任的基本形式",
+      "heading_en": "Basic forms of breach liability",
+      "text_zh": "当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担继续履行、采取补救措施或者赔偿损失等违约责任。",
+      "text_en": "A party that fails to perform or performs inconsistently with the contract shall bear liability by continuing performance, taking remedial measures, or paying damages.",
+      "tags": [
+        "rental",
+        "breach",
+        "damages"
+      ],
+      "issue_tags": [
+        "rental_termination",
+        "rental_repair",
+        "rental_deposit"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "landlord_early_termination",
+          "deposit_not_returned",
+          "landlord_refuses_repair"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "合同约定的义务",
+          "en": "Contractual obligations"
+        },
+        {
+          "key": "chat_records",
+          "zh": "对方拒绝履行或违约的记录",
+          "en": "Records of refusal or breach"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "要求继续履行、补救或赔偿损失。",
+          "en": "Claim continued performance, remediation, or damages."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "civ_585",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第五百八十五条",
+      "article_no": 585,
+      "heading_zh": "违约金的调整",
+      "heading_en": "Adjustment of liquidated damages",
+      "text_zh": "当事人可以约定一方违约时应当根据违约情况向对方支付一定数额的违约金，也可以约定因违约产生的损失赔偿额的计算方法。约定的违约金低于造成的损失的，人民法院或者仲裁机构可以根据当事人的请求予以增加；约定的违约金过分高于造成的损失的，人民法院或者仲裁机构可以根据当事人的请求予以适当减少。",
+      "text_en": "Parties may agree on a fixed sum or a formula for damages upon breach. If the agreed sum is lower than the loss, a court or tribunal may increase it on request; if it is excessively higher than the loss, it may reduce it appropriately.",
+      "tags": [
+        "rental",
+        "liquidated_damages",
+        "adjustment"
+      ],
+      "issue_tags": [
+        "rental_termination"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "tenant_early_termination",
+          "landlord_early_termination"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "违约金条款",
+          "en": "Liquidated-damages clause"
+        },
+        {
+          "key": "payment_record",
+          "zh": "已付租金与押金",
+          "en": "Rent and deposit paid"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "违约金过分高于实际损失时，可请求适当减少。",
+          "en": "Request a reduction where the agreed sum greatly exceeds actual loss."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "civ_703",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百零三条",
+      "article_no": 703,
+      "heading_zh": "租赁合同的定义",
+      "heading_en": "Definition of a lease contract",
+      "text_zh": "租赁合同是出租人将租赁物交付承租人使用、收益，承租人支付租金的合同。",
+      "text_en": "A lease contract is one under which the lessor delivers the leased property to the lessee for use and benefit, and the lessee pays rent.",
+      "tags": [
+        "rental",
+        "definition",
+        "general"
+      ],
+      "issue_tags": [
+        "rental_general"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "租赁合同或口头约定证据",
+          "en": "Lease contract or evidence of an oral agreement"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "先确认租赁关系与主要条款，再主张具体权利。",
+          "en": "Establish the lease relationship and key terms before claiming specific rights."
+        }
+      ],
+      "priority": 4
+    },
+    {
+      "id": "civ_707",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百零七条",
+      "article_no": 707,
+      "heading_zh": "六个月以上租赁应当采用书面形式",
+      "heading_en": "Leases over six months should be in writing",
+      "text_zh": "租赁期限六个月以上的，应当采用书面形式。当事人未采用书面形式，无法确定租赁期限的，视为不定期租赁。",
+      "text_en": "A lease of more than six months shall be in writing. If no writing is used and the term cannot be determined, the lease is treated as indefinite.",
+      "tags": [
+        "rental",
+        "written_lease",
+        "indefinite_term"
+      ],
+      "issue_tags": [
+        "rental_writing"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [
+          "lease_over_6m",
+          "no_written_lease"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "chat_records",
+          "zh": "约定租期的聊天记录",
+          "en": "Chats agreeing the term"
+        },
+        {
+          "key": "payment_record",
+          "zh": "按月支付租金的记录",
+          "en": "Monthly rent payment records"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "主张视为不定期租赁，双方可随时解除但应提前合理期限通知。",
+          "en": "Argue for an indefinite lease terminable by either side with reasonable notice."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "civ_708",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百零八条",
+      "article_no": 708,
+      "heading_zh": "出租人应交付并保持租赁物符合约定用途",
+      "heading_en": "Lessor must deliver and maintain the property for the agreed use",
+      "text_zh": "出租人应当按照约定将租赁物交付承租人，并在租赁期限内保持租赁物符合约定的用途。",
+      "text_en": "The lessor shall deliver the property as agreed and keep it fit for the agreed use during the lease term.",
+      "tags": [
+        "rental",
+        "delivery",
+        "fitness_for_use"
+      ],
+      "issue_tags": [
+        "rental_repair",
+        "rental_safety"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "house_unsafe",
+          "landlord_early_termination"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "photos",
+          "zh": "房屋现状照片或视频",
+          "en": "Photos or videos of the property"
+        },
+        {
+          "key": "repair_request",
+          "zh": "要求维修或整改的记录",
+          "en": "Requests for repair or rectification"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "要求出租人恢复房屋符合约定用途，否则可减租或解除。",
+          "en": "Require the lessor to restore fitness for use, failing which claim a rent reduction or terminate."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "civ_712",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百一十二条",
+      "article_no": 712,
+      "heading_zh": "出租人的维修义务",
+      "heading_en": "Lessor's duty to repair",
+      "text_zh": "出租人应当履行租赁物的维修义务，但是当事人另有约定的除外。",
+      "text_en": "The lessor shall perform repairs to the leased property unless the parties agree otherwise.",
+      "tags": [
+        "rental",
+        "repair",
+        "obligation"
+      ],
+      "issue_tags": [
+        "rental_repair"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "repair_needed",
+          "landlord_refuses_repair"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "repair_request",
+          "zh": "报修记录",
+          "en": "Repair requests"
+        },
+        {
+          "key": "photos",
+          "zh": "损坏部位照片",
+          "en": "Photos of the damage"
+        },
+        {
+          "key": "lease_contract",
+          "zh": "合同中的维修条款",
+          "en": "Repair clause in the contract"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "书面要求出租人在合理期限内维修。",
+          "en": "Demand repair within a reasonable period in writing."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "civ_713",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百一十三条",
+      "article_no": 713,
+      "heading_zh": "出租人不维修时承租人可自行维修",
+      "heading_en": "Tenant may repair if the lessor refuses",
+      "text_zh": "承租人在租赁物需要维修时可以请求出租人在合理期限内维修。出租人未履行维修义务的，承租人可以自行维修，维修费用由出租人负担。因维修租赁物影响承租人使用的，应当相应减少租金或者延长租期。因承租人的过错致使租赁物需要维修的，出租人不承担前款规定的维修义务。",
+      "text_en": "The tenant may request repair within a reasonable period. If the lessor does not repair, the tenant may repair and charge the cost to the lessor. If the repair affects use, rent shall be reduced or the term extended accordingly. The lessor is not liable where the need for repair is due to the tenant's fault.",
+      "tags": [
+        "rental",
+        "repair",
+        "self_repair",
+        "rent_reduction"
+      ],
+      "issue_tags": [
+        "rental_repair"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [
+          "repair_needed",
+          "landlord_refuses_repair"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "repair_request",
+          "zh": "书面报修与催告记录",
+          "en": "Written repair request and follow-up"
+        },
+        {
+          "key": "repair_invoice",
+          "zh": "自行维修的发票与付款记录",
+          "en": "Invoices and payment records for the repair"
+        },
+        {
+          "key": "photos",
+          "zh": "维修前后照片",
+          "en": "Before-and-after photos"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "自行维修后凭票据向出租人追偿，并主张减租或延长租期。",
+          "en": "Repair and recover the cost with receipts, and claim a rent reduction or extension."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "civ_721",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百二十一条",
+      "article_no": 721,
+      "heading_zh": "租金支付期限",
+      "heading_en": "Time for paying rent",
+      "text_zh": "承租人应当按照约定的期限支付租金。对支付租金的期限没有约定或者约定不明确，依据本法第五百一十条的规定仍不能确定，租赁期限不满一年的，应当在租赁期限届满时支付；租赁期限一年以上的，应当在每届满一年时支付，剩余期限不满一年的，应当在租赁期限届满时支付。",
+      "text_en": "The tenant shall pay rent at the agreed time. If the time is not agreed or determinable, rent is payable at the end of a lease shorter than one year, and at the end of each year for leases of one year or more, with the balance at the end of the term.",
+      "tags": [
+        "rental",
+        "rent",
+        "payment_time"
+      ],
+      "issue_tags": [
+        "rental_arrears",
+        "rental_rent"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "rent_arrears"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "租金与支付期限约定",
+          "en": "Rent and payment terms"
+        },
+        {
+          "key": "payment_record",
+          "zh": "历次租金支付记录",
+          "en": "Rent payment history"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "核对支付期限，避免被错误认定为逾期。",
+          "en": "Check the payment schedule to avoid a wrongful finding of default."
+        }
+      ],
+      "priority": 6
+    },
+    {
+      "id": "civ_722",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百二十二条",
+      "article_no": 722,
+      "heading_zh": "承租人欠租的催告与解除",
+      "heading_en": "Demand and termination for rent arrears",
+      "text_zh": "承租人无正当理由未支付或者迟延支付租金的，出租人可以请求承租人在合理期限内支付；承租人逾期不支付的，出租人可以解除合同。",
+      "text_en": "If the tenant fails to pay or delays rent without justification, the lessor may demand payment within a reasonable period; if the tenant still does not pay, the lessor may terminate.",
+      "tags": [
+        "rental",
+        "rent_arrears",
+        "termination"
+      ],
+      "issue_tags": [
+        "rental_arrears"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [
+          "rent_arrears"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "租金条款",
+          "en": "Rent clause"
+        },
+        {
+          "key": "payment_record",
+          "zh": "欠租明细",
+          "en": "Arrears statement"
+        },
+        {
+          "key": "chat_records",
+          "zh": "催缴与回复记录",
+          "en": "Demand and reply records"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "出租人解除前必须给予合理期限催告；承租人可在此期限内补缴并协商。",
+          "en": "The lessor must give a reasonable demand period; the tenant may pay and negotiate within it."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "civ_724",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百二十四条",
+      "article_no": 724,
+      "heading_zh": "非因承租人原因无法使用时可解除",
+      "heading_en": "Termination where the property cannot be used for reasons not attributable to the tenant",
+      "text_zh": "有下列情形之一，非因承租人原因致使租赁物无法使用的，承租人可以解除合同：（一）租赁物被司法机关或者行政机关依法查封、扣押；（二）租赁物权属有争议；（三）租赁物具有违反法律、行政法规关于使用条件的强制性规定情形。",
+      "text_en": "The tenant may terminate where the property cannot be used for reasons not attributable to the tenant because it is sealed or seized by judicial or administrative authorities, its ownership is disputed, or it violates mandatory statutory conditions for use.",
+      "tags": [
+        "rental",
+        "termination",
+        "seizure",
+        "ownership_dispute"
+      ],
+      "issue_tags": [
+        "rental_safety",
+        "rental_termination"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "house_unsafe",
+          "ownership_change"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "photos",
+          "zh": "查封、断水断电或无法使用的证据",
+          "en": "Evidence of sealing, utility cut-off, or unusability"
+        },
+        {
+          "key": "chat_records",
+          "zh": "与出租人的沟通记录",
+          "en": "Communications with the lessor"
+        },
+        {
+          "key": "property_cert",
+          "zh": "产权争议相关材料",
+          "en": "Materials on the ownership dispute"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "发出解除通知，要求退还押金与未使用期间租金。",
+          "en": "Terminate and claim the deposit and rent for the unused period."
+        }
+      ],
+      "priority": 8
+    },
+    {
+      "id": "civ_725",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百二十五条",
+      "article_no": 725,
+      "heading_zh": "买卖不破租赁",
+      "heading_en": "Sale does not break the lease",
+      "text_zh": "租赁物在承租人按照租赁合同占有期限内发生所有权变动的，不影响租赁合同的效力。",
+      "text_en": "A change of ownership during the period the tenant lawfully possesses the property does not affect the validity of the lease.",
+      "tags": [
+        "rental",
+        "ownership_change",
+        "lease_protection"
+      ],
+      "issue_tags": [
+        "rental_sale"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [
+          "ownership_change"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "租赁合同与租期",
+          "en": "Lease contract and term"
+        },
+        {
+          "key": "property_cert",
+          "zh": "产权变更信息",
+          "en": "Ownership-change information"
+        },
+        {
+          "key": "chat_records",
+          "zh": "新业主要求搬离的记录",
+          "en": "Records of the new owner demanding move-out"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "向新业主主张原租赁合同继续有效，拒绝无依据的搬离要求。",
+          "en": "Assert the lease against the new owner and refuse unsupported move-out demands."
+        }
+      ],
+      "priority": 9
+    },
+    {
+      "id": "civ_726",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百二十六条",
+      "article_no": 726,
+      "heading_zh": "承租人的优先购买权",
+      "heading_en": "Tenant's right of first refusal",
+      "text_zh": "出租人出卖租赁房屋的，应当在出卖之前的合理期限内通知承租人，承租人享有以同等条件优先购买的权利；但是，房屋按份共有人行使优先购买权或者出租人将房屋出卖给近亲属的除外。出租人履行通知义务后，承租人在十五日内未明确表示购买的，视为承租人放弃优先购买权。",
+      "text_en": "Where the lessor sells leased housing, it shall notify the tenant within a reasonable period before the sale, and the tenant has a right of first refusal on equal terms, except where co-owners or close relatives exercise priority. The tenant is deemed to waive the right if it does not clearly agree to buy within 15 days after notice.",
+      "tags": [
+        "rental",
+        "sale",
+        "first_refusal"
+      ],
+      "issue_tags": [
+        "rental_sale"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [
+          "house_sold"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "租赁合同",
+          "en": "Lease contract"
+        },
+        {
+          "key": "chat_records",
+          "zh": "出售通知与你的回复",
+          "en": "Sale notice and your reply"
+        },
+        {
+          "key": "property_cert",
+          "zh": "交易信息",
+          "en": "Transaction information"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "收到出售通知后15日内书面表示购买；未通知的可主张赔偿。",
+          "en": "Express the intent to buy within 15 days of notice; claim damages if no notice was given."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "civ_729",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百二十九条",
+      "article_no": 729,
+      "heading_zh": "租赁物毁损灭失时的减租与解除",
+      "heading_en": "Rent reduction or termination when the property is damaged or destroyed",
+      "text_zh": "因不可归责于承租人的事由，致使租赁物部分或者全部毁损、灭失的，承租人可以请求减少租金或者不支付租金；因租赁物部分或者全部毁损、灭失，致使不能实现合同目的的，承租人可以解除合同。",
+      "text_en": "Where the property is partly or wholly damaged or destroyed for reasons not attributable to the tenant, the tenant may request a rent reduction or pay no rent; if the purpose of the contract cannot be achieved, the tenant may terminate.",
+      "tags": [
+        "rental",
+        "damage",
+        "rent_reduction",
+        "termination"
+      ],
+      "issue_tags": [
+        "rental_safety",
+        "rental_termination"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "house_unsafe",
+          "damage_dispute"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "photos",
+          "zh": "损坏或灭失的现场证据",
+          "en": "Evidence of the damage or loss"
+        },
+        {
+          "key": "repair_request",
+          "zh": "通知出租人的记录",
+          "en": "Notice to the lessor"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "要求减租或解除合同，并退还相应租金与押金。",
+          "en": "Claim a rent reduction or termination with refund of rent and deposit."
+        }
+      ],
+      "priority": 7
+    },
+    {
+      "id": "civ_731",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百三十一条",
+      "article_no": 731,
+      "heading_zh": "租赁物危及安全健康可随时解除",
+      "heading_en": "Immediate termination where the property endangers safety or health",
+      "text_zh": "租赁物危及承租人的安全或者健康的，即使承租人订立合同时明知该租赁物质量不合格，承租人仍然可以随时解除合同。",
+      "text_en": "Where the leased property endangers the tenant's safety or health, the tenant may terminate at any time even if it knew of the defect when contracting.",
+      "tags": [
+        "rental",
+        "safety",
+        "health",
+        "termination"
+      ],
+      "issue_tags": [
+        "rental_safety"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [
+          "house_unsafe"
+        ],
+        "facts_any": [],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "photos",
+          "zh": "安全隐患的照片或视频",
+          "en": "Photos or videos of the hazard"
+        },
+        {
+          "key": "repair_request",
+          "zh": "要求整改的记录",
+          "en": "Rectification requests"
+        },
+        {
+          "key": "medical_record",
+          "zh": "因安全问题就医的记录（如有）",
+          "en": "Medical records if health was affected"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "立即发出解除通知并搬离，要求退还押金与剩余租金。",
+          "en": "Terminate immediately, move out, and claim the deposit and remaining rent."
+        }
+      ],
+      "priority": 10
+    },
+    {
+      "id": "civ_733",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百三十三条",
+      "article_no": 733,
+      "heading_zh": "租赁期满返还租赁物",
+      "heading_en": "Return of the property at the end of the term",
+      "text_zh": "租赁期限届满，承租人应当返还租赁物。返还的租赁物应当符合按照约定或者根据租赁物的性质使用后的状态。",
+      "text_en": "At the end of the term, the tenant shall return the property in the condition consistent with agreed use or the nature of the property.",
+      "tags": [
+        "rental",
+        "return",
+        "deposit",
+        "end_of_term"
+      ],
+      "issue_tags": [
+        "rental_deposit"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "deposit_not_returned",
+          "lease_expired"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "租赁合同与押金条款",
+          "en": "Lease contract and deposit clause"
+        },
+        {
+          "key": "handover_list",
+          "zh": "退租交接清单",
+          "en": "Move-out handover checklist"
+        },
+        {
+          "key": "photos",
+          "zh": "退租时房屋状态照片",
+          "en": "Photos of the property at move-out"
+        },
+        {
+          "key": "payment_record",
+          "zh": "押金支付凭证",
+          "en": "Deposit payment proof"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "完成交接后要求返还押金；无正当理由扣留的可起诉。",
+          "en": "Complete handover and demand the deposit; sue if it is withheld without justification."
+        }
+      ],
+      "priority": 10
+    },
+    {
+      "id": "civ_734",
+      "law": "中华人民共和国民法典",
+      "law_short": "民法典",
+      "law_en": "Civil Code of the PRC",
+      "article": "第七百三十四条",
+      "article_no": 734,
+      "heading_zh": "期满继续使用与优先承租权",
+      "heading_en": "Holdover and priority to renew",
+      "text_zh": "租赁期限届满，承租人继续使用租赁物，出租人没有提出异议的，原租赁合同继续有效，但是租赁期限为不定期。租赁期限届满，房屋承租人享有以同等条件优先承租的权利。",
+      "text_en": "If the tenant continues to use the property after the term expires and the lessor does not object, the lease continues on an indefinite basis. On expiry, the housing tenant has a priority right to renew on equal terms.",
+      "tags": [
+        "rental",
+        "holdover",
+        "renewal",
+        "priority"
+      ],
+      "issue_tags": [
+        "rental_writing",
+        "rental_rent"
+      ],
+      "conditions": {
+        "dispute_types": [
+          "rental"
+        ],
+        "facts_all": [],
+        "facts_any": [
+          "lease_expired",
+          "rent_increase"
+        ],
+        "min": {}
+      },
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "zh": "原租赁合同",
+          "en": "Original lease contract"
+        },
+        {
+          "key": "payment_record",
+          "zh": "期满后继续支付租金的记录",
+          "en": "Rent payments after expiry"
+        },
+        {
+          "key": "chat_records",
+          "zh": "续租协商记录",
+          "en": "Renewal negotiations"
+        }
+      ],
+      "remedies": [
+        {
+          "zh": "主张不定期租赁或同等条件下的优先承租权。",
+          "en": "Assert an indefinite lease or the priority right to renew on equal terms."
+        }
+      ],
+      "priority": 6
+    }
+  ]
+}

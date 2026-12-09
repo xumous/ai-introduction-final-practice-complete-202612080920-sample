@@ -1,0 +1,764 @@
+{
+  "rooms": [
+    {
+      "id": "living_room",
+      "name_en": "Living room",
+      "name_zh": "客厅",
+      "icon": "home",
+      "order": 1
+    },
+    {
+      "id": "bedroom",
+      "name_en": "Bedroom",
+      "name_zh": "卧室",
+      "icon": "moon",
+      "order": 2
+    },
+    {
+      "id": "kitchen",
+      "name_en": "Kitchen",
+      "name_zh": "厨房",
+      "icon": "database",
+      "order": 3
+    },
+    {
+      "id": "bathroom",
+      "name_en": "Bathroom",
+      "name_zh": "浴室",
+      "icon": "sun",
+      "order": 4
+    },
+    {
+      "id": "study",
+      "name_en": "Study",
+      "name_zh": "书房",
+      "icon": "book",
+      "order": 5
+    }
+  ],
+  "devices": [
+    {
+      "id": "lr_light_main",
+      "room": "living_room",
+      "type": "light",
+      "name_en": "Main ceiling light",
+      "name_zh": "客厅主灯",
+      "icon": "sun",
+      "capabilities": [
+        "power",
+        "brightness",
+        "color_temp"
+      ],
+      "state": {
+        "power": "off",
+        "brightness": 80,
+        "color_temp": 3500
+      },
+      "power_watt": 36,
+      "standby_watt": 0.5,
+      "daily_kwh": 0.55,
+      "read_only": false
+    },
+    {
+      "id": "lr_light_ambient",
+      "room": "living_room",
+      "type": "light",
+      "name_en": "Ambient light strip",
+      "name_zh": "客厅氛围灯",
+      "icon": "spark",
+      "capabilities": [
+        "power",
+        "brightness",
+        "color_temp"
+      ],
+      "state": {
+        "power": "on",
+        "brightness": 35,
+        "color_temp": 2700
+      },
+      "power_watt": 18,
+      "standby_watt": 0.4,
+      "daily_kwh": 0.25,
+      "read_only": false
+    },
+    {
+      "id": "lr_ac",
+      "room": "living_room",
+      "type": "ac",
+      "name_en": "Living room AC",
+      "name_zh": "客厅空调",
+      "icon": "refresh",
+      "capabilities": [
+        "power",
+        "temperature",
+        "mode",
+        "fan"
+      ],
+      "state": {
+        "power": "off",
+        "temperature": 26,
+        "mode": "cool",
+        "fan": "auto"
+      },
+      "power_watt": 1200,
+      "standby_watt": 1.2,
+      "daily_kwh": 2.8,
+      "read_only": false
+    },
+    {
+      "id": "lr_curtain",
+      "room": "living_room",
+      "type": "curtain",
+      "name_en": "Living room curtain",
+      "name_zh": "客厅窗帘",
+      "icon": "grid",
+      "capabilities": [
+        "position"
+      ],
+      "state": {
+        "position": 80
+      },
+      "power_watt": 12,
+      "standby_watt": 0.2,
+      "daily_kwh": 0.02,
+      "read_only": false
+    },
+    {
+      "id": "lr_tv",
+      "room": "living_room",
+      "type": "tv",
+      "name_en": "Living room TV",
+      "name_zh": "客厅电视",
+      "icon": "play",
+      "capabilities": [
+        "power",
+        "volume",
+        "input"
+      ],
+      "state": {
+        "power": "off",
+        "volume": 30,
+        "input": "hdmi1"
+      },
+      "power_watt": 140,
+      "standby_watt": 0.8,
+      "daily_kwh": 1.1,
+      "read_only": false
+    },
+    {
+      "id": "lr_speaker",
+      "room": "living_room",
+      "type": "speaker",
+      "name_en": "Living room speaker",
+      "name_zh": "客厅音箱",
+      "icon": "message",
+      "capabilities": [
+        "power",
+        "volume"
+      ],
+      "state": {
+        "power": "off",
+        "volume": 35
+      },
+      "power_watt": 45,
+      "standby_watt": 0.6,
+      "daily_kwh": 0.35,
+      "read_only": false
+    },
+    {
+      "id": "lr_purifier",
+      "room": "living_room",
+      "type": "purifier",
+      "name_en": "Air purifier",
+      "name_zh": "空气净化器",
+      "icon": "shield",
+      "capabilities": [
+        "power",
+        "fan"
+      ],
+      "state": {
+        "power": "on",
+        "fan": "auto",
+        "pm25": 12
+      },
+      "power_watt": 55,
+      "standby_watt": 0.5,
+      "daily_kwh": 0.45,
+      "read_only": false
+    },
+    {
+      "id": "lr_window_sensor",
+      "room": "living_room",
+      "type": "sensor",
+      "name_en": "Living room window sensor",
+      "name_zh": "客厅窗户传感器",
+      "icon": "alert",
+      "capabilities": [
+        "contact"
+      ],
+      "sensor_kind": "window",
+      "simulate": true,
+      "state": {
+        "value": "closed",
+        "battery": 92
+      },
+      "power_watt": 1,
+      "standby_watt": 0.05,
+      "daily_kwh": 0.01,
+      "read_only": false
+    },
+    {
+      "id": "lr_motion",
+      "room": "living_room",
+      "type": "sensor",
+      "name_en": "Living room motion sensor",
+      "name_zh": "客厅人体传感器",
+      "icon": "activity",
+      "capabilities": [
+        "motion"
+      ],
+      "sensor_kind": "motion",
+      "simulate": false,
+      "state": {
+        "motion": "idle",
+        "illuminance": 120,
+        "battery": 87
+      },
+      "power_watt": 1,
+      "standby_watt": 0.05,
+      "daily_kwh": 0.01,
+      "read_only": true
+    },
+    {
+      "id": "lr_door_lock",
+      "room": "living_room",
+      "type": "door_lock",
+      "name_en": "Front door lock",
+      "name_zh": "智能门锁",
+      "icon": "key",
+      "capabilities": [
+        "lock"
+      ],
+      "state": {
+        "locked": true,
+        "battery": 88
+      },
+      "power_watt": 4,
+      "standby_watt": 0.1,
+      "daily_kwh": 0.03,
+      "read_only": false
+    },
+    {
+      "id": "br_light_main",
+      "room": "bedroom",
+      "type": "light",
+      "name_en": "Bedroom ceiling light",
+      "name_zh": "卧室主灯",
+      "icon": "sun",
+      "capabilities": [
+        "power",
+        "brightness",
+        "color_temp"
+      ],
+      "state": {
+        "power": "off",
+        "brightness": 70,
+        "color_temp": 3200
+      },
+      "power_watt": 24,
+      "standby_watt": 0.4,
+      "daily_kwh": 0.4,
+      "read_only": false
+    },
+    {
+      "id": "br_night_light",
+      "room": "bedroom",
+      "type": "light",
+      "name_en": "Bedside lamp",
+      "name_zh": "床头灯",
+      "icon": "moon",
+      "capabilities": [
+        "power",
+        "brightness",
+        "color_temp"
+      ],
+      "state": {
+        "power": "off",
+        "brightness": 25,
+        "color_temp": 2700
+      },
+      "power_watt": 9,
+      "standby_watt": 0.2,
+      "daily_kwh": 0.18,
+      "read_only": false
+    },
+    {
+      "id": "br_ac",
+      "room": "bedroom",
+      "type": "ac",
+      "name_en": "Bedroom AC",
+      "name_zh": "卧室空调",
+      "icon": "refresh",
+      "capabilities": [
+        "power",
+        "temperature",
+        "mode",
+        "fan"
+      ],
+      "state": {
+        "power": "off",
+        "temperature": 26,
+        "mode": "cool",
+        "fan": "auto"
+      },
+      "power_watt": 1000,
+      "standby_watt": 1,
+      "daily_kwh": 2.1,
+      "read_only": false
+    },
+    {
+      "id": "br_curtain",
+      "room": "bedroom",
+      "type": "curtain",
+      "name_en": "Bedroom curtain",
+      "name_zh": "卧室窗帘",
+      "icon": "grid",
+      "capabilities": [
+        "position"
+      ],
+      "state": {
+        "position": 60
+      },
+      "power_watt": 12,
+      "standby_watt": 0.2,
+      "daily_kwh": 0.02,
+      "read_only": false
+    },
+    {
+      "id": "br_thermostat",
+      "room": "bedroom",
+      "type": "sensor",
+      "name_en": "Bedroom thermostat",
+      "name_zh": "卧室温湿度传感器",
+      "icon": "activity",
+      "capabilities": [
+        "temperature",
+        "humidity"
+      ],
+      "sensor_kind": "climate",
+      "simulate": false,
+      "state": {
+        "temperature": 25.2,
+        "humidity": 48,
+        "battery": 79
+      },
+      "power_watt": 1,
+      "standby_watt": 0.05,
+      "daily_kwh": 0.01,
+      "read_only": true
+    },
+    {
+      "id": "br_window_sensor",
+      "room": "bedroom",
+      "type": "sensor",
+      "name_en": "Bedroom window sensor",
+      "name_zh": "卧室窗户传感器",
+      "icon": "alert",
+      "capabilities": [
+        "contact"
+      ],
+      "sensor_kind": "window",
+      "simulate": true,
+      "state": {
+        "value": "closed",
+        "battery": 85
+      },
+      "power_watt": 1,
+      "standby_watt": 0.05,
+      "daily_kwh": 0.01,
+      "read_only": false
+    },
+    {
+      "id": "kt_light",
+      "room": "kitchen",
+      "type": "light",
+      "name_en": "Kitchen light",
+      "name_zh": "厨房灯",
+      "icon": "sun",
+      "capabilities": [
+        "power",
+        "brightness",
+        "color_temp"
+      ],
+      "state": {
+        "power": "off",
+        "brightness": 85,
+        "color_temp": 4000
+      },
+      "power_watt": 20,
+      "standby_watt": 0.3,
+      "daily_kwh": 0.35,
+      "read_only": false
+    },
+    {
+      "id": "kt_fridge",
+      "room": "kitchen",
+      "type": "fridge",
+      "name_en": "Refrigerator",
+      "name_zh": "冰箱",
+      "icon": "database",
+      "capabilities": [
+        "temperature"
+      ],
+      "state": {
+        "power": "on",
+        "temperature": 4
+      },
+      "power_watt": 90,
+      "standby_watt": 0,
+      "daily_kwh": 1.2,
+      "read_only": true
+    },
+    {
+      "id": "kt_hood",
+      "room": "kitchen",
+      "type": "hood",
+      "name_en": "Range hood",
+      "name_zh": "抽油烟机",
+      "icon": "refresh",
+      "capabilities": [
+        "power",
+        "speed"
+      ],
+      "state": {
+        "power": "off",
+        "speed": 1
+      },
+      "power_watt": 120,
+      "standby_watt": 0.3,
+      "daily_kwh": 0.2,
+      "read_only": false
+    },
+    {
+      "id": "kt_smoke",
+      "room": "kitchen",
+      "type": "sensor",
+      "name_en": "Smoke sensor",
+      "name_zh": "烟雾传感器",
+      "icon": "alert",
+      "capabilities": [
+        "alarm"
+      ],
+      "sensor_kind": "smoke",
+      "simulate": true,
+      "state": {
+        "value": "clear",
+        "battery": 95
+      },
+      "power_watt": 1,
+      "standby_watt": 0.05,
+      "daily_kwh": 0.01,
+      "read_only": false
+    },
+    {
+      "id": "kt_leak",
+      "room": "kitchen",
+      "type": "sensor",
+      "name_en": "Water leak sensor",
+      "name_zh": "水浸传感器",
+      "icon": "alert",
+      "capabilities": [
+        "alarm"
+      ],
+      "sensor_kind": "leak",
+      "simulate": false,
+      "state": {
+        "value": "dry",
+        "battery": 90
+      },
+      "power_watt": 1,
+      "standby_watt": 0.05,
+      "daily_kwh": 0.01,
+      "read_only": true
+    },
+    {
+      "id": "kt_window_sensor",
+      "room": "kitchen",
+      "type": "sensor",
+      "name_en": "Kitchen window sensor",
+      "name_zh": "厨房窗户传感器",
+      "icon": "alert",
+      "capabilities": [
+        "contact"
+      ],
+      "sensor_kind": "window",
+      "simulate": true,
+      "state": {
+        "value": "closed",
+        "battery": 83
+      },
+      "power_watt": 1,
+      "standby_watt": 0.05,
+      "daily_kwh": 0.01,
+      "read_only": false
+    },
+    {
+      "id": "ba_light",
+      "room": "bathroom",
+      "type": "light",
+      "name_en": "Bathroom light",
+      "name_zh": "浴室灯",
+      "icon": "sun",
+      "capabilities": [
+        "power",
+        "brightness",
+        "color_temp"
+      ],
+      "state": {
+        "power": "off",
+        "brightness": 75,
+        "color_temp": 4000
+      },
+      "power_watt": 18,
+      "standby_watt": 0.3,
+      "daily_kwh": 0.3,
+      "read_only": false
+    },
+    {
+      "id": "ba_water_heater",
+      "room": "bathroom",
+      "type": "water_heater",
+      "name_en": "Water heater",
+      "name_zh": "电热水器",
+      "icon": "clock",
+      "capabilities": [
+        "power",
+        "temperature"
+      ],
+      "state": {
+        "power": "off",
+        "temperature": 55
+      },
+      "power_watt": 1500,
+      "standby_watt": 1.5,
+      "daily_kwh": 2.2,
+      "read_only": false
+    },
+    {
+      "id": "ba_fan",
+      "room": "bathroom",
+      "type": "fan",
+      "name_en": "Exhaust fan",
+      "name_zh": "排风扇",
+      "icon": "refresh",
+      "capabilities": [
+        "power",
+        "speed"
+      ],
+      "state": {
+        "power": "off",
+        "speed": 1
+      },
+      "power_watt": 35,
+      "standby_watt": 0.2,
+      "daily_kwh": 0.12,
+      "read_only": false
+    },
+    {
+      "id": "ba_humidity",
+      "room": "bathroom",
+      "type": "sensor",
+      "name_en": "Bathroom humidity sensor",
+      "name_zh": "浴室湿度传感器",
+      "icon": "activity",
+      "capabilities": [
+        "humidity"
+      ],
+      "sensor_kind": "humidity",
+      "simulate": false,
+      "state": {
+        "humidity": 62,
+        "battery": 76
+      },
+      "power_watt": 1,
+      "standby_watt": 0.05,
+      "daily_kwh": 0.01,
+      "read_only": true
+    },
+    {
+      "id": "st_light_main",
+      "room": "study",
+      "type": "light",
+      "name_en": "Study ceiling light",
+      "name_zh": "书房主灯",
+      "icon": "sun",
+      "capabilities": [
+        "power",
+        "brightness",
+        "color_temp"
+      ],
+      "state": {
+        "power": "off",
+        "brightness": 80,
+        "color_temp": 4500
+      },
+      "power_watt": 24,
+      "standby_watt": 0.4,
+      "daily_kwh": 0.4,
+      "read_only": false
+    },
+    {
+      "id": "st_desk_lamp",
+      "room": "study",
+      "type": "light",
+      "name_en": "Desk lamp",
+      "name_zh": "书桌台灯",
+      "icon": "spark",
+      "capabilities": [
+        "power",
+        "brightness",
+        "color_temp"
+      ],
+      "state": {
+        "power": "off",
+        "brightness": 60,
+        "color_temp": 5000
+      },
+      "power_watt": 10,
+      "standby_watt": 0.2,
+      "daily_kwh": 0.15,
+      "read_only": false
+    },
+    {
+      "id": "st_ac",
+      "room": "study",
+      "type": "ac",
+      "name_en": "Study AC",
+      "name_zh": "书房空调",
+      "icon": "refresh",
+      "capabilities": [
+        "power",
+        "temperature",
+        "mode",
+        "fan"
+      ],
+      "state": {
+        "power": "off",
+        "temperature": 26,
+        "mode": "cool",
+        "fan": "auto"
+      },
+      "power_watt": 900,
+      "standby_watt": 0.9,
+      "daily_kwh": 1.5,
+      "read_only": false
+    },
+    {
+      "id": "st_curtain",
+      "room": "study",
+      "type": "curtain",
+      "name_en": "Study curtain",
+      "name_zh": "书房窗帘",
+      "icon": "grid",
+      "capabilities": [
+        "position"
+      ],
+      "state": {
+        "position": 50
+      },
+      "power_watt": 12,
+      "standby_watt": 0.2,
+      "daily_kwh": 0.02,
+      "read_only": false
+    },
+    {
+      "id": "st_co2",
+      "room": "study",
+      "type": "sensor",
+      "name_en": "CO2 sensor",
+      "name_zh": "二氧化碳传感器",
+      "icon": "activity",
+      "capabilities": [
+        "air_quality"
+      ],
+      "sensor_kind": "co2",
+      "simulate": false,
+      "state": {
+        "co2": 620,
+        "battery": 81
+      },
+      "power_watt": 1,
+      "standby_watt": 0.05,
+      "daily_kwh": 0.01,
+      "read_only": true
+    }
+  ],
+  "dependencies": [
+    {
+      "source": "lr_tv",
+      "target": "lr_speaker",
+      "relation": "pairs_with",
+      "weight": 1.0
+    },
+    {
+      "source": "lr_tv",
+      "target": "lr_light_main",
+      "relation": "dims_with",
+      "weight": 0.8
+    },
+    {
+      "source": "lr_ac",
+      "target": "lr_window_sensor",
+      "relation": "requires_closed",
+      "weight": 1.0
+    },
+    {
+      "source": "br_ac",
+      "target": "br_window_sensor",
+      "relation": "requires_closed",
+      "weight": 1.0
+    },
+    {
+      "source": "br_ac",
+      "target": "br_thermostat",
+      "relation": "reads",
+      "weight": 0.6
+    },
+    {
+      "source": "ba_water_heater",
+      "target": "ba_fan",
+      "relation": "requires_vent",
+      "weight": 0.7
+    },
+    {
+      "source": "lr_door_lock",
+      "target": "lr_motion",
+      "relation": "triggers",
+      "weight": 0.5
+    },
+    {
+      "source": "kt_hood",
+      "target": "kt_smoke",
+      "relation": "responds_to",
+      "weight": 0.6
+    },
+    {
+      "source": "st_ac",
+      "target": "st_co2",
+      "relation": "reads",
+      "weight": 0.6
+    },
+    {
+      "source": "st_desk_lamp",
+      "target": "st_light_main",
+      "relation": "pairs_with",
+      "weight": 0.5
+    },
+    {
+      "source": "kt_fridge",
+      "target": "kt_leak",
+      "relation": "monitors",
+      "weight": 0.4
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "locations": [
+    {
+      "city": "Hangzhou",
+      "country": "CN",
+      "lat": 30.2741,
+      "lon": 120.1551,
+      "region": "East Asia"
+    },
+    {
+      "city": "Shanghai",
+      "country": "CN",
+      "lat": 31.2304,
+      "lon": 121.4737,
+      "region": "East Asia"
+    },
+    {
+      "city": "Beijing",
+      "country": "CN",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "region": "East Asia"
+    },
+    {
+      "city": "Shenzhen",
+      "country": "CN",
+      "lat": 22.5431,
+      "lon": 114.0579,
+      "region": "East Asia"
+    },
+    {
+      "city": "Chengdu",
+      "country": "CN",
+      "lat": 30.5728,
+      "lon": 104.0668,
+      "region": "East Asia"
+    },
+    {
+      "city": "Hong Kong",
+      "country": "HK",
+      "lat": 22.3193,
+      "lon": 114.1694,
+      "region": "East Asia"
+    },
+    {
+      "city": "Singapore",
+      "country": "SG",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "region": "Southeast Asia"
+    },
+    {
+      "city": "Tokyo",
+      "country": "JP",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "region": "East Asia"
+    },
+    {
+      "city": "Seoul",
+      "country": "KR",
+      "lat": 37.5665,
+      "lon": 126.978,
+      "region": "East Asia"
+    },
+    {
+      "city": "Dubai",
+      "country": "AE",
+      "lat": 25.2048,
+      "lon": 55.2708,
+      "region": "Middle East"
+    },
+    {
+      "city": "Mumbai",
+      "country": "IN",
+      "lat": 19.076,
+      "lon": 72.8777,
+      "region": "South Asia"
+    },
+    {
+      "city": "London",
+      "country": "GB",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "region": "Europe"
+    },
+    {
+      "city": "Milan",
+      "country": "IT",
+      "lat": 45.4642,
+      "lon": 9.19,
+      "region": "Europe"
+    },
+    {
+      "city": "New York",
+      "country": "US",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "region": "North America"
+    },
+    {
+      "city": "Sao Paulo",
+      "country": "BR",
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "region": "South America"
+    },
+    {
+      "city": "Sydney",
+      "country": "AU",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "region": "Oceania"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "ACC-1001",
+      "holder": "Aisha Khan",
+      "home_city": "Hangzhou",
+      "home_country": "CN",
+      "account_age_days": 420,
+      "typical_amount": 180,
+      "risk_tier": "low",
+      "usual_devices": [
+        "iPhone 13",
+        "MacBook Air"
+      ],
+      "usual_channels": [
+        "pos",
+        "online",
+        "transfer"
+      ]
+    },
+    {
+      "id": "ACC-1002",
+      "holder": "Chen Wei",
+      "home_city": "Shanghai",
+      "home_country": "CN",
+      "account_age_days": 980,
+      "typical_amount": 320,
+      "risk_tier": "low",
+      "usual_devices": [
+        "Huawei Mate 60",
+        "Windows Laptop"
+      ],
+      "usual_channels": [
+        "pos",
+        "online",
+        "transfer"
+      ]
+    },
+    {
+      "id": "ACC-1003",
+      "holder": "Lin Yue",
+      "home_city": "Shenzhen",
+      "home_country": "CN",
+      "account_age_days": 35,
+      "typical_amount": 150,
+      "risk_tier": "medium",
+      "usual_devices": [
+        "Xiaomi 14"
+      ],
+      "usual_channels": [
+        "pos",
+        "online"
+      ]
+    },
+    {
+      "id": "ACC-1004",
+      "holder": "Omar Haddad",
+      "home_city": "Dubai",
+      "home_country": "AE",
+      "account_age_days": 210,
+      "typical_amount": 900,
+      "risk_tier": "low",
+      "usual_devices": [
+        "iPhone 14 Pro",
+        "iPad Pro"
+      ],
+      "usual_channels": [
+        "pos",
+        "online",
+        "wire"
+      ]
+    },
+    {
+      "id": "ACC-1005",
+      "holder": "Sofia Rossi",
+      "home_city": "Milan",
+      "home_country": "IT",
+      "account_age_days": 1500,
+      "typical_amount": 260,
+      "risk_tier": "low",
+      "usual_devices": [
+        "Samsung S23",
+        "MacBook Pro"
+      ],
+      "usual_channels": [
+        "pos",
+        "online"
+      ]
+    },
+    {
+      "id": "ACC-1006",
+      "holder": "Daniel Park",
+      "home_city": "Seoul",
+      "home_country": "KR",
+      "account_age_days": 600,
+      "typical_amount": 400,
+      "risk_tier": "low",
+      "usual_devices": [
+        "Galaxy S24",
+        "Windows Laptop"
+      ],
+      "usual_channels": [
+        "pos",
+        "online",
+        "transfer"
+      ]
+    },
+    {
+      "id": "ACC-1007",
+      "holder": "Grace Lim",
+      "home_city": "Singapore",
+      "home_country": "SG",
+      "account_age_days": 90,
+      "typical_amount": 700,
+      "risk_tier": "medium",
+      "usual_devices": [
+        "iPhone 15",
+        "MacBook Air"
+      ],
+      "usual_channels": [
+        "online",
+        "transfer"
+      ]
+    },
+    {
+      "id": "ACC-1008",
+      "holder": "Ravi Mehta",
+      "home_city": "Mumbai",
+      "home_country": "IN",
+      "account_age_days": 1200,
+      "typical_amount": 220,
+      "risk_tier": "low",
+      "usual_devices": [
+        "OnePlus 12",
+        "Windows Laptop"
+      ],
+      "usual_channels": [
+        "pos",
+        "atm",
+        "online"
+      ]
+    },
+    {
+      "id": "ACC-1009",
+      "holder": "Emily Carter",
+      "home_city": "London",
+      "home_country": "GB",
+      "account_age_days": 800,
+      "typical_amount": 300,
+      "risk_tier": "low",
+      "usual_devices": [
+        "iPhone 13 mini",
+        "MacBook Pro"
+      ],
+      "usual_channels": [
+        "pos",
+        "online",
+        "transfer"
+      ]
+    },
+    {
+      "id": "ACC-1010",
+      "holder": "Wang Fang",
+      "home_city": "Beijing",
+      "home_country": "CN",
+      "account_age_days": 15,
+      "typical_amount": 500,
+      "risk_tier": "high",
+      "usual_devices": [
+        "iPhone 12"
+      ],
+      "usual_channels": [
+        "online",
+        "transfer"
+      ]
+    },
+    {
+      "id": "ACC-1011",
+      "holder": "Lucas Silva",
+      "home_city": "Sao Paulo",
+      "home_country": "BR",
+      "account_age_days": 300,
+      "typical_amount": 180,
+      "risk_tier": "medium",
+      "usual_devices": [
+        "Moto G84",
+        "Windows Laptop"
+      ],
+      "usual_channels": [
+        "pos",
+        "online"
+      ]
+    },
+    {
+      "id": "ACC-1012",
+      "holder": "Yuki Tanaka",
+      "home_city": "Tokyo",
+      "home_country": "JP",
+      "account_age_days": 2000,
+      "typical_amount": 350,
+      "risk_tier": "low",
+      "usual_devices": [
+        "Sony Xperia",
+        "MacBook Air"
+      ],
+      "usual_channels": [
+        "pos",
+        "online",
+        "atm"
+      ]
+    }
+  ],
+  "merchants": {
+    "grocery": [
+      "FreshMart",
+      "Daily Basket",
+      "GreenGrocer"
+    ],
+    "restaurant": [
+      "Noodle House",
+      "Blue Fig Bistro",
+      "Ramen Lab"
+    ],
+    "transport": [
+      "MetroCard",
+      "RideNow",
+      "CityRail"
+    ],
+    "retail": [
+      "UrbanStyle",
+      "HomePlus",
+      "CornerShop"
+    ],
+    "electronics": [
+      "TechSquare",
+      "GadgetHub",
+      "VoltStore"
+    ],
+    "travel": [
+      "SkyHigh Air",
+      "HotelNest",
+      "RailPass"
+    ],
+    "entertainment": [
+      "CinemaOne",
+      "StreamBox",
+      "PlayZone"
+    ],
+    "utilities": [
+      "PowerGrid",
+      "WaterWorks",
+      "FiberNet"
+    ],
+    "pharmacy": [
+      "CarePharm",
+      "HealthPoint",
+      "MediStop"
+    ],
+    "subscription": [
+      "CloudSuite",
+      "MusicWave",
+      "NewsDaily"
+    ],
+    "crypto": [
+      "CryptoBridge Exchange",
+      "BitVault",
+      "CoinNest"
+    ],
+    "gift_cards": [
+      "GiftCardHub",
+      "PrepaidPoint",
+      "ValueCard Store"
+    ],
+    "gambling": [
+      "Golden Sands Casino",
+      "LuckySpin",
+      "BetArena"
+    ],
+    "wire_transfer": [
+      "Offshore Holding",
+      "QuickCash Agent",
+      "Global Remit"
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "n_actions": 6,
+  "actions": [
+    {
+      "slot": "08:00",
+      "channel": "voice",
+      "label_en": "Morning voice reminder",
+      "label_zh": "早晨语音提醒"
+    },
+    {
+      "slot": "12:30",
+      "channel": "voice",
+      "label_en": "Noon voice reminder",
+      "label_zh": "中午语音提醒"
+    },
+    {
+      "slot": "19:30",
+      "channel": "voice",
+      "label_en": "Evening voice reminder",
+      "label_zh": "傍晚语音提醒"
+    },
+    {
+      "slot": "08:00",
+      "channel": "call",
+      "label_en": "Morning family call",
+      "label_zh": "早晨家属电话"
+    },
+    {
+      "slot": "12:30",
+      "channel": "call",
+      "label_en": "Noon family call",
+      "label_zh": "中午家属电话"
+    },
+    {
+      "slot": "19:30",
+      "channel": "call",
+      "label_en": "Evening family call",
+      "label_zh": "傍晚家属电话"
+    }
+  ],
+  "states": [
+    {
+      "key": "0",
+      "label_en": "Low adherence",
+      "label_zh": "依从性低"
+    },
+    {
+      "key": "1",
+      "label_en": "Medium adherence",
+      "label_zh": "依从性中"
+    },
+    {
+      "key": "2",
+      "label_en": "High adherence",
+      "label_zh": "依从性高"
+    }
+  ],
+  "q": {
+    "0": [
+      2.9295,
+      2.1047,
+      1.6393,
+      4.8531,
+      1.6574,
+      1.4185
+    ],
+    "1": [
+      4.0368,
+      2.9591,
+      2.8046,
+      3.4907,
+      2.9541,
+      3.083
+    ],
+    "2": [
+      2.9162,
+      3.3493,
+      3.2802,
+      2.7861,
+      2.4553,
+      2.3468
+    ]
+  },
+  "metrics": {
+    "episodes": 600,
+    "episode_length": 10,
+    "first_50_avg_reward": 7.951,
+    "last_50_avg_reward": 9.007,
+    "first_50_success_rate": 0.858,
+    "last_50_success_rate": 0.93,
+    "greedy_eval_avg_reward": 8.7918,
+    "greedy_eval_success_rate": 0.9105,
+    "random_eval_avg_reward": 5.5412,
+    "random_eval_success_rate": 0.689,
+    "final_epsilon": 0.03,
+    "alpha": 0.25,
+    "gamma": 0.9
+  },
+  "best_actions": {
+    "0": {
+      "action": 3,
+      "slot": "08:00",
+      "channel": "call",
+      "value": 4.8531,
+      "label_en": "Morning family call",
+      "label_zh": "早晨家属电话"
+    },
+    "1": {
+      "action": 0,
+      "slot": "08:00",
+      "channel": "voice",
+      "value": 4.0368,
+      "label_en": "Morning voice reminder",
+      "label_zh": "早晨语音提醒"
+    },
+    "2": {
+      "action": 1,
+      "slot": "12:30",
+      "channel": "voice",
+      "value": 3.3493,
+      "label_en": "Noon voice reminder",
+      "label_zh": "中午语音提醒"
+    }
+  }
+}

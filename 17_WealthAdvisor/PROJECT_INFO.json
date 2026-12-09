@@ -1,0 +1,40 @@
+{
+  "num": 17,
+  "folder": "17_WealthAdvisor",
+  "app_name": "WealthAdvisor",
+  "app_id": "wealth_advisor",
+  "title_en": "Robo-Advisor Studio",
+  "title_zh": "智能投顾理财助手",
+  "tagline_en": "Profiles risk, optimizes allocation, and stress-tests the portfolio.",
+  "tagline_zh": "评估风险偏好、优化资产配置，并对组合做压力测试。",
+  "port": 47133,
+  "accent": "#15803D",
+  "brand": "WA",
+  "domain": "finance",
+  "default_view": "advisor",
+  "summary_en": "A simulation-only robo-advisor. A logistic/decision model maps answers to a risk profile, Markowitz mean-variance optimization proposes weights, and Monte Carlo simulation shows outcome ranges with clear disclaimers.",
+  "summary_zh": "仅用于演示的智能投顾：逻辑回归/决策树把问卷映射为风险画像，Markowitz 均值-方差优化给出配置权重，蒙特卡洛模拟展示收益区间并明确免责声明。",
+  "features_en": [
+    "Risk questionnaire with scoring",
+    "Risk profile explanation",
+    "Mean-variance portfolio optimization",
+    "Monte Carlo projection",
+    "Macro news digest (offline corpus)",
+    "Simulation-only disclaimer"
+  ],
+  "features_zh": [
+    "风险问卷与评分",
+    "风险画像解释",
+    "均值-方差组合优化",
+    "蒙特卡洛收益模拟",
+    "宏观资讯摘要（离线语料）",
+    "仅演示免责声明"
+  ],
+  "ai_methods": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Markowitz quadratic optimization",
+    "Monte Carlo simulation",
+    "Retrieval summarization"
+  ]
+}

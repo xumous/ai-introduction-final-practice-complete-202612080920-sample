@@ -1,0 +1,1065 @@
+{
+  "model": "multinomial_naive_bayes",
+  "classes": [
+    "appointment",
+    "call_family",
+    "entertainment",
+    "goodbye",
+    "greet",
+    "meal",
+    "med_reminder",
+    "med_taken",
+    "mood_bad",
+    "mood_good",
+    "pain",
+    "sleep",
+    "smalltalk",
+    "sos",
+    "thanks",
+    "weather"
+  ],
+  "labels": {
+    "greet": {
+      "en": "Greeting",
+      "zh": "打招呼",
+      "risk": false
+    },
+    "med_taken": {
+      "en": "Medicine taken",
+      "zh": "已经吃药",
+      "risk": false
+    },
+    "med_reminder": {
+      "en": "Medicine reminder",
+      "zh": "吃药提醒",
+      "risk": false
+    },
+    "appointment": {
+      "en": "Appointment",
+      "zh": "看病预约",
+      "risk": false
+    },
+    "mood_good": {
+      "en": "Good mood",
+      "zh": "心情很好",
+      "risk": false
+    },
+    "mood_bad": {
+      "en": "Low mood",
+      "zh": "心情低落",
+      "risk": false
+    },
+    "sos": {
+      "en": "Emergency SOS",
+      "zh": "紧急呼救",
+      "risk": true
+    },
+    "weather": {
+      "en": "Weather",
+      "zh": "天气",
+      "risk": false
+    },
+    "call_family": {
+      "en": "Call family",
+      "zh": "联系家人",
+      "risk": false
+    },
+    "entertainment": {
+      "en": "Entertainment",
+      "zh": "娱乐消遣",
+      "risk": false
+    },
+    "meal": {
+      "en": "Meal",
+      "zh": "吃饭",
+      "risk": false
+    },
+    "sleep": {
+      "en": "Sleep",
+      "zh": "睡觉",
+      "risk": false
+    },
+    "pain": {
+      "en": "Pain or discomfort",
+      "zh": "身体不适",
+      "risk": true
+    },
+    "thanks": {
+      "en": "Thanks",
+      "zh": "感谢",
+      "risk": false
+    },
+    "goodbye": {
+      "en": "Goodbye",
+      "zh": "道别",
+      "risk": false
+    },
+    "smalltalk": {
+      "en": "Small talk",
+      "zh": "闲聊",
+      "risk": false
+    }
+  },
+  "metrics": {
+    "accuracy": 0.9744,
+    "macro_f1": 0.9745,
+    "confusion": [
+      [
+        37,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        37,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        37,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        35,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        37
+      ]
+    ],
+    "per_class": {
+      "appointment": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 37
+      },
+      "call_family": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 37
+      },
+      "entertainment": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 35
+      },
+      "goodbye": {
+        "precision": 0.9714,
+        "recall": 1.0,
+        "f1": 0.9855,
+        "support": 34
+      },
+      "greet": {
+        "precision": 1.0,
+        "recall": 0.881,
+        "f1": 0.9367,
+        "support": 42
+      },
+      "meal": {
+        "precision": 0.973,
+        "recall": 1.0,
+        "f1": 0.9863,
+        "support": 36
+      },
+      "med_reminder": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 37
+      },
+      "med_taken": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 37
+      },
+      "mood_bad": {
+        "precision": 0.9333,
+        "recall": 0.7568,
+        "f1": 0.8358,
+        "support": 37
+      },
+      "mood_good": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 37
+      },
+      "pain": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 36
+      },
+      "sleep": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 37
+      },
+      "smalltalk": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 35
+      },
+      "sos": {
+        "precision": 1.0,
+        "recall": 0.9722,
+        "f1": 0.9859,
+        "support": 36
+      },
+      "thanks": {
+        "precision": 0.973,
+        "recall": 1.0,
+        "f1": 0.9863,
+        "support": 36
+      },
+      "weather": {
+        "precision": 0.9737,
+        "recall": 1.0,
+        "f1": 0.9867,
+        "support": 37
+      }
+    },
+    "total": 586
+  },
+  "train_size": 1736,
+  "test_size": 586,
+  "dataset_size": 2322,
+  "variant_counts": {
+    "greet": 14,
+    "med_taken": 12,
+    "med_reminder": 12,
+    "appointment": 12,
+    "mood_good": 12,
+    "mood_bad": 12,
+    "sos": 12,
+    "weather": 12,
+    "call_family": 12,
+    "entertainment": 12,
+    "meal": 12,
+    "sleep": 12,
+    "pain": 12,
+    "thanks": 12,
+    "goodbye": 11,
+    "smalltalk": 12
+  },
+  "dialect_variants": 124,
+  "top_tokens": {
+    "appointment": [
+      {
+        "token": "医",
+        "score": 4.797
+      },
+      {
+        "token": "约",
+        "score": 4.413
+      },
+      {
+        "token": "院",
+        "score": 4.233
+      },
+      {
+        "token": "医院",
+        "score": 4.2
+      },
+      {
+        "token": "病",
+        "score": 4.129
+      },
+      {
+        "token": "看病",
+        "score": 4.129
+      },
+      {
+        "token": "复",
+        "score": 3.927
+      },
+      {
+        "token": "诊",
+        "score": 3.927
+      }
+    ],
+    "call_family": [
+      {
+        "token": "儿子",
+        "score": 4.531
+      },
+      {
+        "token": "电",
+        "score": 4.481
+      },
+      {
+        "token": "电话",
+        "score": 4.402
+      },
+      {
+        "token": "系",
+        "score": 4.345
+      },
+      {
+        "token": "联",
+        "score": 4.316
+      },
+      {
+        "token": "家",
+        "score": 4.254
+      },
+      {
+        "token": "联系",
+        "score": 4.254
+      },
+      {
+        "token": "给",
+        "score": 4.193
+      }
+    ],
+    "entertainment": [
+      {
+        "token": "听",
+        "score": 5.051
+      },
+      {
+        "token": "音",
+        "score": 5.043
+      },
+      {
+        "token": "乐",
+        "score": 4.584
+      },
+      {
+        "token": "音乐",
+        "score": 4.584
+      },
+      {
+        "token": "收",
+        "score": 4.109
+      },
+      {
+        "token": "机",
+        "score": 4.109
+      },
+      {
+        "token": "放",
+        "score": 4.078
+      },
+      {
+        "token": "收音",
+        "score": 4.011
+      }
+    ],
+    "goodbye": [
+      {
+        "token": "再",
+        "score": 5.327
+      },
+      {
+        "token": "见",
+        "score": 5.12
+      },
+      {
+        "token": "再见",
+        "score": 4.944
+      },
+      {
+        "token": "我去",
+        "score": 4.082
+      },
+      {
+        "token": "走",
+        "score": 4.046
+      },
+      {
+        "token": "去",
+        "score": 3.859
+      },
+      {
+        "token": "我走",
+        "score": 3.688
+      },
+      {
+        "token": "息了",
+        "score": 3.671
+      }
+    ],
+    "greet": [
+      {
+        "token": "在",
+        "score": 4.164
+      },
+      {
+        "token": "上好",
+        "score": 3.867
+      },
+      {
+        "token": "你在",
+        "score": 3.783
+      },
+      {
+        "token": "早",
+        "score": 3.732
+      },
+      {
+        "token": "您",
+        "score": 3.691
+      },
+      {
+        "token": "您好",
+        "score": 3.691
+      },
+      {
+        "token": "下午",
+        "score": 3.476
+      },
+      {
+        "token": "午好",
+        "score": 3.476
+      }
+    ],
+    "meal": [
+      {
+        "token": "饭",
+        "score": 4.474
+      },
+      {
+        "token": "吃",
+        "score": 4.083
+      },
+      {
+        "token": "吃饭",
+        "score": 3.995
+      },
+      {
+        "token": "咕",
+        "score": 3.991
+      },
+      {
+        "token": "饿",
+        "score": 3.888
+      },
+      {
+        "token": "什",
+        "score": 3.73
+      },
+      {
+        "token": "吃什",
+        "score": 3.709
+      },
+      {
+        "token": "天吃",
+        "score": 3.709
+      }
+    ],
+    "med_reminder": [
+      {
+        "token": "药",
+        "score": 5.154
+      },
+      {
+        "token": "吃药",
+        "score": 4.85
+      },
+      {
+        "token": "吃",
+        "score": 4.516
+      },
+      {
+        "token": "了吗",
+        "score": 4.062
+      },
+      {
+        "token": "醒",
+        "score": 3.874
+      },
+      {
+        "token": "醒我",
+        "score": 3.874
+      },
+      {
+        "token": "提",
+        "score": 3.824
+      },
+      {
+        "token": "我记",
+        "score": 3.771
+      }
+    ],
+    "med_taken": [
+      {
+        "token": "药",
+        "score": 5.307
+      },
+      {
+        "token": "吃",
+        "score": 4.638
+      },
+      {
+        "token": "药吃",
+        "score": 4.422
+      },
+      {
+        "token": "经",
+        "score": 4.407
+      },
+      {
+        "token": "已",
+        "score": 4.373
+      },
+      {
+        "token": "已经",
+        "score": 4.265
+      },
+      {
+        "token": "刚",
+        "score": 4.144
+      },
+      {
+        "token": "经吃",
+        "score": 4.007
+      }
+    ],
+    "mood_bad": [
+      {
+        "token": "心",
+        "score": 4.677
+      },
+      {
+        "token": "有点",
+        "score": 4.066
+      },
+      {
+        "token": "心里",
+        "score": 4.02
+      },
+      {
+        "token": "里",
+        "score": 3.985
+      },
+      {
+        "token": "我有",
+        "score": 3.884
+      },
+      {
+        "token": "有",
+        "score": 3.869
+      },
+      {
+        "token": "很",
+        "score": 3.7
+      },
+      {
+        "token": "开心",
+        "score": 3.657
+      }
+    ],
+    "mood_good": [
+      {
+        "token": "心",
+        "score": 4.78
+      },
+      {
+        "token": "很",
+        "score": 4.674
+      },
+      {
+        "token": "得",
+        "score": 4.209
+      },
+      {
+        "token": "心情",
+        "score": 4.113
+      },
+      {
+        "token": "情",
+        "score": 4.113
+      },
+      {
+        "token": "开心",
+        "score": 3.854
+      },
+      {
+        "token": "很舒",
+        "score": 3.825
+      },
+      {
+        "token": "情很",
+        "score": 3.825
+      }
+    ],
+    "pain": [
+      {
+        "token": "疼",
+        "score": 4.933
+      },
+      {
+        "token": "头",
+        "score": 4.346
+      },
+      {
+        "token": "晕",
+        "score": 4.202
+      },
+      {
+        "token": "有点",
+        "score": 4.117
+      },
+      {
+        "token": "头晕",
+        "score": 4.103
+      },
+      {
+        "token": "身",
+        "score": 3.994
+      },
+      {
+        "token": "子疼",
+        "score": 3.935
+      },
+      {
+        "token": "肚",
+        "score": 3.783
+      }
+    ],
+    "sleep": [
+      {
+        "token": "睡",
+        "score": 4.872
+      },
+      {
+        "token": "睡觉",
+        "score": 4.645
+      },
+      {
+        "token": "觉",
+        "score": 4.279
+      },
+      {
+        "token": "睏",
+        "score": 4.031
+      },
+      {
+        "token": "早点",
+        "score": 3.994
+      },
+      {
+        "token": "觉了",
+        "score": 3.93
+      },
+      {
+        "token": "睁",
+        "score": 3.713
+      },
+      {
+        "token": "睛",
+        "score": 3.713
+      }
+    ],
+    "smalltalk": [
+      {
+        "token": "讲",
+        "score": 4.535
+      },
+      {
+        "token": "事",
+        "score": 4.094
+      },
+      {
+        "token": "聊",
+        "score": 3.985
+      },
+      {
+        "token": "几",
+        "score": 3.963
+      },
+      {
+        "token": "孙",
+        "score": 3.963
+      },
+      {
+        "token": "孙子",
+        "score": 3.963
+      },
+      {
+        "token": "我孙",
+        "score": 3.963
+      },
+      {
+        "token": "子叫",
+        "score": 3.915
+      }
+    ],
+    "sos": [
+      {
+        "token": "救",
+        "score": 4.89
+      },
+      {
+        "token": "命",
+        "score": 4.589
+      },
+      {
+        "token": "救命",
+        "score": 4.557
+      },
+      {
+        "token": "来",
+        "score": 4.228
+      },
+      {
+        "token": "倒",
+        "score": 4.107
+      },
+      {
+        "token": "倒了",
+        "score": 4.107
+      },
+      {
+        "token": "摔",
+        "score": 4.107
+      },
+      {
+        "token": "摔倒",
+        "score": 4.107
+      }
+    ],
+    "thanks": [
+      {
+        "token": "谢",
+        "score": 6.094
+      },
+      {
+        "token": "谢谢",
+        "score": 5.201
+      },
+      {
+        "token": "真",
+        "score": 4.799
+      },
+      {
+        "token": "谢你",
+        "score": 4.276
+      },
+      {
+        "token": "谢了",
+        "score": 4.172
+      },
+      {
+        "token": "麻",
+        "score": 4.172
+      },
+      {
+        "token": "麻烦",
+        "score": 4.172
+      },
+      {
+        "token": "是麻",
+        "score": 4.116
+      }
+    ],
+    "weather": [
+      {
+        "token": "天气",
+        "score": 4.555
+      },
+      {
+        "token": "天天",
+        "score": 4.527
+      },
+      {
+        "token": "气",
+        "score": 4.408
+      },
+      {
+        "token": "明",
+        "score": 4.051
+      },
+      {
+        "token": "明天",
+        "score": 4.051
+      },
+      {
+        "token": "冷",
+        "score": 4.004
+      },
+      {
+        "token": "热",
+        "score": 4.003
+      },
+      {
+        "token": "外",
+        "score": 3.844
+      }
+    ]
+  },
+  "notes": "Synthetic utterances include prefixes, sentence-final particles and character noise to mimic dialect speech and ASR errors."
+}

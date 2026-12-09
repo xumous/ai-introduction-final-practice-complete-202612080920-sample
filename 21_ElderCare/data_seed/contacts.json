@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "note": "Demo family, community and emergency contacts. Phones are fictional and only used offline in the prototype.",
+  "contacts": [
+    {
+      "key": "emergency_120",
+      "name_en": "Emergency ambulance 120",
+      "name_zh": "急救中心 120",
+      "relation_en": "Emergency service",
+      "relation_zh": "急救服务",
+      "phone": "120",
+      "role": "emergency",
+      "priority": 1,
+      "available": "24 hours",
+      "note_en": "Call immediately for chest pain, a fall with injury, or trouble breathing.",
+      "note_zh": "胸痛、摔倒受伤、呼吸困难时请立即拨打。"
+    },
+    {
+      "key": "son",
+      "name_en": "Li Wei (son)",
+      "name_zh": "李伟（儿子）",
+      "relation_en": "Son",
+      "relation_zh": "儿子",
+      "phone": "138-0000-1001",
+      "role": "family",
+      "priority": 2,
+      "available": "07:00-23:00",
+      "note_en": "Lives 20 minutes away and is the first family contact for daily help.",
+      "note_zh": "住在二十分钟车程内，是日常求助的第一位家属。"
+    },
+    {
+      "key": "daughter",
+      "name_en": "Li Fang (daughter)",
+      "name_zh": "李芳（女儿）",
+      "relation_en": "Daughter",
+      "relation_zh": "女儿",
+      "phone": "138-0000-1002",
+      "role": "family",
+      "priority": 3,
+      "available": "08:00-22:00",
+      "note_en": "Helps with hospital appointments and medicine purchases.",
+      "note_zh": "负责陪同看病和购买药品。"
+    },
+    {
+      "key": "nurse_chen",
+      "name_en": "Nurse Chen (community clinic)",
+      "name_zh": "陈护士（社区医院）",
+      "relation_en": "Community nurse",
+      "relation_zh": "社区护士",
+      "phone": "139-0000-2001",
+      "role": "community",
+      "priority": 4,
+      "available": "08:30-17:30",
+      "note_en": "Can visit the home and check blood pressure or medicine use.",
+      "note_zh": "可以上门查看血压和用药情况。"
+    },
+    {
+      "key": "neighbor_wang",
+      "name_en": "Aunt Wang (neighbour)",
+      "name_zh": "王阿姨（邻居）",
+      "relation_en": "Neighbour",
+      "relation_zh": "邻居",
+      "phone": "137-0000-3001",
+      "role": "community",
+      "priority": 5,
+      "available": "07:00-21:00",
+      "note_en": "Lives next door and can come over within a few minutes.",
+      "note_zh": "住在隔壁，几分钟就能过来。"
+    },
+    {
+      "key": "community_hotline",
+      "name_en": "Community service hotline",
+      "name_zh": "社区服务热线",
+      "relation_en": "Community hotline",
+      "relation_zh": "社区热线",
+      "phone": "12349",
+      "role": "community",
+      "priority": 6,
+      "available": "24 hours",
+      "note_en": "Provides meal delivery, home care and emergency coordination.",
+      "note_zh": "提供送餐、居家照护与紧急协调。"
+    }
+  ]
+}

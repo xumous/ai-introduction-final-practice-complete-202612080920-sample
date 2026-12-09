@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "feature_order": [
+    "age",
+    "horizon",
+    "income_stability",
+    "loss_tolerance",
+    "experience",
+    "goal"
+  ],
+  "feature_weights": {
+    "age": 0.15,
+    "horizon": 0.20,
+    "income_stability": 0.15,
+    "loss_tolerance": 0.25,
+    "experience": 0.10,
+    "goal": 0.15
+  },
+  "note": "Every option value is normalised to 0..1 where 1 means the greatest risk capacity. The weighted sum is the risk score used by the rule fallback and by the training data generator.",
+  "questions": [
+    {
+      "id": "age",
+      "name_en": "Age group",
+      "name_zh": "年龄段",
+      "title_en": "Which age group are you in?",
+      "title_zh": "您属于哪个年龄段？",
+      "help_en": "A longer remaining investment lifetime usually allows more time to recover from drawdowns.",
+      "help_zh": "剩余投资年限越长，通常越有时间从回撤中恢复。",
+      "options": [
+        {
+          "value": 1.0,
+          "label_en": "18–30",
+          "label_zh": "18–30 岁",
+          "hint_en": "Long horizon ahead",
+          "hint_zh": "投资期限很长"
+        },
+        {
+          "value": 0.8,
+          "label_en": "31–40",
+          "label_zh": "31–40 岁",
+          "hint_en": "Building phase",
+          "hint_zh": "财富积累期"
+        },
+        {
+          "value": 0.55,
+          "label_en": "41–50",
+          "label_zh": "41–50 岁",
+          "hint_en": "Peak earning years",
+          "hint_zh": "收入高峰阶段"
+        },
+        {
+          "value": 0.35,
+          "label_en": "51–60",
+          "label_zh": "51–60 岁",
+          "hint_en": "Approaching retirement",
+          "hint_zh": "临近退休"
+        },
+        {
+          "value": 0.15,
+          "label_en": "60+",
+          "label_zh": "60 岁以上",
+          "hint_en": "Capital preservation matters",
+          "hint_zh": "更重视本金安全"
+        }
+      ]
+    },
+    {
+      "id": "horizon",
+      "name_en": "Investment horizon",
+      "name_zh": "投资期限",
+      "title_en": "When will you need this money?",
+      "title_zh": "您预计何时需要动用这笔资金？",
+      "help_en": "Short horizons leave little room for markets to recover, so the optimiser penalises equity risk.",
+      "help_zh": "期限越短，市场恢复的空间越小，优化器会降低权益风险。",
+      "options": [
+        {
+          "value": 0.10,
+          "label_en": "Within 2 years",
+          "label_zh": "2 年以内",
+          "hint_en": "Liquidity first",
+          "hint_zh": "流动性优先"
+        },
+        {
+          "value": 0.35,
+          "label_en": "2–5 years",
+          "label_zh": "2–5 年",
+          "hint_en": "Short term",
+          "hint_zh": "短期目标"
+        },
+        {
+          "value": 0.65,
+          "label_en": "5–10 years",
+          "label_zh": "5–10 年",
+          "hint_en": "Medium term",
+          "hint_zh": "中期目标"
+        },
+        {
+          "value": 0.85,
+          "label_en": "10–20 years",
+          "label_zh": "10–20 年",
+          "hint_en": "Long term",
+          "hint_zh": "长期目标"
+        },
+        {
+          "value": 1.00,
+          "label_en": "More than 20 years",
+          "label_zh": "20 年以上",
+          "hint_en": "Retirement-style horizon",
+          "hint_zh": "类似养老的期限"
+        }
+      ]
+    },
+    {
+      "id": "income_stability",
+      "name_en": "Income stability",
+      "name_zh": "收入稳定性",
+      "title_en": "How stable is your income?",
+      "title_zh": "您的收入稳定性如何？",
+      "help_en": "Stable income can support contributions during market downturns, which raises risk capacity.",
+      "help_zh": "稳定收入能在市场下跌时继续投入，因此提高了风险承受能力。",
+      "options": [
+        {
+          "value": 0.15,
+          "label_en": "Very unstable (freelance / commission)",
+          "label_zh": "很不稳定（自由职业 / 佣金制）",
+          "hint_en": "Irregular cash flow",
+          "hint_zh": "现金流不规律"
+        },
+        {
+          "value": 0.40,
+          "label_en": "Somewhat unstable",
+          "label_zh": "较不稳定",
+          "hint_en": "Some variability",
+          "hint_zh": "有一定波动"
+        },
+        {
+          "value": 0.70,
+          "label_en": "Stable salary",
+          "label_zh": "稳定工资",
+          "hint_en": "Predictable inflow",
+          "hint_zh": "收入可预测"
+        },
+        {
+          "value": 0.95,
+          "label_en": "Very stable (public sector / tenured)",
+          "label_zh": "非常稳定（体制内 / 长期合同）",
+          "hint_en": "Highly predictable",
+          "hint_zh": "高度可预测"
+        }
+      ]
+    },
+    {
+      "id": "loss_tolerance",
+      "name_en": "Loss tolerance",
+      "name_zh": "亏损容忍度",
+      "title_en": "What temporary loss could you accept without panic?",
+      "title_zh": "您能承受多大的暂时性亏损而不恐慌？",
+      "help_en": "Loss tolerance is the strongest single driver of the suggested equity weight.",
+      "help_zh": "亏损容忍度是建议权益仓位最重要的单一驱动因素。",
+      "options": [
+        {
+          "value": 0.05,
+          "label_en": "No loss at all",
+          "label_zh": "完全不能接受亏损",
+          "hint_en": "Cash-like only",
+          "hint_zh": "只接受类现金"
+        },
+        {
+          "value": 0.30,
+          "label_en": "Up to 5%",
+          "label_zh": "最多 5%",
+          "hint_en": "Defensive",
+          "hint_zh": "防御型"
+        },
+        {
+          "value": 0.60,
+          "label_en": "Up to 15%",
+          "label_zh": "最多 15%",
+          "hint_en": "Moderate",
+          "hint_zh": "稳健型"
+        },
+        {
+          "value": 0.85,
+          "label_en": "Up to 30%",
+          "label_zh": "最多 30%",
+          "hint_en": "Growth oriented",
+          "hint_zh": "成长导向"
+        },
+        {
+          "value": 1.00,
+          "label_en": "More than 30%",
+          "label_zh": "超过 30%",
+          "hint_en": "High conviction",
+          "hint_zh": "高风险承受力"
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "name_en": "Experience",
+      "name_zh": "投资经验",
+      "title_en": "How much investment experience do you have?",
+      "title_zh": "您的投资经验如何？",
+      "help_en": "Experience does not change the maths of risk, but it affects how well you can stay invested.",
+      "help_zh": "经验不改变风险本身，但会影响您能否坚持长期持有。",
+      "options": [
+        {
+          "value": 0.10,
+          "label_en": "None — deposits only",
+          "label_zh": "没有——只存过定期",
+          "hint_en": "First steps",
+          "hint_zh": "刚刚起步"
+        },
+        {
+          "value": 0.40,
+          "label_en": "Some — funds and deposits",
+          "label_zh": "一些——基金与存款",
+          "hint_en": "Basic products",
+          "hint_zh": "了解基础产品"
+        },
+        {
+          "value": 0.70,
+          "label_en": "Experienced — stocks and bonds",
+          "label_zh": "较有经验——股票与债券",
+          "hint_en": "Has lived a cycle",
+          "hint_zh": "经历过市场周期"
+        },
+        {
+          "value": 0.95,
+          "label_en": "Professional / licensed",
+          "label_zh": "专业 / 持牌人士",
+          "hint_en": "Professional knowledge",
+          "hint_zh": "具备专业知识"
+        }
+      ]
+    },
+    {
+      "id": "goal",
+      "name_en": "Goal",
+      "name_zh": "理财目标",
+      "title_en": "What is the main goal of this portfolio?",
+      "title_zh": "这个组合的主要目标是什么？",
+      "help_en": "The goal anchors the strategic glidepath that the optimiser is regularised toward.",
+      "help_zh": "理财目标决定优化器所锚定的战略配置路径。",
+      "options": [
+        {
+          "value": 0.10,
+          "label_en": "Preserve capital",
+          "label_zh": "保住本金",
+          "hint_en": "Safety first",
+          "hint_zh": "安全第一"
+        },
+        {
+          "value": 0.35,
+          "label_en": "Generate steady income",
+          "label_zh": "获取稳定收益",
+          "hint_en": "Income focus",
+          "hint_zh": "收益导向"
+        },
+        {
+          "value": 0.60,
+          "label_en": "Balanced growth",
+          "label_zh": "稳健增长",
+          "hint_en": "Growth with guardrails",
+          "hint_zh": "有约束的增长"
+        },
+        {
+          "value": 0.90,
+          "label_en": "Aggressive growth",
+          "label_zh": "积极增长",
+          "hint_en": "Maximise long-run return",
+          "hint_zh": "追求长期回报"
+        }
+      ]
+    }
+  ]
+}

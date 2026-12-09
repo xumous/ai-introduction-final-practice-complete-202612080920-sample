@@ -1,0 +1,1258 @@
+{
+  "name": "legal issue priority tree",
+  "method": "CART decision tree over binary fact features",
+  "features": [
+    "is_rental",
+    "unpaid_wages",
+    "salary_below_minimum",
+    "unpaid_overtime",
+    "no_written_contract",
+    "worked_over_1m",
+    "worked_over_1y",
+    "unlawful_termination",
+    "termination_no_notice",
+    "no_termination_certificate",
+    "forced_resignation",
+    "severance_unpaid",
+    "probation",
+    "probation_too_long",
+    "probation_low_wage",
+    "no_social_insurance",
+    "deposit_collected",
+    "id_withheld",
+    "contract_expired",
+    "deposit_paid",
+    "deposit_not_returned",
+    "lease_expired",
+    "damage_dispute",
+    "repair_needed",
+    "landlord_refuses_repair",
+    "house_unsafe",
+    "landlord_early_termination",
+    "tenant_early_termination",
+    "rent_increase",
+    "rent_arrears",
+    "no_written_lease",
+    "lease_over_6m",
+    "ownership_change",
+    "house_sold",
+    "sublet",
+    "landlord_entry",
+    "priority_rent"
+  ],
+  "labels": [
+    "labor_contract",
+    "labor_deposit",
+    "labor_insurance",
+    "labor_overtime",
+    "labor_probation",
+    "labor_severance",
+    "labor_termination",
+    "labor_wage",
+    "rental_arrears",
+    "rental_deposit",
+    "rental_rent",
+    "rental_repair",
+    "rental_safety",
+    "rental_sale",
+    "rental_termination",
+    "rental_writing"
+  ],
+  "tree": {
+    "leaf": false,
+    "feature": 0,
+    "threshold": 0.0,
+    "samples": 512,
+    "left": {
+      "leaf": false,
+      "feature": 10,
+      "threshold": 0.0,
+      "samples": 253,
+      "left": {
+        "leaf": false,
+        "feature": 4,
+        "threshold": 0.0,
+        "samples": 154,
+        "left": {
+          "leaf": false,
+          "feature": 17,
+          "threshold": 0.0,
+          "samples": 122,
+          "left": {
+            "leaf": false,
+            "feature": 1,
+            "threshold": 0.0,
+            "samples": 86,
+            "left": {
+              "leaf": false,
+              "feature": 14,
+              "threshold": 0.0,
+              "samples": 34,
+              "left": {
+                "leaf": false,
+                "feature": 15,
+                "threshold": 0.0,
+                "samples": 11,
+                "left": {
+                  "leaf": false,
+                  "feature": 12,
+                  "threshold": 0.0,
+                  "samples": 8,
+                  "left": {
+                    "leaf": false,
+                    "feature": 6,
+                    "threshold": 0.0,
+                    "samples": 6,
+                    "left": {
+                      "leaf": true,
+                      "value": "labor_wage",
+                      "samples": 4,
+                      "distribution": {
+                        "labor_deposit": 1,
+                        "labor_severance": 1,
+                        "labor_wage": 2
+                      }
+                    },
+                    "right": {
+                      "leaf": true,
+                      "value": "labor_contract",
+                      "samples": 2,
+                      "distribution": {
+                        "labor_contract": 1,
+                        "labor_termination": 1
+                      }
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "labor_probation",
+                    "samples": 2,
+                    "distribution": {
+                      "labor_probation": 2
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "labor_insurance",
+                  "samples": 3,
+                  "distribution": {
+                    "labor_insurance": 3
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "labor_probation",
+                "samples": 23,
+                "distribution": {
+                  "labor_probation": 23
+                }
+              }
+            },
+            "right": {
+              "leaf": false,
+              "feature": 2,
+              "threshold": 0.0,
+              "samples": 52,
+              "left": {
+                "leaf": true,
+                "value": "labor_overtime",
+                "samples": 25,
+                "distribution": {
+                  "labor_overtime": 25
+                }
+              },
+              "right": {
+                "leaf": false,
+                "feature": 3,
+                "threshold": 0.0,
+                "samples": 27,
+                "left": {
+                  "leaf": true,
+                  "value": "labor_wage",
+                  "samples": 24,
+                  "distribution": {
+                    "labor_wage": 24
+                  }
+                },
+                "right": {
+                  "leaf": false,
+                  "feature": 8,
+                  "threshold": 0.0,
+                  "samples": 3,
+                  "left": {
+                    "leaf": true,
+                    "value": "labor_overtime",
+                    "samples": 2,
+                    "distribution": {
+                      "labor_overtime": 2
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "labor_wage",
+                    "samples": 1,
+                    "distribution": {
+                      "labor_wage": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 2,
+            "threshold": 0.0,
+            "samples": 36,
+            "left": {
+              "leaf": false,
+              "feature": 3,
+              "threshold": 0.0,
+              "samples": 33,
+              "left": {
+                "leaf": false,
+                "feature": 15,
+                "threshold": 0.0,
+                "samples": 29,
+                "left": {
+                  "leaf": true,
+                  "value": "labor_deposit",
+                  "samples": 27,
+                  "distribution": {
+                    "labor_deposit": 27
+                  }
+                },
+                "right": {
+                  "leaf": false,
+                  "feature": 1,
+                  "threshold": 0.0,
+                  "samples": 2,
+                  "left": {
+                    "leaf": true,
+                    "value": "labor_deposit",
+                    "samples": 1,
+                    "distribution": {
+                      "labor_deposit": 1
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "labor_insurance",
+                    "samples": 1,
+                    "distribution": {
+                      "labor_insurance": 1
+                    }
+                  }
+                }
+              },
+              "right": {
+                "leaf": false,
+                "feature": 1,
+                "threshold": 0.0,
+                "samples": 4,
+                "left": {
+                  "leaf": true,
+                  "value": "labor_deposit",
+                  "samples": 2,
+                  "distribution": {
+                    "labor_deposit": 2
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "labor_overtime",
+                  "samples": 2,
+                  "distribution": {
+                    "labor_overtime": 2
+                  }
+                }
+              }
+            },
+            "right": {
+              "leaf": false,
+              "feature": 7,
+              "threshold": 0.0,
+              "samples": 3,
+              "left": {
+                "leaf": true,
+                "value": "labor_wage",
+                "samples": 2,
+                "distribution": {
+                  "labor_wage": 2
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "labor_overtime",
+                "samples": 1,
+                "distribution": {
+                  "labor_overtime": 1
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "leaf": false,
+          "feature": 5,
+          "threshold": 0.0,
+          "samples": 32,
+          "left": {
+            "leaf": false,
+            "feature": 1,
+            "threshold": 0.0,
+            "samples": 5,
+            "left": {
+              "leaf": false,
+              "feature": 2,
+              "threshold": 0.0,
+              "samples": 4,
+              "left": {
+                "leaf": false,
+                "feature": 6,
+                "threshold": 0.0,
+                "samples": 3,
+                "left": {
+                  "leaf": true,
+                  "value": "labor_insurance",
+                  "samples": 1,
+                  "distribution": {
+                    "labor_insurance": 1
+                  }
+                },
+                "right": {
+                  "leaf": false,
+                  "feature": 13,
+                  "threshold": 0.0,
+                  "samples": 2,
+                  "left": {
+                    "leaf": true,
+                    "value": "labor_contract",
+                    "samples": 1,
+                    "distribution": {
+                      "labor_contract": 1
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "labor_probation",
+                    "samples": 1,
+                    "distribution": {
+                      "labor_probation": 1
+                    }
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "labor_wage",
+                "samples": 1,
+                "distribution": {
+                  "labor_wage": 1
+                }
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "labor_overtime",
+              "samples": 1,
+              "distribution": {
+                "labor_overtime": 1
+              }
+            }
+          },
+          "right": {
+            "leaf": true,
+            "value": "labor_contract",
+            "samples": 27,
+            "distribution": {
+              "labor_contract": 27
+            }
+          }
+        }
+      },
+      "right": {
+        "leaf": false,
+        "feature": 9,
+        "threshold": 0.0,
+        "samples": 99,
+        "left": {
+          "leaf": false,
+          "feature": 18,
+          "threshold": 0.0,
+          "samples": 69,
+          "left": {
+            "leaf": false,
+            "feature": 15,
+            "threshold": 0.0,
+            "samples": 37,
+            "left": {
+              "leaf": false,
+              "feature": 2,
+              "threshold": 0.0,
+              "samples": 13,
+              "left": {
+                "leaf": false,
+                "feature": 13,
+                "threshold": 0.0,
+                "samples": 10,
+                "left": {
+                  "leaf": false,
+                  "feature": 6,
+                  "threshold": 0.0,
+                  "samples": 7,
+                  "left": {
+                    "leaf": false,
+                    "feature": 17,
+                    "threshold": 0.0,
+                    "samples": 5,
+                    "left": {
+                      "leaf": true,
+                      "value": "labor_insurance",
+                      "samples": 3,
+                      "distribution": {
+                        "labor_insurance": 3
+                      }
+                    },
+                    "right": {
+                      "leaf": true,
+                      "value": "labor_deposit",
+                      "samples": 2,
+                      "distribution": {
+                        "labor_deposit": 2
+                      }
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "labor_contract",
+                    "samples": 2,
+                    "distribution": {
+                      "labor_contract": 2
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "labor_probation",
+                  "samples": 3,
+                  "distribution": {
+                    "labor_probation": 3
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "labor_wage",
+                "samples": 3,
+                "distribution": {
+                  "labor_wage": 3
+                }
+              }
+            },
+            "right": {
+              "leaf": false,
+              "feature": 12,
+              "threshold": 0.0,
+              "samples": 24,
+              "left": {
+                "leaf": true,
+                "value": "labor_insurance",
+                "samples": 23,
+                "distribution": {
+                  "labor_insurance": 23
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "labor_probation",
+                "samples": 1,
+                "distribution": {
+                  "labor_probation": 1
+                }
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 15,
+            "threshold": 0.0,
+            "samples": 32,
+            "left": {
+              "leaf": false,
+              "feature": 11,
+              "threshold": 0.0,
+              "samples": 27,
+              "left": {
+                "leaf": false,
+                "feature": 7,
+                "threshold": 0.0,
+                "samples": 2,
+                "left": {
+                  "leaf": true,
+                  "value": "labor_severance",
+                  "samples": 1,
+                  "distribution": {
+                    "labor_severance": 1
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "labor_termination",
+                  "samples": 1,
+                  "distribution": {
+                    "labor_termination": 1
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "labor_severance",
+                "samples": 25,
+                "distribution": {
+                  "labor_severance": 25
+                }
+              }
+            },
+            "right": {
+              "leaf": false,
+              "feature": 1,
+              "threshold": 0.0,
+              "samples": 5,
+              "left": {
+                "leaf": false,
+                "feature": 2,
+                "threshold": 0.0,
+                "samples": 4,
+                "left": {
+                  "leaf": false,
+                  "feature": 5,
+                  "threshold": 0.0,
+                  "samples": 3,
+                  "left": {
+                    "leaf": false,
+                    "feature": 12,
+                    "threshold": 0.0,
+                    "samples": 2,
+                    "left": {
+                      "leaf": true,
+                      "value": "labor_insurance",
+                      "samples": 1,
+                      "distribution": {
+                        "labor_insurance": 1
+                      }
+                    },
+                    "right": {
+                      "leaf": true,
+                      "value": "labor_severance",
+                      "samples": 1,
+                      "distribution": {
+                        "labor_severance": 1
+                      }
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "labor_severance",
+                    "samples": 1,
+                    "distribution": {
+                      "labor_severance": 1
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "labor_severance",
+                  "samples": 1,
+                  "distribution": {
+                    "labor_severance": 1
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "labor_insurance",
+                "samples": 1,
+                "distribution": {
+                  "labor_insurance": 1
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "leaf": false,
+          "feature": 7,
+          "threshold": 0.0,
+          "samples": 30,
+          "left": {
+            "leaf": true,
+            "value": "labor_insurance",
+            "samples": 3,
+            "distribution": {
+              "labor_insurance": 3
+            }
+          },
+          "right": {
+            "leaf": true,
+            "value": "labor_termination",
+            "samples": 27,
+            "distribution": {
+              "labor_termination": 27
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "leaf": false,
+      "feature": 21,
+      "threshold": 0.0,
+      "samples": 259,
+      "left": {
+        "leaf": false,
+        "feature": 35,
+        "threshold": 0.0,
+        "samples": 158,
+        "left": {
+          "leaf": false,
+          "feature": 24,
+          "threshold": 0.0,
+          "samples": 120,
+          "left": {
+            "leaf": false,
+            "feature": 29,
+            "threshold": 0.0,
+            "samples": 86,
+            "left": {
+              "leaf": false,
+              "feature": 22,
+              "threshold": 0.0,
+              "samples": 58,
+              "left": {
+                "leaf": false,
+                "feature": 33,
+                "threshold": 0.0,
+                "samples": 36,
+                "left": {
+                  "leaf": false,
+                  "feature": 31,
+                  "threshold": 0.0,
+                  "samples": 10,
+                  "left": {
+                    "leaf": false,
+                    "feature": 25,
+                    "threshold": 0.0,
+                    "samples": 7,
+                    "left": {
+                      "leaf": true,
+                      "value": "rental_arrears",
+                      "samples": 5,
+                      "distribution": {
+                        "rental_arrears": 2,
+                        "rental_rent": 1,
+                        "rental_sale": 1,
+                        "rental_termination": 1
+                      }
+                    },
+                    "right": {
+                      "leaf": true,
+                      "value": "rental_safety",
+                      "samples": 2,
+                      "distribution": {
+                        "rental_safety": 2
+                      }
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "rental_writing",
+                    "samples": 3,
+                    "distribution": {
+                      "rental_writing": 3
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "rental_sale",
+                  "samples": 26,
+                  "distribution": {
+                    "rental_sale": 26
+                  }
+                }
+              },
+              "right": {
+                "leaf": false,
+                "feature": 32,
+                "threshold": 0.0,
+                "samples": 22,
+                "left": {
+                  "leaf": true,
+                  "value": "rental_sale",
+                  "samples": 1,
+                  "distribution": {
+                    "rental_sale": 1
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "rental_safety",
+                  "samples": 21,
+                  "distribution": {
+                    "rental_safety": 21
+                  }
+                }
+              }
+            },
+            "right": {
+              "leaf": false,
+              "feature": 25,
+              "threshold": 0.0,
+              "samples": 28,
+              "left": {
+                "leaf": false,
+                "feature": 32,
+                "threshold": 0.0,
+                "samples": 24,
+                "left": {
+                  "leaf": true,
+                  "value": "rental_arrears",
+                  "samples": 21,
+                  "distribution": {
+                    "rental_arrears": 21
+                  }
+                },
+                "right": {
+                  "leaf": false,
+                  "feature": 33,
+                  "threshold": 0.0,
+                  "samples": 3,
+                  "left": {
+                    "leaf": true,
+                    "value": "rental_arrears",
+                    "samples": 2,
+                    "distribution": {
+                      "rental_arrears": 2
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "rental_sale",
+                    "samples": 1,
+                    "distribution": {
+                      "rental_sale": 1
+                    }
+                  }
+                }
+              },
+              "right": {
+                "leaf": false,
+                "feature": 32,
+                "threshold": 0.0,
+                "samples": 4,
+                "left": {
+                  "leaf": false,
+                  "feature": 23,
+                  "threshold": 0.0,
+                  "samples": 2,
+                  "left": {
+                    "leaf": true,
+                    "value": "rental_arrears",
+                    "samples": 1,
+                    "distribution": {
+                      "rental_arrears": 1
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "rental_writing",
+                    "samples": 1,
+                    "distribution": {
+                      "rental_writing": 1
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "rental_safety",
+                  "samples": 2,
+                  "distribution": {
+                    "rental_safety": 2
+                  }
+                }
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 23,
+            "threshold": 0.0,
+            "samples": 34,
+            "left": {
+              "leaf": false,
+              "feature": 22,
+              "threshold": 0.0,
+              "samples": 7,
+              "left": {
+                "leaf": false,
+                "feature": 29,
+                "threshold": 0.0,
+                "samples": 5,
+                "left": {
+                  "leaf": false,
+                  "feature": 26,
+                  "threshold": 0.0,
+                  "samples": 3,
+                  "left": {
+                    "leaf": false,
+                    "feature": 28,
+                    "threshold": 0.0,
+                    "samples": 2,
+                    "left": {
+                      "leaf": true,
+                      "value": "rental_repair",
+                      "samples": 1,
+                      "distribution": {
+                        "rental_repair": 1
+                      }
+                    },
+                    "right": {
+                      "leaf": true,
+                      "value": "rental_sale",
+                      "samples": 1,
+                      "distribution": {
+                        "rental_sale": 1
+                      }
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "rental_termination",
+                    "samples": 1,
+                    "distribution": {
+                      "rental_termination": 1
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "rental_arrears",
+                  "samples": 2,
+                  "distribution": {
+                    "rental_arrears": 2
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "rental_safety",
+                "samples": 2,
+                "distribution": {
+                  "rental_safety": 2
+                }
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "rental_repair",
+              "samples": 27,
+              "distribution": {
+                "rental_repair": 27
+              }
+            }
+          }
+        },
+        "right": {
+          "leaf": false,
+          "feature": 26,
+          "threshold": 0.0,
+          "samples": 38,
+          "left": {
+            "leaf": false,
+            "feature": 29,
+            "threshold": 0.0,
+            "samples": 10,
+            "left": {
+              "leaf": false,
+              "feature": 27,
+              "threshold": 0.0,
+              "samples": 5,
+              "left": {
+                "leaf": false,
+                "feature": 22,
+                "threshold": 0.0,
+                "samples": 2,
+                "left": {
+                  "leaf": true,
+                  "value": "rental_repair",
+                  "samples": 1,
+                  "distribution": {
+                    "rental_repair": 1
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "rental_safety",
+                  "samples": 1,
+                  "distribution": {
+                    "rental_safety": 1
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "rental_termination",
+                "samples": 3,
+                "distribution": {
+                  "rental_termination": 3
+                }
+              }
+            },
+            "right": {
+              "leaf": false,
+              "feature": 32,
+              "threshold": 0.0,
+              "samples": 5,
+              "left": {
+                "leaf": true,
+                "value": "rental_arrears",
+                "samples": 4,
+                "distribution": {
+                  "rental_arrears": 4
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "rental_sale",
+                "samples": 1,
+                "distribution": {
+                  "rental_sale": 1
+                }
+              }
+            }
+          },
+          "right": {
+            "leaf": true,
+            "value": "rental_termination",
+            "samples": 28,
+            "distribution": {
+              "rental_termination": 28
+            }
+          }
+        }
+      },
+      "right": {
+        "leaf": false,
+        "feature": 28,
+        "threshold": 0.0,
+        "samples": 101,
+        "left": {
+          "leaf": false,
+          "feature": 22,
+          "threshold": 0.0,
+          "samples": 68,
+          "left": {
+            "leaf": false,
+            "feature": 31,
+            "threshold": 0.0,
+            "samples": 35,
+            "left": {
+              "leaf": false,
+              "feature": 32,
+              "threshold": 0.0,
+              "samples": 6,
+              "left": {
+                "leaf": false,
+                "feature": 19,
+                "threshold": 0.0,
+                "samples": 4,
+                "left": {
+                  "leaf": false,
+                  "feature": 23,
+                  "threshold": 0.0,
+                  "samples": 3,
+                  "left": {
+                    "leaf": false,
+                    "feature": 29,
+                    "threshold": 0.0,
+                    "samples": 2,
+                    "left": {
+                      "leaf": true,
+                      "value": "rental_writing",
+                      "samples": 1,
+                      "distribution": {
+                        "rental_writing": 1
+                      }
+                    },
+                    "right": {
+                      "leaf": true,
+                      "value": "rental_arrears",
+                      "samples": 1,
+                      "distribution": {
+                        "rental_arrears": 1
+                      }
+                    }
+                  },
+                  "right": {
+                    "leaf": true,
+                    "value": "rental_repair",
+                    "samples": 1,
+                    "distribution": {
+                      "rental_repair": 1
+                    }
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "rental_deposit",
+                  "samples": 1,
+                  "distribution": {
+                    "rental_deposit": 1
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "rental_sale",
+                "samples": 2,
+                "distribution": {
+                  "rental_sale": 2
+                }
+              }
+            },
+            "right": {
+              "leaf": false,
+              "feature": 30,
+              "threshold": 0.0,
+              "samples": 29,
+              "left": {
+                "leaf": false,
+                "feature": 25,
+                "threshold": 0.0,
+                "samples": 2,
+                "left": {
+                  "leaf": true,
+                  "value": "rental_writing",
+                  "samples": 1,
+                  "distribution": {
+                    "rental_writing": 1
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "rental_rent",
+                  "samples": 1,
+                  "distribution": {
+                    "rental_rent": 1
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "rental_writing",
+                "samples": 27,
+                "distribution": {
+                  "rental_writing": 27
+                }
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 19,
+            "threshold": 0.0,
+            "samples": 33,
+            "left": {
+              "leaf": true,
+              "value": "rental_safety",
+              "samples": 2,
+              "distribution": {
+                "rental_safety": 2
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "rental_deposit",
+              "samples": 31,
+              "distribution": {
+                "rental_deposit": 31
+              }
+            }
+          }
+        },
+        "right": {
+          "leaf": false,
+          "feature": 36,
+          "threshold": 0.0,
+          "samples": 33,
+          "left": {
+            "leaf": false,
+            "feature": 19,
+            "threshold": 0.0,
+            "samples": 6,
+            "left": {
+              "leaf": false,
+              "feature": 22,
+              "threshold": 0.0,
+              "samples": 4,
+              "left": {
+                "leaf": false,
+                "feature": 33,
+                "threshold": 0.0,
+                "samples": 3,
+                "left": {
+                  "leaf": true,
+                  "value": "rental_rent",
+                  "samples": 2,
+                  "distribution": {
+                    "rental_rent": 2
+                  }
+                },
+                "right": {
+                  "leaf": true,
+                  "value": "rental_sale",
+                  "samples": 1,
+                  "distribution": {
+                    "rental_sale": 1
+                  }
+                }
+              },
+              "right": {
+                "leaf": true,
+                "value": "rental_writing",
+                "samples": 1,
+                "distribution": {
+                  "rental_writing": 1
+                }
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "rental_deposit",
+              "samples": 2,
+              "distribution": {
+                "rental_deposit": 2
+              }
+            }
+          },
+          "right": {
+            "leaf": true,
+            "value": "rental_rent",
+            "samples": 27,
+            "distribution": {
+              "rental_rent": 27
+            }
+          }
+        }
+      }
+    }
+  },
+  "accuracy": 0.7969,
+  "samples": 640,
+  "train_samples": 512,
+  "test_samples": 128,
+  "class_distribution": {
+    "labor_contract": 40,
+    "labor_deposit": 40,
+    "labor_insurance": 40,
+    "labor_overtime": 40,
+    "labor_probation": 40,
+    "labor_severance": 40,
+    "labor_termination": 40,
+    "labor_wage": 40,
+    "rental_arrears": 40,
+    "rental_deposit": 40,
+    "rental_rent": 40,
+    "rental_repair": 40,
+    "rental_safety": 40,
+    "rental_sale": 40,
+    "rental_termination": 40,
+    "rental_writing": 40
+  },
+  "per_class": {
+    "labor_contract": {
+      "support": 9,
+      "correct": 8,
+      "recall": 0.8889
+    },
+    "labor_deposit": {
+      "support": 7,
+      "correct": 4,
+      "recall": 0.5714
+    },
+    "labor_insurance": {
+      "support": 4,
+      "correct": 4,
+      "recall": 1.0
+    },
+    "labor_overtime": {
+      "support": 9,
+      "correct": 6,
+      "recall": 0.6667
+    },
+    "labor_probation": {
+      "support": 10,
+      "correct": 9,
+      "recall": 0.9
+    },
+    "labor_severance": {
+      "support": 10,
+      "correct": 6,
+      "recall": 0.6
+    },
+    "labor_termination": {
+      "support": 11,
+      "correct": 8,
+      "recall": 0.7273
+    },
+    "labor_wage": {
+      "support": 7,
+      "correct": 7,
+      "recall": 1.0
+    },
+    "rental_arrears": {
+      "support": 7,
+      "correct": 7,
+      "recall": 1.0
+    },
+    "rental_deposit": {
+      "support": 6,
+      "correct": 5,
+      "recall": 0.8333
+    },
+    "rental_rent": {
+      "support": 9,
+      "correct": 7,
+      "recall": 0.7778
+    },
+    "rental_repair": {
+      "support": 10,
+      "correct": 10,
+      "recall": 1.0
+    },
+    "rental_safety": {
+      "support": 10,
+      "correct": 7,
+      "recall": 0.7
+    },
+    "rental_sale": {
+      "support": 6,
+      "correct": 2,
+      "recall": 0.3333
+    },
+    "rental_termination": {
+      "support": 7,
+      "correct": 6,
+      "recall": 0.8571
+    },
+    "rental_writing": {
+      "support": 6,
+      "correct": 6,
+      "recall": 1.0
+    }
+  },
+  "seed": 42
+}

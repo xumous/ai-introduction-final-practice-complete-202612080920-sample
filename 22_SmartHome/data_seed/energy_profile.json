@@ -1,0 +1,274 @@
+{
+  "currency": "CNY",
+  "currency_label_en": "CNY",
+  "currency_label_zh": "元",
+  "initial_indoor": 26.0,
+  "comfort_target": 24.0,
+  "tariff": {
+    "peak_hours": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "shoulder_hours": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "offpeak_hours": [
+      22,
+      23,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "price_peak": 0.68,
+    "price_shoulder": 0.52,
+    "price_offpeak": 0.31
+  },
+  "outdoor_temperature": [
+    24,
+    23,
+    23,
+    22,
+    22,
+    23,
+    24,
+    26,
+    28,
+    30,
+    32,
+    33,
+    34,
+    34,
+    33,
+    32,
+    30,
+    29,
+    28,
+    27,
+    26,
+    25,
+    25,
+    24
+  ],
+  "occupancy": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "base_kwh": [
+    0.30,
+    0.28,
+    0.26,
+    0.25,
+    0.25,
+    0.27,
+    0.30,
+    0.24,
+    0.20,
+    0.19,
+    0.18,
+    0.19,
+    0.22,
+    0.22,
+    0.20,
+    0.21,
+    0.24,
+    0.30,
+    0.38,
+    0.42,
+    0.40,
+    0.36,
+    0.33,
+    0.31
+  ],
+  "baseline_kwh": [
+    0.42,
+    0.38,
+    0.35,
+    0.34,
+    0.35,
+    0.40,
+    0.52,
+    0.60,
+    0.52,
+    0.45,
+    0.44,
+    0.48,
+    0.56,
+    0.57,
+    0.54,
+    0.56,
+    0.62,
+    0.74,
+    0.92,
+    1.08,
+    1.02,
+    0.88,
+    0.66,
+    0.52
+  ],
+  "devices": [
+    {
+      "id": "lr_ac",
+      "room": "living_room",
+      "type": "ac",
+      "daily_kwh": 2.8,
+      "typical": 0.85
+    },
+    {
+      "id": "br_ac",
+      "room": "bedroom",
+      "type": "ac",
+      "daily_kwh": 2.1,
+      "typical": 0.85
+    },
+    {
+      "id": "st_ac",
+      "room": "study",
+      "type": "ac",
+      "daily_kwh": 1.5,
+      "typical": 0.80
+    },
+    {
+      "id": "ba_water_heater",
+      "room": "bathroom",
+      "type": "water_heater",
+      "daily_kwh": 2.2,
+      "typical": 0.55
+    },
+    {
+      "id": "kt_fridge",
+      "room": "kitchen",
+      "type": "fridge",
+      "daily_kwh": 1.2,
+      "typical": 1.0
+    },
+    {
+      "id": "lr_tv",
+      "room": "living_room",
+      "type": "tv",
+      "daily_kwh": 1.1,
+      "typical": 0.50
+    },
+    {
+      "id": "lr_light_main",
+      "room": "living_room",
+      "type": "light",
+      "daily_kwh": 0.55,
+      "typical": 0.70
+    },
+    {
+      "id": "lr_purifier",
+      "room": "living_room",
+      "type": "purifier",
+      "daily_kwh": 0.45,
+      "typical": 0.55
+    },
+    {
+      "id": "br_light_main",
+      "room": "bedroom",
+      "type": "light",
+      "daily_kwh": 0.40,
+      "typical": 0.70
+    },
+    {
+      "id": "st_light_main",
+      "room": "study",
+      "type": "light",
+      "daily_kwh": 0.40,
+      "typical": 0.70
+    },
+    {
+      "id": "lr_speaker",
+      "room": "living_room",
+      "type": "speaker",
+      "daily_kwh": 0.35,
+      "typical": 0.50
+    },
+    {
+      "id": "kt_light",
+      "room": "kitchen",
+      "type": "light",
+      "daily_kwh": 0.35,
+      "typical": 0.70
+    },
+    {
+      "id": "ba_light",
+      "room": "bathroom",
+      "type": "light",
+      "daily_kwh": 0.30,
+      "typical": 0.70
+    },
+    {
+      "id": "lr_light_ambient",
+      "room": "living_room",
+      "type": "light",
+      "daily_kwh": 0.25,
+      "typical": 0.70
+    },
+    {
+      "id": "kt_hood",
+      "room": "kitchen",
+      "type": "hood",
+      "daily_kwh": 0.20,
+      "typical": 0.50
+    },
+    {
+      "id": "br_night_light",
+      "room": "bedroom",
+      "type": "light",
+      "daily_kwh": 0.18,
+      "typical": 0.70
+    },
+    {
+      "id": "st_desk_lamp",
+      "room": "study",
+      "type": "light",
+      "daily_kwh": 0.15,
+      "typical": 0.70
+    },
+    {
+      "id": "ba_fan",
+      "room": "bathroom",
+      "type": "fan",
+      "daily_kwh": 0.12,
+      "typical": 0.50
+    }
+  ]
+}

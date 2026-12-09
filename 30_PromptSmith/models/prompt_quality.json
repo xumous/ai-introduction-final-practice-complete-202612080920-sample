@@ -1,0 +1,277 @@
+{
+  "kind": "ridge-regression",
+  "generated_at": "2026-12-07T21:44:17Z",
+  "samples": 2200,
+  "train_samples": 1760,
+  "test_samples": 440,
+  "features": [
+    "length",
+    "words",
+    "sentences",
+    "unique_ratio",
+    "numbers",
+    "quotes",
+    "specific_terms",
+    "constraints",
+    "format",
+    "examples",
+    "role",
+    "audience",
+    "context",
+    "success",
+    "structure",
+    "imperatives",
+    "ambiguity",
+    "filler"
+  ],
+  "targets": [
+    "overall",
+    "clarity",
+    "specificity",
+    "constraints",
+    "context"
+  ],
+  "standardization": {
+    "mean": [
+      0.80466,
+      0.410865,
+      0.578598,
+      0.914695,
+      0.329972,
+      0.332955,
+      0.374659,
+      0.182386,
+      0.319886,
+      0.135795,
+      0.344318,
+      0.204545,
+      0.282955,
+      0.217045,
+      0.0,
+      0.400379,
+      0.21392,
+      0.100947
+    ],
+    "std": [
+      0.148334,
+      0.232159,
+      0.23699,
+      0.065533,
+      0.402888,
+      0.394885,
+      0.340145,
+      0.226703,
+      0.353744,
+      0.239805,
+      0.475145,
+      0.403369,
+      0.450435,
+      0.412234,
+      1.0,
+      0.23741,
+      0.274983,
+      0.199365
+    ]
+  },
+  "models": {
+    "overall": {
+      "coef": [
+        1.057219,
+        0.118293,
+        0.700303,
+        0.31505,
+        3.322023,
+        1.676337,
+        3.878707,
+        3.278479,
+        2.724602,
+        1.757056,
+        2.409315,
+        2.868848,
+        4.371433,
+        2.172006,
+        0.0,
+        1.262266,
+        -3.973854,
+        -0.232644
+      ],
+      "intercept": 39.235603
+    },
+    "clarity": {
+      "coef": [
+        2.257707,
+        0.186346,
+        4.591275,
+        1.111881,
+        -0.312541,
+        0.055219,
+        -0.120265,
+        0.133849,
+        0.046279,
+        0.246181,
+        0.116065,
+        -0.066816,
+        0.088617,
+        -0.018853,
+        0.0,
+        -0.015992,
+        -4.900898,
+        -2.438349
+      ],
+      "intercept": 65.880441
+    },
+    "specificity": {
+      "coef": [
+        -0.393998,
+        0.070884,
+        -0.004201,
+        0.189834,
+        9.370887,
+        6.580529,
+        9.626112,
+        0.085664,
+        0.279018,
+        4.891215,
+        0.11365,
+        0.095812,
+        -0.073136,
+        -0.12433,
+        0.0,
+        3.636379,
+        -0.076471,
+        0.059268
+      ],
+      "intercept": 33.360245
+    },
+    "constraints": {
+      "coef": [
+        -0.162876,
+        -0.111666,
+        -0.146259,
+        0.177757,
+        0.405019,
+        0.135092,
+        0.068853,
+        10.768895,
+        10.127505,
+        -0.134182,
+        -0.048028,
+        -0.067619,
+        0.160332,
+        8.120958,
+        0.0,
+        0.103696,
+        -0.064255,
+        0.100356
+      ],
+      "intercept": 23.758017
+    },
+    "context": {
+      "coef": [
+        2.138271,
+        -0.165846,
+        0.090237,
+        -0.524123,
+        -0.345664,
+        -0.207975,
+        0.201006,
+        -0.083437,
+        -0.083951,
+        0.029292,
+        9.436066,
+        10.119882,
+        17.767019,
+        0.088773,
+        0.0,
+        -0.103762,
+        -0.146124,
+        0.043096
+      ],
+      "intercept": 35.368649
+    }
+  },
+  "alpha": 1.2,
+  "metrics": {
+    "overall": {
+      "r2": 0.9287,
+      "mae": 4.0157,
+      "rmse": 5.0191
+    },
+    "clarity": {
+      "r2": 0.828,
+      "mae": 3.1627,
+      "rmse": 3.9926
+    },
+    "specificity": {
+      "r2": 0.9692,
+      "mae": 3.8361,
+      "rmse": 4.806
+    },
+    "constraints": {
+      "r2": 0.9676,
+      "mae": 2.6821,
+      "rmse": 3.6207
+    },
+    "context": {
+      "r2": 0.9748,
+      "mae": 3.5454,
+      "rmse": 4.3971
+    }
+  },
+  "label_source": "Synthetic prompts labeled by a transparent rubric with noise; not human gold labels.",
+  "rubric": {
+    "clarity": "sentences, lexical variety, structure, low ambiguity, low filler, length",
+    "specificity": "numbers, quoted values, named terms, examples, clear task verbs",
+    "constraints": "hard limits, output format, acceptance criteria",
+    "context": "background, audience, role, length",
+    "overall": "weighted blend with one nonlinearity and an ambiguity penalty"
+  },
+  "example_check": {
+    "pairs": 8,
+    "average_before": 15.0,
+    "average_after": 49.6,
+    "average_gain": 34.6,
+    "rows": [
+      {
+        "id": "ex_code",
+        "before": 12.6,
+        "after": 63.8
+      },
+      {
+        "id": "ex_summary",
+        "before": 9.9,
+        "after": 59.9
+      },
+      {
+        "id": "ex_translate",
+        "before": 16.6,
+        "after": 50.9
+      },
+      {
+        "id": "ex_analysis",
+        "before": 13.2,
+        "after": 47.8
+      },
+      {
+        "id": "ex_roleplay",
+        "before": 19.5,
+        "after": 32.6
+      },
+      {
+        "id": "ex_extract",
+        "before": 17.2,
+        "after": 46.1
+      },
+      {
+        "id": "ex_teach",
+        "before": 14.2,
+        "after": 38.0
+      },
+      {
+        "id": "ex_write",
+        "before": 16.7,
+        "after": 57.9
+      }
+    ]
+  }
+}

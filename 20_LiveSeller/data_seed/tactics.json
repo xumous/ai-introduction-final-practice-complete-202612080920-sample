@@ -1,0 +1,78 @@
+{
+  "title_en": "Interaction tactics for the UCB bandit",
+  "title_zh": "UCB 老虎机的互动策略",
+  "note_en": "Each arm is an interaction tactic. prior_mean is the offline payoff estimate learned from 400 simulated interactions in ml/train_seller.py; prior_count is the pseudo-count used to initialise the bandit.",
+  "note_zh": "每个手臂是一种互动策略。prior_mean 是训练脚本用 400 次模拟互动得到的离线收益估计，prior_count 是初始化老虎机时使用的伪计数。",
+  "arms": [
+    {
+      "arm": 0,
+      "key": "demo",
+      "label_en": "Live product demo",
+      "label_zh": "现场演示",
+      "principle_en": "Demonstration effect: seeing the object handled reduces uncertainty.",
+      "principle_zh": "演示效应：亲眼看到实物被操作，会显著降低不确定性。",
+      "cue_en": "Hold the product to the camera, open it, and point at one detail the photos cannot show.",
+      "cue_zh": "把产品举到镜头前打开，只指出一个图片里看不到的细节。",
+      "best_for_en": "New viewers who have never seen the product in person.",
+      "best_for_zh": "第一次见到产品的新观众。",
+      "prior_mean": 0.63,
+      "prior_count": 2
+    },
+    {
+      "arm": 1,
+      "key": "taste_test",
+      "label_en": "Taste test",
+      "label_zh": "试吃试喝",
+      "principle_en": "Vicarious sensory proof: describing taste while eating makes it concrete.",
+      "principle_zh": "替代性感官证明：边吃边描述，让味道变得具体。",
+      "cue_en": "Take one bite on camera, then describe texture first and flavour second, in one sentence each.",
+      "cue_zh": "在镜头前吃一口，先用一句话说口感，再用一句话说味道。",
+      "best_for_en": "Food products where taste is the main purchase reason.",
+      "best_for_zh": "以口感为主要购买理由的食品。",
+      "prior_mean": 0.58,
+      "prior_count": 2
+    },
+    {
+      "arm": 2,
+      "key": "price_anchor",
+      "label_en": "Price anchor",
+      "label_zh": "价格锚点",
+      "principle_en": "Anchoring: a familiar reference price makes the offer feel like a gain.",
+      "principle_zh": "锚定效应：先给熟悉参照价，优惠才像“赚到”。",
+      "cue_en": "Write the supermarket price and today's price side by side, then cross out the higher one.",
+      "cue_zh": "把超市价和直播价并排写在白板上，划掉高的那个。",
+      "best_for_en": "Price-sensitive viewers who are comparing in another tab.",
+      "best_for_zh": "在另一个标签页比价的价格敏感观众。",
+      "prior_mean": 0.71,
+      "prior_count": 2
+    },
+    {
+      "arm": 3,
+      "key": "qa",
+      "label_en": "Live Q&A",
+      "label_zh": "答疑互动",
+      "principle_en": "Reciprocity: answering a specific question earns attention for the next ask.",
+      "principle_zh": "互惠原理：认真回答一个具体问题，才换来下一次请求的注意力。",
+      "cue_en": "Read one comment exactly as written, answer in one sentence, then name the next question.",
+      "cue_zh": "原样念一条评论，一句话回答，再点下一条问题。",
+      "best_for_en": "Rooms with many neutral questions and few orders.",
+      "best_for_zh": "中性提问多、下单少的直播间。",
+      "prior_mean": 0.56,
+      "prior_count": 2
+    },
+    {
+      "arm": 4,
+      "key": "urgency",
+      "label_en": "Honest urgency",
+      "label_zh": "真实稀缺催单",
+      "principle_en": "Loss aversion: a real deadline moves people more than a discount does.",
+      "principle_zh": "损失厌恶：真实截止时间比打折更能推动决策。",
+      "cue_en": "Show the remaining stock on screen, update it live, and close the cart when it reaches zero.",
+      "cue_zh": "把剩余库存投屏并实时更新，归零就真的关购物车。",
+      "best_for_en": "Warm audiences who already trust the product but are hesitating.",
+      "best_for_zh": "已经信任产品、只差临门一脚的老观众。",
+      "prior_mean": 0.67,
+      "prior_count": 2
+    }
+  ]
+}

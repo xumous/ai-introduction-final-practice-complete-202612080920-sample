@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "note": "Offline coaching knowledge base. 'text' is the retrieval form indexed by app/llm.py; 'en' and 'zh' are the bilingual passages shown in interview reports. ml/train_hire.py also counts these documents in the model card.",
+  "documents": [
+    {
+      "topic": "python",
+      "text": "python fundamentals lists tuples mutability generators yield context managers decorators closures garbage collection readability",
+      "en": "Python fundamentals: prefer clear names and small functions. Know when data is mutable, when a generator saves memory, and how exceptions should propagate. Strong juniors can explain why a tool exists, not only how to call it.",
+      "zh": "Python 基础：变量命名清晰、函数保持短小。要清楚数据何时可变、生成器如何节省内存、异常如何向上传播。优秀的初级工程师不仅会调用工具，还能解释为什么需要这个工具。"
+    },
+    {
+      "topic": "backend",
+      "text": "backend rest api design http status codes idempotency authentication authorization caching versioning error handling logging",
+      "en": "Backend practice: design endpoints around resources, return honest status codes, make writes retry-safe and log enough context to debug production. Validate input at the boundary and keep business rules out of the router.",
+      "zh": "后端实践：围绕资源设计接口，返回诚实的 HTTP 状态码，让写操作可以安全重试，并记录足够的上下文以便排查线上问题。在边界处校验输入，把业务规则从路由层分离出去。"
+    },
+    {
+      "topic": "database",
+      "text": "database sql indexes normalization acid transactions joins query plans migrations data modelling",
+      "en": "Database practice: model relationships explicitly, index the columns you filter and sort on, and read the query plan before guessing. Understand what a transaction protects and how a migration can be rolled back safely.",
+      "zh": "数据库实践：显式建模表关系，为过滤与排序常用的列建立索引，先看执行计划再猜性能问题。理解事务保护了什么，以及迁移如何安全回滚。"
+    },
+    {
+      "topic": "devops",
+      "text": "devops git workflows docker containers ci cd pipelines environment variables secrets deployment observability",
+      "en": "Delivery practice: small commits, meaningful messages and reproducible environments. A container should build from a clean checkout, and secrets belong in a secret store rather than in the repository. Automate the checks you would otherwise forget.",
+      "zh": "交付实践：小步提交、写有意义的提交信息、保证环境可复现。容器应当能从干净检出构建，密钥应放在密钥管理中而不是仓库里。把容易忘记的检查自动化。"
+    },
+    {
+      "topic": "cs",
+      "text": "computer science complexity data structures hash tables stacks queues concurrency race conditions algorithms",
+      "en": "Computer science basics: reason about time and space complexity, choose the right data structure and notice shared mutable state. You do not need to memorise proofs, but you should estimate whether an approach will survive real input sizes.",
+      "zh": "计算机基础：能分析时间与空间复杂度，选择合适的数据结构，并识别共享可变状态。不需要背证明，但要能估计一个方案在真实数据规模下是否可行。"
+    },
+    {
+      "topic": "frontend",
+      "text": "frontend html css accessibility responsive design vue react state management events performance browser rendering",
+      "en": "Frontend practice: start from semantic HTML, then layout, then behaviour. Handle loading, empty and error states, test with a keyboard, and keep components small enough to reason about. Measure rendering before optimising.",
+      "zh": "前端实践：先写语义化 HTML，再处理布局，最后加交互。覆盖加载、空数据与错误状态，用键盘测试可访问性，并让组件小到可以推理。优化前先测量渲染性能。"
+    },
+    {
+      "topic": "data_ai",
+      "text": "data science machine learning train validation split overfitting data leakage precision recall baseline model evaluation statistics",
+      "en": "Data practice: start with a baseline, split before preprocessing, and report the metric that matches the decision. Explain errors with examples instead of only quoting accuracy. A simple interpretable model that ships often beats a complex model that nobody trusts.",
+      "zh": "数据实践：先建立基线，在预处理前完成数据划分，并报告与业务决策匹配的指标。用具体错误案例解释模型，而不是只报准确率。能上线的简单可解释模型，往往胜过一个没人敢用的复杂模型。"
+    },
+    {
+      "topic": "interview",
+      "text": "interview feedback structure situation task action result evidence communication honesty learning",
+      "en": "In interviews, answer with structure: what the situation was, what you decided, what you did and what changed. Admit what you do not know, then describe how you would find out. Interviewers hire reasoning and honesty, not perfect recall.",
+      "zh": "面试回答要有结构：背景是什么、你如何判断、你做了什么、结果发生了什么变化。不会的知识要坦率承认，再说明你会怎样查清。面试官看重推理与诚实，而不是完美背诵。"
+    },
+    {
+      "topic": "hiring",
+      "text": "junior hiring signals curiosity debugging collaboration ownership feedback learning speed communication",
+      "en": "For junior roles, the strongest signals are curiosity, debugging habits, collaboration and ownership. A candidate who explains a failure honestly and describes what they changed is usually a better bet than one who claims to have used every framework.",
+      "zh": "招聘初级岗位时，最强的信号是好奇心、调试习惯、协作能力与责任心。能诚实解释失败并说明后来如何改进的候选人，通常比声称用过所有框架的人更值得选择。"
+    },
+    {
+      "topic": "methods",
+      "text": "tf idf cosine similarity logistic regression sigmoid interpretable coefficients irt item response theory ability estimation decision tree routing lsa latent semantic analysis",
+      "en": "The matcher combines TF-IDF cosine similarity with structured skill coverage features inside a logistic regression. The interview engine calibrates each question with a two-parameter logistic IRT model, estimates ability on a posterior grid, and routes difficulty bands with a small decision tree. Answer scoring blends keyword coverage with TF-IDF and LSA semantic similarity.",
+      "zh": "匹配器把 TF-IDF 余弦相似度与结构化技能覆盖特征输入逻辑回归。面试引擎用二参数 logistic IRT 模型校准每道题，在能力网格上做后验估计，并用小型决策树路由难度区间。回答评分融合关键词覆盖、TF-IDF 与 LSA 语义相似度。"
+    }
+  ]
+}

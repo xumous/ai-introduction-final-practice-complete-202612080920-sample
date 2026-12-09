@@ -1,0 +1,201 @@
+/* style.css —— “金融欺诈检测与预警”的专属样式（通用外观来自 base.css）。
+ * 设计要点：
+ * 1. 风控台要“证据密度高但不吵”：风险色只用于分数与等级，不铺满整行；
+ * 2. 特征贡献条用红（推高风险）/绿（降低风险）区分方向，长度表示权重×取值；
+ * 3. 报告用等宽文本块，方便复制进工单系统。
+ */
+
+/* ---------- 表格与高风险行 ---------- */
+.table tr.hot {
+    background: rgba(239, 91, 107, 0.06);
+}
+
+/* 高风险行淡红底 */
+.table tr.hot:hover {
+    background: rgba(239, 91, 107, 0.12);
+}
+
+/* 悬浮加深 */
+.table td .mono {
+    font-variant-numeric: tabular-nums;
+}
+
+/* 数字等宽对齐 */
+
+/* ---------- 详情弹窗 ---------- */
+.detail-grid h4 {
+    margin: 14px 0 8px;
+    font-size: 12.5px;
+    color: var(--text);
+}
+
+/* 小标题 */
+.detail-grid .kv {
+    grid-template-columns: 150px 1fr;
+}
+
+/* 更宽的键列 */
+
+.contrib {
+    margin-bottom: 9px;
+}
+
+/* 特征贡献项 */
+.contrib-bar { /* 贡献条轨道 */
+    height: 7px;
+    border-radius: 99px;
+    background: var(--surface-3);
+    overflow: hidden;
+    margin: 4px 0 2px;
+}
+
+.contrib-bar > i {
+    display: block;
+    height: 100%;
+    border-radius: 99px;
+}
+
+/* 贡献条填充 */
+
+.rule-row { /* 规则证据行 */
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--line-soft); /* 分隔虚线 */
+}
+
+.rule-row:last-child {
+    border-bottom: none;
+}
+
+/* 最后一条无虚线 */
+
+/* ---------- 调查报告 ---------- */
+.report { /* 报告文本块 */
+    font-family: var(--mono); /* 等宽 */
+    font-size: 12px; /* 小字号，信息密度高 */
+    line-height: 1.7; /* 行距 */
+    white-space: pre-wrap; /* 保留换行 */
+    word-break: break-word; /* 长串可断 */
+    background: var(--bg-2); /* 深色底 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 14px; /* 内边距 */
+    max-height: 56vh; /* 超出滚动 */
+    overflow: auto; /* 允许滚动 */
+    color: var(--text); /* 文字色 */
+}
+
+/* ---------- 模型权重 ---------- */
+.wbar {
+    margin-bottom: 10px;
+}
+
+/* 单条权重 */
+.wbar .contrib-bar {
+    margin-top: 4px;
+}
+
+/* 与文字留白 */
+
+/* ---------- 聚类卡片 ---------- */
+.cluster { /* 单个簇 */
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface-2);
+    margin-bottom: 9px; /* 外观与间距 */
+}
+
+.cluster:last-child {
+    margin-bottom: 0;
+}
+
+/* 最后一个无间距 */
+
+/* ---------- 历史时间线 ---------- */
+.timeline {
+    position: relative;
+    padding-left: 18px;
+}
+
+/* 时间线 */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 4px;
+    bottom: 4px;
+    width: 1px;
+    background: var(--line);
+}
+
+/* 竖线 */
+.tl-item {
+    position: relative;
+    padding: 0 0 16px 6px;
+}
+
+/* 单条 */
+.tl-item::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 5px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+/* 圆点 */
+.tl-item .t {
+    font-size: 11.5px;
+    color: var(--faint);
+}
+
+/* 时间 */
+.tl-item .c {
+    font-size: 12.8px;
+    color: var(--text);
+    margin-top: 2px;
+}
+
+/* 内容 */
+
+/* ---------- 管理端通用 ---------- */
+.user-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex: none;
+}
+
+/* 头像 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 平板 */
+    .detail-grid .kv {
+        grid-template-columns: 120px 1fr;
+    }
+
+    /* 缩小键列 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .report {
+        font-size: 11px;
+        max-height: 48vh;
+    }
+
+    /* 报告更紧凑 */
+}

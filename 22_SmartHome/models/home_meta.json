@@ -1,0 +1,59 @@
+{
+  "trained_at": "2026-12-07T20:00:18Z",
+  "duration_seconds": 19.21,
+  "samples": 1343,
+  "vocabulary": 691,
+  "intent_accuracy": 0.9777,
+  "intent_mlp_accuracy": 0.9851,
+  "intent_macro_f1": 0.9802,
+  "slot_metrics": {
+    "samples": 194,
+    "room_accuracy": 1.0,
+    "device_accuracy": 1.0,
+    "value_accuracy": 1.0,
+    "unit_accuracy": 0.8,
+    "overall": 0.9897
+  },
+  "q_metrics": {
+    "avg_reward_last_50": 14.3829,
+    "daily_energy_kwh": 10.181,
+    "baseline_energy_kwh": 13.92,
+    "daily_cost": 4.656,
+    "baseline_cost": 7.035,
+    "savings_pct": 26.9,
+    "avg_comfort": 0.793,
+    "total_reward": 14.323,
+    "peak_eco_rate": 0.75
+  },
+  "q_states": 24,
+  "q_policy": [
+    2,
+    0,
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "models": {
+    "intent": "intent_home.json",
+    "q_policy": "q_policy.json"
+  }
+}

@@ -1,0 +1,173 @@
+/* style.css —— 25《校园二手交易砍价助手》项目专属样式。
+ * 共用设计系统在 base.css；这里补：议价双栏布局、预设芯片、隐私开关、
+ * 博弈论注释块、紧凑表格与系统消息气泡。
+ */
+
+/* ---------- 议价主布局：左侧聊天，右侧模型 ---------- */
+.bargain-grid { /* 主栅格 */
+    display: grid; /* 网格布局 */
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); /* 聊天更宽 */
+    gap: 16px; /* 栅格间距 */
+    align-items: start; /* 顶部对齐 */
+}
+
+/* ---------- 预设芯片 ---------- */
+.samples {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+/* 芯片容器 */
+.sample { /* 单个预设 */
+    padding: 5px 11px; /* 内边距 */
+    border-radius: 99px; /* 胶囊形 */
+    border: 1px solid var(--line); /* 描边 */
+    background: var(--surface-2); /* 底色 */
+    color: var(--muted); /* 文字 */
+    font-size: 11.5px; /* 字号 */
+    cursor: pointer; /* 手型 */
+    transition: all 0.15s ease; /* 过渡 */
+}
+
+.sample:hover {
+    border-color: var(--accent);
+    color: var(--text);
+}
+
+/* 悬浮 */
+.sample.on {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-color: rgba(13, 148, 136, 0.45);
+}
+
+/* 选中 */
+
+/* ---------- 隐私开关 ---------- */
+.check-inline { /* 行内复选框 */
+    display: inline-flex;
+    align-items: center;
+    gap: 6px; /* 横向排布 */
+    font-size: 11.8px;
+    color: var(--muted);
+    cursor: pointer; /* 文字与小指针 */
+    margin-left: auto; /* 推到右侧 */
+}
+
+.check-inline input {
+    accent-color: var(--accent);
+    width: 14px;
+    height: 14px;
+}
+
+/* 复选框配色 */
+
+/* ---------- 滑块 ---------- */
+.range { /* 耐心滑杆 */
+    width: 100%;
+    height: 6px;
+    margin-top: 12px; /* 尺寸 */
+    accent-color: var(--accent); /* 主题色 */
+    cursor: pointer; /* 手型 */
+}
+
+/* ---------- 表单错误 ---------- */
+.field-error { /* 就地校验 */
+    margin-top: 8px;
+    padding: 8px 11px;
+    border-radius: 8px; /* 外观 */
+    background: rgba(239, 91, 107, 0.1);
+    border: 1px solid rgba(239, 91, 107, 0.32); /* 淡红 */
+    color: #ff9aa8;
+    font-size: 12.2px; /* 文字 */
+}
+
+/* ---------- 聊天细节 ---------- */
+.bubble.sys { /* 系统提示气泡 */
+    background: rgba(240, 180, 41, 0.1); /* 淡黄底 */
+    border-color: rgba(240, 180, 41, 0.32); /* 黄边 */
+    color: #e7c274; /* 黄色文字 */
+}
+
+[data-theme="light"] .bubble.sys {
+    color: #8a6100;
+}
+
+/* 浅色主题加深 */
+.composer .input {
+    min-width: 130px;
+}
+
+/* 出价输入 */
+
+/* ---------- 紧凑表格 ---------- */
+.table.compact th, .table.compact td {
+    padding: 7px 9px;
+    font-size: 12px;
+}
+
+/* 更紧凑的表格 */
+.table.compact th {
+    font-weight: 600;
+}
+
+/* 表头加粗 */
+
+/* ---------- 博弈论注释 ---------- */
+.note { /* 单条解释 */
+    font-size: 12.6px;
+    line-height: 1.72;
+    color: var(--muted); /* 正文 */
+    padding: 8px 11px;
+    border-radius: 8px; /* 外观 */
+    background: var(--surface-2);
+    border-left: 3px solid var(--accent-2); /* 左色条 */
+    margin-bottom: 8px; /* 间距 */
+}
+
+/* ---------- 结果头部复用 ---------- */
+.result-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+/* 环形图 + 文字 */
+.result-head .ring {
+    flex: none;
+}
+
+/* 不压缩 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 中屏 */
+    .bargain-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .check-inline {
+        margin-left: 0;
+    }
+
+    /* 取消右推 */
+}
+
+@media (max-width: 760px) {
+    /* 小屏 */
+    .composer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    /* 输入纵向 */
+    .result-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 头部纵向 */
+}

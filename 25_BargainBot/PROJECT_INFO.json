@@ -1,0 +1,40 @@
+{
+  "num": 25,
+  "folder": "25_BargainBot",
+  "app_name": "BargainBot",
+  "app_id": "bargain_bot",
+  "title_en": "Bargain Negotiator",
+  "title_zh": "二手交易砍价助手",
+  "tagline_en": "Practices game-theoretic bargaining while protecting both sides' privacy.",
+  "tagline_zh": "基于博弈论模拟买卖议价，在保护隐私的前提下达成交易平衡。",
+  "port": 47149,
+  "accent": "#B45309",
+  "brand": "BB",
+  "domain": "community",
+  "default_view": "negotiate",
+  "summary_en": "A negotiation sandbox. Rubinstein bargaining and Nash equilibrium analysis explain fair splits, a Q-Learning agent learns tactics, and a privacy filter strips personal identifiers before any text is shown.",
+  "summary_zh": "议价沙盒：Rubinstein 轮流出价与纳什均衡分析解释公平分配，Q-Learning 智能体学习策略，隐私过滤器在展示前去除个人标识。",
+  "features_en": [
+    "Buyer/seller role play",
+    "Offer history and concession curve",
+    "Nash/Rubinstein fair-price analysis",
+    "RL negotiation agent",
+    "Privacy masking",
+    "Deal or walk-away recommendation"
+  ],
+  "features_zh": [
+    "买卖双方角色扮演",
+    "出价历史与让步曲线",
+    "纳什/Rubinstein 公平价分析",
+    "强化学习议价智能体",
+    "隐私脱敏",
+    "成交或放弃建议"
+  ],
+  "ai_methods": [
+    "Game theory (Nash, Rubinstein)",
+    "Q-Learning negotiation",
+    "Minimax adversarial planning",
+    "Privacy entity masking",
+    "Strategy simulation"
+  ]
+}

@@ -1,0 +1,10 @@
+2026-12-08 01:06:08,768 [INFO] seeded account: admin
+2026-12-08 01:06:08,824 [INFO] seeded account: student
+2026-12-08 01:06:08,834 [INFO] launching Crop Doctor on 17848
+2026-12-08 01:06:08,835 [INFO] starting Crop Doctor v1.0.0
+2026-12-08 01:06:09,214 [INFO] http server serving on 0.0.0.0:17848
+2026-12-08 01:06:09,296 [INFO] ready at http://127.0.0.1:17848/ (LAN: http://10.133.87.111:17848/)
+2026-12-08 01:08:18,438 [INFO] launching Crop Doctor on 17848
+2026-12-08 01:08:18,439 [INFO] starting Crop Doctor v1.0.0
+2026-12-08 01:08:18,809 [INFO] http server serving on 0.0.0.0:17848
+2026-12-08 01:08:18,880 [INFO] ready at http://127.0.0.1:17848/ (LAN: http://10.133.87.111:17848/)

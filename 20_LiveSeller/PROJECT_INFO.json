@@ -1,0 +1,40 @@
+{
+  "num": 20,
+  "folder": "20_LiveSeller",
+  "app_name": "LiveSeller",
+  "app_id": "live_seller",
+  "title_en": "Livestream Script Studio",
+  "title_zh": "农村电商直播脚本生成器",
+  "tagline_en": "Writes persuasive live-selling scripts and adapts to audience comments.",
+  "tagline_zh": "生成有感染力的直播话术，并根据观众评论实时调整互动策略。",
+  "port": 47139,
+  "accent": "#BE123C",
+  "brand": "LS",
+  "domain": "finance",
+  "default_view": "studio",
+  "summary_en": "Input a product; the studio generates a structured live script (hook, story, proof, offer, close). A UCB bandit picks interaction tactics from simulated audience feedback, and a sentiment model reads comments.",
+  "summary_zh": "输入农产品信息，生成“开场钩子—产地故事—品质证明—优惠—催单”的结构化脚本；UCB 老虎机根据模拟观众反馈选择互动策略，情感模型分析评论。",
+  "features_en": [
+    "Product profile input",
+    "Structured script generation",
+    "Comment sentiment stream",
+    "UCB interaction strategy",
+    "A/B script comparison",
+    "Export script"
+  ],
+  "features_zh": [
+    "农产品信息录入",
+    "结构化脚本生成",
+    "评论情感流",
+    "UCB 互动策略",
+    "A/B 脚本对比",
+    "脚本导出"
+  ],
+  "ai_methods": [
+    "UCB multi-armed bandit",
+    "SVM sentiment analysis",
+    "K-Means comment clustering",
+    "Template + n-gram generation",
+    "Persuasion rule engine"
+  ]
+}

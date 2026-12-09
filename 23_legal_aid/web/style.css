@@ -1,0 +1,444 @@
+/* style.css —— 23《法律援助与咨询助手》项目专属样式。
+ * 共用设计系统在 base.css（颜色、按钮、卡片、表格、图表），这里只补本项目独有的部件：
+ * 案情表单、法条卡片、维权时间线、风险条目、证据清单、文书卡片。
+ * 所有颜色都引用 base.css 的 CSS 变量，切换深/浅主题时自动跟随。
+ */
+
+/* ---------- 免责声明横幅 ---------- */
+.banner { /* 通栏提示条 */
+    display: flex; /* 横向排布图标与文字 */
+    align-items: center; /* 垂直居中 */
+    gap: 9px; /* 图标与文字间距 */
+    padding: 10px 14px; /* 内边距 */
+    border-radius: 10px; /* 圆角 */
+    border: 1px solid var(--line); /* 描边 */
+    background: var(--surface-2); /* 底色 */
+    font-size: 12.6px; /* 字号 */
+    color: var(--muted); /* 次要文字色 */
+    margin-bottom: 14px; /* 与下方卡片留白 */
+}
+
+.banner.warn-tint { /* 警示色调 */
+    background: rgba(240, 180, 41, 0.08); /* 淡黄底 */
+    border-color: rgba(240, 180, 41, 0.34); /* 黄边 */
+    color: #e7c274; /* 深色主题下可读的黄色文字 */
+}
+
+[data-theme="light"] .banner.warn-tint {
+    color: #8a6100;
+}
+
+/* 浅色主题用更深的黄褐 */
+.banner .dot.warn { /* 左侧圆点 */
+    width: 7px;
+    height: 7px; /* 尺寸 */
+    border-radius: 50%; /* 圆形 */
+    background: var(--warn); /* 警告色 */
+    flex: none; /* 不压缩 */
+    box-shadow: 0 0 0 3px rgba(240, 180, 41, 0.16); /* 光晕 */
+}
+
+/* ---------- 内置案例芯片（与 01 项目同风格） ---------- */
+.samples { /* 芯片容器 */
+    display: flex; /* 横向 */
+    flex-wrap: wrap; /* 自动换行 */
+    gap: 6px; /* 间距 */
+    margin-bottom: 10px; /* 与下方字段间距 */
+}
+
+.sample { /* 单个案例按钮 */
+    padding: 5px 11px; /* 内边距 */
+    border-radius: 99px; /* 胶囊形 */
+    border: 1px solid var(--line); /* 描边 */
+    background: var(--surface-2); /* 底色 */
+    color: var(--muted); /* 文字色 */
+    font-size: 11.5px; /* 字号 */
+    cursor: pointer; /* 手型 */
+    transition: all 0.15s ease; /* 悬浮过渡 */
+}
+
+.sample:hover {
+    border-color: var(--accent);
+    color: var(--text);
+}
+
+/* 悬浮高亮 */
+.sample.on { /* 选中态 */
+    background: var(--accent-soft); /* 主题淡底 */
+    color: var(--accent); /* 主题色文字 */
+    border-color: rgba(146, 64, 14, 0.45); /* 主题色描边 */
+}
+
+/* ---------- 表单细节 ---------- */
+.textarea.tall {
+    min-height: 170px;
+    resize: vertical;
+    line-height: 1.75;
+}
+
+/* 案情输入框加高 */
+.editor-foot { /* 输入框底部信息 */
+    display: flex; /* 两端对齐 */
+    justify-content: space-between; /* 左字数右标签 */
+    margin-top: 7px; /* 与输入框间距 */
+    font-size: 11.5px; /* 小字 */
+    color: var(--faint); /* 极淡文字 */
+}
+
+.field-error { /* 就地校验错误 */
+    margin: 6px 0 2px; /* 上下留白 */
+    padding: 8px 11px; /* 内边距 */
+    border-radius: 8px; /* 圆角 */
+    background: rgba(239, 91, 107, 0.1); /* 淡红底 */
+    border: 1px solid rgba(239, 91, 107, 0.32); /* 红边 */
+    color: #ff9aa8; /* 红色文字 */
+    font-size: 12.2px; /* 字号 */
+}
+
+.grid.tight {
+    gap: 10px 12px;
+}
+
+/* 紧凑栅格：当事人与日期两列 */
+
+/* ---------- 结果头部 ---------- */
+.result-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+/* 环形图 + 摘要 */
+.result-head .ring {
+    flex: none;
+}
+
+/* 环形图不压缩 */
+.result-head .summary {
+    min-width: 0;
+}
+
+/* 允许摘要换行 */
+.result-head .summary h3 {
+    margin: 0 0 6px;
+    font-size: 14.5px;
+    line-height: 1.55;
+}
+
+/* 摘要标题 */
+.score-meta {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+/* 摘要下的标签组 */
+
+/* ---------- 法条卡片 ---------- */
+.statute-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* 竖向排列 */
+.statute { /* 单条法条（分析结果内） */
+    padding: 12px 14px; /* 内边距 */
+    border-radius: 11px; /* 圆角 */
+    border: 1px solid var(--line); /* 描边 */
+    background: var(--surface-2); /* 底色 */
+    border-left: 3px solid var(--accent); /* 左侧主题色条 */
+}
+
+.statute .law {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 法律名 + 条文号 */
+.statute .law b {
+    font-size: 12.5px;
+    color: var(--text);
+}
+
+/* 条文号加粗 */
+.statute .stitle {
+    font-size: 13px;
+    font-weight: 620;
+    margin-top: 7px;
+}
+
+/* 要点标题 */
+.statute .stext {
+    font-size: 12.6px;
+    color: var(--muted);
+    margin-top: 4px;
+    line-height: 1.72;
+}
+
+/* 要点正文 */
+.bar.thin {
+    height: 4px;
+    margin-top: 9px;
+}
+
+/* 相关度细条 */
+
+/* 法条库页面的卡片：两列网格，悬浮加深边框 */
+.statute-card { /* 法条库卡片 */
+    padding: 14px; /* 内边距 */
+    transition: border-color 0.15s ease, transform 0.15s ease; /* 悬浮过渡 */
+}
+
+.statute-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* 悬浮上浮 */
+.statute-card .stitle {
+    font-size: 13.2px;
+    font-weight: 620;
+    margin-top: 8px;
+}
+
+/* 标题 */
+.statute-card .stext {
+    font-size: 12.6px;
+    color: var(--muted);
+    margin-top: 5px;
+    line-height: 1.72;
+}
+
+/* 正文 */
+
+/* ---------- 维权时间线 ---------- */
+.timeline {
+    position: relative;
+    padding-left: 18px;
+}
+
+/* 容器与左侧留白 */
+.timeline::before { /* 竖线 */
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 6px;
+    bottom: 6px; /* 位置 */
+    width: 1px;
+    background: var(--line); /* 细线 */
+}
+
+.tl-item {
+    position: relative;
+    padding: 0 0 16px 6px;
+}
+
+/* 单条记录 */
+.tl-item::before { /* 圆点 */
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 5px; /* 定位 */
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent); /* 尺寸与颜色 */
+}
+
+.tl-item .t {
+    font-size: 12.5px;
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* 标题行 */
+.tl-item .c {
+    font-size: 12.8px;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+/* 内容行 */
+.tl-item.stage::before { /* 阶段节点用更大的方块 */
+    width: 9px;
+    height: 9px;
+    left: -18px;
+    border-radius: 3px; /* 方块 */
+    background: var(--accent-2); /* 用辅助色区分 */
+}
+
+.stage-no { /* 阶段序号徽标 */
+    display: inline-grid;
+    place-items: center; /* 居中 */
+    width: 18px;
+    height: 18px;
+    margin-right: 8px; /* 尺寸与右侧间距 */
+    border-radius: 6px;
+    background: var(--accent-soft); /* 底色 */
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700; /* 文字 */
+}
+
+ul.actions {
+    margin: 6px 0 0;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* 每阶段动作列表 */
+ul.actions li {
+    font-size: 12.4px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* 单条动作 */
+.deadline { /* 法定时限 */
+    margin-top: 7px;
+    padding: 6px 9px;
+    border-radius: 7px; /* 外观 */
+    background: rgba(14, 165, 233, 0.09);
+    border: 1px dashed rgba(14, 165, 233, 0.35); /* 蓝色虚线 */
+    font-size: 11.8px;
+    color: #7cc4e8; /* 文字 */
+}
+
+[data-theme="light"] .deadline {
+    color: #0b6d94;
+}
+
+/* 浅色主题下加深 */
+
+/* ---------- 风险提示 ---------- */
+.risk { /* 单条风险 */
+    display: flex;
+    gap: 9px;
+    align-items: flex-start; /* 标签 + 文字 */
+    padding: 9px 11px;
+    border-radius: 9px;
+    margin-bottom: 8px; /* 外观与间距 */
+    background: var(--surface-2);
+    border: 1px solid var(--line); /* 底色与描边 */
+}
+
+.risk.high {
+    border-left: 3px solid var(--danger);
+}
+
+/* 高危左边红 */
+.risk.medium {
+    border-left: 3px solid var(--warn);
+}
+
+/* 中危左边黄 */
+.risk .chip {
+    flex: none;
+}
+
+/* 标签不压缩 */
+
+/* ---------- 文书模板 ---------- */
+.doc { /* 单个文书条目 */
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* 左右布局 */
+    gap: 10px;
+    padding: 9px 11px;
+    border-radius: 9px; /* 外观 */
+    background: var(--surface-2);
+    border: 1px solid var(--line); /* 底色 */
+    margin-bottom: 8px; /* 间距 */
+}
+
+.doc-name {
+    font-size: 12.8px;
+    font-weight: 600;
+}
+
+/* 文书名 */
+
+/* ---------- 证据清单 ---------- */
+.checklist {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 14px;
+}
+
+/* 两列清单 */
+.check-item { /* 单条证据 */
+    display: flex;
+    align-items: center;
+    gap: 9px; /* 复选框 + 文字 */
+    padding: 8px 11px;
+    border-radius: 9px; /* 外观 */
+    border: 1px solid var(--line);
+    background: var(--surface-2); /* 底色 */
+    cursor: pointer;
+    transition: all 0.14s ease; /* 过渡 */
+    font-size: 12.6px;
+    color: var(--muted); /* 文字 */
+}
+
+.check-item:hover {
+    border-color: var(--accent);
+}
+
+/* 悬浮高亮 */
+.check-item.done { /* 已收集 */
+    border-color: rgba(47, 191, 113, 0.42); /* 绿色描边 */
+    background: rgba(47, 191, 113, 0.09); /* 淡绿底 */
+    color: var(--text); /* 文字提亮 */
+    text-decoration: line-through; /* 删除线表示完成 */
+    text-decoration-color: rgba(47, 191, 113, 0.6); /* 删除线颜色 */
+}
+
+.check-item input[type="checkbox"] { /* 复选框本体 */
+    accent-color: var(--ok); /* 用成功色 */
+    width: 15px;
+    height: 15px;
+    flex: none; /* 尺寸固定 */
+}
+
+.check-text {
+    flex: 1;
+    min-width: 0;
+}
+
+/* 文字占满剩余空间 */
+
+/* ---------- 响应式：小屏下证据清单与法条库改单列 ---------- */
+@media (max-width: 1080px) {
+    /* 中屏断点 */
+    .checklist {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列清单 */
+    .grid.cols-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 统计卡两列 */
+}
+
+@media (max-width: 760px) {
+    /* 小屏断点 */
+    .result-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 结果头部纵向 */
+    .doc {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 文书条目纵向 */
+}

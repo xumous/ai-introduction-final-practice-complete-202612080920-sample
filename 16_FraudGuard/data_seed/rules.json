@@ -1,0 +1,161 @@
+{
+  "version": "1.0",
+  "thresholds": {
+    "large_amount": 5000,
+    "night_start": 0,
+    "night_end": 5,
+    "velocity_count": 3,
+    "velocity_window_min": 10,
+    "geo_jump_km": 500,
+    "new_account_days": 7,
+    "alert_threshold": 55
+  },
+  "limits": {
+    "large_amount": {
+      "min": 500,
+      "max": 50000,
+      "step": 100
+    },
+    "night_start": {
+      "min": 0,
+      "max": 23,
+      "step": 1
+    },
+    "night_end": {
+      "min": 0,
+      "max": 23,
+      "step": 1
+    },
+    "velocity_count": {
+      "min": 2,
+      "max": 8,
+      "step": 1
+    },
+    "velocity_window_min": {
+      "min": 2,
+      "max": 60,
+      "step": 1
+    },
+    "geo_jump_km": {
+      "min": 100,
+      "max": 3000,
+      "step": 50
+    },
+    "new_account_days": {
+      "min": 1,
+      "max": 90,
+      "step": 1
+    },
+    "alert_threshold": {
+      "min": 30,
+      "max": 90,
+      "step": 1
+    }
+  },
+  "rules": [
+    {
+      "code": "LARGE_LATE_NIGHT",
+      "points": 26,
+      "en": "Large amount during late-night hours",
+      "zh": "深夜大额交易",
+      "detail_en": "The amount exceeds the large-amount threshold while the transaction hour sits inside the night window. Most genuine card activity happens during the day; a sudden night-time high-value transfer is a classic account-takeover pattern.",
+      "detail_zh": "交易金额超过大额阈值，且小时落在夜间窗口。真实持卡人的消费多发生在白天，深夜突然出现高额转账是账户被盗用的典型模式。"
+    },
+    {
+      "code": "VELOCITY",
+      "points": 22,
+      "en": "Rapid successive transactions",
+      "zh": "短时间内连续多笔交易",
+      "detail_en": "Several transactions from the same account fall inside a short window. Attackers often test stolen credentials with a burst before moving the money.",
+      "detail_zh": "同一账户在很短时间内出现多笔交易。攻击者常先用连续小额交易测试盗来的凭证，再转移资金。"
+    },
+    {
+      "code": "GEO_JUMP",
+      "points": 20,
+      "en": "Large geographic jump from the account home",
+      "zh": "交易地点离账户常住地很远",
+      "detail_en": "The transaction location is far away from the account's home city. A single far-away charge can be travel, but combined with other signals it suggests a stolen card.",
+      "detail_zh": "交易地点离账户常住城市很远。单次异地消费可能是出差旅行，但若叠加其它信号，则可能是卡片被盗刷。"
+    },
+    {
+      "code": "IMPOSSIBLE_TRAVEL",
+      "points": 18,
+      "en": "Impossible travel within a short interval",
+      "zh": "短时间内的不可能位移",
+      "detail_en": "Two transactions are geographically far apart but happen minutes apart. No physical card holder can move that fast, so at least one device is likely cloned or remote.",
+      "detail_zh": "两笔交易地点相隔很远，但时间只差几分钟。真人不可能移动这么快，说明至少有一台设备被复制或远程操控。"
+    },
+    {
+      "code": "NEW_ACCOUNT",
+      "points": 14,
+      "en": "Young account with high-value activity",
+      "zh": "新开账户出现高额交易",
+      "detail_en": "The account is younger than the new-account threshold yet already moves a large amount. Mule accounts are often opened shortly before the money passes through them.",
+      "detail_zh": "账户开立时间短于新账户阈值，却已经出现大额资金流动。洗钱中的“钱骡”账户常在收款前不久才开立。"
+    },
+    {
+      "code": "RISKY_MERCHANT",
+      "points": 14,
+      "en": "High-risk merchant category",
+      "zh": "高风险商户类别",
+      "detail_en": "Crypto exchanges, gift cards, gambling and wire-transfer agents are hard to reverse once money leaves the bank. Fraud rings prefer them because the value is difficult to trace.",
+      "detail_zh": "加密货币、礼品卡、赌博与汇款代理等类别的资金一旦转出就很难追回，因此常被欺诈团伙用来快速套现。"
+    },
+    {
+      "code": "NEW_DEVICE_FOREIGN",
+      "points": 12,
+      "en": "New device used from a foreign location",
+      "zh": "新设备在境外发起交易",
+      "detail_en": "The device has never been seen on this account and the transaction comes from another country. This combines two independent takeover indicators.",
+      "detail_zh": "该设备从未在此账户出现过，同时交易发生在境外。这结合了两个相互独立的账户盗用指标。"
+    },
+    {
+      "code": "STRUCTURING",
+      "points": 10,
+      "en": "Round-amount transfer that looks structured",
+      "zh": "疑似拆分/规整金额转账",
+      "detail_en": "The amount is close to a round multiple just under a reporting limit and uses a transfer channel. Structuring splits money to avoid automatic reporting thresholds.",
+      "detail_zh": "金额接近某个上报门槛以下的规整数值，且使用转账渠道。拆分交易（structuring）常被用来规避自动上报阈值。"
+    }
+  ],
+  "risky_merchants": [
+    "crypto",
+    "gift_cards",
+    "gambling",
+    "wire_transfer"
+  ],
+  "channel_risk": {
+    "pos": 0.15,
+    "online": 0.5,
+    "atm": 0.45,
+    "transfer": 0.75,
+    "wire": 0.9
+  },
+  "merchant_risk": {
+    "grocery": 0.08,
+    "restaurant": 0.12,
+    "transport": 0.15,
+    "retail": 0.2,
+    "electronics": 0.45,
+    "travel": 0.35,
+    "entertainment": 0.3,
+    "utilities": 0.1,
+    "pharmacy": 0.1,
+    "subscription": 0.2,
+    "crypto": 0.9,
+    "gift_cards": 0.8,
+    "gambling": 0.85,
+    "wire_transfer": 0.75
+  },
+  "fusion_weights": {
+    "rules": 0.34,
+    "adaboost": 0.24,
+    "lda": 0.1,
+    "autoencoder": 0.2,
+    "cluster": 0.12
+  },
+  "bands": {
+    "medium": 45,
+    "high": 70
+  }
+}

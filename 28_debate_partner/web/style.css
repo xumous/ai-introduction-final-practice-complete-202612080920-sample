@@ -1,0 +1,336 @@
+/* style.css —— 项目 28 的专属样式（通用设计系统在 base.css，这里补充本项目组件）。 */
+
+/* ---------------------------------------------------------------- 辩题设置 */
+.setup-grid { /* 设置区网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 三列 */
+    gap: 4px 16px; /* 间距 */
+}
+
+/* ---------------------------------------------------------------- 立论 */
+.claim-text { /* 主张大字 */
+    font-size: 17px; /* 字号 */
+    font-weight: 650; /* 加粗 */
+    line-height: 1.5; /* 行高 */
+    padding-left: 11px; /* 左内边距 */
+    border-left: 4px solid var(--accent); /* 左侧色条 */
+}
+
+.reason { /* 单条理由 */
+    padding: 11px 12px; /* 内边距 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    margin-bottom: 10px; /* 间距 */
+    background: var(--surface-2); /* 底色 */
+}
+
+.reason:last-child {
+    margin-bottom: 0;
+}
+
+/* 最后一条去间距 */
+
+.reason-block { /* 证据 / 反驳 / 攻击块 */
+    margin-top: 8px; /* 上间距 */
+    font-size: 12.6px; /* 字号 */
+    line-height: 1.65; /* 行高 */
+    color: var(--muted); /* 次要色 */
+    padding: 8px 10px; /* 内边距 */
+    border-radius: 8px; /* 圆角 */
+    background: var(--bg-2); /* 底色 */
+    border-left: 3px solid var(--line); /* 左侧色条 */
+}
+
+.reason-block.defense {
+    border-left-color: var(--ok);
+}
+
+/* 防守：绿色 */
+.reason-block.attack {
+    border-left-color: var(--danger);
+}
+
+/* 攻击：红色 */
+.reason-block .tag { /* 块内标签 */
+    display: inline-block; /* 行内块 */
+    font-size: 10px; /* 小字 */
+    letter-spacing: 0.08em; /* 字距 */
+    text-transform: uppercase; /* 大写 */
+    color: var(--faint); /* 弱化 */
+    margin-right: 8px; /* 与正文间距 */
+}
+
+.attack-line { /* 攻击话术 */
+    font-size: 13.5px; /* 字号 */
+    line-height: 1.6; /* 行高 */
+    padding: 10px 12px; /* 内边距 */
+    border-radius: 9px; /* 圆角 */
+    background: rgba(239, 91, 107, 0.1); /* 淡红底 */
+    border-left: 3px solid var(--danger); /* 红条 */
+}
+
+/* ---------------------------------------------------------------- 评分卡 */
+.score-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* 环形 + 说明 */
+.score-head .grow {
+    flex: 1;
+    min-width: 0;
+}
+
+/* 文字占满 */
+
+/* ---------------------------------------------------------------- 提纲 */
+.outline {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+/* 纵向排列 */
+.outline-line { /* 一行提纲 */
+    font-size: 12.5px; /* 字号 */
+    line-height: 1.6; /* 行高 */
+    color: var(--muted); /* 次要色 */
+    padding-left: 10px; /* 左内边距 */
+    border-left: 2px solid var(--line); /* 左条 */
+}
+
+.outline-line:first-child {
+    color: var(--text);
+    border-left-color: var(--accent);
+    font-weight: 600;
+}
+
+/* 主张行强调 */
+
+/* ---------------------------------------------------------------- 论证图 */
+.arg-graph { /* SVG 画布 */
+    width: 100%; /* 自适应宽度 */
+    height: auto; /* 高度按比例 */
+    background: var(--bg-2); /* 底色 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 12px; /* 圆角 */
+}
+
+.gnode:hover rect {
+    stroke: var(--accent);
+}
+
+/* 节点悬浮高亮 */
+.node-detail { /* 选中节点详情 */
+    margin-top: 10px; /* 上间距 */
+    padding: 10px 12px; /* 内边距 */
+    border-radius: 9px; /* 圆角 */
+    background: var(--accent-soft); /* 淡底 */
+}
+
+/* ---------------------------------------------------------------- 模拟辩论 */
+.debate { /* 对话容器 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 方向 */
+    gap: 10px; /* 间距 */
+    max-height: 460px; /* 最大高度 */
+    overflow-y: auto; /* 超出滚动 */
+    padding-right: 4px; /* 给滚动条留位 */
+}
+
+.turn { /* 一回合 */
+    padding: 10px 13px; /* 内边距 */
+    border-radius: 11px; /* 圆角 */
+    border: 1px solid var(--line); /* 边框 */
+    background: var(--surface-2); /* 底色 */
+    font-size: 13px; /* 字号 */
+    line-height: 1.65; /* 行高 */
+    max-width: 92%; /* 不完全占满 */
+}
+
+.turn.opponent {
+    align-self: flex-start;
+    border-left: 3px solid var(--danger);
+}
+
+/* 对手靠左 */
+.turn.defense {
+    align-self: flex-end;
+    border-left: 3px solid var(--ok);
+}
+
+/* 我方靠右 */
+.turn.user {
+    align-self: flex-end;
+    border-left: 3px solid var(--accent);
+    background: var(--accent-soft);
+}
+
+/* 用户 */
+.turn.coach {
+    align-self: flex-start;
+    border-left: 3px solid var(--warn);
+}
+
+/* 教练 */
+.turn-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+/* 回合头部 */
+.turn-body {
+    color: var(--text);
+}
+
+/* 正文 */
+.closing { /* 结语 */
+    margin-top: 6px; /* 上间距 */
+    padding: 10px 12px; /* 内边距 */
+    border-radius: 9px; /* 圆角 */
+    background: var(--bg-2); /* 底色 */
+    font-size: 12.5px; /* 字号 */
+    color: var(--muted); /* 次要色 */
+    font-style: italic; /* 斜体 */
+}
+
+/* ---------------------------------------------------------------- 谬误 */
+.fallacy { /* 一条谬误 */
+    padding: 10px 12px; /* 内边距 */
+    border-radius: 9px; /* 圆角 */
+    background: rgba(239, 91, 107, 0.08); /* 淡红底 */
+    border: 1px solid rgba(239, 91, 107, 0.3); /* 红边 */
+    margin-bottom: 8px; /* 间距 */
+}
+
+.quote { /* 引用片段 */
+    font-size: 12px; /* 字号 */
+    color: var(--faint); /* 弱化 */
+    font-style: italic; /* 斜体 */
+    border-left: 2px solid var(--line); /* 左条 */
+    padding-left: 8px; /* 左内边距 */
+}
+
+/* ---------------------------------------------------------------- 论点库 */
+.lib-card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* 卡片纵向 */
+.lib-claim { /* 卡片论点 */
+    font-size: 14px; /* 字号 */
+    font-weight: 620; /* 加粗 */
+    line-height: 1.5; /* 行高 */
+    margin-bottom: 4px; /* 与下方间距 */
+}
+
+/* ---------------------------------------------------------------- 通用（历史 / 用户表） */
+.timeline {
+    position: relative;
+    padding-left: 18px;
+}
+
+/* 时间线 */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 4px;
+    bottom: 4px;
+    width: 1px;
+    background: var(--line);
+}
+
+/* 竖线 */
+.tl-item {
+    position: relative;
+    padding: 0 0 16px 6px;
+}
+
+/* 单条 */
+.tl-item::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 5px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+/* 圆点 */
+.tl-item .t {
+    font-size: 11.5px;
+    color: var(--faint);
+}
+
+/* 时间行 */
+.tl-item .c {
+    font-size: 12.8px;
+    color: var(--text);
+    margin-top: 2px;
+}
+
+/* 内容 */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 用户单元格 */
+.user-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex: none;
+}
+
+/* 头像 */
+.actions {
+    display: flex;
+    gap: 5px;
+}
+
+/* 操作按钮组 */
+
+/* ---------------------------------------------------------------- 响应式 */
+@media (max-width: 1080px) {
+    /* 平板 */
+    .setup-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* 单列 */
+    .grid.side {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* 主区堆叠 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .turn {
+        max-width: 100%;
+    }
+
+    /* 气泡占满 */
+    .score-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 环形图上下排 */
+}

@@ -1,0 +1,112 @@
+{
+  "documents": [
+    {
+      "id": "D01",
+      "title_en": "Account takeover",
+      "title_zh": "账户盗用",
+      "text": "Account takeover happens when an attacker gains control of a customer account through phishing, credential stuffing or a leaked password. The first signs are usually a new device fingerprint, a login from an unusual country, a password reset, and then a rapid high-value transfer before the customer notices. Analysts should check whether the device was seen before, compare the transaction location with the account home city, and look for a burst of small test payments before the large one."
+    },
+    {
+      "id": "D02",
+      "title_en": "账户盗用（中文）",
+      "title_zh": "账户盗用（中文）",
+      "text": "账户盗用是指攻击者通过钓鱼、撞库或泄露的密码控制客户账户。最早出现的迹象通常是陌生设备指纹、来自异常国家的登录、密码被重置，随后在客户察觉前快速转出大额资金。分析员应确认设备是否首次出现、比较交易地点与账户常住城市，并检查大额交易前是否有一串小额测试支付。"
+    },
+    {
+      "id": "D03",
+      "title_en": "Card testing and velocity",
+      "title_zh": "卡片测试与交易速率",
+      "text": "Card testing is a fraud pattern where criminals validate stolen card numbers with many small purchases, then use the working cards for larger theft. The strong signal is transaction velocity: several purchases inside a short window, often across different merchants and channels. A velocity rule counts transactions per account over a sliding window and adds risk when the count crosses the tuned threshold."
+    },
+    {
+      "id": "D04",
+      "title_en": "卡片测试与交易速率（中文）",
+      "title_zh": "卡片测试与交易速率（中文）",
+      "text": "卡片测试是欺诈分子用大量小额消费验证盗来的卡号，再把有效的卡用于更大金额盗刷的模式。最明显的信号是交易速率：短时间内出现多笔消费，且常跨越不同商户与渠道。速率规则会在滑动窗口内统计同一账户的交易笔数，超过调节后的阈值就加分。"
+    },
+    {
+      "id": "D05",
+      "title_en": "Geographic anomalies",
+      "title_zh": "地理异常",
+      "text": "A transaction far from the account home may be legitimate travel, so geography alone should never confirm fraud. The useful version is impossible travel: two transactions in locations that cannot be reached in the elapsed time. Compute the great-circle distance between cities and divide by the time gap. A result above roughly 900 km/h for card-present activity is physically implausible and should be escalated."
+    },
+    {
+      "id": "D06",
+      "title_en": "地理异常（中文）",
+      "title_zh": "地理异常（中文）",
+      "text": "远离账户常住地的交易可能只是正常出行，因此单靠地理位置不能确认欺诈。更有价值的是“不可能位移”：两笔交易的地点按经过时间无法到达。计算城市间大圆距离并除以时间差，若实体卡交易折合速度超过约 900 公里/小时，就属于物理上不可能，应升级处理。"
+    },
+    {
+      "id": "D07",
+      "title_en": "Mule accounts and structuring",
+      "title_zh": "钱骡账户与拆分交易",
+      "text": "Mule accounts are newly opened accounts used to receive and forward stolen money. They often show a short account age, a sudden increase in transaction volume, round-number transfers, and many different senders. Structuring splits one large amount into several payments just below reporting thresholds. Both patterns deserve a manual review even when each individual transaction looks unremarkable."
+    },
+    {
+      "id": "D08",
+      "title_en": "钱骡账户与拆分交易（中文）",
+      "title_zh": "钱骡账户与拆分交易（中文）",
+      "text": "钱骡账户是新开立、用于接收并转出赃款的账户，常见特征是账户年龄很短、交易量突然上升、金额多为规整数、汇款人众多。拆分交易则把一笔大额资金拆成多笔略低于上报门槛的付款。即使单笔交易看起来普通，这两类模式也需要人工复核。"
+    },
+    {
+      "id": "D09",
+      "title_en": "High-risk merchant categories",
+      "title_zh": "高风险商户类别",
+      "text": "Some merchant categories are preferred by fraud rings because value is hard to recover: cryptocurrency exchanges, prepaid gift cards, online gambling and wire-transfer agents. Risk is contextual. A long-standing customer buying a 30 dollar gift card is normal; a new device buying 8,000 dollars of gift cards at 3 a.m. is not. The merchant risk feature should be combined with amount, hour and device signals."
+    },
+    {
+      "id": "D10",
+      "title_en": "高风险商户类别（中文）",
+      "title_zh": "高风险商户类别（中文）",
+      "text": "欺诈团伙偏好资金难以追回的商户类别：加密货币交易所、预付礼品卡、网络赌博与汇款代理。风险要结合情境：老客户买 30 美元礼品卡很正常，但陌生设备在凌晨 3 点购买 8000 美元礼品卡就不正常。商户风险特征应与金额、时段、设备信号联合使用。"
+    },
+    {
+      "id": "D11",
+      "title_en": "Why fuse several models",
+      "title_zh": "为什么要多模型融合",
+      "text": "A single model has a single blind spot. Rules are transparent but brittle; AdaBoost captures non-linear interactions but needs good features; LDA gives a stable linear projection and interpretable weights; K-Means describes behaviour clusters and finds outliers far from every centroid; an autoencoder learns the reconstruction manifold of normal behaviour, so unusual combinations produce high reconstruction error even when no rule fires. Fusing calibrated probabilities reduces variance and gives analysts several independent reasons."
+    },
+    {
+      "id": "D12",
+      "title_en": "多模型融合（中文）",
+      "title_zh": "多模型融合（中文）",
+      "text": "单一模型都有盲区。规则透明但脆弱；AdaBoost 能捕捉非线性交互，但依赖好特征；LDA 提供稳定的线性投影与可解释权重；K-Means 描述行为聚类并发现远离所有中心的离群点；自编码器学习正常行为的重构流形，因此即使没有规则命中，异常组合也会产生高重构误差。融合校准后的概率可以降低方差，并给分析员多个独立理由。"
+    },
+    {
+      "id": "D13",
+      "title_en": "Calibration and thresholds",
+      "title_zh": "概率校准与阈值",
+      "text": "A raw model score is not a probability. Calibration maps scores to observed fraud rates, for example with Platt scaling: fit a one-dimensional logistic regression on validation scores. The alert threshold then has an operational meaning. Lowering it catches more fraud but increases false positives; analysts tune it against the review capacity of the team. Precision, recall and F1 should always be reported at the chosen threshold."
+    },
+    {
+      "id": "D14",
+      "title_en": "概率校准与阈值（中文）",
+      "title_zh": "概率校准与阈值（中文）",
+      "text": "原始模型分数并不是概率。校准把分数映射为可观测的欺诈率，例如 Platt 校准：在验证集分数上拟合一维逻辑回归。这样告警阈值才有运营含义。降低阈值能抓到更多欺诈，但会增加误报；分析员应结合团队复核能力调节。报告必须给出所选阈值下的精确率、召回率与 F1。"
+    },
+    {
+      "id": "D15",
+      "title_en": "False positive workflow",
+      "title_zh": "误报处理流程",
+      "text": "A false positive is a transaction that the model flagged but investigation shows to be legitimate. It is not a failure to hide; it is training data for thresholds. Record the decision, the analyst note and the reason, then compare the false-positive rate by rule. If one rule dominates and rarely leads to confirmed fraud, raise its threshold or reduce its weight. Confirmed cases should be exported as labelled examples for retraining."
+    },
+    {
+      "id": "D16",
+      "title_en": "误报处理流程（中文）",
+      "title_zh": "误报处理流程（中文）",
+      "text": "误报是模型标记但调查后确认合法的交易。它不是需要掩盖的失败，而是调节阈值的训练数据。应记录结论、分析员备注与原因，再按规则比较误报率。如果某条规则占主导却很少带来确认欺诈，就提高其阈值或降低权重。确认欺诈的案例应导出为带标签样本用于再训练。"
+    },
+    {
+      "id": "D17",
+      "title_en": "Investigation report checklist",
+      "title_zh": "调查报告清单",
+      "text": "A useful investigation report answers five questions: what happened, which signals fired, how strong each model was, what the analyst decided, and what should happen next. Include the transaction identity, amount, merchant, channel, location, device, account age, risk score, every triggered reason with its points, the five model contributions, and a recommendation. End with limitations so the reader does not over-trust the score."
+    },
+    {
+      "id": "D18",
+      "title_en": "调查报告清单（中文）",
+      "title_zh": "调查报告清单（中文）",
+      "text": "有价值的调查报告回答五个问题：发生了什么、触发了哪些信号、各模型有多强、分析员做了什么决定、下一步应该怎样处理。报告应包含交易标识、金额、商户、渠道、地点、设备、账户年龄、风险分、每条触发原因及分值、五个模型贡献以及处置建议，并在结尾说明局限性，避免读者过度相信分数。"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "title_en": "Livestream selling knowledge base",
+  "title_zh": "直播带货方法知识库",
+  "documents": [
+    {
+      "id": "hook",
+      "topic": "hook",
+      "title_en": "The first three seconds decide retention",
+      "title_zh": "前三秒决定停留",
+      "text": "The first three seconds decide retention. A hook works when it contains one concrete noun, one place and one tense: what is in the hand, where it came from, and why it is here today. Adjectives such as good, fresh and cheap are invisible because every room uses them. Replace them with a harvest date, a village name or a batch number. 前三秒决定停留率。有效钩子包含一个具体名词、一个地点和一个时间：手里是什么、从哪里来、为什么今天在这里。好、新鲜、便宜这类形容词在所有直播间都能听到，观众会自动忽略；换成采收日期、村名或批次号，注意力才会停下来。",
+      "text_en": "The first three seconds decide retention. A hook works when it contains one concrete noun, one place and one time reference.",
+      "text_zh": "前三秒决定停留率。有效钩子包含一个具体名词、一个地点和一个时间。"
+    },
+    {
+      "id": "origin_story",
+      "topic": "origin",
+      "title_en": "Origin stories need a person, a time and a detail",
+      "title_zh": "产地故事要有人、有时间、有细节",
+      "text": "An origin story is not a slogan about mountains and fresh air. It needs a named grower, a specific hour of the day and one physical detail that can be pictured: climbing the tree by hand, lifting tofu skin with a bamboo stick, packing fruit before sunrise. The viewer remembers the image, and the image carries the price. 产地故事不是“高山云雾出好茶”式的口号。它需要一个具名的人、一个具体时刻和一个能被想象的动作细节：徒手上树、用竹签挑豆腐皮、天亮前装果。观众记住的是画面，而画面替价格做了辩护。",
+      "text_en": "An origin story is not a slogan. It needs a named grower, a specific hour and one physical detail that can be pictured.",
+      "text_zh": "产地故事不是口号。它需要具名的人、具体时刻和一个能被想象的动作细节。"
+    },
+    {
+      "id": "proof",
+      "topic": "proof",
+      "title_en": "Proof replaces adjectives",
+      "title_zh": "用证据替代形容词",
+      "text": "Quality proof should be checkable after the stream: a Geographical Indication certificate, a pesticide-residue report, a production licence, a batch number, a public rating and a sales count. Hold the paper to the camera and keep it still. Authority comes from the document, social proof comes from the number, and both are stronger than the host repeating that the product is good. 品质证明必须在下播后仍可核验：地理标志证书、农残检测报告、生产许可、批次号、公开评分与销量。把纸举到镜头前并保持稳定。权威来自文件，社会认同来自数字，两者都比主播反复说“真的好”更有力。",
+      "text_en": "Quality proof should be checkable after the stream: certificates, test reports, batch numbers, public ratings and sales counts.",
+      "text_zh": "品质证明必须在下播后仍可核验：证书、检测报告、批次号、公开评分与销量。"
+    },
+    {
+      "id": "anchor",
+      "topic": "price",
+      "title_en": "Anchor the price before you discount it",
+      "title_zh": "先锚定，再优惠",
+      "text": "A discount only feels like a gain when the reference price is familiar. Show the supermarket shelf price, the restaurant price or the gift-box price first, then show today's price. Break a bundle down to cost per serving so the comparison is easy. Never invent a reference price: viewers can check, and one exposed fake anchor destroys the trust built by the whole stream. 只有参照价足够熟悉，优惠才像“赚到”。先展示超市价、餐厅价或礼盒价，再给直播价；把组合装摊到每份成本，比较才轻松。绝不要编造参照价：观众能查，一次被抓到，整场的信任就没了。",
+      "text_en": "A discount only feels like a gain when the reference price is familiar. Show the supermarket price first, then today's price.",
+      "text_zh": "只有参照价足够熟悉，优惠才像“赚到”。先展示超市价，再给直播价。"
+    },
+    {
+      "id": "objection",
+      "topic": "objection",
+      "title_en": "Surface the objection before the audience types it",
+      "title_zh": "在观众打字前先说出异议",
+      "text": "Objection handling works best as inoculation: name the doubt first, then answer it with a policy rather than a promise. Why is it more expensive? Because the yield is 23 percent. Will it break in transit? Because each fruit has its own foam cup and damaged fruit is refunded by photo. A policy is falsifiable, a promise is not. 异议处理最有效的方式是“预防接种”：先说出疑虑，再用规则而非保证回答。为什么贵？因为出仁率只有 23%。运输会不会坏？每颗果有独立泡沫托，坏果拍照即赔。规则可以被验证，保证不能。",
+      "text_en": "Name the doubt first, then answer with a policy rather than a promise. A policy is falsifiable, a promise is not.",
+      "text_zh": "先说出疑虑，再用规则而非保证回答。规则可以被验证，保证不能。"
+    },
+    {
+      "id": "cta",
+      "topic": "cta",
+      "title_en": "One action, one deadline, one proof",
+      "title_zh": "一个动作、一个截止、一个凭据",
+      "text": "A call to action should contain exactly one action, one honest deadline and one way to verify afterwards. Tap the cart, choose the pack, the link closes when the displayed stock reaches zero, and the batch number is pinned after the stream. Multiple actions compete with each other; fake countdowns teach the audience to ignore all countdowns. 行动指令只应包含一个动作、一个真实截止时间、一个事后核验方式：点购物车、选规格、屏幕库存归零就关链接、下播置顶批次号。多个动作会互相竞争；伪造倒计时会让观众以后忽略所有倒计时。",
+      "text_en": "A call to action contains one action, one honest deadline and one way to verify afterwards.",
+      "text_zh": "行动指令包含一个动作、一个真实截止时间、一个事后核验方式。"
+    },
+    {
+      "id": "urgency_ethics",
+      "topic": "urgency",
+      "title_en": "Scarcity must be real",
+      "title_zh": "稀缺必须真实",
+      "text": "Loss aversion is one of the strongest drivers in live commerce, and also the easiest to abuse. A countdown is only ethical when the stock number on screen is the actual stock and the link really closes. If the same product returns at the same price ten minutes later, viewers learn that urgency is theatre, and the next honest deadline will not work. 损失厌恶是直播带货最强的驱动力之一，也最容易被滥用。只有当屏幕上的库存是真实库存、链接真的会关，倒计时才道德。如果同一产品十分钟后以同样价格重新上架，观众就会明白紧迫感是演戏，下一次真实的截止也不会有效。",
+      "text_en": "Loss aversion is powerful and easy to abuse. A countdown is ethical only when the stock number is real and the link really closes.",
+      "text_zh": "损失厌恶强大且易被滥用。只有库存真实、链接真会关，倒计时才道德。"
+    },
+    {
+      "id": "rural_trust",
+      "topic": "rural",
+      "title_en": "Rural e-commerce sells trust before it sells produce",
+      "title_zh": "农村电商先卖信任，再卖农产品",
+      "text": "Buyers of rural produce cannot inspect the goods, so they inspect the seller. A rural livestream that shows the field, the workshop, the packing table and the person who answers complaints converts better than a studio with perfect lighting. Small failures handled well, such as refunding three damaged strawberries without asking for a return, build more trust than a perfect record with no reviews. 农产品买家无法验货，只能验人。展示田地、作坊、打包台和负责售后的人，比灯光完美的影棚更能转化。把小事故处理好——比如三颗坏草莓不问退回直接赔——比零差评的完美记录更能积累信任。",
+      "text_en": "Buyers cannot inspect rural produce, so they inspect the seller. Show the field, the workshop and the person who answers complaints.",
+      "text_zh": "农产品买家无法验货，只能验人。展示田地、作坊和负责售后的人。"
+    },
+    {
+      "id": "comments",
+      "topic": "sentiment",
+      "title_en": "Reading the comment stream",
+      "title_zh": "读懂评论流",
+      "text": "Comments carry three different signals: sentiment (is the room warm or cold), intent (price, shipping, quality, trust) and stage (browsing, comparing, ready to buy). A room full of neutral shipping questions is not negative; it is a room that has not yet been given a reason to decide. Sentiment classification with a linear SVM or Naive Bayes turns an endless scroll into a distribution the host can act on. 评论同时携带三类信号：情感（直播间是热还是冷）、意图（价格、物流、品质、信任）与阶段（闲逛、比价、准备下单）。满屏中性的物流提问并不等于负面，而是还没人给出“现在决定”的理由。用线性 SVM 或朴素贝叶斯做情感分类，能把刷不完的评论变成主播可以据以行动的情绪分布。",
+      "text_en": "Comments carry sentiment, intent and buying stage. A linear SVM or Naive Bayes turns the scroll into a distribution the host can act on.",
+      "text_zh": "评论携带情感、意图与购买阶段。线性 SVM 或朴素贝叶斯把滚动评论变成主播可据以行动的分布。"
+    },
+    {
+      "id": "clustering",
+      "topic": "clustering",
+      "title_en": "K-Means groups comments into themes",
+      "title_zh": "K-Means 把评论聚成主题",
+      "text": "K-Means alternates between assigning each comment to the nearest centroid and recomputing centroids as the mean of their members. The objective is the within-cluster sum of squares. In a live room the clusters usually become price doubts, shipping questions, taste praise and trust challenges. Naming those clusters tells the host which objection to handle next, without reading every line. K-Means 交替执行“把评论分到最近中心”和“用簇内均值更新中心”，目标是最小化簇内平方和。在直播间里，簇通常会变成价格疑虑、物流提问、口感称赞与信任质疑。给簇命名，就等于告诉主播下一条该处理哪种异议，而不必逐条读完。",
+      "text_en": "K-Means alternates assignment and centroid updates to minimise within-cluster sum of squares. Clusters usually become price, shipping, taste and trust.",
+      "text_zh": "K-Means 交替分配与更新中心，最小化簇内平方和。簇通常对应价格、物流、口感与信任。"
+    },
+    {
+      "id": "ucb",
+      "topic": "bandit",
+      "title_en": "UCB balances exploration and exploitation",
+      "title_zh": "UCB 平衡探索与利用",
+      "text": "A multi-armed bandit treats each interaction tactic as an arm with an unknown reward. UCB1 picks the arm with the highest upper confidence bound: the observed mean plus a bonus that grows with the logarithm of total pulls and shrinks with the number of pulls of that arm. Early on every arm is tried once, then uncertain arms keep getting a chance. This is why a new tactic can still be tested in a room that already has a favourite. 多臂老虎机把每种互动策略视为收益未知的手臂。UCB1 选择置信上界最高的手臂：观测均值加上一个奖励项，奖励项随总拉动次数的对数增长、随该手臂被拉动次数增加而缩小。开始时每个手臂各试一次，之后不确定性高的手臂仍会获得机会。因此即使直播间已有“王牌策略”，新策略依然能被测试。",
+      "text_en": "UCB1 picks mean reward plus an exploration bonus. Early on every arm is tried once, so new tactics still get a chance.",
+      "text_zh": "UCB1 选择均值加探索奖励。开始时每个手臂各试一次，新策略仍有机会。"
+    },
+    {
+      "id": "ab_test",
+      "topic": "ab",
+      "title_en": "A/B scripts differ in angle, not in facts",
+      "title_zh": "A/B 脚本差在角度，不差在事实",
+      "text": "A useful A/B test changes one variable. Two scripts should share the same product facts, price and proof, and differ only in the persuasion angle: origin and trust versus value and urgency. If both facts and angle change, the result cannot tell you which one worked. Score each script on principle coverage, specificity and objection handling, then compare conversion during the stream. 有用的 A/B 测试只改变一个变量。两个脚本应共享同一套产品事实、价格与证明，只在说服角度上不同：产地信任 vs 性价比紧迫。如果事实和角度同时变，结果就无法说明是哪一个起了作用。先按说服原则覆盖、具体性与异议处理给脚本打分，再用直播中的转化率验证。",
+      "text_en": "A useful A/B test changes one variable: keep facts, price and proof identical and vary only the persuasion angle.",
+      "text_zh": "有用的 A/B 测试只改一个变量：事实、价格与证明保持一致，只变说服角度。"
+    },
+    {
+      "id": "compliance",
+      "topic": "compliance",
+      "title_en": "What a rural livestream must not say",
+      "title_zh": "农村直播不能说的话",
+      "text": "Food livestreams may not claim medical effects, may not say organic without a certificate, and may not use absolute terms such as number one in the country. Geographical Indication, Green Food and SC licence numbers should be shown exactly as printed. Health claims about lowering blood pressure or curing illness are prohibited; describe taste, origin, craft and traceability instead. 食品直播不得宣称医疗功效，没有证书不能说“有机”，也不能使用“全国第一”等绝对化用语。地理标志、绿色食品与 SC 许可编号要按证书原文展示。关于降压、治病的健康宣称是禁止的；转而描述口感、产地、工艺与可追溯性。",
+      "text_en": "Do not claim medical effects, do not say organic without a certificate, and avoid absolute claims. Show licence numbers exactly as printed.",
+      "text_zh": "不得宣称医疗功效，无证书不说有机，避免绝对化用语。按证书原文展示许可编号。"
+    },
+    {
+      "id": "metrics",
+      "topic": "metrics",
+      "title_en": "Metrics that matter after the stream",
+      "title_zh": "下播后真正重要的指标",
+      "text": "Views are vanity; retention, click-through to the cart, conversion and return rate are the working metrics. A script that holds viewers for ninety seconds but never asks for the order converts worse than a shorter script with one clear call to action. Track sentiment before and after each tactic so the bandit reward is grounded in the room, not in the host's memory. 观看人数是虚荣指标；停留时长、购物车点击率、转化率与退货率才是工作指标。能留住观众九十秒却从不要求下单的脚本，转化不如更短但有一个清晰行动指令的脚本。记录每种策略前后的情绪变化，老虎机的收益才扎根于直播间，而不是主播的记忆。",
+      "text_en": "Retention, cart click-through, conversion and return rate matter more than views. Ground the bandit reward in measured sentiment.",
+      "text_zh": "停留、购物车点击、转化与退货率比观看人数更重要。让老虎机收益扎根于实测情绪。"
+    }
+  ]
+}

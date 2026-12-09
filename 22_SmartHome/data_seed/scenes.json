@@ -1,0 +1,764 @@
+{
+  "rules": [
+    {
+      "id": "tv_pairs_speaker",
+      "title_en": "TV pairs with the speaker",
+      "title_zh": "电视联动音箱",
+      "detail_en": "When a TV turns on, its paired speaker in the same room turns on at 40% volume unless the command sets it explicitly.",
+      "detail_zh": "电视打开时，同房间配对的音箱会自动以 40% 音量打开，除非指令已显式设置。",
+      "severity": "info"
+    },
+    {
+      "id": "tv_dims_lights",
+      "title_en": "TV dims the main light",
+      "title_zh": "电视联动调暗灯光",
+      "detail_en": "When a TV turns on, the main light in that room dims to 30% to reduce glare.",
+      "detail_zh": "电视打开时，同房间主灯自动调到 30% 亮度以减少反光。",
+      "severity": "info"
+    },
+    {
+      "id": "window_open_ac",
+      "title_en": "AC with an open window",
+      "title_zh": "开窗时开空调",
+      "detail_en": "Running the AC while a window sensor reports open wastes energy. Close the window or turn the AC off.",
+      "detail_zh": "窗户打开时运行空调会浪费电能；请关窗或关闭空调。",
+      "severity": "warning"
+    },
+    {
+      "id": "purifier_window",
+      "title_en": "Purifier with an open window",
+      "title_zh": "开窗时开净化器",
+      "detail_en": "A purifier cannot clean a room whose window is open. Close the window first.",
+      "detail_zh": "窗户打开时净化器无法有效净化空气；请先关窗。",
+      "severity": "warning"
+    },
+    {
+      "id": "peak_load",
+      "title_en": "Peak-hour overload",
+      "title_zh": "峰时功率超限",
+      "detail_en": "A water heater plus an AC during peak tariff exceeds the 3.5 kW household budget.",
+      "detail_zh": "峰时电价期间热水器与空调同时运行会超过 3.5 kW 的家庭功率预算。",
+      "severity": "danger"
+    },
+    {
+      "id": "fridge_protected",
+      "title_en": "Fridge is protected",
+      "title_zh": "冰箱受保护",
+      "detail_en": "Away scenes never switch the refrigerator off; food safety overrides energy saving.",
+      "detail_zh": "离家场景不会关闭冰箱；食品安全优先于节能。",
+      "severity": "info"
+    },
+    {
+      "id": "away_door_unlocked",
+      "title_en": "Door left unlocked",
+      "title_zh": "门锁未上锁",
+      "detail_en": "The away scene expects the front door to be locked. Unlocking it during away mode is reported.",
+      "detail_zh": "离家模式要求大门上锁；离家状态下解锁会被报告。",
+      "severity": "danger"
+    },
+    {
+      "id": "heater_vent",
+      "title_en": "Heater ventilation",
+      "title_zh": "热水器通风",
+      "detail_en": "Turning on the water heater also starts the bathroom exhaust fan to remove humidity.",
+      "detail_zh": "打开热水器会同时启动浴室排风扇以排出湿气。",
+      "severity": "info"
+    },
+    {
+      "id": "smoke_alarm",
+      "title_en": "Smoke alarm",
+      "title_zh": "烟雾报警",
+      "detail_en": "If the smoke sensor reports an alarm, scenes stop and ventilation is prioritised.",
+      "detail_zh": "烟雾传感器报警时，场景停止执行并优先通风。",
+      "severity": "danger"
+    },
+    {
+      "id": "battery_low",
+      "title_en": "Low battery",
+      "title_zh": "电量偏低",
+      "detail_en": "Sensors below 20% battery are flagged before they drop offline.",
+      "detail_zh": "传感器电量低于 20% 时会提前提醒，避免离线。",
+      "severity": "warning"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "movie",
+      "name_en": "Movie night",
+      "name_zh": "观影模式",
+      "icon": "play",
+      "description_en": "Dim the living room, close the curtain, turn on the TV and the paired speaker, and cool the room to 24°C.",
+      "description_zh": "调暗客厅灯光、拉上窗帘、打开电视与音箱，并把空调设为 24°C。",
+      "triggers_en": [
+        "I want to watch a movie",
+        "movie time",
+        "movie night",
+        "cinema mode"
+      ],
+      "triggers_zh": [
+        "我要看电影了",
+        "看电影",
+        "观影模式",
+        "影院模式"
+      ],
+      "actions": [
+        {
+          "device": "lr_light_main",
+          "set": {
+            "power": "on",
+            "brightness": 12,
+            "color_temp": 2700
+          }
+        },
+        {
+          "device": "lr_light_ambient",
+          "set": {
+            "power": "on",
+            "brightness": 30,
+            "color_temp": 2700
+          }
+        },
+        {
+          "device": "lr_curtain",
+          "set": {
+            "position": 0
+          }
+        },
+        {
+          "device": "lr_tv",
+          "set": {
+            "power": "on",
+            "volume": 28
+          }
+        },
+        {
+          "device": "lr_speaker",
+          "set": {
+            "power": "on",
+            "volume": 45
+          }
+        },
+        {
+          "device": "lr_ac",
+          "set": {
+            "power": "on",
+            "temperature": 24,
+            "mode": "cool",
+            "fan": "auto"
+          }
+        },
+        {
+          "device": "lr_purifier",
+          "set": {
+            "power": "on",
+            "fan": "auto"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "name_en": "Good night",
+      "name_zh": "晚安模式",
+      "icon": "moon",
+      "description_en": "Switch every other room off, leave a 15% bedside lamp, close the bedroom curtain, and cool the bedroom to 25°C.",
+      "description_zh": "关闭其它房间的灯与设备，保留 15% 床头灯，拉上卧室窗帘，并把卧室空调设为 25°C。",
+      "triggers_en": [
+        "good night",
+        "I am going to bed",
+        "sleep mode",
+        "time to sleep"
+      ],
+      "triggers_zh": [
+        "晚安",
+        "我要睡觉了",
+        "睡眠模式",
+        "准备睡觉"
+      ],
+      "actions": [
+        {
+          "device": "lr_light_main",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_light_ambient",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_tv",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_speaker",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_ac",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_purifier",
+          "set": {
+            "power": "on",
+            "fan": "low"
+          }
+        },
+        {
+          "device": "kt_light",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "ba_light",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "ba_water_heater",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "ba_fan",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "st_light_main",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "st_desk_lamp",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "st_ac",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "br_light_main",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "br_night_light",
+          "set": {
+            "power": "on",
+            "brightness": 15,
+            "color_temp": 2700
+          }
+        },
+        {
+          "device": "br_curtain",
+          "set": {
+            "position": 0
+          }
+        },
+        {
+          "device": "br_ac",
+          "set": {
+            "power": "on",
+            "temperature": 25,
+            "mode": "cool",
+            "fan": "low"
+          }
+        },
+        {
+          "device": "lr_door_lock",
+          "set": {
+            "locked": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "name_en": "I am home",
+      "name_zh": "回家模式",
+      "icon": "home",
+      "description_en": "Welcome home: warm living room light, open curtain, 25°C AC, purifier on, and hot water prepared.",
+      "description_zh": "回家：客厅灯光亮起、窗帘打开、空调 25°C、净化器开启，并准备热水。",
+      "triggers_en": [
+        "I am home",
+        "welcome home",
+        "home mode",
+        "I just got back"
+      ],
+      "triggers_zh": [
+        "我回来了",
+        "回家模式",
+        "我到家了",
+        "刚到家"
+      ],
+      "actions": [
+        {
+          "device": "lr_light_main",
+          "set": {
+            "power": "on",
+            "brightness": 75,
+            "color_temp": 3000
+          }
+        },
+        {
+          "device": "lr_light_ambient",
+          "set": {
+            "power": "on",
+            "brightness": 40,
+            "color_temp": 2700
+          }
+        },
+        {
+          "device": "lr_curtain",
+          "set": {
+            "position": 90
+          }
+        },
+        {
+          "device": "lr_ac",
+          "set": {
+            "power": "on",
+            "temperature": 25,
+            "mode": "cool",
+            "fan": "auto"
+          }
+        },
+        {
+          "device": "lr_purifier",
+          "set": {
+            "power": "on",
+            "fan": "auto"
+          }
+        },
+        {
+          "device": "lr_door_lock",
+          "set": {
+            "locked": true
+          }
+        },
+        {
+          "device": "ba_water_heater",
+          "set": {
+            "power": "on",
+            "temperature": 55
+          }
+        },
+        {
+          "device": "kt_light",
+          "set": {
+            "power": "on",
+            "brightness": 70
+          }
+        },
+        {
+          "device": "br_curtain",
+          "set": {
+            "position": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "name_en": "Leaving home",
+      "name_zh": "离家模式",
+      "icon": "logout",
+      "description_en": "Switch off lights, ACs, TV and heating, close every curtain, lock the door, and keep the fridge running.",
+      "description_zh": "关闭所有灯、空调、电视与热水器，拉上全部窗帘，锁门，并保持冰箱运行。",
+      "triggers_en": [
+        "I am leaving",
+        "away mode",
+        "goodbye",
+        "leaving home",
+        "nobody is home"
+      ],
+      "triggers_zh": [
+        "我出门了",
+        "离家模式",
+        "我要走了",
+        "再见",
+        "出门了"
+      ],
+      "actions": [
+        {
+          "device": "lr_light_main",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_light_ambient",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_ac",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_tv",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_speaker",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_purifier",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_curtain",
+          "set": {
+            "position": 0
+          }
+        },
+        {
+          "device": "br_light_main",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "br_night_light",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "br_ac",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "br_curtain",
+          "set": {
+            "position": 0
+          }
+        },
+        {
+          "device": "kt_light",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "kt_hood",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "ba_light",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "ba_water_heater",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "ba_fan",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "st_light_main",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "st_desk_lamp",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "st_ac",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "st_curtain",
+          "set": {
+            "position": 0
+          }
+        },
+        {
+          "device": "lr_door_lock",
+          "set": {
+            "locked": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "name_en": "Good morning",
+      "name_zh": "起床模式",
+      "icon": "sun",
+      "description_en": "Open the curtains, bring up soft lights, start the water heater, and switch the bedroom AC off.",
+      "description_zh": "打开窗帘、亮起柔和灯光、启动热水器，并关闭卧室空调。",
+      "triggers_en": [
+        "good morning",
+        "wake up",
+        "morning mode",
+        "rise and shine"
+      ],
+      "triggers_zh": [
+        "早上好",
+        "起床模式",
+        "我起床了",
+        "早安"
+      ],
+      "actions": [
+        {
+          "device": "br_curtain",
+          "set": {
+            "position": 100
+          }
+        },
+        {
+          "device": "br_light_main",
+          "set": {
+            "power": "on",
+            "brightness": 55,
+            "color_temp": 3500
+          }
+        },
+        {
+          "device": "br_night_light",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "br_ac",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "ba_light",
+          "set": {
+            "power": "on",
+            "brightness": 70
+          }
+        },
+        {
+          "device": "ba_water_heater",
+          "set": {
+            "power": "on",
+            "temperature": 55
+          }
+        },
+        {
+          "device": "kt_light",
+          "set": {
+            "power": "on",
+            "brightness": 80
+          }
+        },
+        {
+          "device": "lr_curtain",
+          "set": {
+            "position": 100
+          }
+        },
+        {
+          "device": "lr_light_main",
+          "set": {
+            "power": "on",
+            "brightness": 60,
+            "color_temp": 4000
+          }
+        },
+        {
+          "device": "lr_ac",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "st_curtain",
+          "set": {
+            "position": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "cooking",
+      "name_en": "Cooking mode",
+      "name_zh": "烹饪模式",
+      "icon": "database",
+      "description_en": "Bright kitchen light, range hood on high, purifier boosted, and the living room cooled.",
+      "description_zh": "厨房灯全亮、抽油烟机高档、净化器加强，并给客厅降温。",
+      "triggers_en": [
+        "cooking mode",
+        "I am cooking",
+        "start cooking",
+        "kitchen mode"
+      ],
+      "triggers_zh": [
+        "我要做饭",
+        "烹饪模式",
+        "开始做饭",
+        "厨房模式"
+      ],
+      "actions": [
+        {
+          "device": "kt_light",
+          "set": {
+            "power": "on",
+            "brightness": 95
+          }
+        },
+        {
+          "device": "kt_hood",
+          "set": {
+            "power": "on",
+            "speed": 3
+          }
+        },
+        {
+          "device": "lr_purifier",
+          "set": {
+            "power": "on",
+            "fan": "high"
+          }
+        },
+        {
+          "device": "lr_light_main",
+          "set": {
+            "power": "on",
+            "brightness": 60
+          }
+        },
+        {
+          "device": "lr_ac",
+          "set": {
+            "power": "on",
+            "temperature": 24,
+            "mode": "cool",
+            "fan": "auto"
+          }
+        },
+        {
+          "device": "ba_fan",
+          "set": {
+            "power": "on",
+            "speed": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "name_en": "Focus mode",
+      "name_zh": "专注模式",
+      "icon": "book",
+      "description_en": "Bright study light, desk lamp on, curtain open, 25°C AC, and the living room TV and speaker off.",
+      "description_zh": "书房灯与台灯亮起、窗帘打开、空调 25°C，并关闭客厅电视与音箱。",
+      "triggers_en": [
+        "focus mode",
+        "study time",
+        "I need to work",
+        "deep work"
+      ],
+      "triggers_zh": [
+        "专注模式",
+        "我要学习",
+        "学习模式",
+        "开始工作"
+      ],
+      "actions": [
+        {
+          "device": "st_light_main",
+          "set": {
+            "power": "on",
+            "brightness": 85,
+            "color_temp": 4500
+          }
+        },
+        {
+          "device": "st_desk_lamp",
+          "set": {
+            "power": "on",
+            "brightness": 80,
+            "color_temp": 5000
+          }
+        },
+        {
+          "device": "st_curtain",
+          "set": {
+            "position": 100
+          }
+        },
+        {
+          "device": "st_ac",
+          "set": {
+            "power": "on",
+            "temperature": 25,
+            "mode": "cool",
+            "fan": "low"
+          }
+        },
+        {
+          "device": "lr_tv",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "lr_speaker",
+          "set": {
+            "power": "off"
+          }
+        },
+        {
+          "device": "kt_light",
+          "set": {
+            "power": "off"
+          }
+        }
+      ]
+    }
+  ]
+}

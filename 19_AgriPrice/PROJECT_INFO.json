@@ -1,0 +1,40 @@
+{
+  "num": 19,
+  "folder": "19_AgriPrice",
+  "app_name": "AgriPrice",
+  "app_id": "agri_price",
+  "title_en": "Agri Price Forecaster",
+  "title_zh": "农产品价格波动预测",
+  "tagline_en": "Combines weather and market history to forecast next week's prices.",
+  "tagline_zh": "结合气象与历史价格，预测未来一周走势，辅助农户决策采摘时间。",
+  "port": 47137,
+  "accent": "#A16207",
+  "brand": "AP",
+  "domain": "finance",
+  "default_view": "forecast",
+  "summary_en": "A price forecasting workbench. Seasonal decomposition, ridge regression with weather features, and a small recurrent-style neural model produce a 7-day forecast with confidence bands and harvest advice.",
+  "summary_zh": "价格预测工作台：季节分解、带气象特征的岭回归与小规模循环式神经网络输出 7 天预测、置信区间与采摘建议。",
+  "features_en": [
+    "Historical price explorer",
+    "Weather feature integration",
+    "7-day forecast with intervals",
+    "Harvest timing recommendation",
+    "Model comparison chart",
+    "CSV import"
+  ],
+  "features_zh": [
+    "历史价格浏览",
+    "气象特征融合",
+    "带区间的 7 天预测",
+    "采摘时机建议",
+    "模型对比图",
+    "CSV 导入"
+  ],
+  "ai_methods": [
+    "Ridge Regression",
+    "Seasonal decomposition",
+    "Recurrent neural network (numpy)",
+    "Moving average",
+    "Confidence interval estimation"
+  ]
+}

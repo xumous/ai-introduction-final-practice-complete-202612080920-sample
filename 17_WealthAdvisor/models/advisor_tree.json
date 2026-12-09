@@ -1,0 +1,539 @@
+{
+  "version": 1,
+  "algorithm": "CART decision tree (Gini impurity)",
+  "features": [
+    "age",
+    "horizon",
+    "income_stability",
+    "loss_tolerance",
+    "experience",
+    "goal",
+    "risk_score"
+  ],
+  "feature_labels": {
+    "age": {
+      "en": "Age group",
+      "zh": "年龄段"
+    },
+    "horizon": {
+      "en": "Investment horizon",
+      "zh": "投资期限"
+    },
+    "income_stability": {
+      "en": "Income stability",
+      "zh": "收入稳定性"
+    },
+    "loss_tolerance": {
+      "en": "Loss tolerance",
+      "zh": "亏损容忍度"
+    },
+    "experience": {
+      "en": "Experience",
+      "zh": "投资经验"
+    },
+    "goal": {
+      "en": "Goal",
+      "zh": "理财目标"
+    },
+    "risk_score": {
+      "en": "Weighted risk score",
+      "zh": "加权风险分数"
+    }
+  },
+  "labels": [
+    "conservative",
+    "balanced",
+    "growth",
+    "aggressive"
+  ],
+  "tree": {
+    "leaf": false,
+    "feature": 6,
+    "threshold": 0.5925,
+    "samples": 6400,
+    "left": {
+      "leaf": false,
+      "feature": 6,
+      "threshold": 0.3725,
+      "samples": 3862,
+      "left": {
+        "leaf": false,
+        "feature": 6,
+        "threshold": 0.255587,
+        "samples": 665,
+        "left": {
+          "leaf": false,
+          "feature": 6,
+          "threshold": 0.232614,
+          "samples": 93,
+          "left": {
+            "leaf": true,
+            "value": "conservative",
+            "samples": 57,
+            "distribution": {
+              "conservative": 57
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 0,
+            "threshold": 0.55,
+            "samples": 36,
+            "left": {
+              "leaf": true,
+              "value": "conservative",
+              "samples": 35,
+              "distribution": {
+                "balanced": 5,
+                "conservative": 30
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "balanced",
+              "samples": 1,
+              "distribution": {
+                "balanced": 1
+              }
+            }
+          }
+        },
+        "right": {
+          "leaf": false,
+          "feature": 5,
+          "threshold": 0.35,
+          "samples": 572,
+          "left": {
+            "leaf": false,
+            "feature": 0,
+            "threshold": 0.35,
+            "samples": 406,
+            "left": {
+              "leaf": true,
+              "value": "conservative",
+              "samples": 237,
+              "distribution": {
+                "conservative": 237
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "conservative",
+              "samples": 169,
+              "distribution": {
+                "balanced": 2,
+                "conservative": 167
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 1,
+            "threshold": 0.1,
+            "samples": 166,
+            "left": {
+              "leaf": true,
+              "value": "conservative",
+              "samples": 93,
+              "distribution": {
+                "balanced": 1,
+                "conservative": 92
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "conservative",
+              "samples": 73,
+              "distribution": {
+                "balanced": 6,
+                "conservative": 67
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "leaf": false,
+        "feature": 6,
+        "threshold": 0.5775,
+        "samples": 3197,
+        "left": {
+          "leaf": false,
+          "feature": 6,
+          "threshold": 0.3825,
+          "samples": 2988,
+          "left": {
+            "leaf": false,
+            "feature": 6,
+            "threshold": 0.38,
+            "samples": 97,
+            "left": {
+              "leaf": true,
+              "value": "conservative",
+              "samples": 46,
+              "distribution": {
+                "balanced": 1,
+                "conservative": 45
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "balanced",
+              "samples": 51,
+              "distribution": {
+                "balanced": 47,
+                "conservative": 3,
+                "growth": 1
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 6,
+            "threshold": 0.4225,
+            "samples": 2891,
+            "left": {
+              "leaf": true,
+              "value": "balanced",
+              "samples": 418,
+              "distribution": {
+                "balanced": 392,
+                "conservative": 15,
+                "growth": 11
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "balanced",
+              "samples": 2473,
+              "distribution": {
+                "balanced": 2373,
+                "conservative": 43,
+                "growth": 57
+              }
+            }
+          }
+        },
+        "right": {
+          "leaf": false,
+          "feature": 3,
+          "threshold": 0.85,
+          "samples": 209,
+          "left": {
+            "leaf": false,
+            "feature": 2,
+            "threshold": 0.7,
+            "samples": 167,
+            "left": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 118,
+              "distribution": {
+                "aggressive": 1,
+                "growth": 117
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 49,
+              "distribution": {
+                "aggressive": 3,
+                "growth": 46
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 6,
+            "threshold": 0.585,
+            "samples": 42,
+            "left": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 19,
+              "distribution": {
+                "aggressive": 2,
+                "balanced": 3,
+                "growth": 14
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 23,
+              "distribution": {
+                "growth": 23
+              }
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "leaf": false,
+      "feature": 6,
+      "threshold": 0.772875,
+      "samples": 2538,
+      "left": {
+        "leaf": false,
+        "feature": 3,
+        "threshold": 0.85,
+        "samples": 2204,
+        "left": {
+          "leaf": false,
+          "feature": 5,
+          "threshold": 0.35,
+          "samples": 1462,
+          "left": {
+            "leaf": false,
+            "feature": 4,
+            "threshold": 0.1,
+            "samples": 504,
+            "left": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 70,
+              "distribution": {
+                "aggressive": 4,
+                "growth": 66
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 434,
+              "distribution": {
+                "aggressive": 5,
+                "balanced": 6,
+                "growth": 423
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 0,
+            "threshold": 0.15,
+            "samples": 958,
+            "left": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 117,
+              "distribution": {
+                "balanced": 2,
+                "growth": 115
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 841,
+              "distribution": {
+                "aggressive": 21,
+                "balanced": 32,
+                "growth": 788
+              }
+            }
+          }
+        },
+        "right": {
+          "leaf": false,
+          "feature": 6,
+          "threshold": 0.7125,
+          "samples": 742,
+          "left": {
+            "leaf": false,
+            "feature": 6,
+            "threshold": 0.651799,
+            "samples": 526,
+            "left": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 245,
+              "distribution": {
+                "aggressive": 4,
+                "balanced": 6,
+                "growth": 235
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 281,
+              "distribution": {
+                "aggressive": 1,
+                "balanced": 1,
+                "growth": 279
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 6,
+            "threshold": 0.729902,
+            "samples": 216,
+            "left": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 57,
+              "distribution": {
+                "aggressive": 4,
+                "balanced": 3,
+                "growth": 50
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 159,
+              "distribution": {
+                "aggressive": 4,
+                "growth": 155
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "leaf": false,
+        "feature": 6,
+        "threshold": 0.778875,
+        "samples": 334,
+        "left": {
+          "leaf": true,
+          "value": "growth",
+          "samples": 32,
+          "distribution": {
+            "growth": 32
+          }
+        },
+        "right": {
+          "leaf": false,
+          "feature": 0,
+          "threshold": 0.15,
+          "samples": 302,
+          "left": {
+            "leaf": false,
+            "feature": 4,
+            "threshold": 0.4,
+            "samples": 8,
+            "left": {
+              "leaf": true,
+              "value": "growth",
+              "samples": 1,
+              "distribution": {
+                "growth": 1
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "aggressive",
+              "samples": 7,
+              "distribution": {
+                "aggressive": 7
+              }
+            }
+          },
+          "right": {
+            "leaf": false,
+            "feature": 2,
+            "threshold": 0.7,
+            "samples": 294,
+            "left": {
+              "leaf": true,
+              "value": "aggressive",
+              "samples": 131,
+              "distribution": {
+                "aggressive": 127,
+                "growth": 4
+              }
+            },
+            "right": {
+              "leaf": true,
+              "value": "aggressive",
+              "samples": 163,
+              "distribution": {
+                "aggressive": 162,
+                "growth": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "feature_importance": [
+    0.0005,
+    0.0001,
+    0.0001,
+    0.0002,
+    0.0005,
+    0.0002,
+    0.9983
+  ],
+  "train_accuracy": 0.9606,
+  "metrics": {
+    "accuracy": 0.9606,
+    "macro_f1": 0.9508,
+    "per_class": {
+      "conservative": {
+        "precision": 0.9884,
+        "recall": 0.8995,
+        "f1": 0.9418,
+        "support": 189
+      },
+      "balanced": {
+        "precision": 0.9511,
+        "recall": 0.975,
+        "f1": 0.9629,
+        "support": 679
+      },
+      "growth": {
+        "precision": 0.9615,
+        "recall": 0.9735,
+        "f1": 0.9674,
+        "support": 641
+      },
+      "aggressive": {
+        "precision": 0.9759,
+        "recall": 0.8901,
+        "f1": 0.931,
+        "support": 91
+      }
+    },
+    "confusion_matrix": [
+      [
+        170,
+        19,
+        0,
+        0
+      ],
+      [
+        2,
+        662,
+        15,
+        0
+      ],
+      [
+        0,
+        15,
+        624,
+        2
+      ],
+      [
+        0,
+        0,
+        10,
+        81
+      ]
+    ]
+  },
+  "samples": 8000,
+  "train_samples": 6400,
+  "test_samples": 1600,
+  "seed": 20261208,
+  "hyperparameters": {
+    "max_depth": 5,
+    "min_samples": 8
+  }
+}

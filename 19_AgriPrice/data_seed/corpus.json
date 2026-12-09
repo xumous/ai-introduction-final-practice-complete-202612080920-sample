@@ -1,0 +1,102 @@
+{
+  "title_en": "Agricultural price forecasting knowledge base",
+  "title_zh": "农产品价格预测知识库",
+  "documents": [
+    {
+      "id": "seasonality",
+      "topic": "seasonality",
+      "title_en": "Why vegetable prices move in a yearly cycle",
+      "title_zh": "农产品价格为什么呈现年度周期",
+      "text_en": "Most fresh produce has a harvest window. When supply peaks inside the window, prices fall; when supply is off-season, cold storage and transport costs lift prices. A cosine term on day-of-year captures this smooth annual cycle, and a second harmonic captures the smaller mid-year bump.",
+      "text_zh": "多数生鲜农产品都有集中采收期：上市高峰供给充足，价格回落；错季销售需要冷藏与运输，价格抬升。用一年周期上的余弦项可以表达这种平滑的季节性，再用二次谐波刻画年中较小的波动。"
+    },
+    {
+      "id": "decomposition",
+      "topic": "decomposition",
+      "title_en": "Classical seasonal decomposition",
+      "title_zh": "经典季节分解",
+      "text_en": "Seasonal decomposition separates a series into trend, seasonal and residual parts. A centered 7-day moving average estimates the trend. Subtracting it leaves a detrended series, and averaging that series by calendar month or week gives the seasonal profile. What remains is the residual, which is exactly the part a forecaster cannot explain.",
+      "text_zh": "季节分解把序列拆成趋势、季节与残差三部分。先用 7 天中心移动平均估计趋势，减去趋势得到去趋势序列，再按月份或周次求平均得到季节曲线，剩下的就是残差——它正是预测模型无法解释的部分。"
+    },
+    {
+      "id": "ridge",
+      "topic": "regression",
+      "title_en": "Ridge regression with lag and weather features",
+      "title_zh": "带滞后与气象特征的岭回归",
+      "text_en": "Ridge regression minimises squared error plus an L2 penalty on the coefficients. The penalty stabilises the fit when lagged prices are highly correlated. Our design matrix uses day-of-year sine and cosine, prices lagged 1, 7 and 14 days, 7-day and 14-day moving averages, momentum, and three weather signals.",
+      "text_zh": "岭回归在最小二乘的平方误差上加入系数 L2 惩罚，当滞后价格高度相关时能显著稳定解。我们的设计矩阵包含年内正余弦、滞后 1/7/14 天价格、7 天与 14 天移动平均、动量项以及三个气象信号。"
+    },
+    {
+      "id": "mlp",
+      "topic": "neural-network",
+      "title_en": "A small deep neural network",
+      "title_zh": "小规模深度神经网络",
+      "text_en": "The neural forecaster is a fully connected network with two hidden layers of 32 and 16 ReLU units and a linear output. It is trained on standardised features with Adam and mean squared error. Its capacity lets it learn non-linear interactions such as 'hot and dry raises the price more than either factor alone'.",
+      "text_zh": "神经网络预测器采用全连接结构，两层隐藏层分别为 32 与 16 个 ReLU 单元，输出层为线性。输入标准化后使用 Adam 优化均方误差。它的容量可以学习非线性交互，例如“高温且少雨”对价格的抬升大于两者单独作用之和。"
+    },
+    {
+      "id": "lags",
+      "topic": "features",
+      "title_en": "Why lags 1, 7 and 14",
+      "title_zh": "为什么选择 1、7、14 天滞后",
+      "text_en": "Lag 1 captures day-to-day inertia. Lag 7 captures the weekly market rhythm because wholesale markets trade on a weekly cycle. Lag 14 gives the model a second weekly reference so it can tell a one-week blip from a sustained move.",
+      "text_zh": "滞后 1 天刻画日间惯性；滞后 7 天对应批发市场的周节律；滞后 14 天提供第二个周参照，使模型能区分“一周的短期波动”和“持续的趋势变化”。"
+    },
+    {
+      "id": "interval",
+      "topic": "uncertainty",
+      "title_en": "Confidence bands from residual quantiles",
+      "title_zh": "用残差分位数构造置信区间",
+      "text_en": "The future is uncertain, so a point forecast alone is misleading. We collect validation residuals and take their 5% and 95% quantiles. The band widens with the forecast horizon, and when two models disagree the ensemble spread is used as a floor for the half-width.",
+      "text_zh": "未来存在不确定性，只给点预测会误导决策。我们收集验证集残差并取 5% 与 95% 分位数；区间随预测步长增宽；当两个模型分歧较大时，用它们的差值作为半宽的下界。"
+    },
+    {
+      "id": "harvest",
+      "topic": "harvest",
+      "title_en": "Turning a forecast into a harvest decision",
+      "title_zh": "把预测转化为采摘决策",
+      "text_en": "If the forecast peak is higher than today's price by a meaningful margin, waiting is profitable. If the forecast falls, selling now avoids a loss. Shelf life acts as a hard constraint: strawberries cannot wait two weeks, while hickory nuts and tea can.",
+      "text_zh": "若预测峰值明显高于今日价格，等待更有利；若预测下行，则应尽快出售以避免损失。保质期是硬约束：草莓无法等两周，而山核桃与茶叶可以。"
+    },
+    {
+      "id": "weather",
+      "topic": "weather",
+      "title_en": "How weather enters the model",
+      "title_zh": "气象特征如何进入模型",
+      "text_en": "Temperature, rainfall and sunlight are observed daily. Rain that helps leafy growth increases supply and lowers the price; rain that damages fruit or delays picking reduces supply and raises it. The network learns the sign from history instead of hard-coding it.",
+      "text_zh": "温度、降雨与日照按日观测。有利于叶菜生长的降雨会增加供给、压低价格；损害果实或阻碍采摘的降雨会减少供给、抬高价格。网络从历史中学习符号方向，而不是硬编码规则。"
+    },
+    {
+      "id": "evaluation",
+      "topic": "metrics",
+      "title_en": "MAE, RMSE and R squared",
+      "title_zh": "MAE、RMSE 与决定系数",
+      "text_en": "MAE is the average absolute error in the price unit. RMSE punishes large misses more heavily. R squared compares the model with always predicting the mean; 1 is perfect and 0 means no better than the mean.",
+      "text_zh": "MAE 是以价格单位表示的平均绝对误差；RMSE 对大误差惩罚更重；R² 以“永远预测均值”为基准，1 表示完美，0 表示与均值预测一样差。"
+    },
+    {
+      "id": "split",
+      "topic": "validation",
+      "title_en": "Chronological train / validation / test split",
+      "title_zh": "按时间顺序划分训练/验证/测试",
+      "text_en": "Time series must not be shuffled. We train on the oldest 70%, tune the ridge penalty and the ensemble weight on the next 10%, and report metrics on the newest 20%. Shuffling would leak future prices into the past and inflate the score.",
+      "text_zh": "时间序列不能随机打乱。用最早 70% 训练，用随后 10% 选择岭回归惩罚与集成权重，在最新 20% 上报告指标。打乱会把未来价格泄露到过去，导致指标虚高。"
+    },
+    {
+      "id": "ensemble",
+      "topic": "ensemble",
+      "title_en": "Blending linear and neural forecasts",
+      "title_zh": "线性与神经网络预测的集成",
+      "text_en": "Ridge is stable and extrapolates smoothly; the neural network captures interactions but can be noisy. The final forecast is a convex combination whose weight is chosen on the validation window to minimise MAE. This is a simple stacking ensemble.",
+      "text_zh": "岭回归稳定、外推平滑；神经网络能捕捉交互但更易波动。最终预测是两者的凸组合，权重在验证窗口上以最小化 MAE 选择，属于一种简单的堆叠集成。"
+    },
+    {
+      "id": "storage",
+      "topic": "harvest",
+      "title_en": "Storage cost changes the break-even",
+      "title_zh": "仓储成本改变盈亏平衡点",
+      "text_en": "Waiting is not free: cold storage, weight loss and spoilage consume part of the gain. As a rule of thumb, a forecast gain below two percent is not worth storing a perishable product, even if the point forecast is positive.",
+      "text_zh": "等待并非没有成本：冷藏、失重与腐损会吃掉一部分涨幅。经验上，生鲜产品若预测涨幅低于 2%，即使点预测为正，也不值得继续储存。"
+    }
+  ]
+}

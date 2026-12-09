@@ -1,0 +1,345 @@
+/* style.css —— 智能文档问答系统（RAG）的专属样式。
+ *
+ * 设计目标：
+ * 1. 问答工作台要像“检索台”而不是聊天玩具：左侧提问、右侧原文，引用与分数始终可见；
+ * 2. 用青蓝（--accent）表示检索/证据，紫色（--accent-2）表示语义/LSA，两者共同构成混合检索的视觉语言；
+ * 3. 引用卡、来源高亮、置信度仪表是三个核心视觉元素，必须在 1080px 与 760px 断点下仍然可用。
+ */
+
+/* ---------- 问答工作台：左问答、右来源 ---------- */
+.rag-grid { /* 主工作区分栏 */
+    display: grid; /* 网格布局 */
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); /* 左侧问答更宽 */
+    gap: 16px; /* 卡片间距 */
+    align-items: start; /* 顶部对齐 */
+}
+
+/* ---------- 文档选择条 ---------- */
+.doc-bar { /* 文档信息条 */
+    display: flex; /* 横向排列 */
+    align-items: center; /* 垂直居中 */
+    gap: 10px; /* 间距 */
+    flex-wrap: wrap; /* 允许换行 */
+    padding: 12px 14px; /* 内边距 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: var(--radius); /* 圆角 */
+    background: var(--surface-2); /* 内嵌底色 */
+    margin-bottom: 14px; /* 下方间距 */
+}
+
+.doc-meta { /* 文档元信息 */
+    display: flex; /* 横向 */
+    flex-direction: column; /* 纵向文字 */
+    min-width: 0; /* 允许收缩 */
+    flex: 1; /* 占据剩余空间 */
+}
+
+.doc-meta .name { /* 文档标题 */
+    font-weight: 650; /* 加粗 */
+    overflow: hidden; /* 超长隐藏 */
+    text-overflow: ellipsis; /* 省略号 */
+    white-space: nowrap; /* 不换行 */
+}
+
+/* ---------- 提问区 ---------- */
+.ask-box { /* 提问输入容器 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: var(--radius); /* 圆角 */
+    background: var(--surface-2); /* 底色 */
+    padding: 12px; /* 内边距 */
+    margin-top: 12px; /* 与上方间距 */
+}
+
+.ask-box textarea { /* 问题输入框 */
+    width: 100%; /* 占满 */
+    min-height: 62px; /* 最小高度 */
+    resize: vertical; /* 可纵向拉伸 */
+    background: transparent; /* 透明融入容器 */
+    border: none; /* 去边框 */
+    color: var(--text); /* 文字色 */
+    outline: none; /* 自定义焦点 */
+    line-height: 1.6; /* 行高 */
+}
+
+.ask-foot { /* 输入区底部 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 10px; /* 间距 */
+    flex-wrap: wrap; /* 换行 */
+    border-top: 1px solid var(--line-soft); /* 分隔线 */
+    padding-top: 10px; /* 上内边距 */
+}
+
+/* ---------- 对话与引用卡 ---------- */
+.rag-thread { /* 问答线程 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 消息从上到下 */
+    gap: 16px; /* 消息间距 */
+    margin-top: 16px; /* 与输入区间距 */
+}
+
+.rag-turn { /* 一轮问答 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 问题在上、回答在下 */
+    gap: 10px; /* 间距 */
+}
+
+.rag-question { /* 用户问题气泡 */
+    align-self: flex-end; /* 靠右 */
+    max-width: 88%; /* 最大宽度 */
+    background: var(--accent-soft); /* 淡强调色 */
+    border: 1px solid rgba(8, 145, 178, 0.32); /* 边框 */
+    border-radius: 12px 12px 4px 12px; /* 右侧收角 */
+    padding: 10px 13px; /* 内边距 */
+    font-size: 13.5px; /* 字号 */
+    word-break: break-word; /* 长词换行 */
+}
+
+.rag-answer { /* 回答容器 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 12px; /* 圆角 */
+    background: var(--surface); /* 卡片底色 */
+    padding: 14px; /* 内边距 */
+}
+
+.answer-head { /* 回答头部 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 8px; /* 间距 */
+    flex-wrap: wrap; /* 换行 */
+    margin-bottom: 10px; /* 下间距 */
+}
+
+.answer-text { /* 回答正文 */
+    font-size: 14px; /* 稍大字号 */
+    line-height: 1.75; /* 宽松行高 */
+    margin: 0 0 10px; /* 下间距 */
+    white-space: pre-wrap; /* 保留换行 */
+    word-break: break-word; /* 长词换行 */
+}
+
+.answer-refusal { /* 拒答样式 */
+    border-left: 3px solid var(--warn); /* 左侧警示条 */
+    background: rgba(240, 180, 41, 0.07); /* 淡黄底 */
+    padding: 10px 12px; /* 内边距 */
+    border-radius: 0 8px 8px 0; /* 右侧圆角 */
+    color: var(--muted); /* 次要文字色 */
+}
+
+.cite-card { /* 引用卡 */
+    border: 1px solid var(--line); /* 边框 */
+    border-left: 3px solid var(--accent); /* 左侧强调条 */
+    border-radius: 8px; /* 圆角 */
+    padding: 10px 12px; /* 内边距 */
+    background: var(--surface-2); /* 底色 */
+    margin-top: 8px; /* 卡片间距 */
+    cursor: pointer; /* 可点击查看来源 */
+    transition: background 0.15s ease, border-color 0.15s ease; /* 过渡 */
+}
+
+.cite-card:hover { /* 悬浮态 */
+    background: var(--surface-3); /* 提亮 */
+    border-color: var(--accent); /* 强调边框 */
+}
+
+.cite-top { /* 引用卡头部 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 8px; /* 间距 */
+    flex-wrap: wrap; /* 换行 */
+    margin-bottom: 6px; /* 下间距 */
+}
+
+.cite-quote { /* 引用原文 */
+    font-size: 12.5px; /* 小字号 */
+    color: var(--muted); /* 次要文字 */
+    line-height: 1.65; /* 行高 */
+    display: -webkit-box; /* 多行省略 */
+    -webkit-line-clamp: 3; /* 最多三行 */
+    -webkit-box-orient: vertical; /* 纵向 */
+    overflow: hidden; /* 隐藏溢出 */
+}
+
+mark { /* 高亮 */
+    background: rgba(8, 145, 178, 0.24); /* 青色半透明底 */
+    color: var(--text); /* 保持文字颜色 */
+    border-radius: 3px; /* 小圆角 */
+    padding: 0 2px; /* 左右留白 */
+}
+
+[data-theme="light"] mark { /* 浅色主题下的高亮 */
+    background: rgba(8, 145, 178, 0.18); /* 更淡的青底 */
+}
+
+/* ---------- 置信度仪表 ---------- */
+.confidence-panel { /* 置信度面板 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 14px; /* 间距 */
+}
+
+.confidence-panel .detail { /* 右侧分项 */
+    flex: 1; /* 占满 */
+    min-width: 0; /* 允许收缩 */
+}
+
+.parts-grid { /* 分项网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: 1fr 1fr; /* 两列 */
+    gap: 6px 10px; /* 间距 */
+    margin-top: 8px; /* 上间距 */
+}
+
+.part-name { /* 分项名称 */
+    display: flex; /* 横向 */
+    justify-content: space-between; /* 两端对齐 */
+    font-size: 11px; /* 小字 */
+    color: var(--faint); /* 弱文字 */
+}
+
+/* ---------- 来源查看器 ---------- */
+.source-view { /* 来源全文容器 */
+    max-height: 56vh; /* 限制高度 */
+    overflow: auto; /* 滚动 */
+    background: var(--bg-2); /* 深底 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 14px 16px; /* 内边距 */
+    font-size: 13px; /* 字号 */
+    line-height: 1.85; /* 行高 */
+    white-space: pre-wrap; /* 保留换行 */
+    word-break: break-word; /* 换行 */
+}
+
+.source-chunk { /* 来源块列表 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 列表 */
+    gap: 8px; /* 间距 */
+}
+
+.source-row { /* 单块行 */
+    display: flex; /* 横向 */
+    gap: 10px; /* 间距 */
+    padding: 9px 10px; /* 内边距 */
+    border-radius: 8px; /* 圆角 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    background: var(--surface-2); /* 底色 */
+    cursor: pointer; /* 可点击 */
+}
+
+.source-row:hover { /* 悬浮 */
+    border-color: var(--accent); /* 高亮边框 */
+}
+
+.source-row .idx { /* 块号 */
+    font-family: var(--mono); /* 等宽 */
+    font-size: 11px; /* 小字 */
+    color: var(--accent); /* 强调色 */
+    width: 34px; /* 固定宽 */
+    flex: none; /* 不压缩 */
+}
+
+/* ---------- 调试表 ---------- */
+.score-cell { /* 分数单元 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 6px; /* 间距 */
+}
+
+.score-bar { /* 微型分数条 */
+    width: 54px; /* 宽度 */
+    height: 5px; /* 高度 */
+    border-radius: 99px; /* 圆角 */
+    background: var(--surface-3); /* 轨道 */
+    overflow: hidden; /* 溢出隐藏 */
+}
+
+.score-bar i { /* 填充 */
+    display: block; /* 块级 */
+    height: 100%; /* 满高 */
+    background: var(--accent); /* 主色 */
+}
+
+.score-bar.lsa i {
+    background: var(--accent-2);
+}
+
+/* LSA 用紫色区分 */
+
+/* ---------- 评测指标 ---------- */
+.eval-grid { /* 指标卡网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: repeat(4, minmax(0, 1fr)); /* 四列 */
+    gap: 14px; /* 间距 */
+    margin-bottom: 16px; /* 下间距 */
+}
+
+.eval-row-pass {
+    background: rgba(47, 191, 113, 0.06);
+}
+
+/* 通过行淡绿 */
+.eval-row-fail {
+    background: rgba(239, 91, 107, 0.06);
+}
+
+/* 失败行淡红 */
+
+/* ---------- 管理端用户表格 ---------- */
+.user-cell { /* 用户单元格 */
+    display: flex; /* 横向排列 */
+    align-items: center; /* 垂直居中 */
+    gap: 9px; /* 间距 */
+}
+
+.user-avatar { /* 用户头像 */
+    width: 28px; /* 宽度 */
+    height: 28px; /* 高度 */
+    border-radius: 8px; /* 圆角 */
+    background: var(--accent-soft); /* 淡强调底 */
+    color: var(--accent); /* 强调色文字 */
+    display: grid; /* 网格居中 */
+    place-items: center; /* 居中 */
+    font-size: 11px; /* 小字 */
+    font-weight: 700; /* 加粗 */
+}
+
+.actions { /* 操作按钮组 */
+    display: flex; /* 横向 */
+    gap: 5px; /* 间距 */
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 中等屏幕 */
+    .rag-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列堆叠 */
+    .eval-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 两列 */
+}
+
+@media (max-width: 760px) {
+    /* 手机屏幕 */
+    .eval-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .rag-question {
+        max-width: 96%;
+    }
+
+    /* 问题更宽 */
+    .confidence-panel {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 纵向排列 */
+}

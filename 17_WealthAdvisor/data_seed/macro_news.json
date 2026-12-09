@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "as_of": "2026-12-01",
+  "source": "Offline Macro Wire (teaching corpus)",
+  "note": "Fictional but internally consistent macro headlines for the offline digest. They are not real news and must never be used for trading.",
+  "items": [
+    {
+      "id": "macro_rates_hold",
+      "date": "2026-11-28",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "rates",
+        "bonds",
+        "cash"
+      ],
+      "tone": "neutral",
+      "sentiment": 0.05,
+      "title_en": "Policy rate held as inflation cools toward target",
+      "title_zh": "通胀向目标回落，政策利率维持不变",
+      "summary_en": "The central bank kept the policy rate unchanged and signalled patience. Bond yields drifted lower at the long end, supporting duration exposure while cash yields stay flat.",
+      "summary_zh": "央行维持政策利率不变并释放耐心信号，长端债券收益率小幅下行，利好久期敞口，而现金收益率保持平稳。",
+      "body_en": "Officials noted that core inflation has cooled for three consecutive quarters. Markets interpreted the statement as a pause rather than a pivot, leaving short-term cash yields stable.",
+      "body_zh": "官员指出核心通胀已连续三个季度降温。市场将声明解读为暂停而非转向，短期现金收益率保持稳定。"
+    },
+    {
+      "id": "macro_cn_equity_earnings",
+      "date": "2026-11-25",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "cn_equity",
+        "growth",
+        "earnings"
+      ],
+      "tone": "positive",
+      "sentiment": 0.42,
+      "title_en": "A-share earnings revisions turn positive for the first time in a year",
+      "title_zh": "A 股盈利预期一年来首次转为上修",
+      "summary_en": "Analysts raised forward earnings for industrial and consumer names. Breadth improved, although valuations remain below the five-year average.",
+      "summary_zh": "分析师上调工业与消费板块的远期盈利预期，市场广度改善，但估值仍低于五年均值。",
+      "body_en": "The revision index moved above zero after four quarters of downgrades. Small-cap breadth improved more than large-cap, a pattern often seen in early recovery phases.",
+      "body_zh": "在连续四个季度下调后，盈利修正指数回到零以上。小盘股广度改善幅度大于大盘，这常见于复苏初期。"
+    },
+    {
+      "id": "macro_global_equity_ai_capex",
+      "date": "2026-11-22",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "global_equity",
+        "technology",
+        "capex"
+      ],
+      "tone": "positive",
+      "sentiment": 0.55,
+      "title_en": "Global technology capex stays strong but concentration risk rises",
+      "title_zh": "全球科技资本开支保持强劲，但集中度风险上升",
+      "summary_en": "Large technology firms guided to another year of heavy AI investment. Index concentration is near a record, so diversified exposure matters more than headline momentum.",
+      "summary_zh": "大型科技公司指引未来一年继续加大 AI 投入。指数集中度接近历史高位，因此分散配置比追逐 headline 更重要。",
+      "body_en": "The top five names now account for a large share of global index returns. Portfolio construction should account for the correlation between these names rather than treating the index as uniform.",
+      "body_zh": "前五大公司贡献了全球指数回报的很大一部分。组合构建应考虑这些公司之间的相关性，而不是把指数视为同质资产。"
+    },
+    {
+      "id": "macro_gold_real_yields",
+      "date": "2026-11-19",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "gold",
+        "real_yields",
+        "hedge"
+      ],
+      "tone": "neutral",
+      "sentiment": 0.08,
+      "title_en": "Gold steadies as real yields plateau",
+      "title_zh": "实际利率见顶，黄金趋于稳定",
+      "summary_en": "Real yields have stopped rising, removing a headwind for gold. Central-bank purchases continue at a slower but still positive pace.",
+      "summary_zh": "实际利率停止上行，黄金的逆风减弱。央行购金速度放缓但仍保持净买入。",
+      "body_en": "Gold rallied earlier in the year on geopolitical demand. With real yields flat, the metal is trading more on diversification demand than on rate expectations.",
+      "body_zh": "黄金年内早些时候受地缘政治需求推动上涨。实际利率走平后，其定价更多取决于分散化需求而非利率预期。"
+    },
+    {
+      "id": "macro_reit_refinancing",
+      "date": "2026-11-16",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "reit",
+        "property",
+        "credit"
+      ],
+      "tone": "negative",
+      "sentiment": -0.28,
+      "title_en": "REIT refinancing costs remain elevated despite easier sentiment",
+      "title_zh": "尽管情绪回暖，REITs 再融资成本仍偏高",
+      "summary_en": "Listed property vehicles face a wall of refinancing at rates above their legacy coupons. Distribution coverage is adequate but distribution growth may stall.",
+      "summary_zh": "上市不动产平台面临高于存量票息的再融资压力。分派覆盖率尚可，但分派增长可能停滞。",
+      "body_en": "Balance sheets have improved since the previous cycle, yet the cost of new debt still pressures cash flow. Tenant demand is stable in logistics but weaker in office.",
+      "body_zh": "资产负债表较上一轮周期有所改善，但新债成本仍对现金流形成压力。物流地产租户需求稳定，写字楼偏弱。"
+    },
+    {
+      "id": "macro_cn_policy_support",
+      "date": "2026-11-12",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "cn_equity",
+        "policy",
+        "consumption"
+      ],
+      "tone": "positive",
+      "sentiment": 0.33,
+      "title_en": "Targeted fiscal support shifts toward household consumption",
+      "title_zh": "定向财政支持转向居民消费",
+      "summary_en": "New measures focus on trade-in programmes and service consumption rather than heavy infrastructure. The tilt favours consumer and platform names.",
+      "summary_zh": "新措施聚焦以旧换新与服务消费，而非大型基建，风格上更利好消费与平台类公司。",
+      "body_en": "The package is smaller than earlier infrastructure pushes but more efficient per unit of spending. Execution at the local level remains the key uncertainty.",
+      "body_zh": "本轮方案规模小于此前的基建刺激，但单位支出的效率更高。地方层面的执行仍是主要不确定性。"
+    },
+    {
+      "id": "macro_global_rates_divergence",
+      "date": "2026-11-08",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "global_equity",
+        "currency",
+        "rates"
+      ],
+      "tone": "neutral",
+      "sentiment": -0.05,
+      "title_en": "Rate paths diverge across major economies",
+      "title_zh": "主要经济体利率路径出现分化",
+      "summary_en": "Some central banks are cutting while others hold. Currency volatility has picked up, which adds tracking error to unhedged global equity exposure.",
+      "summary_zh": "部分央行开始降息，另一些则按兵不动。汇率波动上升，为未对冲的全球权益带来额外跟踪误差。",
+      "body_en": "Divergence is normal late in a cycle. For a CNY-based investor, the currency component can dominate short-term returns from global equity.",
+      "body_zh": "周期后段出现政策分化是正常的。对人民币投资者而言，短期全球权益回报可能主要由汇率成分驱动。"
+    },
+    {
+      "id": "macro_inflation_services",
+      "date": "2026-11-05",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "inflation",
+        "bonds",
+        "consumption"
+      ],
+      "tone": "negative",
+      "sentiment": -0.18,
+      "title_en": "Services inflation proves sticky in the latest print",
+      "title_zh": "最新数据显示服务通胀仍然黏性",
+      "summary_en": "Goods prices are flat but services inflation remains above comfort. This limits how fast policy rates can fall, a headwind for long-duration bonds.",
+      "summary_zh": "商品价格持平，但服务通胀仍高于舒适区间，限制了政策利率的下行速度，对长久期债券构成逆风。",
+      "body_en": "Wage growth is the main driver. Markets now price fewer cuts next year than they did a quarter ago.",
+      "body_zh": "工资增长是主要驱动。市场目前对明年的降息定价少于一个季度前。"
+    },
+    {
+      "id": "macro_credit_spreads",
+      "date": "2026-10-30",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "bonds",
+        "credit",
+        "risk"
+      ],
+      "tone": "negative",
+      "sentiment": -0.22,
+      "title_en": "Credit spreads widen modestly from tight levels",
+      "title_zh": "信用利差自低位小幅走阔",
+      "summary_en": "Investment-grade spreads remain tight in absolute terms but have widened for three weeks. Compensation for credit risk is thin, favouring government bonds.",
+      "summary_zh": "投资级利差绝对值仍偏窄，但已连续三周走阔。信用风险补偿不足，相对更利好国债。",
+      "body_en": "Issuance has been heavy and demand is seasonal. A modest widening is healthy rather than alarming.",
+      "body_zh": "发行量较大且需求存在季节性。小幅走阔是健康的，而非警报。"
+    },
+    {
+      "id": "macro_oil_supply",
+      "date": "2026-10-27",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "inflation",
+        "global_equity",
+        "energy"
+      ],
+      "tone": "neutral",
+      "sentiment": 0.02,
+      "title_en": "Oil supply rises, easing input-cost pressure",
+      "title_zh": "原油供应增加，缓解投入成本压力",
+      "summary_en": "Higher output from non-OPEC producers has pushed crude lower. Cheaper energy helps margins but signals softer global demand.",
+      "summary_zh": "非 OPEC 产油国增产推动油价走低。能源成本下降利好利润率，但也反映全球需求偏弱。",
+      "body_en": "The move is modest and within the recent range. Transport and chemical sectors are the clearest beneficiaries.",
+      "body_zh": "价格变动温和，仍在近期区间内。交运与化工板块是最直接的受益者。"
+    },
+    {
+      "id": "macro_household_deposits",
+      "date": "2026-10-23",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "cash",
+        "bonds",
+        "flows"
+      ],
+      "tone": "positive",
+      "sentiment": 0.16,
+      "title_en": "Household deposits rotate slowly toward wealth products",
+      "title_zh": "居民存款缓慢向理财产品迁移",
+      "summary_en": "Deposit growth is slowing as households seek slightly higher yields. The rotation is gradual and concentrated in short-duration bond funds.",
+      "summary_zh": "居民存款增速放缓，家庭寻求略高的收益率。迁移是渐进的，主要集中在短久期债基。",
+      "body_en": "Banks are responding with promotional certificates of deposit. The shift is a slow structural trend, not a sudden reallocation.",
+      "body_zh": "银行以促销型大额存单应对。这一变化是缓慢的结构性趋势，而非突然的资产重配。"
+    },
+    {
+      "id": "macro_regulation_disclosure",
+      "date": "2026-10-18",
+      "source": "Offline Macro Wire",
+      "tags": [
+        "regulation",
+        "global_equity",
+        "disclosure"
+      ],
+      "tone": "neutral",
+      "sentiment": 0.03,
+      "title_en": "Disclosure rules tighten for retail investment products",
+      "title_zh": "零售投资产品信息披露规则趋严",
+      "summary_en": "Regulators require clearer fee and risk disclosures. Higher compliance costs may favour larger asset managers and index products.",
+      "summary_zh": "监管要求更清晰披露费用与风险。合规成本上升可能更有利于大型资管机构与指数产品。",
+      "body_en": "The rules take effect next year. For end investors, the main benefit is comparability across products.",
+      "body_zh": "新规将于明年生效。对终端投资者而言，最大好处是产品之间更易比较。"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "num": 26,
+  "folder": "26_DispatchRL",
+  "app_name": "DispatchRL",
+  "app_id": "dispatch_rl",
+  "title_en": "RL Dispatch Simulator",
+  "title_zh": "强化学习资源调度模拟器",
+  "tagline_en": "Learns courier routes that survive sudden congestion.",
+  "tagline_zh": "在突发拥堵的动态环境中，用强化学习找到最优派件路径。",
+  "port": 47151,
+  "accent": "#047857",
+  "brand": "DR",
+  "domain": "community",
+  "default_view": "simulator",
+  "summary_en": "A grid-world dispatch lab. Q-Learning agents learn delivery routes, congestion can be injected live, and the dashboard compares the learned policy with A* baselines over episodes.",
+  "summary_zh": "网格世界派件实验室：Q-Learning 智能体学习配送路线，可实时注入拥堵，仪表盘按回合对比学习策略与 A* 基线。",
+  "features_en": [
+    "Grid map editor with obstacles",
+    "Q-Learning training controls",
+    "Live congestion injection",
+    "Policy vs A* comparison",
+    "Reward curve and success rate",
+    "Export Q-table"
+  ],
+  "features_zh": [
+    "带障碍的网格地图编辑",
+    "Q-Learning 训练控制",
+    "实时拥堵注入",
+    "策略与 A* 对比",
+    "奖励曲线与成功率",
+    "导出 Q 表"
+  ],
+  "ai_methods": [
+    "Q-Learning (reinforcement learning)",
+    "A* baseline",
+    "ε-greedy exploration",
+    "Markov decision process",
+    "Simulation"
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "trained_at": "2026-12-07T20:27:32Z",
+  "model": "2PL logistic IRT with EAP ability estimation",
+  "items": {
+    "py_01": {
+      "a": 0.949,
+      "b": -1.3074,
+      "difficulty": 1,
+      "topic": "python"
+    },
+    "py_02": {
+      "a": 1.3458,
+      "b": 0.3169,
+      "difficulty": 3,
+      "topic": "python"
+    },
+    "py_03": {
+      "a": 1.1678,
+      "b": 0.3361,
+      "difficulty": 3,
+      "topic": "python"
+    },
+    "py_04": {
+      "a": 1.4231,
+      "b": 0.9723,
+      "difficulty": 4,
+      "topic": "python"
+    },
+    "py_05": {
+      "a": 1.2897,
+      "b": -0.6101,
+      "difficulty": 2,
+      "topic": "python"
+    },
+    "py_06": {
+      "a": 1.4734,
+      "b": 0.9632,
+      "difficulty": 4,
+      "topic": "python"
+    },
+    "be_01": {
+      "a": 0.8855,
+      "b": -1.1943,
+      "difficulty": 1,
+      "topic": "backend"
+    },
+    "be_02": {
+      "a": 1.1384,
+      "b": -0.6885,
+      "difficulty": 2,
+      "topic": "backend"
+    },
+    "be_03": {
+      "a": 1.1136,
+      "b": 0.9467,
+      "difficulty": 4,
+      "topic": "backend"
+    },
+    "be_04": {
+      "a": 1.1727,
+      "b": 0.1683,
+      "difficulty": 3,
+      "topic": "backend"
+    },
+    "be_05": {
+      "a": 1.386,
+      "b": 0.5321,
+      "difficulty": 3,
+      "topic": "backend"
+    },
+    "be_06": {
+      "a": 1.0944,
+      "b": 0.3227,
+      "difficulty": 3,
+      "topic": "backend"
+    },
+    "db_01": {
+      "a": 0.9921,
+      "b": -1.0185,
+      "difficulty": 1,
+      "topic": "database"
+    },
+    "db_02": {
+      "a": 1.443,
+      "b": 0.2347,
+      "difficulty": 3,
+      "topic": "database"
+    },
+    "db_03": {
+      "a": 1.4053,
+      "b": 0.4136,
+      "difficulty": 3,
+      "topic": "database"
+    },
+    "db_04": {
+      "a": 1.1142,
+      "b": -0.2855,
+      "difficulty": 2,
+      "topic": "database"
+    },
+    "dv_01": {
+      "a": 1.134,
+      "b": 0.1541,
+      "difficulty": 3,
+      "topic": "devops"
+    },
+    "dv_02": {
+      "a": 1.0724,
+      "b": -0.321,
+      "difficulty": 2,
+      "topic": "devops"
+    },
+    "dv_03": {
+      "a": 1.1931,
+      "b": -0.3167,
+      "difficulty": 2,
+      "topic": "devops"
+    },
+    "cs_01": {
+      "a": 1.111,
+      "b": -0.6997,
+      "difficulty": 2,
+      "topic": "cs"
+    },
+    "cs_02": {
+      "a": 1.1484,
+      "b": -0.3877,
+      "difficulty": 2,
+      "topic": "cs"
+    },
+    "cs_03": {
+      "a": 1.1966,
+      "b": -1.2146,
+      "difficulty": 1,
+      "topic": "cs"
+    },
+    "cs_04": {
+      "a": 1.2301,
+      "b": 1.0913,
+      "difficulty": 4,
+      "topic": "cs"
+    },
+    "fe_01": {
+      "a": 0.9834,
+      "b": -0.532,
+      "difficulty": 2,
+      "topic": "frontend"
+    },
+    "fe_02": {
+      "a": 1.2844,
+      "b": 0.2338,
+      "difficulty": 3,
+      "topic": "frontend"
+    },
+    "fe_03": {
+      "a": 1.3197,
+      "b": 0.4453,
+      "difficulty": 3,
+      "topic": "frontend"
+    },
+    "fe_04": {
+      "a": 0.9596,
+      "b": -1.3349,
+      "difficulty": 1,
+      "topic": "frontend"
+    },
+    "fe_05": {
+      "a": 1.1997,
+      "b": -0.2029,
+      "difficulty": 2,
+      "topic": "frontend"
+    },
+    "fe_06": {
+      "a": 1.1946,
+      "b": 0.9347,
+      "difficulty": 4,
+      "topic": "frontend"
+    },
+    "ai_01": {
+      "a": 0.9267,
+      "b": -1.3435,
+      "difficulty": 1,
+      "topic": "data_ai"
+    },
+    "ai_02": {
+      "a": 1.142,
+      "b": -0.6204,
+      "difficulty": 2,
+      "topic": "data_ai"
+    },
+    "ai_03": {
+      "a": 1.3106,
+      "b": 0.1739,
+      "difficulty": 3,
+      "topic": "data_ai"
+    },
+    "ai_04": {
+      "a": 1.2813,
+      "b": 0.5394,
+      "difficulty": 3,
+      "topic": "data_ai"
+    },
+    "ai_05": {
+      "a": 1.3354,
+      "b": -0.1012,
+      "difficulty": 2,
+      "topic": "data_ai"
+    },
+    "ai_06": {
+      "a": 1.3022,
+      "b": -0.0783,
+      "difficulty": 2,
+      "topic": "data_ai"
+    },
+    "ai_07": {
+      "a": 1.3811,
+      "b": 1.0379,
+      "difficulty": 4,
+      "topic": "data_ai"
+    }
+  },
+  "grid": [
+    -3.0,
+    -2.9,
+    -2.8,
+    -2.7,
+    -2.6,
+    -2.5,
+    -2.4,
+    -2.3,
+    -2.2,
+    -2.1,
+    -2.0,
+    -1.9,
+    -1.8,
+    -1.7,
+    -1.6,
+    -1.5,
+    -1.4,
+    -1.3,
+    -1.2,
+    -1.1,
+    -1.0,
+    -0.9,
+    -0.8,
+    -0.7,
+    -0.6,
+    -0.5,
+    -0.4,
+    -0.3,
+    -0.2,
+    -0.1,
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.4,
+    1.5,
+    1.6,
+    1.7,
+    1.8,
+    1.9,
+    2.0,
+    2.1,
+    2.2,
+    2.3,
+    2.4,
+    2.5,
+    2.6,
+    2.7,
+    2.8,
+    2.9,
+    3.0
+  ],
+  "prior_sd": 1.0,
+  "metrics": {
+    "questions": 36,
+    "examinees_per_item": 500,
+    "a_mae": 0.0892,
+    "a_rmse": 0.1101,
+    "b_mae": 0.0787,
+    "b_rmse": 0.0927,
+    "simulated_examinees": 300,
+    "questions_per_examinee": 7,
+    "correlation": 0.8226,
+    "rmse": 0.5619,
+    "mae": 0.4425,
+    "grid_points": 61,
+    "prior_sd": 1.0
+  },
+  "corpus_documents": 10
+}

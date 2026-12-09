@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "note": "Seeded evaluation questions. expected_section refers to handbook.json section ids; expected_terms are used to check whether the extractive answer contains the key facts.",
+  "items": [
+    {
+      "id": "q01",
+      "question": "What is the difference between TCP and UDP?",
+      "question_zh": "TCP 和 UDP 有什么区别？",
+      "expected_section": "tcp_vs_udp",
+      "expected_terms": [
+        "connection-oriented",
+        "reliable",
+        "connectionless",
+        "checksum"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "question": "How does the TCP three-way handshake work?",
+      "question_zh": "TCP 三次握手是怎样进行的？",
+      "expected_section": "tcp_handshake",
+      "expected_terms": [
+        "SYN",
+        "ACK",
+        "initial sequence number"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "question": "What is the purpose of ARP?",
+      "question_zh": "ARP 的作用是什么？",
+      "expected_section": "arp",
+      "expected_terms": [
+        "IPv4 address",
+        "MAC address",
+        "broadcasts"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "question": "How does DNS resolve a domain name?",
+      "question_zh": "DNS 如何解析域名？",
+      "expected_section": "dns_resolution",
+      "expected_terms": [
+        "recursive resolver",
+        "root server",
+        "authoritative"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "q05",
+      "question": "What does the TTL in DNS control?",
+      "question_zh": "DNS 中的 TTL 控制什么？",
+      "expected_section": "dns_caching",
+      "expected_terms": [
+        "time to live",
+        "cache",
+        "expired"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "question": "How does DHCP assign an IP address?",
+      "question_zh": "DHCP 如何分配 IP 地址？",
+      "expected_section": "dhcp",
+      "expected_terms": [
+        "discover",
+        "offer",
+        "request",
+        "acknowledgment"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "question": "What is NAT and why is it used?",
+      "question_zh": "什么是 NAT，为什么需要它？",
+      "expected_section": "nat",
+      "expected_terms": [
+        "private",
+        "public IPv4",
+        "source port"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "q08",
+      "question": "What are the main IPv6 address types?",
+      "question_zh": "IPv6 的主要地址类型有哪些？",
+      "expected_section": "ipv6_addressing",
+      "expected_terms": [
+        "128 bits",
+        "global unicast",
+        "link-local",
+        "multicast"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "q09",
+      "question": "How does OSPF calculate the shortest path?",
+      "question_zh": "OSPF 如何计算最短路径？",
+      "expected_section": "ospf",
+      "expected_terms": [
+        "link-state",
+        "Dijkstra",
+        "cost",
+        "areas"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "q10",
+      "question": "What is longest prefix match in routing?",
+      "question_zh": "路由中的最长前缀匹配是什么？",
+      "expected_section": "routing_table",
+      "expected_terms": [
+        "routing table",
+        "most specific",
+        "default route"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "q11",
+      "question": "How does TCP congestion control work?",
+      "question_zh": "TCP 拥塞控制是如何工作的？",
+      "expected_section": "tcp_congestion",
+      "expected_terms": [
+        "slow start",
+        "congestion window",
+        "additive increase",
+        "multiplicative decrease"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "q12",
+      "question": "What are the main differences between HTTP/1.1 and HTTP/2?",
+      "question_zh": "HTTP/1.1 与 HTTP/2 的主要区别是什么？",
+      "expected_section": "http2",
+      "expected_terms": [
+        "binary framing",
+        "multiplexes",
+        "HPACK",
+        "head-of-line blocking"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "q13",
+      "question": "How does the TLS handshake establish a secure connection?",
+      "question_zh": "TLS 握手如何建立安全连接？",
+      "expected_section": "tls_handshake",
+      "expected_terms": [
+        "ClientHello",
+        "certificate",
+        "key exchange",
+        "Finished"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "q14",
+      "question": "What is the format of an Ethernet II frame?",
+      "question_zh": "以太网 II 帧的格式是什么？",
+      "expected_section": "ethernet_frame",
+      "expected_terms": [
+        "destination MAC",
+        "EtherType",
+        "frame check sequence"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "question": "What is a VLAN and how does 802.1Q tagging work?",
+      "question_zh": "什么是 VLAN，802.1Q 标签如何工作？",
+      "expected_section": "vlan",
+      "expected_terms": [
+        "broadcast domains",
+        "4-byte",
+        "12-bit VLAN identifier",
+        "trunk"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "q16",
+      "question": "How does TCP retransmit lost segments?",
+      "question_zh": "TCP 如何重传丢失的报文段？",
+      "expected_section": "tcp_reliability",
+      "expected_terms": [
+        "retransmission timeout",
+        "duplicate acknowledgments",
+        "fast retransmit",
+        "selective acknowledgment"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "q17",
+      "question": "What is the TCP sliding window used for?",
+      "question_zh": "TCP 滑动窗口有什么作用？",
+      "expected_section": "tcp_flow_control",
+      "expected_terms": [
+        "receive window",
+        "flow control",
+        "zero window",
+        "window scaling"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "q18",
+      "question": "What is HTTP/3 and how does QUIC avoid head-of-line blocking?",
+      "question_zh": "HTTP/3 是什么，QUIC 如何避免队头阻塞？",
+      "expected_section": "http3_quic",
+      "expected_terms": [
+        "UDP",
+        "independent",
+        "stream",
+        "TLS 1.3"
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "id": "q19",
+      "question": "What is ICMP used for?",
+      "question_zh": "ICMP 有什么用途？",
+      "expected_section": "icmp",
+      "expected_terms": [
+        "control and error",
+        "ping",
+        "traceroute",
+        "destination unreachable"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "q20",
+      "question": "What is BGP used for on the internet?",
+      "question_zh": "BGP 在互联网中有什么作用？",
+      "expected_section": "bgp",
+      "expected_terms": [
+        "path-vector",
+        "autonomous systems",
+        "AS path",
+        "policy"
+      ],
+      "difficulty": "medium"
+    }
+  ]
+}

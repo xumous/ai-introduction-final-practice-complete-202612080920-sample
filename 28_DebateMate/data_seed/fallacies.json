@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "note": "Fallacy catalogue. Patterns are case-insensitive regular expressions used by the offline rebuttal grader; they are heuristic signals, not authoritative judgements.",
+  "fallacies": [
+    {
+      "id": "strawman",
+      "name_en": "Straw man",
+      "name_zh": "稻草人谬误",
+      "description_en": "Replacing the opponent's claim with a weaker or more extreme version, then attacking that version.",
+      "description_zh": "把对手主张替换成更弱或更极端的版本，再攻击这个被替换的版本。",
+      "patterns": [
+        "so you want to (ban|destroy|eliminate)",
+        "opponents want to (ban|destroy|eliminate)",
+        "that means we should do nothing"
+      ],
+      "counter_en": "Restate the strongest version of the opposing claim before answering it.",
+      "counter_zh": "回应前先复述对方主张的最强版本。",
+      "severity": "high",
+      "example_en": "So you want to ban all technology and return to the stone age.",
+      "example_zh": "所以你是想禁止所有技术、回到石器时代。"
+    },
+    {
+      "id": "ad_hominem",
+      "name_en": "Ad hominem",
+      "name_zh": "人身攻击",
+      "description_en": "Attacking the person or their motives instead of the argument they made.",
+      "description_zh": "攻击发言者或其动机，而不是其论证本身。",
+      "patterns": [
+        "you are (too|just|only)",
+        "people like you",
+        "you clearly do not understand",
+        "what would you know"
+      ],
+      "counter_en": "Return to the claim and ask for evidence about the argument, not the speaker.",
+      "counter_zh": "回到主张本身，要求针对论证而非发言者提供证据。",
+      "severity": "high",
+      "example_en": "You clearly do not understand economics, so your point is irrelevant.",
+      "example_zh": "你显然不懂经济学，所以你的观点无关紧要。"
+    },
+    {
+      "id": "false_dilemma",
+      "name_en": "False dilemma",
+      "name_zh": "虚假两难",
+      "description_en": "Presenting only two options when intermediate or combined policies exist.",
+      "description_zh": "在存在中间方案或组合方案时，只呈现两个选项。",
+      "patterns": [
+        "either .* or .*",
+        "only two (choices|options)",
+        "if we do not .* then",
+        "there is no middle ground"
+      ],
+      "counter_en": "Name a third option or a graduated policy that captures the benefits of both sides.",
+      "counter_zh": "提出第三种方案或渐进政策，同时获取双方的部分收益。",
+      "severity": "medium",
+      "example_en": "Either we ban phones completely or we accept total distraction.",
+      "example_zh": "要么完全禁止手机，要么接受彻底分心。"
+    },
+    {
+      "id": "slippery_slope",
+      "name_en": "Slippery slope",
+      "name_zh": "滑坡谬误",
+      "description_en": "Claiming one step inevitably leads to an extreme outcome without showing the causal chain.",
+      "description_zh": "声称一步必然导致极端结果，却没有给出因果链。",
+      "patterns": [
+        "will inevitably lead to",
+        "always leads to",
+        "next thing you know",
+        "before long we will",
+        "opens the door to"
+      ],
+      "counter_en": "Ask for the mechanism and the evidence at each step of the chain.",
+      "counter_zh": "要求说明每一环的机制与证据。",
+      "severity": "medium",
+      "example_en": "Allowing one exception will inevitably lead to the collapse of the rule.",
+      "example_zh": "允许一个例外，必然导致规则崩溃。"
+    },
+    {
+      "id": "appeal_to_authority",
+      "name_en": "Appeal to authority",
+      "name_zh": "诉诸权威",
+      "description_en": "Treating an authority's opinion as proof without examining the evidence or expertise.",
+      "description_zh": "把权威意见当作证明，而不检查证据或专业相关性。",
+      "patterns": [
+        "experts say",
+        "scientists agree",
+        "everyone knows",
+        "studies prove",
+        "it is obvious that"
+      ],
+      "counter_en": "Ask which study, what it measured, and whether the authority is relevant to this claim.",
+      "counter_zh": "追问是哪项研究、测量了什么，以及该权威是否与主张相关。",
+      "severity": "medium",
+      "example_en": "Experts say remote work is better, so the debate is over.",
+      "example_zh": "专家说远程办公更好，所以辩论结束了。"
+    },
+    {
+      "id": "whataboutism",
+      "name_en": "Whataboutism",
+      "name_zh": "那又怎么说主义",
+      "description_en": "Deflecting criticism by raising a different problem instead of answering.",
+      "description_zh": "用另一个问题转移批评，而不是回答原问题。",
+      "patterns": [
+        "what about",
+        "but what about",
+        "you also",
+        "others do it too"
+      ],
+      "counter_en": "Acknowledge the other issue briefly and return to the original comparison.",
+      "counter_zh": "先简短承认另一个问题，再回到原比较。",
+      "severity": "low",
+      "example_en": "What about the harms of not using AI?",
+      "example_zh": "那不用 AI 的危害又怎么说？"
+    },
+    {
+      "id": "hasty_generalization",
+      "name_en": "Hasty generalization",
+      "name_zh": "草率概括",
+      "description_en": "Drawing a broad conclusion from a small or unrepresentative sample.",
+      "description_zh": "从很小或不具代表性的样本得出宽泛结论。",
+      "patterns": [
+        "all students",
+        "every school",
+        "no one",
+        "always",
+        "never",
+        "everyone wants"
+      ],
+      "counter_en": "Ask for the sample size, selection method and whether the pattern holds across contexts.",
+      "counter_zh": "追问样本量、选择方法，以及该模式是否跨情境成立。",
+      "severity": "medium",
+      "example_en": "All students are distracted by phones, so every school must ban them.",
+      "example_zh": "所有学生都会被手机分心，所以每所学校都必须禁止。"
+    },
+    {
+      "id": "appeal_to_emotion",
+      "name_en": "Appeal to emotion",
+      "name_zh": "诉诸情感",
+      "description_en": "Using fear, outrage or pity to replace evidence and reasoning.",
+      "description_zh": "用恐惧、愤怒或同情替代证据与推理。",
+      "patterns": [
+        "think of the children",
+        "how can you",
+        "it is heartbreaking",
+        "disgusting",
+        "terrifying"
+      ],
+      "counter_en": "Name the emotion and ask what evidence would change the conclusion.",
+      "counter_zh": "指出情绪诉求，并追问什么证据会改变结论。",
+      "severity": "medium",
+      "example_en": "Think of the children before you defend this policy.",
+      "example_zh": "在你为这项政策辩护之前，想想孩子们。"
+    },
+    {
+      "id": "cherry_picking",
+      "name_en": "Cherry picking",
+      "name_zh": "樱桃挑选",
+      "description_en": "Selecting only the evidence that supports a conclusion while ignoring contrary findings.",
+      "description_zh": "只挑选支持结论的证据，忽略相反发现。",
+      "patterns": [
+        "the only study",
+        "one study shows",
+        "ignore the fact",
+        "look only at",
+        "selective"
+      ],
+      "counter_en": "Ask for the full evidence base, including studies with null or opposite results.",
+      "counter_zh": "要求完整证据基础，包括零结果或相反结果的研究。",
+      "severity": "high",
+      "example_en": "One study shows gains, so ignore the reviews that find mixed effects.",
+      "example_zh": "一项研究显示收益，所以忽略发现混合效应的综述。"
+    },
+    {
+      "id": "moving_goalposts",
+      "name_en": "Moving the goalposts",
+      "name_zh": "移动球门",
+      "description_en": "Changing the standard of proof after the original standard has been met.",
+      "description_zh": "在原标准已被满足后改变证明标准。",
+      "patterns": [
+        "that is not enough",
+        "but have you proven",
+        "still not convinced",
+        "now show that"
+      ],
+      "counter_en": "Fix the burden of proof at the start and hold both sides to it.",
+      "counter_zh": "在开始时固定举证责任，并要求双方共同遵守。",
+      "severity": "medium",
+      "example_en": "You showed a gain, but now show it lasts forever.",
+      "example_zh": "你展示了收益，但现在还要证明它永远持续。"
+    }
+  ]
+}

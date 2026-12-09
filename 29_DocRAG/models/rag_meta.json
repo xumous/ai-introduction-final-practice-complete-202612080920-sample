@@ -1,0 +1,627 @@
+{
+  "app": "DocRAG",
+  "method": "BM25 + TF-IDF hybrid recall, LSA semantic re-ranking, extractive QA with citations",
+  "trained_at": "2026-12-07T22:00:12Z",
+  "config": {
+    "chunk_size": 420,
+    "chunk_overlap": 80,
+    "tfidf_weight": 0.45,
+    "bm25_weight": 0.55,
+    "hybrid_weight": 0.62,
+    "lsa_weight": 0.38,
+    "candidate_k": 12,
+    "evidence_k": 6,
+    "min_answer_score": 0.12,
+    "min_answer_coverage": 0.45,
+    "tfidf": {
+      "min_df": 1,
+      "max_features": 6000,
+      "norm": "l2"
+    },
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75
+    }
+  },
+  "stats": {
+    "documents": 1,
+    "sections": 47,
+    "chunks": 96,
+    "vocabulary": 2323,
+    "avg_tokens_per_chunk": 32.2,
+    "min_tokens": 12,
+    "max_tokens": 46,
+    "avg_chunks_per_section": 2.04,
+    "lsa_components": 32,
+    "chunk_size": 420,
+    "chunk_overlap": 80,
+    "lsa_explained": 0.6836
+  },
+  "metrics": {
+    "questions": 20,
+    "answered": 20,
+    "refused": 0,
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "answer_term_hit_rate": 0.7123,
+    "per_question": [
+      {
+        "id": "q01",
+        "question": "What is the difference between TCP and UDP?",
+        "expected_section": "tcp_vs_udp",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.919,
+        "coverage": 1.0,
+        "best_score": 0.9798,
+        "expected_terms": [
+          "connection-oriented",
+          "reliable",
+          "connectionless",
+          "checksum"
+        ],
+        "found_terms": [
+          "connection-oriented",
+          "reliable",
+          "connectionless",
+          "checksum"
+        ],
+        "answer_term_rate": 1.0,
+        "citations": 3,
+        "top_section": "tcp_vs_udp"
+      },
+      {
+        "id": "q02",
+        "question": "How does the TCP three-way handshake work?",
+        "expected_section": "tcp_handshake",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.94,
+        "coverage": 1.0,
+        "best_score": 0.9181,
+        "expected_terms": [
+          "syn",
+          "ack",
+          "initial sequence number"
+        ],
+        "found_terms": [
+          "syn",
+          "ack"
+        ],
+        "answer_term_rate": 0.6667,
+        "citations": 3,
+        "top_section": "tcp_handshake"
+      },
+      {
+        "id": "q03",
+        "question": "What is the purpose of ARP?",
+        "expected_section": "arp",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.94,
+        "coverage": 1.0,
+        "best_score": 0.9865,
+        "expected_terms": [
+          "ipv4 address",
+          "mac address",
+          "broadcasts"
+        ],
+        "found_terms": [
+          "ipv4 address",
+          "mac address"
+        ],
+        "answer_term_rate": 0.6667,
+        "citations": 3,
+        "top_section": "arp"
+      },
+      {
+        "id": "q04",
+        "question": "How does DNS resolve a domain name?",
+        "expected_section": "dns_resolution",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.846,
+        "coverage": 0.75,
+        "best_score": 0.941,
+        "expected_terms": [
+          "recursive resolver",
+          "root server",
+          "authoritative"
+        ],
+        "found_terms": [
+          "recursive resolver",
+          "root server",
+          "authoritative"
+        ],
+        "answer_term_rate": 1.0,
+        "citations": 3,
+        "top_section": "dns_resolution"
+      },
+      {
+        "id": "q05",
+        "question": "What does the TTL in DNS control?",
+        "expected_section": "dns_caching",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.78,
+        "coverage": 0.667,
+        "best_score": 0.915,
+        "expected_terms": [
+          "time to live",
+          "cache",
+          "expired"
+        ],
+        "found_terms": [
+          "time to live"
+        ],
+        "answer_term_rate": 0.3333,
+        "citations": 3,
+        "top_section": "dns_caching"
+      },
+      {
+        "id": "q06",
+        "question": "How does DHCP assign an IP address?",
+        "expected_section": "dhcp",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.782,
+        "coverage": 0.667,
+        "best_score": 0.8922,
+        "expected_terms": [
+          "discover",
+          "offer",
+          "request",
+          "acknowledgment"
+        ],
+        "found_terms": [
+          "discover",
+          "offer",
+          "request"
+        ],
+        "answer_term_rate": 0.75,
+        "citations": 3,
+        "top_section": "dhcp"
+      },
+      {
+        "id": "q07",
+        "question": "What is NAT and why is it used?",
+        "expected_section": "nat",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.934,
+        "coverage": 1.0,
+        "best_score": 0.9535,
+        "expected_terms": [
+          "private",
+          "public ipv4",
+          "source port"
+        ],
+        "found_terms": [],
+        "answer_term_rate": 0.0,
+        "citations": 3,
+        "top_section": "nat"
+      },
+      {
+        "id": "q08",
+        "question": "What are the main IPv6 address types?",
+        "expected_section": "ipv6_addressing",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.933,
+        "coverage": 1.0,
+        "best_score": 0.9348,
+        "expected_terms": [
+          "128 bits",
+          "global unicast",
+          "link-local",
+          "multicast"
+        ],
+        "found_terms": [
+          "128 bits",
+          "multicast"
+        ],
+        "answer_term_rate": 0.5,
+        "citations": 3,
+        "top_section": "ipv6_addressing"
+      },
+      {
+        "id": "q09",
+        "question": "How does OSPF calculate the shortest path?",
+        "expected_section": "ospf",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.89,
+        "coverage": 0.75,
+        "best_score": 0.9716,
+        "expected_terms": [
+          "link-state",
+          "dijkstra",
+          "cost",
+          "areas"
+        ],
+        "found_terms": [
+          "link-state",
+          "dijkstra",
+          "cost"
+        ],
+        "answer_term_rate": 0.75,
+        "citations": 3,
+        "top_section": "ospf"
+      },
+      {
+        "id": "q10",
+        "question": "What is longest prefix match in routing?",
+        "expected_section": "routing_table",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.917,
+        "coverage": 1.0,
+        "best_score": 0.9783,
+        "expected_terms": [
+          "routing table",
+          "most specific",
+          "default route"
+        ],
+        "found_terms": [
+          "routing table",
+          "default route"
+        ],
+        "answer_term_rate": 0.6667,
+        "citations": 3,
+        "top_section": "routing_table"
+      },
+      {
+        "id": "q11",
+        "question": "How does TCP congestion control work?",
+        "expected_section": "tcp_congestion",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.915,
+        "coverage": 1.0,
+        "best_score": 0.933,
+        "expected_terms": [
+          "slow start",
+          "congestion window",
+          "additive increase",
+          "multiplicative decrease"
+        ],
+        "found_terms": [
+          "slow start",
+          "congestion window",
+          "additive increase"
+        ],
+        "answer_term_rate": 0.75,
+        "citations": 3,
+        "top_section": "tcp_congestion"
+      },
+      {
+        "id": "q12",
+        "question": "What are the main differences between HTTP/1.1 and HTTP/2?",
+        "expected_section": "http2",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.9,
+        "coverage": 1.0,
+        "best_score": 0.6971,
+        "expected_terms": [
+          "binary framing",
+          "multiplexes",
+          "hpack",
+          "head-of-line blocking"
+        ],
+        "found_terms": [
+          "binary framing",
+          "multiplexes",
+          "hpack",
+          "head-of-line blocking"
+        ],
+        "answer_term_rate": 1.0,
+        "citations": 3,
+        "top_section": "http2"
+      },
+      {
+        "id": "q13",
+        "question": "How does the TLS handshake establish a secure connection?",
+        "expected_section": "tls_handshake",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.798,
+        "coverage": 0.6,
+        "best_score": 0.9232,
+        "expected_terms": [
+          "clienthello",
+          "certificate",
+          "key exchange",
+          "finished"
+        ],
+        "found_terms": [
+          "finished"
+        ],
+        "answer_term_rate": 0.25,
+        "citations": 2,
+        "top_section": "tls_handshake"
+      },
+      {
+        "id": "q14",
+        "question": "What is the format of an Ethernet II frame?",
+        "expected_section": "ethernet_frame",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.938,
+        "coverage": 1.0,
+        "best_score": 0.9851,
+        "expected_terms": [
+          "destination mac",
+          "ethertype",
+          "frame check sequence"
+        ],
+        "found_terms": [
+          "destination mac",
+          "ethertype",
+          "frame check sequence"
+        ],
+        "answer_term_rate": 1.0,
+        "citations": 3,
+        "top_section": "ethernet_frame"
+      },
+      {
+        "id": "q15",
+        "question": "What is a VLAN and how does 802.1Q tagging work?",
+        "expected_section": "vlan",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.94,
+        "coverage": 1.0,
+        "best_score": 0.9822,
+        "expected_terms": [
+          "broadcast domains",
+          "4-byte",
+          "12-bit vlan identifier",
+          "trunk"
+        ],
+        "found_terms": [
+          "broadcast domains",
+          "4-byte",
+          "12-bit vlan identifier",
+          "trunk"
+        ],
+        "answer_term_rate": 1.0,
+        "citations": 3,
+        "top_section": "vlan"
+      },
+      {
+        "id": "q16",
+        "question": "How does TCP retransmit lost segments?",
+        "expected_section": "tcp_reliability",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.897,
+        "coverage": 1.0,
+        "best_score": 0.9003,
+        "expected_terms": [
+          "retransmission timeout",
+          "duplicate acknowledgments",
+          "fast retransmit",
+          "selective acknowledgment"
+        ],
+        "found_terms": [
+          "duplicate acknowledgments",
+          "fast retransmit",
+          "selective acknowledgment"
+        ],
+        "answer_term_rate": 0.75,
+        "citations": 3,
+        "top_section": "tcp_reliability"
+      },
+      {
+        "id": "q17",
+        "question": "What is the TCP sliding window used for?",
+        "expected_section": "tcp_flow_control",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.923,
+        "coverage": 1.0,
+        "best_score": 0.9629,
+        "expected_terms": [
+          "receive window",
+          "flow control",
+          "zero window",
+          "window scaling"
+        ],
+        "found_terms": [
+          "zero window",
+          "window scaling"
+        ],
+        "answer_term_rate": 0.5,
+        "citations": 3,
+        "top_section": "tcp_flow_control"
+      },
+      {
+        "id": "q18",
+        "question": "What is HTTP/3 and how does QUIC avoid head-of-line blocking?",
+        "expected_section": "http3_quic",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.916,
+        "coverage": 0.8,
+        "best_score": 0.9889,
+        "expected_terms": [
+          "udp",
+          "independent",
+          "stream",
+          "tls 1.3"
+        ],
+        "found_terms": [
+          "udp",
+          "independent",
+          "stream"
+        ],
+        "answer_term_rate": 0.75,
+        "citations": 3,
+        "top_section": "http3_quic"
+      },
+      {
+        "id": "q19",
+        "question": "What is ICMP used for?",
+        "expected_section": "icmp",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.94,
+        "coverage": 1.0,
+        "best_score": 0.9706,
+        "expected_terms": [
+          "control and error",
+          "ping",
+          "traceroute",
+          "destination unreachable"
+        ],
+        "found_terms": [
+          "control and error",
+          "ping",
+          "traceroute"
+        ],
+        "answer_term_rate": 0.75,
+        "citations": 3,
+        "top_section": "icmp"
+      },
+      {
+        "id": "q20",
+        "question": "What is BGP used for on the internet?",
+        "expected_section": "bgp",
+        "recall_rank": 1,
+        "recall_at_1": true,
+        "recall_at_3": true,
+        "recall_at_5": true,
+        "refused": false,
+        "confidence": 0.94,
+        "coverage": 1.0,
+        "best_score": 0.9823,
+        "expected_terms": [
+          "path-vector",
+          "autonomous systems",
+          "as path",
+          "policy"
+        ],
+        "found_terms": [
+          "path-vector",
+          "autonomous systems",
+          "as path",
+          "policy"
+        ],
+        "answer_term_rate": 1.0,
+        "citations": 3,
+        "top_section": "bgp"
+      }
+    ]
+  },
+  "refusal": {
+    "probes": 6,
+    "refused": 6,
+    "refusal_accuracy": 1.0,
+    "items": [
+      {
+        "question": "How do I bake sourdough bread with rye flour?",
+        "refused": true,
+        "reason": "no_domain_terms",
+        "confidence": 0.05,
+        "best_score": 0.0
+      },
+      {
+        "question": "Who won the 2018 FIFA World Cup final?",
+        "refused": true,
+        "reason": "low_term_coverage",
+        "confidence": 0.34,
+        "best_score": 0.8587
+      },
+      {
+        "question": "What is the capital city of France?",
+        "refused": true,
+        "reason": "no_domain_terms",
+        "confidence": 0.05,
+        "best_score": 0.0
+      },
+      {
+        "question": "Explain how photosynthesis works in plant leaves.",
+        "refused": true,
+        "reason": "no_domain_terms",
+        "confidence": 0.05,
+        "best_score": 0.0
+      },
+      {
+        "question": "How do I treat a broken toe at home?",
+        "refused": true,
+        "reason": "no_domain_terms",
+        "confidence": 0.05,
+        "best_score": 0.0
+      },
+      {
+        "question": "What is the current price of a Tesla Model 3?",
+        "refused": true,
+        "reason": "low_term_coverage",
+        "confidence": 0.34,
+        "best_score": 0.8684
+      }
+    ]
+  },
+  "seed": 42,
+  "notes": "Recall@k and MRR are measured by whether the expected handbook section appears in the top-k retrieved chunks. Answer term hit rate is the fraction of seeded expected terms present in the extractive answer."
+}

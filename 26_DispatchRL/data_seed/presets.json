@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "defaults": {
+    "episodes": 400,
+    "alpha": 0.2,
+    "gamma": 0.95,
+    "epsilon": 0.3,
+    "epsilon_decay": 0.995,
+    "max_steps": 170,
+    "density": 0.05,
+    "rate": 0.7,
+    "eval_episodes": 30
+  },
+  "presets": [
+    {
+      "key": "quick",
+      "name": {
+        "en": "Quick check",
+        "zh": "快速检查"
+      },
+      "episodes": 250,
+      "alpha": 0.2,
+      "gamma": 0.95,
+      "epsilon": 0.3,
+      "epsilon_decay": 0.995,
+      "max_steps": 160,
+      "density": 0.04
+    },
+    {
+      "key": "balanced",
+      "name": {
+        "en": "Balanced",
+        "zh": "平衡训练"
+      },
+      "episodes": 400,
+      "alpha": 0.2,
+      "gamma": 0.95,
+      "epsilon": 0.32,
+      "epsilon_decay": 0.995,
+      "max_steps": 170,
+      "density": 0.05
+    },
+    {
+      "key": "deep",
+      "name": {
+        "en": "Deep training",
+        "zh": "深度训练"
+      },
+      "episodes": 700,
+      "alpha": 0.15,
+      "gamma": 0.96,
+      "epsilon": 0.4,
+      "epsilon_decay": 0.997,
+      "max_steps": 180,
+      "density": 0.05
+    },
+    {
+      "key": "stress",
+      "name": {
+        "en": "Congestion stress",
+        "zh": "拥堵压力"
+      },
+      "episodes": 500,
+      "alpha": 0.2,
+      "gamma": 0.95,
+      "epsilon": 0.35,
+      "epsilon_decay": 0.995,
+      "max_steps": 200,
+      "density": 0.07
+    }
+  ]
+}

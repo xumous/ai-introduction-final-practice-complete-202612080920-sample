@@ -1,0 +1,40 @@
+{
+  "num": 18,
+  "folder": "18_CropDoctor",
+  "app_name": "CropDoctor",
+  "app_id": "crop_doctor",
+  "title_en": "Crop Doctor",
+  "title_zh": "农业病虫害识别与防治",
+  "tagline_en": "Diagnoses leaf disease from a photo and recommends ecological treatment.",
+  "tagline_zh": "上传叶片病斑照片，识别病虫害并推荐环保生物防治方法。",
+  "port": 47135,
+  "accent": "#4D7C0F",
+  "brand": "CD",
+  "domain": "finance",
+  "default_view": "diagnose",
+  "summary_en": "A crop disease assistant. A trained CNN/ResNet classifies leaf images, a treatment knowledge base supplies organic options, and a multimodal panel combines image evidence with text symptoms.",
+  "summary_zh": "作物病害助手：训练好的 CNN/ResNet 分类叶片图像，防治知识库给出有机方案，多模态面板把图像证据与文字症状结合。",
+  "features_en": [
+    "Leaf photo upload and preview",
+    "CNN disease classification",
+    "Confidence and symptom evidence",
+    "Organic treatment plans",
+    "Severity and spread advice",
+    "Field history log"
+  ],
+  "features_zh": [
+    "叶片照片上传与预览",
+    "CNN 病害分类",
+    "置信度与症状证据",
+    "生物防治方案",
+    "严重度与扩散建议",
+    "田间历史记录"
+  ],
+  "ai_methods": [
+    "CNN",
+    "Residual Neural Network",
+    "Data augmentation",
+    "K-Means for symptom grouping",
+    "Knowledge-based recommendation"
+  ]
+}

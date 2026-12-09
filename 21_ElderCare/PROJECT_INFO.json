@@ -1,0 +1,40 @@
+{
+  "num": 21,
+  "folder": "21_ElderCare",
+  "app_name": "ElderCare",
+  "app_id": "elder_care",
+  "title_en": "ElderCare Companion",
+  "title_zh": "智慧社区养老陪伴机器人",
+  "tagline_en": "Reminds, chats, understands dialect-like commands, and calls for help.",
+  "tagline_zh": "提醒吃药、陪聊解闷、理解方言式指令，并在紧急时呼救。",
+  "port": 47141,
+  "accent": "#7C3AED",
+  "brand": "EC",
+  "domain": "community",
+  "default_view": "companion",
+  "summary_en": "A senior-friendly companion. Intent classification and fuzzy matching handle dialect-like phrasing, a scheduler manages medication reminders, and a rule engine escalates emergencies with a visible safety panel.",
+  "summary_zh": "适老化陪伴助手：意图分类与模糊匹配理解方言式表达，调度器管理用药提醒，规则引擎在紧急情况下升级处置并展示安全面板。",
+  "features_en": [
+    "Large-type accessible UI",
+    "Medication and appointment reminders",
+    "Dialect-tolerant intent matching",
+    "Emergency SOS workflow",
+    "Family contact panel",
+    "Daily chat and mood check"
+  ],
+  "features_zh": [
+    "大字号适老界面",
+    "用药与预约提醒",
+    "方言容错意图匹配",
+    "紧急呼救流程",
+    "家属联系人面板",
+    "每日陪聊与心情问候"
+  ],
+  "ai_methods": [
+    "Naive Bayes intent classification",
+    "Levenshtein fuzzy matching",
+    "Rule-based emergency detection",
+    "Q-Learning reminder policy",
+    "Dialogue templates"
+  ]
+}

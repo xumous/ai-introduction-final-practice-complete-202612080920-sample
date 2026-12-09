@@ -1,0 +1,489 @@
+{
+  "version": 1,
+  "note": "Keyword prior for multimodal fusion. English terms are matched case-insensitively as substrings; Chinese terms are matched directly. Weights are relative evidence strengths, aggregated per class and normalised into a prior distribution.",
+  "groups": [
+    {
+      "class": "rice_blast",
+      "label_en": "Spindle-shaped lesions",
+      "label_zh": "梭形病斑",
+      "weight": 1.4,
+      "terms_en": [
+        "spindle-shaped",
+        "spindle shaped",
+        "spindle",
+        "diamond-shaped",
+        "diamond shaped",
+        "eye-shaped",
+        "eye shaped",
+        "gray center",
+        "grey center",
+        "brown margin"
+      ],
+      "terms_zh": [
+        "梭形",
+        "纺锤形",
+        "菱形",
+        "眼状",
+        "灰白中心",
+        "灰白色中心",
+        "褐色边缘",
+        "褐色边"
+      ]
+    },
+    {
+      "class": "rice_blast",
+      "label_en": "Neck rot and white heads",
+      "label_zh": "穗颈瘟与白穗",
+      "weight": 1.3,
+      "terms_en": [
+        "neck rot",
+        "neck blast",
+        "white head",
+        "white panicle",
+        "empty panicle",
+        "panicle base"
+      ],
+      "terms_zh": [
+        "穗颈瘟",
+        "穗颈",
+        "白穗",
+        "空秕",
+        "穗基部",
+        "颈瘟"
+      ]
+    },
+    {
+      "class": "rice_blast",
+      "label_en": "Rice crop context",
+      "label_zh": "水稻作物语境",
+      "weight": 0.5,
+      "terms_en": [
+        "rice leaf",
+        "rice field",
+        "paddy",
+        "rice"
+      ],
+      "terms_zh": [
+        "水稻",
+        "稻田",
+        "稻叶",
+        "秧田"
+      ]
+    },
+    {
+      "class": "rice_bacterial_blight",
+      "label_en": "Water-soaked stripes",
+      "label_zh": "水渍状条斑",
+      "weight": 1.5,
+      "terms_en": [
+        "water-soaked stripe",
+        "water soaked stripe",
+        "yellow stripe",
+        "leaf margin stripe",
+        "wavy margin",
+        "bacterial ooze",
+        "milky ooze"
+      ],
+      "terms_zh": [
+        "水渍状条斑",
+        "黄色条斑",
+        "叶缘条斑",
+        "波浪状边缘",
+        "菌脓",
+        "乳白菌脓",
+        "蜜黄菌脓"
+      ]
+    },
+    {
+      "class": "rice_bacterial_blight",
+      "label_en": "Leaf drying from the tip",
+      "label_zh": "叶尖枯黄",
+      "weight": 1.1,
+      "terms_en": [
+        "straw-colored leaf",
+        "leaf dries from tip",
+        "dried leaf tip",
+        "field-wide drying"
+      ],
+      "terms_zh": [
+        "稻草色",
+        "叶尖枯黄",
+        "全田枯黄",
+        "从叶尖干枯"
+      ]
+    },
+    {
+      "class": "rice_bacterial_blight",
+      "label_en": "Rice crop context",
+      "label_zh": "水稻作物语境",
+      "weight": 0.5,
+      "terms_en": [
+        "rice leaf",
+        "rice field",
+        "paddy",
+        "rice"
+      ],
+      "terms_zh": [
+        "水稻",
+        "稻田",
+        "稻叶",
+        "秧田"
+      ]
+    },
+    {
+      "class": "wheat_rust",
+      "label_en": "Orange powdery pustules",
+      "label_zh": "橙黄粉状疱斑",
+      "weight": 1.5,
+      "terms_en": [
+        "orange pustule",
+        "orange pustules",
+        "rust pustule",
+        "powdery pustule",
+        "yellow-orange powder",
+        "orange powder",
+        "rusty spots",
+        "rust"
+      ],
+      "terms_zh": [
+        "橙黄疱斑",
+        "橙色疱斑",
+        "锈斑",
+        "锈色粉末",
+        "粉状疱斑",
+        "铁锈色",
+        "锈病"
+      ]
+    },
+    {
+      "class": "wheat_rust",
+      "label_en": "Spores rub off on fingers",
+      "label_zh": "孢子沾手",
+      "weight": 1.3,
+      "terms_en": [
+        "spores rub off",
+        "rubs off on fingers",
+        "dusty spores",
+        "orange dust"
+      ],
+      "terms_zh": [
+        "孢子沾手",
+        "手指染色",
+        "粉末沾手",
+        "橙色粉末"
+      ]
+    },
+    {
+      "class": "wheat_rust",
+      "label_en": "Wheat crop context",
+      "label_zh": "小麦作物语境",
+      "weight": 0.5,
+      "terms_en": [
+        "wheat leaf",
+        "wheat field",
+        "wheat"
+      ],
+      "terms_zh": [
+        "小麦",
+        "麦叶",
+        "麦田",
+        "麦类"
+      ]
+    },
+    {
+      "class": "corn_leaf_spot",
+      "label_en": "Long cigar-shaped lesions",
+      "label_zh": "长雪茄形病斑",
+      "weight": 1.5,
+      "terms_en": [
+        "cigar-shaped",
+        "cigar shaped",
+        "long elliptical lesion",
+        "long lesion",
+        "gray-green lesion",
+        "tan center",
+        "dark brown border",
+        "lesion parallel to veins"
+      ],
+      "terms_zh": [
+        "雪茄形",
+        "长椭圆形",
+        "长条病斑",
+        "灰绿病斑",
+        "黄褐中心",
+        "深褐边缘",
+        "沿叶脉延伸"
+      ]
+    },
+    {
+      "class": "corn_leaf_spot",
+      "label_en": "Lower leaves affected first",
+      "label_zh": "下部叶片先发病",
+      "weight": 0.9,
+      "terms_en": [
+        "lower leaves first",
+        "lower leaf",
+        "moves upward",
+        "coalesce"
+      ],
+      "terms_zh": [
+        "下部叶片先",
+        "下部叶片",
+        "向上蔓延",
+        "病斑连片"
+      ]
+    },
+    {
+      "class": "corn_leaf_spot",
+      "label_en": "Maize crop context",
+      "label_zh": "玉米作物语境",
+      "weight": 0.5,
+      "terms_en": [
+        "corn leaf",
+        "maize leaf",
+        "corn field",
+        "maize",
+        "corn"
+      ],
+      "terms_zh": [
+        "玉米",
+        "玉米叶",
+        "玉米田",
+        "苞谷"
+      ]
+    },
+    {
+      "class": "tomato_early_blight",
+      "label_en": "Concentric target rings",
+      "label_zh": "同心轮纹",
+      "weight": 1.6,
+      "terms_en": [
+        "concentric ring",
+        "concentric rings",
+        "target spot",
+        "target-like",
+        "target board",
+        "bullseye",
+        "bull's eye",
+        "ring pattern"
+      ],
+      "terms_zh": [
+        "同心轮纹",
+        "轮纹",
+        "靶心状",
+        "靶心",
+        "同心圆",
+        "轮纹斑"
+      ]
+    },
+    {
+      "class": "tomato_early_blight",
+      "label_en": "Yellow halo on older leaves",
+      "label_zh": "老叶黄晕",
+      "weight": 1.1,
+      "terms_en": [
+        "yellow halo",
+        "halo around spot",
+        "older lower leaves",
+        "lower leaves",
+        "defoliation",
+        "leaf drop"
+      ],
+      "terms_zh": [
+        "黄色晕圈",
+        "黄晕",
+        "老叶",
+        "下部老叶",
+        "大量落叶",
+        "叶片脱落"
+      ]
+    },
+    {
+      "class": "tomato_early_blight",
+      "label_en": "Tomato crop context",
+      "label_zh": "番茄作物语境",
+      "weight": 0.5,
+      "terms_en": [
+        "tomato leaf",
+        "tomato plant",
+        "tomato"
+      ],
+      "terms_zh": [
+        "番茄",
+        "西红柿",
+        "番茄叶"
+      ]
+    },
+    {
+      "class": "grape_downy_mildew",
+      "label_en": "Yellow oil spots",
+      "label_zh": "黄色油渍斑",
+      "weight": 1.5,
+      "terms_en": [
+        "oil spot",
+        "oil spots",
+        "yellow oil spot",
+        "pale yellow spot",
+        "angular yellow spot",
+        "yellow patch on upper surface"
+      ],
+      "terms_zh": [
+        "油渍斑",
+        "油渍状",
+        "黄色油斑",
+        "淡黄病斑",
+        "角状黄斑",
+        "叶正面黄斑"
+      ]
+    },
+    {
+      "class": "grape_downy_mildew",
+      "label_en": "White downy growth underneath",
+      "label_zh": "叶背白色霜霉",
+      "weight": 1.6,
+      "terms_en": [
+        "white downy",
+        "downy growth",
+        "cottony growth",
+        "white fuzz",
+        "white mold underneath",
+        "underside white",
+        "downy mildew"
+      ],
+      "terms_zh": [
+        "白色霜霉",
+        "霜状霉层",
+        "棉絮状",
+        "白色霉层",
+        "叶背白霉",
+        "叶背霜状",
+        "霜霉"
+      ]
+    },
+    {
+      "class": "grape_downy_mildew",
+      "label_en": "Grape crop context",
+      "label_zh": "葡萄作物语境",
+      "weight": 0.5,
+      "terms_en": [
+        "grape leaf",
+        "grapevine",
+        "vineyard",
+        "grape"
+      ],
+      "terms_zh": [
+        "葡萄",
+        "葡萄叶",
+        "葡萄园",
+        "藤蔓"
+      ]
+    },
+    {
+      "class": "potato_late_blight",
+      "label_en": "Water-soaked dark patches",
+      "label_zh": "水渍状暗色病斑",
+      "weight": 1.5,
+      "terms_en": [
+        "water-soaked patch",
+        "water soaked patch",
+        "dark water-soaked",
+        "black patch",
+        "dark green patch",
+        "irregular dark lesion",
+        "water-soaked lesion"
+      ],
+      "terms_zh": [
+        "水渍状暗斑",
+        "水渍状病斑",
+        "暗绿色病斑",
+        "黑色病斑",
+        "不规则暗斑",
+        "水浸状"
+      ]
+    },
+    {
+      "class": "potato_late_blight",
+      "label_en": "White mold and rapid collapse",
+      "label_zh": "白霉与快速枯死",
+      "weight": 1.2,
+      "terms_en": [
+        "white mold",
+        "white fuzzy mold",
+        "rapid collapse",
+        "canopy collapse",
+        "tuber rot",
+        "reddish-brown rot"
+      ],
+      "terms_zh": [
+        "白色霉层",
+        "白霉",
+        "迅速枯死",
+        "整株塌陷",
+        "块茎腐烂",
+        "红褐干腐"
+      ]
+    },
+    {
+      "class": "potato_late_blight",
+      "label_en": "Potato crop context",
+      "label_zh": "马铃薯作物语境",
+      "weight": 0.5,
+      "terms_en": [
+        "potato leaf",
+        "potato plant",
+        "potato field",
+        "potato"
+      ],
+      "terms_zh": [
+        "马铃薯",
+        "土豆",
+        "薯叶",
+        "薯田"
+      ]
+    },
+    {
+      "class": "healthy",
+      "label_en": "No lesions",
+      "label_zh": "无病斑",
+      "weight": 1.6,
+      "terms_en": [
+        "no spots",
+        "no lesions",
+        "no disease",
+        "without spots",
+        "clean leaf",
+        "spotless",
+        "healthy leaf"
+      ],
+      "terms_zh": [
+        "无病斑",
+        "没有病斑",
+        "无斑点",
+        "没有斑点",
+        "干净叶片",
+        "叶片健康",
+        "健康叶片"
+      ]
+    },
+    {
+      "class": "healthy",
+      "label_en": "Uniform green tissue",
+      "label_zh": "均匀绿色组织",
+      "weight": 1.2,
+      "terms_en": [
+        "uniform green",
+        "even green",
+        "normal vein",
+        "turgid leaf",
+        "intact margin"
+      ],
+      "terms_zh": [
+        "均匀绿色",
+        "颜色均匀",
+        "叶脉正常",
+        "叶片挺立",
+        "边缘完整"
+      ]
+    }
+  ]
+}

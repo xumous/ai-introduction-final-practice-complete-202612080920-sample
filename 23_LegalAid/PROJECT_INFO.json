@@ -1,0 +1,40 @@
+{
+  "num": 23,
+  "folder": "23_LegalAid",
+  "app_name": "LegalAid",
+  "app_id": "legal_aid",
+  "title_en": "Legal Aid Assistant",
+  "title_zh": "法律援助与咨询助手",
+  "tagline_en": "Cites the right statute and lays out the steps to defend your rights.",
+  "tagline_zh": "基于法律条文知识库，给出条文引用与可执行的维权步骤。",
+  "port": 47145,
+  "accent": "#1E3A8A",
+  "brand": "LA",
+  "domain": "community",
+  "default_view": "consult",
+  "summary_en": "A legal consultation assistant for labor and rental disputes. A statute knowledge graph is retrieved with TF-IDF/LSA, predicate rules determine applicability, and the system outputs a step-by-step action plan with exact citations.",
+  "summary_zh": "面向劳动纠纷与租房的咨询助手：TF-IDF/LSA 检索法条知识图谱，谓词规则判断适用性，输出带精确引用的维权步骤方案。",
+  "features_en": [
+    "Guided case intake",
+    "Statute retrieval with citations",
+    "Applicability reasoning",
+    "Step-by-step action plan",
+    "Evidence checklist",
+    "Disclaimer and escalation to human help"
+  ],
+  "features_zh": [
+    "引导式案情录入",
+    "带引用的法条检索",
+    "适用性推理",
+    "逐步行动方案",
+    "证据清单",
+    "免责声明与转人工提示"
+  ],
+  "ai_methods": [
+    "Knowledge Graph",
+    "TF-IDF + LSA retrieval",
+    "Predicate logic inference",
+    "TextRank summarization",
+    "Rule-based document drafting"
+  ]
+}

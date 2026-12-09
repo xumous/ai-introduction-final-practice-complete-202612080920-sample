@@ -1,0 +1,315 @@
+{
+  "fusion": {
+    "threshold": 55.0,
+    "precision": 0.907,
+    "recall": 1.0,
+    "f1": 0.9512,
+    "accuracy": 0.9947,
+    "confusion": [
+      [
+        716,
+        4
+      ],
+      [
+        0,
+        39
+      ]
+    ],
+    "support": 39,
+    "auc": 1.0,
+    "brier": 0.0191,
+    "validation_f1": 0.962
+  },
+  "adaboost": {
+    "threshold": 0.33,
+    "precision": 0.975,
+    "recall": 1.0,
+    "f1": 0.9873,
+    "accuracy": 0.9987,
+    "confusion": [
+      [
+        719,
+        1
+      ],
+      [
+        0,
+        39
+      ]
+    ],
+    "support": 39,
+    "auc": 1.0,
+    "validation_f1": 1.0
+  },
+  "lda": {
+    "threshold": 0.05,
+    "precision": 1.0,
+    "recall": 0.7692,
+    "f1": 0.8696,
+    "accuracy": 0.9881,
+    "confusion": [
+      [
+        720,
+        0
+      ],
+      [
+        9,
+        30
+      ]
+    ],
+    "support": 39,
+    "auc": 0.9998,
+    "validation_f1": 0.9459
+  },
+  "autoencoder": {
+    "threshold": 0.5,
+    "precision": 0.5571,
+    "recall": 1.0,
+    "f1": 0.7156,
+    "accuracy": 0.9592,
+    "confusion": [
+      [
+        689,
+        31
+      ],
+      [
+        0,
+        39
+      ]
+    ],
+    "support": 39,
+    "auc": 0.9984
+  },
+  "rules": {
+    "threshold": 0.32,
+    "precision": 1.0,
+    "recall": 0.6154,
+    "f1": 0.7619,
+    "accuracy": 0.9802,
+    "confusion": [
+      [
+        720,
+        0
+      ],
+      [
+        15,
+        24
+      ]
+    ],
+    "support": 39,
+    "auc": 0.8143,
+    "validation_f1": 0.8696
+  },
+  "kmeans": {
+    "clusters": 5,
+    "distance_quantiles": {
+      "p50": 3.9433,
+      "p90": 9.7265,
+      "p99": 41.0029
+    }
+  },
+  "operating_sweep": {
+    "30": {
+      "threshold": 30.0,
+      "precision": 0.0514,
+      "recall": 1.0,
+      "f1": 0.0977,
+      "accuracy": 0.0514,
+      "confusion": [
+        [
+          0,
+          720
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "support": 39
+    },
+    "35": {
+      "threshold": 35.0,
+      "precision": 0.113,
+      "recall": 1.0,
+      "f1": 0.2031,
+      "accuracy": 0.5968,
+      "confusion": [
+        [
+          414,
+          306
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "support": 39
+    },
+    "40": {
+      "threshold": 40.0,
+      "precision": 0.2806,
+      "recall": 1.0,
+      "f1": 0.4382,
+      "accuracy": 0.8682,
+      "confusion": [
+        [
+          620,
+          100
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "support": 39
+    },
+    "45": {
+      "threshold": 45.0,
+      "precision": 0.5493,
+      "recall": 1.0,
+      "f1": 0.7091,
+      "accuracy": 0.9578,
+      "confusion": [
+        [
+          688,
+          32
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "support": 39
+    },
+    "50": {
+      "threshold": 50.0,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571,
+      "accuracy": 0.9829,
+      "confusion": [
+        [
+          707,
+          13
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "support": 39
+    },
+    "55": {
+      "threshold": 55.0,
+      "precision": 0.907,
+      "recall": 1.0,
+      "f1": 0.9512,
+      "accuracy": 0.9947,
+      "confusion": [
+        [
+          716,
+          4
+        ],
+        [
+          0,
+          39
+        ]
+      ],
+      "support": 39
+    },
+    "60": {
+      "threshold": 60.0,
+      "precision": 1.0,
+      "recall": 0.9744,
+      "f1": 0.987,
+      "accuracy": 0.9987,
+      "confusion": [
+        [
+          720,
+          0
+        ],
+        [
+          1,
+          38
+        ]
+      ],
+      "support": 39
+    },
+    "65": {
+      "threshold": 65.0,
+      "precision": 1.0,
+      "recall": 0.7692,
+      "f1": 0.8696,
+      "accuracy": 0.9881,
+      "confusion": [
+        [
+          720,
+          0
+        ],
+        [
+          9,
+          30
+        ]
+      ],
+      "support": 39
+    },
+    "70": {
+      "threshold": 70.0,
+      "precision": 1.0,
+      "recall": 0.6923,
+      "f1": 0.8182,
+      "accuracy": 0.9842,
+      "confusion": [
+        [
+          720,
+          0
+        ],
+        [
+          12,
+          27
+        ]
+      ],
+      "support": 39
+    },
+    "75": {
+      "threshold": 75.0,
+      "precision": 1.0,
+      "recall": 0.641,
+      "f1": 0.7813,
+      "accuracy": 0.9816,
+      "confusion": [
+        [
+          720,
+          0
+        ],
+        [
+          14,
+          25
+        ]
+      ],
+      "support": 39
+    },
+    "80": {
+      "threshold": 80.0,
+      "precision": 1.0,
+      "recall": 0.5897,
+      "f1": 0.7419,
+      "accuracy": 0.9789,
+      "confusion": [
+        [
+          720,
+          0
+        ],
+        [
+          16,
+          23
+        ]
+      ],
+      "support": 39
+    }
+  },
+  "probability_distribution": {
+    "fraud_mean": 0.4462,
+    "normal_mean": 0.0321,
+    "p_star": 0.1
+  }
+}

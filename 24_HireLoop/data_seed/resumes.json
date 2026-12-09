@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "note": "Eight demo resumes: strong, moderate and weak profiles for the three junior roles. Text is intentionally messy like real applications so the parser has something to do.",
+  "resumes": [
+    {
+      "id": "res_alice",
+      "name_en": "Alice Chen",
+      "name_zh": "陈雨桐",
+      "role_id": "python_backend",
+      "strength": "strong",
+      "label_en": "Strong backend",
+      "label_zh": "后端强匹配",
+      "text": "ALICE CHEN\nBackend Developer · Shanghai · alice.chen@example.com\n\nSUMMARY\nBackend developer with 5 years of experience building Python services for e-commerce teams. I care about clear APIs, tests and boring reliable deployments.\n\nSKILLS\nPython, Flask, Django, REST API design, SQL, PostgreSQL, Redis, Docker, Linux, Git, pytest, SQLAlchemy, AWS (EC2, S3), CI/CD with GitHub Actions.\n\nEXPERIENCE\n2021 - 2025 · Senior Backend Developer, Nimbus Retail\n- Designed 20+ REST endpoints with Flask and SQLAlchemy serving 40k daily users.\n- Cut p95 latency from 900 ms to 220 ms by adding Redis caching and database indexes.\n- Wrote pytest suites that raised coverage from 41% to 78%.\n- Containerised services with Docker and shipped them through GitHub Actions.\n\n2019 - 2021 · Backend Developer, Little Fern Studio\n- Built an internal order tool with Django and PostgreSQL.\n- Migrated raw SQL reports to ORM queries and documented the data model.\n\nEDUCATION\nBachelor of Science in Computer Science, Tongji University, 2015 - 2019\n\nPROJECTS\n- Open-source Flask rate limiter (120 GitHub stars).\n- Internal workshop on API versioning and idempotent payments."
+    },
+    {
+      "id": "res_brian",
+      "name_en": "Brian Lee",
+      "name_zh": "李博文",
+      "role_id": "python_backend",
+      "strength": "weak",
+      "label_en": "Weak backend",
+      "label_zh": "后端弱匹配",
+      "text": "BRIAN LEE\nJunior web developer · Guangzhou\n\nOBJECTIVE\nLooking for my first backend role. I recently finished a 12-week web bootcamp and I am eager to learn.\n\nSKILLS\nHTML, CSS, a little JavaScript, basic Python, Excel. I have watched tutorials about Flask and SQL but have not used them in production.\n\nEXPERIENCE\n2023 - 2025 · Sales assistant, Greenline Trading\n- Maintained spreadsheets and weekly sales reports.\n- Built a small landing page for a friend's bakery with HTML and CSS.\n\nPROJECTS\n- Todo list tutorial app (Flask, SQLite) that follows a YouTube course.\n- Portfolio page deployed on a free static host.\n\nEDUCATION\nAssociate degree in Business Administration, 2021 - 2023\n\nNOTE\nI am willing to study evenings and weekends. I have no professional experience with Linux, Docker, testing or databases beyond the tutorial."
+    },
+    {
+      "id": "res_chloe",
+      "name_en": "Chloe Wang",
+      "name_zh": "王可欣",
+      "role_id": "frontend",
+      "strength": "strong",
+      "label_en": "Strong frontend",
+      "label_zh": "前端强匹配",
+      "text": "CHLOE WANG\nFrontend Engineer · Hangzhou · chloe.wang@example.com\n\nPROFILE\nFrontend engineer with 4 years of experience shipping Vue applications. I like design systems, accessibility and fast interfaces.\n\nSKILLS\nJavaScript, TypeScript, Vue 3, HTML5, CSS3, SCSS, responsive design, REST APIs, Git, Figma, Vite, Jest, WCAG accessibility, basic Node.js.\n\nEXPERIENCE\n2022 - 2025 · Frontend Engineer, Lantern Health\n- Built a patient portal in Vue 3 and TypeScript used by 25k people monthly.\n- Replaced a brittle layout with CSS grid and cut mobile layout bugs by half.\n- Added keyboard navigation, ARIA labels and colour-contrast fixes for WCAG AA.\n- Introduced Vitest and Jest tests for the component library.\n\n2021 - 2022 · Junior Frontend Developer, Pinecone Studio\n- Converted Figma designs into reusable Vue components and a small design system.\n- Wired dashboards to REST endpoints and handled loading, empty and error states.\n\nEDUCATION\nBachelor of Engineering in Software Engineering, Zhejiang University, 2017 - 2021\n\nPROJECTS\n- Accessibility checklist used by two product teams.\n- Personal blog built with Vite and Markdown."
+    },
+    {
+      "id": "res_diego",
+      "name_en": "Diego Ramos",
+      "name_zh": "迭戈·拉莫斯",
+      "role_id": "frontend",
+      "strength": "weak",
+      "label_en": "Weak frontend",
+      "label_zh": "前端弱匹配",
+      "text": "DIEGO RAMOS\nCareer switcher · Chengdu\n\nABOUT\nFormer logistics coordinator moving into web development. I completed online courses in HTML and CSS and built a few pages.\n\nSKILLS\nHTML, CSS, basic Python, Git basics, Photoshop. Currently learning JavaScript.\n\nEXPERIENCE\n2018 - 2025 · Logistics coordinator, RedBridge Freight\n- Coordinated shipments and built Excel reports for the operations team.\n\nPROJECTS\n- Static restaurant menu page with HTML and CSS.\n- Copied three landing pages from screenshots to practise layout.\n\nEDUCATION\nHigh school diploma, 2012\n\nGOALS\nI want a junior frontend role where I can learn JavaScript and Vue on the job. I have not worked with APIs, testing, accessibility or build tools yet."
+    },
+    {
+      "id": "res_emma",
+      "name_en": "Emma Zhang",
+      "name_zh": "张艾玛",
+      "role_id": "data_ai",
+      "strength": "strong",
+      "label_en": "Strong data/AI",
+      "label_zh": "数据/AI 强匹配",
+      "text": "EMMA ZHANG\nData Scientist · Beijing · emma.zhang@example.com\n\nSUMMARY\nData scientist with 3 years of experience turning messy product data into models and decisions. Master's degree in statistics.\n\nSKILLS\nPython, Pandas, NumPy, SQL, scikit-learn, PyTorch, statistics, A/B testing, data visualization with Matplotlib and Seaborn, NLP, Git, Docker.\n\nEXPERIENCE\n2022 - 2025 · Data Scientist, Kite Commerce\n- Built a churn model with scikit-learn (ROC AUC 0.81) and explained precision and recall trade-offs to the CRM team.\n- Ran weekly A/B tests and wrote SQL pipelines in PostgreSQL for the growth team.\n- Prototyped a text classifier with PyTorch and spaCy for support tickets, improving routing accuracy by 12%.\n- Created dashboards in Matplotlib and Seaborn for weekly model monitoring.\n\n2021 - 2022 · Data Analyst Intern, Blue Harbor\n- Cleaned survey data in Pandas and documented missing-value decisions.\n\nEDUCATION\nMaster of Science in Statistics, Peking University, 2019 - 2021\nBachelor of Science in Mathematics, 2015 - 2019\n\nPROJECTS\n- Open notebook on detecting data leakage in cross-validation.\n- Kaggle competition: top 8% in a tabular classification task."
+    },
+    {
+      "id": "res_farid",
+      "name_en": "Farid Noor",
+      "name_zh": "法里德·努尔",
+      "role_id": "data_ai",
+      "strength": "weak",
+      "label_en": "Weak data/AI",
+      "label_zh": "数据/AI 弱匹配",
+      "text": "FARID NOOR\nReporting analyst · Kuala Lumpur\n\nPROFILE\nReporting analyst with one year of experience in Excel reporting. Interested in moving into data science.\n\nSKILLS\nExcel, spreadsheets, basic Python, some SQL SELECT queries, PowerPoint. No experience with machine learning libraries yet.\n\nEXPERIENCE\n2024 - 2025 · Reporting Analyst, Sunrise Logistics\n- Produced weekly Excel reports for the operations team.\n- Wrote simple SQL queries to export order counts.\n\nPROJECTS\n- Analysed a public CSV dataset in a Python tutorial and plotted a bar chart.\n- Completed an introductory statistics course online.\n\nEDUCATION\nBachelor of Business, 2019 - 2022\n\nGOALS\nI would like to learn Pandas, scikit-learn and model evaluation. I have not trained a model or worked with NumPy, statistics beyond the basics, or visualization libraries."
+    },
+    {
+      "id": "res_grace",
+      "name_en": "Grace Kim",
+      "name_zh": "金恩智",
+      "role_id": "python_backend",
+      "strength": "moderate",
+      "label_en": "Moderate full-stack",
+      "label_zh": "全栈中等匹配",
+      "text": "GRACE KIM\nFull-stack Developer · Shenzhen\n\nSUMMARY\nFull-stack developer with 3 years of experience in small startups. Comfortable moving between a Flask endpoint and a Vue screen.\n\nSKILLS\nPython, Flask, REST APIs, SQL, MySQL, JavaScript, Vue, HTML, CSS, Git, Docker, pytest basics, Linux.\n\nEXPERIENCE\n2022 - 2025 · Full-stack Developer, Moss Labs\n- Built CRUD APIs with Flask and MySQL for an internal CRM.\n- Implemented Vue screens and handled loading and error states.\n- Wrote a few pytest tests for critical endpoints.\n- Packaged the app with Docker for staging.\n\n2021 - 2022 · Junior Developer, Pixel Garden\n- Fixed bugs in a Django admin and wrote SQL reports.\n\nEDUCATION\nBachelor of Computer Science, Shenzhen University, 2017 - 2021\n\nPROJECTS\n- Small inventory app (Flask + Vue + MySQL) used by two shops.\n- Learning PostgreSQL and Redis caching in my spare time."
+    },
+    {
+      "id": "res_liwei",
+      "name_en": "Li Wei",
+      "name_zh": "李伟",
+      "role_id": "python_backend",
+      "strength": "strong",
+      "label_en": "Strong backend (Chinese resume)",
+      "label_zh": "后端强匹配（中文简历）",
+      "text": "李伟\n后端开发工程师 · 北京 · liwei@example.com\n\n个人简介\n6 年 Python 后端开发经验，主要在电商与物流系统工作，重视接口设计、测试与稳定交付。\n\n技能\nPython、Flask、Django、REST 接口、SQL、MySQL、PostgreSQL、Redis 缓存、Docker、Linux、Git、pytest、SQLAlchemy、CI/CD。\n\n工作经历\n2019 - 2025 · 高级后端工程师，云帆科技\n- 使用 Flask 与 SQLAlchemy 设计 30 多个 REST 接口，服务日均 8 万请求。\n- 通过 Redis 缓存与数据库索引把平均响应时间从 700ms 降到 180ms。\n- 编写 pytest 单元测试，覆盖率从 45% 提升到 80%。\n- 使用 Docker 与 GitHub Actions 完成持续集成与部署。\n\n2017 - 2019 · 后端工程师，青禾网络\n- 使用 Django 与 MySQL 开发内部订单系统。\n- 负责数据库表结构设计与慢查询优化。\n\n教育背景\n计算机科学与技术 本科，北京邮电大学，2013 - 2017\n\n项目\n- 开源 Flask 限流中间件，GitHub 200 星。\n- 团队内分享 REST 接口版本管理与幂等设计。"
+    }
+  ]
+}

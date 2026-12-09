@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "note_en": "Demo cases used by the UI and by the retrieval evaluation in ml/train_legal.py.",
+    "note_zh": "供界面一键演示、并用于训练脚本检索评估的示例案情。"
+  },
+  "cases": [
+    {
+      "key": "labor_double_wage",
+      "label": {
+        "en": "No written contract for 11 months",
+        "zh": "入职近一年仍未签书面合同"
+      },
+      "dispute_type": "labor",
+      "issue": "labor_contract",
+      "facts": [
+        "no_written_contract",
+        "worked_over_1m",
+        "worked_over_1y"
+      ],
+      "evidence": [
+        "payslip",
+        "work_chat",
+        "attendance",
+        "bank_statement"
+      ],
+      "description_zh": "我于2026年1月10日入职一家餐饮公司做店长，月工资9000元，公司一直没和我签书面劳动合同，也没有给我合同文本。工资通过老板个人账户转账，有考勤表和工作群聊天。我想主张未签合同的二倍工资差额。",
+      "description_en": "I started work as a store manager on 10 January 2026 with a monthly wage of 9,000 yuan. The company never gave me a written labor contract. Wages were transferred from the owner's personal account, and I have attendance sheets and work-group chats. I want to claim double wages for the unsigned period.",
+      "dates": {
+        "start_date": "2026-01-10",
+        "end_date": "",
+        "incident_date": "2026-11-30"
+      },
+      "amounts": {
+        "claim_amount": 90000,
+        "monthly_wage": 9000
+      },
+      "expected_ids": [
+        "lcl_10",
+        "lcl_82",
+        "ldc_27",
+        "ldc_6"
+      ]
+    },
+    {
+      "key": "labor_unlawful_dismissal",
+      "label": {
+        "en": "Dismissed without notice",
+        "zh": "突然被辞退且无补偿"
+      },
+      "dispute_type": "labor",
+      "issue": "labor_termination",
+      "facts": [
+        "unlawful_termination",
+        "termination_no_notice",
+        "severance_unpaid",
+        "no_termination_certificate"
+      ],
+      "evidence": [
+        "termination_notice",
+        "work_chat",
+        "payslip",
+        "social_insurance"
+      ],
+      "description_zh": "我在公司工作三年八个月，2026年11月20日老板在微信上说“明天不用来了”，没有提前三十天通知，也没有给任何补偿，还没有出具离职证明。月工资12000元，社保正常缴纳。",
+      "description_en": "I worked for the company for three years and eight months. On 20 November 2026 the owner said on WeChat that I should not come in the next day. There was no 30-day notice, no compensation, and no termination certificate. My monthly wage was 12,000 yuan and social insurance was paid.",
+      "dates": {
+        "start_date": "2023-03-20",
+        "end_date": "2026-11-20",
+        "incident_date": "2026-11-20"
+      },
+      "amounts": {
+        "claim_amount": 96000,
+        "monthly_wage": 12000
+      },
+      "expected_ids": [
+        "lcl_40",
+        "lcl_47",
+        "lcl_48",
+        "lcl_87",
+        "ldc_27"
+      ]
+    },
+    {
+      "key": "labor_overtime",
+      "label": {
+        "en": "Unpaid overtime for a year",
+        "zh": "长期加班没有加班费"
+      },
+      "dispute_type": "labor",
+      "issue": "labor_overtime",
+      "facts": [
+        "unpaid_overtime",
+        "unpaid_wages"
+      ],
+      "evidence": [
+        "attendance",
+        "work_chat",
+        "payslip"
+      ],
+      "description_zh": "我在物流仓库上班，每天工作十小时，每周休一天，公司从不支付加班费。2025年6月入职，月工资6500元。打卡记录在公司的考勤系统里，工作群经常通知周末加班。",
+      "description_en": "I work in a logistics warehouse ten hours a day with one rest day per week, and the company never pays overtime. I started in June 2025 with a monthly wage of 6,500 yuan. Clock-in records are in the company system, and the work group often announces weekend overtime.",
+      "dates": {
+        "start_date": "2025-06-01",
+        "end_date": "",
+        "incident_date": "2026-11-25"
+      },
+      "amounts": {
+        "claim_amount": 48000,
+        "monthly_wage": 6500
+      },
+      "expected_ids": [
+        "lcl_31",
+        "lab_36",
+        "lab_44",
+        "lcl_85",
+        "ldc_6"
+      ]
+    },
+    {
+      "key": "rental_deposit",
+      "label": {
+        "en": "Deposit withheld after move-out",
+        "zh": "退租后押金被扣"
+      },
+      "dispute_type": "rental",
+      "issue": "rental_deposit",
+      "facts": [
+        "deposit_paid",
+        "deposit_not_returned",
+        "lease_expired",
+        "damage_dispute"
+      ],
+      "evidence": [
+        "lease_contract",
+        "deposit_receipt",
+        "payment_record",
+        "handover_list",
+        "photos",
+        "chat_records"
+      ],
+      "description_zh": "我租了一套一居室，2025年12月1日入住，2026年11月30日到期搬走。押金6000元，退租时房东说墙面有污渍要扣3000元，但没有提供维修发票，也没有给我扣款明细。交接时双方签了交接清单并拍了照片。",
+      "description_en": "I rented a one-bedroom flat from 1 December 2025 and moved out on 30 November 2026 when the lease ended. The deposit was 6,000 yuan. The landlord says stains on the wall justify deducting 3,000 yuan but gave no repair invoice or itemised statement. We signed a handover list and took photos.",
+      "dates": {
+        "start_date": "2025-12-01",
+        "end_date": "2026-11-30",
+        "incident_date": "2026-11-30"
+      },
+      "amounts": {
+        "claim_amount": 6000,
+        "deposit_amount": 6000,
+        "rent_amount": 3000
+      },
+      "expected_ids": [
+        "civ_733",
+        "civ_577",
+        "civ_509",
+        "civ_188"
+      ]
+    },
+    {
+      "key": "rental_repair",
+      "label": {
+        "en": "Landlord refuses to repair",
+        "zh": "水管漏水房东拒修"
+      },
+      "dispute_type": "rental",
+      "issue": "rental_repair",
+      "facts": [
+        "repair_needed",
+        "landlord_refuses_repair"
+      ],
+      "evidence": [
+        "lease_contract",
+        "repair_request",
+        "repair_invoice",
+        "photos",
+        "chat_records"
+      ],
+      "description_zh": "租住的房子卫生间水管漏水，已经泡坏地板。我多次微信报修，房东一直拖延，说让我自己处理。我只好找师傅维修，花了2800元并开了发票。期间卫生间无法使用，我希望房东承担维修费并减租。",
+      "description_en": "The bathroom pipe in my rented flat leaked and damaged the floor. I asked the landlord to repair it several times on WeChat, but he delayed and told me to handle it myself. I paid a repairer 2,800 yuan and kept the invoice. The bathroom was unusable for a period, so I want the landlord to bear the cost and reduce the rent.",
+      "dates": {
+        "start_date": "2026-03-01",
+        "end_date": "",
+        "incident_date": "2026-11-10"
+      },
+      "amounts": {
+        "claim_amount": 2800,
+        "rent_amount": 3500
+      },
+      "expected_ids": [
+        "civ_712",
+        "civ_713",
+        "civ_708",
+        "civ_577"
+      ]
+    },
+    {
+      "key": "rental_safety_sale",
+      "label": {
+        "en": "Unsafe flat and sold during the lease",
+        "zh": "甲醛超标且租期内房屋被卖"
+      },
+      "dispute_type": "rental",
+      "issue": "rental_safety",
+      "facts": [
+        "house_unsafe",
+        "ownership_change",
+        "house_sold",
+        "deposit_paid"
+      ],
+      "evidence": [
+        "lease_contract",
+        "photos",
+        "property_cert",
+        "chat_records",
+        "medical_record"
+      ],
+      "description_zh": "我2026年8月租了一套新装修的房子，入住后一直头晕、咳嗽，检测显示甲醛超标。房东不同意解除合同。10月我又得知房子已经卖给他人，新业主要求我一个月内搬走。押金8000元。",
+      "description_en": "I rented a newly renovated flat in August 2026 and suffered dizziness and coughing. A test showed formaldehyde above the limit. The landlord refused to terminate. In October I learned the flat had been sold, and the new owner demanded that I move out within a month. The deposit was 8,000 yuan.",
+      "dates": {
+        "start_date": "2026-08-01",
+        "end_date": "",
+        "incident_date": "2026-10-20"
+      },
+      "amounts": {
+        "claim_amount": 8000,
+        "deposit_amount": 8000,
+        "rent_amount": 4000
+      },
+      "expected_ids": [
+        "civ_731",
+        "civ_724",
+        "civ_725",
+        "civ_566"
+      ]
+    }
+  ]
+}

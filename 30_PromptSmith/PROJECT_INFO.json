@@ -1,0 +1,40 @@
+{
+  "num": 30,
+  "folder": "30_PromptSmith",
+  "app_name": "PromptSmith",
+  "app_id": "prompt_smith",
+  "title_en": "Prompt Engineer",
+  "title_zh": "提示词工程优化师",
+  "tagline_en": "Asks the right clarifying questions, then turns a vague ask into a strong prompt.",
+  "tagline_zh": "通过多轮反问澄清需求，把模糊指令打磨成高质量提示词并执行。",
+  "port": 47159,
+  "accent": "#6D28D9",
+  "brand": "PS",
+  "domain": "community",
+  "default_view": "optimizer",
+  "summary_en": "A prompt-engineering coach. A clarification decision tree asks targeted questions, a regression model scores prompt quality across clarity/specificity/constraints, and a template engine assembles the final prompt and runs it offline.",
+  "summary_zh": "提示词教练：澄清决策树提出针对性问题，回归模型从清晰度/具体性/约束三维评分，模板引擎组装最终提示词并在离线模型上执行。",
+  "features_en": [
+    "Vague-request intake",
+    "Adaptive clarification questions",
+    "Prompt quality scoring",
+    "Template library by task type",
+    "Before/after comparison",
+    "Offline execution preview"
+  ],
+  "features_zh": [
+    "模糊需求录入",
+    "自适应澄清问题",
+    "提示词质量评分",
+    "按任务类型的模板库",
+    "前后对比",
+    "离线执行预览"
+  ],
+  "ai_methods": [
+    "Decision Tree clarification",
+    "Ridge Regression quality scoring",
+    "Template-based NLG",
+    "TF-IDF retrieval of patterns",
+    "Local n-gram execution"
+  ]
+}

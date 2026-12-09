@@ -1,0 +1,208 @@
+{
+  "name": "debate argument strength model",
+  "features": [
+    "evidence_count",
+    "source_diversity",
+    "specificity",
+    "relevance",
+    "clarity",
+    "impact",
+    "fallacy_count",
+    "quantification",
+    "word_count_norm",
+    "attack_degree",
+    "type_fact",
+    "type_value",
+    "type_policy"
+  ],
+  "ridge": {
+    "alpha": 0.5,
+    "coef": [
+      0.245594,
+      0.098201,
+      0.189447,
+      0.164838,
+      0.092108,
+      0.131372,
+      -0.228365,
+      0.025505,
+      1.3e-05,
+      -0.001209,
+      0.001111,
+      -0.001644,
+      0.000534
+    ],
+    "intercept": 0.033845
+  },
+  "logistic": {
+    "W": [
+      [
+        -2.007036,
+        1.998618
+      ],
+      [
+        -1.186271,
+        1.18036
+      ],
+      [
+        -1.094405,
+        1.103951
+      ],
+      [
+        -0.494288,
+        0.484963
+      ],
+      [
+        0.185519,
+        -0.185919
+      ],
+      [
+        -0.708105,
+        0.713271
+      ],
+      [
+        1.159866,
+        -1.163446
+      ],
+      [
+        0.035146,
+        -0.02805
+      ],
+      [
+        1.569157,
+        -1.570888
+      ],
+      [
+        0.435305,
+        -0.417498
+      ],
+      [
+        0.087926,
+        -0.103779
+      ],
+      [
+        1.035898,
+        -1.031146
+      ],
+      [
+        0.589164,
+        -0.570171
+      ]
+    ],
+    "b": [
+      1.955344,
+      -1.955344
+    ],
+    "classes": [
+      0,
+      1
+    ]
+  },
+  "scoring": {
+    "label_weights": {
+      "evidence": 0.26,
+      "source": 0.08,
+      "specificity": 0.2,
+      "relevance": 0.18,
+      "clarity": 0.1,
+      "impact": 0.14,
+      "fallacy": -0.24,
+      "quantification": 0.04
+    },
+    "strong_threshold": 0.765,
+    "strength_range": [
+      0.05,
+      0.98
+    ]
+  },
+  "game_eval": {
+    "evidence_weight": 0.34,
+    "specificity_weight": 0.2,
+    "relevance_weight": 0.2,
+    "impact_weight": 0.16,
+    "fallacy_penalty": 0.3,
+    "depth_decay": 0.06,
+    "initiative_bonus": 0.04
+  },
+  "metrics": {
+    "samples": 1200,
+    "train": 960,
+    "test": 240,
+    "ridge_r2": 0.9988,
+    "ridge_rmse": 0.0025,
+    "ridge_train_rmse": 0.0024,
+    "logistic_accuracy": 0.8042,
+    "logistic_f1": 0.7374,
+    "confusion_matrix": [
+      [
+        127,
+        21
+      ],
+      [
+        26,
+        66
+      ]
+    ],
+    "positive_rate": 0.3833,
+    "mean_positive_proba": 0.3878
+  },
+  "argument_strengths": {
+    "A01": 0.9038,
+    "A02": 0.7954,
+    "A03": 0.7375,
+    "A04": 0.7757,
+    "A05": 0.7687,
+    "A06": 0.7101,
+    "B01": 0.8974,
+    "B02": 0.7676,
+    "B03": 0.7802,
+    "B04": 0.6183,
+    "B05": 0.6882,
+    "B06": 0.6426,
+    "A07": 0.7969,
+    "A08": 0.7722,
+    "A09": 0.745,
+    "A10": 0.761,
+    "A11": 0.6174,
+    "A12": 0.6481,
+    "B07": 0.7505,
+    "B08": 0.7801,
+    "B09": 0.7331,
+    "B10": 0.7481,
+    "B11": 0.5898,
+    "B12": 0.6873,
+    "A13": 0.7904,
+    "A14": 0.7794,
+    "A15": 0.7425,
+    "A16": 0.7479,
+    "A17": 0.7352,
+    "A18": 0.7279,
+    "B13": 0.9013,
+    "B14": 0.7675,
+    "B15": 0.7526,
+    "B16": 0.7516,
+    "B17": 0.7317,
+    "B18": 0.7348,
+    "A19": 0.7782,
+    "A20": 0.7457,
+    "A21": 0.7741,
+    "A22": 0.793,
+    "A23": 0.506,
+    "A24": 0.7588,
+    "B19": 0.7802,
+    "B20": 0.7744,
+    "B21": 0.7751,
+    "B22": 0.6176,
+    "B23": 0.7235,
+    "B24": 0.7576
+  },
+  "tfidf": {
+    "vocabulary": 900,
+    "dimensions": 900,
+    "documents": 59,
+    "lsa_components": 8,
+    "explained_variance": 15.7895
+  },
+  "trained_at": "2026-12-07T21:01:05Z",
+  "note": "Labels come from a transparent rubric in label_strength(); jittered copies are synthetic, so metrics measure rubric recovery, not human debate outcomes."
+}

@@ -1,0 +1,40 @@
+{
+  "num": 22,
+  "folder": "22_SmartHome",
+  "app_name": "SmartHome",
+  "app_id": "smart_home",
+  "title_en": "Smart Home Brain",
+  "title_zh": "智能家居中央控制大脑",
+  "tagline_en": "Turns “I want to watch a movie” into the right lights, AC, and curtains.",
+  "tagline_zh": "把“我要看电影了”“我有点冷”解析为灯光、空调、窗帘的联动控制。",
+  "port": 47143,
+  "accent": "#0369A1",
+  "brand": "SH",
+  "domain": "community",
+  "default_view": "control",
+  "summary_en": "An intent-to-device orchestration demo. Slot filling parses natural commands, a device graph models dependencies, scene rules execute multi-device actions, and Q-Learning tunes an energy-saving policy.",
+  "summary_zh": "从意图到设备的编排演示：槽位填充解析自然语言指令，设备图谱建模依赖关系，场景规则执行多设备联动，Q-Learning 优化节能策略。",
+  "features_en": [
+    "Natural-language command console",
+    "Device dashboard with live states",
+    "Scene automation builder",
+    "Energy-saving RL policy",
+    "Conflict detection",
+    "Activity log"
+  ],
+  "features_zh": [
+    "自然语言指令控制台",
+    "带实时状态的设备面板",
+    "场景自动化编排",
+    "节能强化学习策略",
+    "冲突检测",
+    "操作日志"
+  ],
+  "ai_methods": [
+    "Intent classification + slot filling",
+    "Knowledge Graph device model",
+    "Rule engine",
+    "Q-Learning energy policy",
+    "Constraint checking"
+  ]
+}

@@ -1,0 +1,2533 @@
+{
+  "region": "Lin'an, Hangzhou, Zhejiang",
+  "region_zh": "浙江杭州临安",
+  "unit": {
+    "temperature": "degC",
+    "rainfall": "mm",
+    "sunlight": "hour"
+  },
+  "days": [
+    {
+      "date": "2025-10-14",
+      "temperature": 17.1,
+      "rainfall": 0.0,
+      "sunlight": 4.63
+    },
+    {
+      "date": "2025-10-15",
+      "temperature": 17.2,
+      "rainfall": 0.0,
+      "sunlight": 5.33
+    },
+    {
+      "date": "2025-10-16",
+      "temperature": 16.26,
+      "rainfall": 0.0,
+      "sunlight": 4.71
+    },
+    {
+      "date": "2025-10-17",
+      "temperature": 15.88,
+      "rainfall": 0.0,
+      "sunlight": 5.97
+    },
+    {
+      "date": "2025-10-18",
+      "temperature": 16.08,
+      "rainfall": 0.0,
+      "sunlight": 4.56
+    },
+    {
+      "date": "2025-10-19",
+      "temperature": 16.96,
+      "rainfall": 0.0,
+      "sunlight": 5.51
+    },
+    {
+      "date": "2025-10-20",
+      "temperature": 16.35,
+      "rainfall": 0.0,
+      "sunlight": 4.82
+    },
+    {
+      "date": "2025-10-21",
+      "temperature": 16.62,
+      "rainfall": 0.0,
+      "sunlight": 4.4
+    },
+    {
+      "date": "2025-10-22",
+      "temperature": 16.98,
+      "rainfall": 0.0,
+      "sunlight": 4.4
+    },
+    {
+      "date": "2025-10-23",
+      "temperature": 18.03,
+      "rainfall": 0.0,
+      "sunlight": 5.63
+    },
+    {
+      "date": "2025-10-24",
+      "temperature": 13.8,
+      "rainfall": 0.84,
+      "sunlight": 5.15
+    },
+    {
+      "date": "2025-10-25",
+      "temperature": 13.21,
+      "rainfall": 0.0,
+      "sunlight": 3.96
+    },
+    {
+      "date": "2025-10-26",
+      "temperature": 15.11,
+      "rainfall": 1.1,
+      "sunlight": 4.86
+    },
+    {
+      "date": "2025-10-27",
+      "temperature": 17.38,
+      "rainfall": 0.0,
+      "sunlight": 5.82
+    },
+    {
+      "date": "2025-10-28",
+      "temperature": 18.0,
+      "rainfall": 0.0,
+      "sunlight": 6.49
+    },
+    {
+      "date": "2025-10-29",
+      "temperature": 16.27,
+      "rainfall": 10.88,
+      "sunlight": 2.98
+    },
+    {
+      "date": "2025-10-30",
+      "temperature": 14.94,
+      "rainfall": 0.0,
+      "sunlight": 6.05
+    },
+    {
+      "date": "2025-10-31",
+      "temperature": 14.34,
+      "rainfall": 0.0,
+      "sunlight": 5.78
+    },
+    {
+      "date": "2025-11-01",
+      "temperature": 13.43,
+      "rainfall": 0.0,
+      "sunlight": 4.81
+    },
+    {
+      "date": "2025-11-02",
+      "temperature": 15.08,
+      "rainfall": 0.89,
+      "sunlight": 4.71
+    },
+    {
+      "date": "2025-11-03",
+      "temperature": 13.25,
+      "rainfall": 0.0,
+      "sunlight": 4.31
+    },
+    {
+      "date": "2025-11-04",
+      "temperature": 13.13,
+      "rainfall": 0.0,
+      "sunlight": 4.97
+    },
+    {
+      "date": "2025-11-05",
+      "temperature": 10.05,
+      "rainfall": 0.0,
+      "sunlight": 5.6
+    },
+    {
+      "date": "2025-11-06",
+      "temperature": 10.36,
+      "rainfall": 3.61,
+      "sunlight": 7.3
+    },
+    {
+      "date": "2025-11-07",
+      "temperature": 11.05,
+      "rainfall": 0.0,
+      "sunlight": 5.2
+    },
+    {
+      "date": "2025-11-08",
+      "temperature": 11.37,
+      "rainfall": 0.0,
+      "sunlight": 5.47
+    },
+    {
+      "date": "2025-11-09",
+      "temperature": 12.46,
+      "rainfall": 0.0,
+      "sunlight": 4.63
+    },
+    {
+      "date": "2025-11-10",
+      "temperature": 11.22,
+      "rainfall": 0.0,
+      "sunlight": 3.82
+    },
+    {
+      "date": "2025-11-11",
+      "temperature": 14.03,
+      "rainfall": 0.0,
+      "sunlight": 4.53
+    },
+    {
+      "date": "2025-11-12",
+      "temperature": 10.21,
+      "rainfall": 0.0,
+      "sunlight": 5.43
+    },
+    {
+      "date": "2025-11-13",
+      "temperature": 10.91,
+      "rainfall": 0.0,
+      "sunlight": 4.51
+    },
+    {
+      "date": "2025-11-14",
+      "temperature": 9.21,
+      "rainfall": 0.0,
+      "sunlight": 3.61
+    },
+    {
+      "date": "2025-11-15",
+      "temperature": 9.55,
+      "rainfall": 0.0,
+      "sunlight": 5.99
+    },
+    {
+      "date": "2025-11-16",
+      "temperature": 12.1,
+      "rainfall": 0.0,
+      "sunlight": 5.04
+    },
+    {
+      "date": "2025-11-17",
+      "temperature": 9.75,
+      "rainfall": 0.0,
+      "sunlight": 5.06
+    },
+    {
+      "date": "2025-11-18",
+      "temperature": 9.33,
+      "rainfall": 0.0,
+      "sunlight": 4.5
+    },
+    {
+      "date": "2025-11-19",
+      "temperature": 9.79,
+      "rainfall": 0.0,
+      "sunlight": 4.8
+    },
+    {
+      "date": "2025-11-20",
+      "temperature": 9.08,
+      "rainfall": 0.0,
+      "sunlight": 5.3
+    },
+    {
+      "date": "2025-11-21",
+      "temperature": 11.29,
+      "rainfall": 0.0,
+      "sunlight": 4.11
+    },
+    {
+      "date": "2025-11-22",
+      "temperature": 10.43,
+      "rainfall": 4.24,
+      "sunlight": 3.0
+    },
+    {
+      "date": "2025-11-23",
+      "temperature": 8.39,
+      "rainfall": 0.0,
+      "sunlight": 4.37
+    },
+    {
+      "date": "2025-11-24",
+      "temperature": 9.57,
+      "rainfall": 0.0,
+      "sunlight": 5.48
+    },
+    {
+      "date": "2025-11-25",
+      "temperature": 9.88,
+      "rainfall": 0.0,
+      "sunlight": 4.95
+    },
+    {
+      "date": "2025-11-26",
+      "temperature": 9.86,
+      "rainfall": 0.0,
+      "sunlight": 5.09
+    },
+    {
+      "date": "2025-11-27",
+      "temperature": 10.01,
+      "rainfall": 0.0,
+      "sunlight": 4.48
+    },
+    {
+      "date": "2025-11-28",
+      "temperature": 11.58,
+      "rainfall": 0.0,
+      "sunlight": 4.41
+    },
+    {
+      "date": "2025-11-29",
+      "temperature": 9.29,
+      "rainfall": 6.51,
+      "sunlight": 4.6
+    },
+    {
+      "date": "2025-11-30",
+      "temperature": 8.0,
+      "rainfall": 0.0,
+      "sunlight": 4.11
+    },
+    {
+      "date": "2025-12-01",
+      "temperature": 8.8,
+      "rainfall": 0.0,
+      "sunlight": 3.76
+    },
+    {
+      "date": "2025-12-02",
+      "temperature": 8.75,
+      "rainfall": 17.8,
+      "sunlight": 1.2
+    },
+    {
+      "date": "2025-12-03",
+      "temperature": 9.67,
+      "rainfall": 0.0,
+      "sunlight": 3.69
+    },
+    {
+      "date": "2025-12-04",
+      "temperature": 9.93,
+      "rainfall": 0.0,
+      "sunlight": 4.69
+    },
+    {
+      "date": "2025-12-05",
+      "temperature": 8.53,
+      "rainfall": 0.0,
+      "sunlight": 4.59
+    },
+    {
+      "date": "2025-12-06",
+      "temperature": 8.29,
+      "rainfall": 0.0,
+      "sunlight": 5.36
+    },
+    {
+      "date": "2025-12-07",
+      "temperature": 8.18,
+      "rainfall": 0.0,
+      "sunlight": 3.26
+    },
+    {
+      "date": "2025-12-08",
+      "temperature": 6.16,
+      "rainfall": 0.0,
+      "sunlight": 4.94
+    },
+    {
+      "date": "2025-12-09",
+      "temperature": 7.18,
+      "rainfall": 0.0,
+      "sunlight": 4.44
+    },
+    {
+      "date": "2025-12-10",
+      "temperature": 7.02,
+      "rainfall": 0.0,
+      "sunlight": 3.68
+    },
+    {
+      "date": "2025-12-11",
+      "temperature": 6.62,
+      "rainfall": 4.37,
+      "sunlight": 3.56
+    },
+    {
+      "date": "2025-12-12",
+      "temperature": 6.59,
+      "rainfall": 0.0,
+      "sunlight": 5.33
+    },
+    {
+      "date": "2025-12-13",
+      "temperature": 4.91,
+      "rainfall": 0.0,
+      "sunlight": 4.24
+    },
+    {
+      "date": "2025-12-14",
+      "temperature": 7.01,
+      "rainfall": 2.86,
+      "sunlight": 3.64
+    },
+    {
+      "date": "2025-12-15",
+      "temperature": 6.62,
+      "rainfall": 0.0,
+      "sunlight": 4.4
+    },
+    {
+      "date": "2025-12-16",
+      "temperature": 7.77,
+      "rainfall": 0.0,
+      "sunlight": 3.98
+    },
+    {
+      "date": "2025-12-17",
+      "temperature": 8.7,
+      "rainfall": 0.0,
+      "sunlight": 4.78
+    },
+    {
+      "date": "2025-12-18",
+      "temperature": 8.15,
+      "rainfall": 1.9,
+      "sunlight": 3.77
+    },
+    {
+      "date": "2025-12-19",
+      "temperature": 8.15,
+      "rainfall": 0.0,
+      "sunlight": 3.33
+    },
+    {
+      "date": "2025-12-20",
+      "temperature": 6.31,
+      "rainfall": 0.0,
+      "sunlight": 4.31
+    },
+    {
+      "date": "2025-12-21",
+      "temperature": 4.16,
+      "rainfall": 0.0,
+      "sunlight": 4.9
+    },
+    {
+      "date": "2025-12-22",
+      "temperature": 5.26,
+      "rainfall": 2.11,
+      "sunlight": 4.17
+    },
+    {
+      "date": "2025-12-23",
+      "temperature": 4.55,
+      "rainfall": 2.83,
+      "sunlight": 3.74
+    },
+    {
+      "date": "2025-12-24",
+      "temperature": 7.7,
+      "rainfall": 0.0,
+      "sunlight": 5.45
+    },
+    {
+      "date": "2025-12-25",
+      "temperature": 5.21,
+      "rainfall": 0.0,
+      "sunlight": 5.77
+    },
+    {
+      "date": "2025-12-26",
+      "temperature": 5.91,
+      "rainfall": 0.0,
+      "sunlight": 5.75
+    },
+    {
+      "date": "2025-12-27",
+      "temperature": 6.41,
+      "rainfall": 0.0,
+      "sunlight": 4.58
+    },
+    {
+      "date": "2025-12-28",
+      "temperature": 6.81,
+      "rainfall": 0.0,
+      "sunlight": 5.44
+    },
+    {
+      "date": "2025-12-29",
+      "temperature": 5.12,
+      "rainfall": 0.0,
+      "sunlight": 2.77
+    },
+    {
+      "date": "2025-12-30",
+      "temperature": 6.64,
+      "rainfall": 0.0,
+      "sunlight": 3.47
+    },
+    {
+      "date": "2025-12-31",
+      "temperature": 7.02,
+      "rainfall": 0.0,
+      "sunlight": 3.63
+    },
+    {
+      "date": "2026-01-01",
+      "temperature": 6.98,
+      "rainfall": 0.0,
+      "sunlight": 4.97
+    },
+    {
+      "date": "2026-01-02",
+      "temperature": 4.35,
+      "rainfall": 0.0,
+      "sunlight": 5.56
+    },
+    {
+      "date": "2026-01-03",
+      "temperature": 3.54,
+      "rainfall": 0.0,
+      "sunlight": 4.72
+    },
+    {
+      "date": "2026-01-04",
+      "temperature": 4.62,
+      "rainfall": 0.0,
+      "sunlight": 4.44
+    },
+    {
+      "date": "2026-01-05",
+      "temperature": 4.08,
+      "rainfall": 11.15,
+      "sunlight": 4.1
+    },
+    {
+      "date": "2026-01-06",
+      "temperature": 5.62,
+      "rainfall": 0.0,
+      "sunlight": 4.3
+    },
+    {
+      "date": "2026-01-07",
+      "temperature": 6.04,
+      "rainfall": 16.52,
+      "sunlight": 1.24
+    },
+    {
+      "date": "2026-01-08",
+      "temperature": 5.91,
+      "rainfall": 0.0,
+      "sunlight": 5.71
+    },
+    {
+      "date": "2026-01-09",
+      "temperature": 5.3,
+      "rainfall": 0.0,
+      "sunlight": 5.01
+    },
+    {
+      "date": "2026-01-10",
+      "temperature": 4.01,
+      "rainfall": 0.0,
+      "sunlight": 4.94
+    },
+    {
+      "date": "2026-01-11",
+      "temperature": 4.8,
+      "rainfall": 0.0,
+      "sunlight": 4.2
+    },
+    {
+      "date": "2026-01-12",
+      "temperature": 3.49,
+      "rainfall": 0.0,
+      "sunlight": 2.84
+    },
+    {
+      "date": "2026-01-13",
+      "temperature": 3.57,
+      "rainfall": 2.76,
+      "sunlight": 3.72
+    },
+    {
+      "date": "2026-01-14",
+      "temperature": 1.57,
+      "rainfall": 0.0,
+      "sunlight": 4.26
+    },
+    {
+      "date": "2026-01-15",
+      "temperature": 3.0,
+      "rainfall": 0.0,
+      "sunlight": 4.11
+    },
+    {
+      "date": "2026-01-16",
+      "temperature": 3.56,
+      "rainfall": 0.0,
+      "sunlight": 4.68
+    },
+    {
+      "date": "2026-01-17",
+      "temperature": 5.36,
+      "rainfall": 4.19,
+      "sunlight": 5.82
+    },
+    {
+      "date": "2026-01-18",
+      "temperature": 6.84,
+      "rainfall": 0.0,
+      "sunlight": 5.38
+    },
+    {
+      "date": "2026-01-19",
+      "temperature": 4.36,
+      "rainfall": 0.0,
+      "sunlight": 4.68
+    },
+    {
+      "date": "2026-01-20",
+      "temperature": 3.77,
+      "rainfall": 0.0,
+      "sunlight": 5.66
+    },
+    {
+      "date": "2026-01-21",
+      "temperature": 4.68,
+      "rainfall": 0.0,
+      "sunlight": 4.67
+    },
+    {
+      "date": "2026-01-22",
+      "temperature": 7.49,
+      "rainfall": 0.0,
+      "sunlight": 3.99
+    },
+    {
+      "date": "2026-01-23",
+      "temperature": 9.03,
+      "rainfall": 0.0,
+      "sunlight": 3.68
+    },
+    {
+      "date": "2026-01-24",
+      "temperature": 6.74,
+      "rainfall": 2.22,
+      "sunlight": 4.31
+    },
+    {
+      "date": "2026-01-25",
+      "temperature": 5.93,
+      "rainfall": 5.18,
+      "sunlight": 1.69
+    },
+    {
+      "date": "2026-01-26",
+      "temperature": 5.84,
+      "rainfall": 0.0,
+      "sunlight": 4.47
+    },
+    {
+      "date": "2026-01-27",
+      "temperature": 7.4,
+      "rainfall": 0.0,
+      "sunlight": 4.27
+    },
+    {
+      "date": "2026-01-28",
+      "temperature": 6.09,
+      "rainfall": 8.27,
+      "sunlight": 2.58
+    },
+    {
+      "date": "2026-01-29",
+      "temperature": 4.91,
+      "rainfall": 0.0,
+      "sunlight": 4.18
+    },
+    {
+      "date": "2026-01-30",
+      "temperature": 5.4,
+      "rainfall": 0.0,
+      "sunlight": 4.5
+    },
+    {
+      "date": "2026-01-31",
+      "temperature": 4.07,
+      "rainfall": 0.0,
+      "sunlight": 5.82
+    },
+    {
+      "date": "2026-02-01",
+      "temperature": 4.3,
+      "rainfall": 0.0,
+      "sunlight": 4.13
+    },
+    {
+      "date": "2026-02-02",
+      "temperature": 4.21,
+      "rainfall": 0.0,
+      "sunlight": 4.07
+    },
+    {
+      "date": "2026-02-03",
+      "temperature": 2.72,
+      "rainfall": 0.0,
+      "sunlight": 4.34
+    },
+    {
+      "date": "2026-02-04",
+      "temperature": 6.14,
+      "rainfall": 6.59,
+      "sunlight": 4.42
+    },
+    {
+      "date": "2026-02-05",
+      "temperature": 5.5,
+      "rainfall": 0.0,
+      "sunlight": 5.92
+    },
+    {
+      "date": "2026-02-06",
+      "temperature": 4.16,
+      "rainfall": 0.0,
+      "sunlight": 5.67
+    },
+    {
+      "date": "2026-02-07",
+      "temperature": 5.82,
+      "rainfall": 0.0,
+      "sunlight": 5.21
+    },
+    {
+      "date": "2026-02-08",
+      "temperature": 6.64,
+      "rainfall": 0.0,
+      "sunlight": 5.05
+    },
+    {
+      "date": "2026-02-09",
+      "temperature": 8.87,
+      "rainfall": 0.0,
+      "sunlight": 6.82
+    },
+    {
+      "date": "2026-02-10",
+      "temperature": 7.48,
+      "rainfall": 0.0,
+      "sunlight": 4.6
+    },
+    {
+      "date": "2026-02-11",
+      "temperature": 6.4,
+      "rainfall": 0.0,
+      "sunlight": 5.48
+    },
+    {
+      "date": "2026-02-12",
+      "temperature": 7.6,
+      "rainfall": 0.0,
+      "sunlight": 5.8
+    },
+    {
+      "date": "2026-02-13",
+      "temperature": 7.1,
+      "rainfall": 0.0,
+      "sunlight": 5.63
+    },
+    {
+      "date": "2026-02-14",
+      "temperature": 7.58,
+      "rainfall": 0.0,
+      "sunlight": 6.15
+    },
+    {
+      "date": "2026-02-15",
+      "temperature": 6.94,
+      "rainfall": 0.0,
+      "sunlight": 4.65
+    },
+    {
+      "date": "2026-02-16",
+      "temperature": 6.5,
+      "rainfall": 4.73,
+      "sunlight": 3.6
+    },
+    {
+      "date": "2026-02-17",
+      "temperature": 4.81,
+      "rainfall": 0.0,
+      "sunlight": 5.19
+    },
+    {
+      "date": "2026-02-18",
+      "temperature": 7.81,
+      "rainfall": 9.46,
+      "sunlight": 3.75
+    },
+    {
+      "date": "2026-02-19",
+      "temperature": 10.2,
+      "rainfall": 0.0,
+      "sunlight": 5.65
+    },
+    {
+      "date": "2026-02-20",
+      "temperature": 9.38,
+      "rainfall": 0.0,
+      "sunlight": 6.43
+    },
+    {
+      "date": "2026-02-21",
+      "temperature": 8.37,
+      "rainfall": 0.0,
+      "sunlight": 4.66
+    },
+    {
+      "date": "2026-02-22",
+      "temperature": 9.15,
+      "rainfall": 0.0,
+      "sunlight": 5.58
+    },
+    {
+      "date": "2026-02-23",
+      "temperature": 8.26,
+      "rainfall": 0.0,
+      "sunlight": 5.92
+    },
+    {
+      "date": "2026-02-24",
+      "temperature": 9.85,
+      "rainfall": 0.0,
+      "sunlight": 5.3
+    },
+    {
+      "date": "2026-02-25",
+      "temperature": 9.01,
+      "rainfall": 0.85,
+      "sunlight": 5.31
+    },
+    {
+      "date": "2026-02-26",
+      "temperature": 10.08,
+      "rainfall": 0.0,
+      "sunlight": 6.49
+    },
+    {
+      "date": "2026-02-27",
+      "temperature": 8.29,
+      "rainfall": 0.0,
+      "sunlight": 6.35
+    },
+    {
+      "date": "2026-02-28",
+      "temperature": 7.79,
+      "rainfall": 0.0,
+      "sunlight": 5.27
+    },
+    {
+      "date": "2026-03-01",
+      "temperature": 9.03,
+      "rainfall": 0.98,
+      "sunlight": 5.92
+    },
+    {
+      "date": "2026-03-02",
+      "temperature": 9.86,
+      "rainfall": 0.0,
+      "sunlight": 5.4
+    },
+    {
+      "date": "2026-03-03",
+      "temperature": 10.2,
+      "rainfall": 0.0,
+      "sunlight": 5.95
+    },
+    {
+      "date": "2026-03-04",
+      "temperature": 8.46,
+      "rainfall": 2.76,
+      "sunlight": 5.36
+    },
+    {
+      "date": "2026-03-05",
+      "temperature": 7.12,
+      "rainfall": 3.01,
+      "sunlight": 5.36
+    },
+    {
+      "date": "2026-03-06",
+      "temperature": 6.91,
+      "rainfall": 0.0,
+      "sunlight": 5.72
+    },
+    {
+      "date": "2026-03-07",
+      "temperature": 7.02,
+      "rainfall": 0.0,
+      "sunlight": 5.83
+    },
+    {
+      "date": "2026-03-08",
+      "temperature": 7.91,
+      "rainfall": 0.0,
+      "sunlight": 5.32
+    },
+    {
+      "date": "2026-03-09",
+      "temperature": 9.65,
+      "rainfall": 0.0,
+      "sunlight": 5.21
+    },
+    {
+      "date": "2026-03-10",
+      "temperature": 12.9,
+      "rainfall": 0.0,
+      "sunlight": 5.98
+    },
+    {
+      "date": "2026-03-11",
+      "temperature": 11.53,
+      "rainfall": 0.0,
+      "sunlight": 5.99
+    },
+    {
+      "date": "2026-03-12",
+      "temperature": 13.07,
+      "rainfall": 0.0,
+      "sunlight": 5.72
+    },
+    {
+      "date": "2026-03-13",
+      "temperature": 11.23,
+      "rainfall": 0.0,
+      "sunlight": 6.35
+    },
+    {
+      "date": "2026-03-14",
+      "temperature": 10.94,
+      "rainfall": 2.71,
+      "sunlight": 4.06
+    },
+    {
+      "date": "2026-03-15",
+      "temperature": 13.31,
+      "rainfall": 1.68,
+      "sunlight": 5.64
+    },
+    {
+      "date": "2026-03-16",
+      "temperature": 12.23,
+      "rainfall": 0.0,
+      "sunlight": 7.47
+    },
+    {
+      "date": "2026-03-17",
+      "temperature": 14.17,
+      "rainfall": 0.0,
+      "sunlight": 7.89
+    },
+    {
+      "date": "2026-03-18",
+      "temperature": 13.06,
+      "rainfall": 0.0,
+      "sunlight": 5.9
+    },
+    {
+      "date": "2026-03-19",
+      "temperature": 13.24,
+      "rainfall": 15.53,
+      "sunlight": 3.39
+    },
+    {
+      "date": "2026-03-20",
+      "temperature": 13.22,
+      "rainfall": 0.0,
+      "sunlight": 7.06
+    },
+    {
+      "date": "2026-03-21",
+      "temperature": 11.2,
+      "rainfall": 0.0,
+      "sunlight": 5.69
+    },
+    {
+      "date": "2026-03-22",
+      "temperature": 12.72,
+      "rainfall": 0.0,
+      "sunlight": 7.14
+    },
+    {
+      "date": "2026-03-23",
+      "temperature": 12.92,
+      "rainfall": 0.0,
+      "sunlight": 7.51
+    },
+    {
+      "date": "2026-03-24",
+      "temperature": 11.99,
+      "rainfall": 0.0,
+      "sunlight": 6.13
+    },
+    {
+      "date": "2026-03-25",
+      "temperature": 13.35,
+      "rainfall": 0.0,
+      "sunlight": 6.78
+    },
+    {
+      "date": "2026-03-26",
+      "temperature": 13.53,
+      "rainfall": 0.0,
+      "sunlight": 6.8
+    },
+    {
+      "date": "2026-03-27",
+      "temperature": 14.27,
+      "rainfall": 0.0,
+      "sunlight": 6.01
+    },
+    {
+      "date": "2026-03-28",
+      "temperature": 15.81,
+      "rainfall": 0.0,
+      "sunlight": 7.21
+    },
+    {
+      "date": "2026-03-29",
+      "temperature": 17.26,
+      "rainfall": 0.0,
+      "sunlight": 5.97
+    },
+    {
+      "date": "2026-03-30",
+      "temperature": 15.32,
+      "rainfall": 0.0,
+      "sunlight": 5.92
+    },
+    {
+      "date": "2026-03-31",
+      "temperature": 14.43,
+      "rainfall": 4.81,
+      "sunlight": 4.76
+    },
+    {
+      "date": "2026-04-01",
+      "temperature": 14.38,
+      "rainfall": 0.0,
+      "sunlight": 5.64
+    },
+    {
+      "date": "2026-04-02",
+      "temperature": 14.1,
+      "rainfall": 0.0,
+      "sunlight": 6.33
+    },
+    {
+      "date": "2026-04-03",
+      "temperature": 13.34,
+      "rainfall": 0.0,
+      "sunlight": 5.77
+    },
+    {
+      "date": "2026-04-04",
+      "temperature": 11.57,
+      "rainfall": 0.0,
+      "sunlight": 8.02
+    },
+    {
+      "date": "2026-04-05",
+      "temperature": 13.15,
+      "rainfall": 0.0,
+      "sunlight": 5.2
+    },
+    {
+      "date": "2026-04-06",
+      "temperature": 15.66,
+      "rainfall": 0.0,
+      "sunlight": 6.56
+    },
+    {
+      "date": "2026-04-07",
+      "temperature": 15.93,
+      "rainfall": 0.0,
+      "sunlight": 5.97
+    },
+    {
+      "date": "2026-04-08",
+      "temperature": 17.37,
+      "rainfall": 0.0,
+      "sunlight": 7.4
+    },
+    {
+      "date": "2026-04-09",
+      "temperature": 14.72,
+      "rainfall": 0.0,
+      "sunlight": 6.9
+    },
+    {
+      "date": "2026-04-10",
+      "temperature": 14.89,
+      "rainfall": 3.85,
+      "sunlight": 6.67
+    },
+    {
+      "date": "2026-04-11",
+      "temperature": 14.9,
+      "rainfall": 0.0,
+      "sunlight": 7.13
+    },
+    {
+      "date": "2026-04-12",
+      "temperature": 14.0,
+      "rainfall": 0.0,
+      "sunlight": 6.13
+    },
+    {
+      "date": "2026-04-13",
+      "temperature": 14.33,
+      "rainfall": 3.07,
+      "sunlight": 6.13
+    },
+    {
+      "date": "2026-04-14",
+      "temperature": 14.49,
+      "rainfall": 0.0,
+      "sunlight": 6.81
+    },
+    {
+      "date": "2026-04-15",
+      "temperature": 15.18,
+      "rainfall": 0.0,
+      "sunlight": 7.56
+    },
+    {
+      "date": "2026-04-16",
+      "temperature": 16.74,
+      "rainfall": 0.0,
+      "sunlight": 7.76
+    },
+    {
+      "date": "2026-04-17",
+      "temperature": 19.34,
+      "rainfall": 0.0,
+      "sunlight": 8.0
+    },
+    {
+      "date": "2026-04-18",
+      "temperature": 21.74,
+      "rainfall": 0.0,
+      "sunlight": 7.18
+    },
+    {
+      "date": "2026-04-19",
+      "temperature": 20.82,
+      "rainfall": 0.0,
+      "sunlight": 7.13
+    },
+    {
+      "date": "2026-04-20",
+      "temperature": 18.95,
+      "rainfall": 0.0,
+      "sunlight": 7.29
+    },
+    {
+      "date": "2026-04-21",
+      "temperature": 18.06,
+      "rainfall": 10.27,
+      "sunlight": 4.76
+    },
+    {
+      "date": "2026-04-22",
+      "temperature": 18.35,
+      "rainfall": 6.92,
+      "sunlight": 5.27
+    },
+    {
+      "date": "2026-04-23",
+      "temperature": 19.32,
+      "rainfall": 0.0,
+      "sunlight": 6.67
+    },
+    {
+      "date": "2026-04-24",
+      "temperature": 18.52,
+      "rainfall": 2.18,
+      "sunlight": 7.46
+    },
+    {
+      "date": "2026-04-25",
+      "temperature": 19.33,
+      "rainfall": 0.0,
+      "sunlight": 6.21
+    },
+    {
+      "date": "2026-04-26",
+      "temperature": 19.95,
+      "rainfall": 0.0,
+      "sunlight": 6.67
+    },
+    {
+      "date": "2026-04-27",
+      "temperature": 20.01,
+      "rainfall": 0.0,
+      "sunlight": 5.97
+    },
+    {
+      "date": "2026-04-28",
+      "temperature": 20.48,
+      "rainfall": 0.0,
+      "sunlight": 6.91
+    },
+    {
+      "date": "2026-04-29",
+      "temperature": 17.82,
+      "rainfall": 0.0,
+      "sunlight": 5.81
+    },
+    {
+      "date": "2026-04-30",
+      "temperature": 18.57,
+      "rainfall": 0.0,
+      "sunlight": 8.26
+    },
+    {
+      "date": "2026-05-01",
+      "temperature": 18.19,
+      "rainfall": 3.6,
+      "sunlight": 6.45
+    },
+    {
+      "date": "2026-05-02",
+      "temperature": 18.92,
+      "rainfall": 0.0,
+      "sunlight": 7.17
+    },
+    {
+      "date": "2026-05-03",
+      "temperature": 20.67,
+      "rainfall": 0.0,
+      "sunlight": 7.54
+    },
+    {
+      "date": "2026-05-04",
+      "temperature": 17.79,
+      "rainfall": 0.0,
+      "sunlight": 7.75
+    },
+    {
+      "date": "2026-05-05",
+      "temperature": 17.85,
+      "rainfall": 3.55,
+      "sunlight": 7.15
+    },
+    {
+      "date": "2026-05-06",
+      "temperature": 18.82,
+      "rainfall": 0.0,
+      "sunlight": 8.25
+    },
+    {
+      "date": "2026-05-07",
+      "temperature": 20.29,
+      "rainfall": 0.0,
+      "sunlight": 7.35
+    },
+    {
+      "date": "2026-05-08",
+      "temperature": 17.89,
+      "rainfall": 0.0,
+      "sunlight": 6.7
+    },
+    {
+      "date": "2026-05-09",
+      "temperature": 19.69,
+      "rainfall": 7.7,
+      "sunlight": 6.47
+    },
+    {
+      "date": "2026-05-10",
+      "temperature": 18.5,
+      "rainfall": 0.0,
+      "sunlight": 7.45
+    },
+    {
+      "date": "2026-05-11",
+      "temperature": 19.41,
+      "rainfall": 2.11,
+      "sunlight": 6.53
+    },
+    {
+      "date": "2026-05-12",
+      "temperature": 21.31,
+      "rainfall": 0.0,
+      "sunlight": 6.54
+    },
+    {
+      "date": "2026-05-13",
+      "temperature": 20.51,
+      "rainfall": 0.0,
+      "sunlight": 6.69
+    },
+    {
+      "date": "2026-05-14",
+      "temperature": 19.93,
+      "rainfall": 6.92,
+      "sunlight": 6.4
+    },
+    {
+      "date": "2026-05-15",
+      "temperature": 20.1,
+      "rainfall": 0.0,
+      "sunlight": 7.31
+    },
+    {
+      "date": "2026-05-16",
+      "temperature": 21.44,
+      "rainfall": 0.0,
+      "sunlight": 5.91
+    },
+    {
+      "date": "2026-05-17",
+      "temperature": 23.72,
+      "rainfall": 0.45,
+      "sunlight": 6.48
+    },
+    {
+      "date": "2026-05-18",
+      "temperature": 25.49,
+      "rainfall": 9.17,
+      "sunlight": 7.15
+    },
+    {
+      "date": "2026-05-19",
+      "temperature": 24.28,
+      "rainfall": 0.0,
+      "sunlight": 7.51
+    },
+    {
+      "date": "2026-05-20",
+      "temperature": 26.76,
+      "rainfall": 0.0,
+      "sunlight": 6.47
+    },
+    {
+      "date": "2026-05-21",
+      "temperature": 25.41,
+      "rainfall": 3.24,
+      "sunlight": 7.25
+    },
+    {
+      "date": "2026-05-22",
+      "temperature": 24.07,
+      "rainfall": 0.0,
+      "sunlight": 6.48
+    },
+    {
+      "date": "2026-05-23",
+      "temperature": 24.33,
+      "rainfall": 0.0,
+      "sunlight": 7.56
+    },
+    {
+      "date": "2026-05-24",
+      "temperature": 27.12,
+      "rainfall": 1.83,
+      "sunlight": 7.59
+    },
+    {
+      "date": "2026-05-25",
+      "temperature": 27.92,
+      "rainfall": 2.73,
+      "sunlight": 7.07
+    },
+    {
+      "date": "2026-05-26",
+      "temperature": 27.67,
+      "rainfall": 0.0,
+      "sunlight": 8.43
+    },
+    {
+      "date": "2026-05-27",
+      "temperature": 28.74,
+      "rainfall": 0.0,
+      "sunlight": 7.15
+    },
+    {
+      "date": "2026-05-28",
+      "temperature": 29.06,
+      "rainfall": 0.0,
+      "sunlight": 8.68
+    },
+    {
+      "date": "2026-05-29",
+      "temperature": 28.33,
+      "rainfall": 0.0,
+      "sunlight": 8.17
+    },
+    {
+      "date": "2026-05-30",
+      "temperature": 28.33,
+      "rainfall": 0.0,
+      "sunlight": 7.42
+    },
+    {
+      "date": "2026-05-31",
+      "temperature": 25.53,
+      "rainfall": 0.0,
+      "sunlight": 7.76
+    },
+    {
+      "date": "2026-06-01",
+      "temperature": 24.85,
+      "rainfall": 0.0,
+      "sunlight": 8.69
+    },
+    {
+      "date": "2026-06-02",
+      "temperature": 26.09,
+      "rainfall": 0.0,
+      "sunlight": 8.24
+    },
+    {
+      "date": "2026-06-03",
+      "temperature": 24.24,
+      "rainfall": 0.0,
+      "sunlight": 7.92
+    },
+    {
+      "date": "2026-06-04",
+      "temperature": 24.94,
+      "rainfall": 8.26,
+      "sunlight": 6.49
+    },
+    {
+      "date": "2026-06-05",
+      "temperature": 26.48,
+      "rainfall": 3.51,
+      "sunlight": 7.82
+    },
+    {
+      "date": "2026-06-06",
+      "temperature": 27.52,
+      "rainfall": 5.05,
+      "sunlight": 5.0
+    },
+    {
+      "date": "2026-06-07",
+      "temperature": 29.25,
+      "rainfall": 4.23,
+      "sunlight": 6.09
+    },
+    {
+      "date": "2026-06-08",
+      "temperature": 28.79,
+      "rainfall": 0.0,
+      "sunlight": 6.99
+    },
+    {
+      "date": "2026-06-09",
+      "temperature": 28.97,
+      "rainfall": 0.99,
+      "sunlight": 8.41
+    },
+    {
+      "date": "2026-06-10",
+      "temperature": 26.93,
+      "rainfall": 10.48,
+      "sunlight": 6.4
+    },
+    {
+      "date": "2026-06-11",
+      "temperature": 28.04,
+      "rainfall": 0.0,
+      "sunlight": 7.83
+    },
+    {
+      "date": "2026-06-12",
+      "temperature": 26.61,
+      "rainfall": 1.81,
+      "sunlight": 5.94
+    },
+    {
+      "date": "2026-06-13",
+      "temperature": 26.24,
+      "rainfall": 0.0,
+      "sunlight": 7.77
+    },
+    {
+      "date": "2026-06-14",
+      "temperature": 27.82,
+      "rainfall": 0.0,
+      "sunlight": 6.67
+    },
+    {
+      "date": "2026-06-15",
+      "temperature": 27.6,
+      "rainfall": 0.0,
+      "sunlight": 7.3
+    },
+    {
+      "date": "2026-06-16",
+      "temperature": 27.67,
+      "rainfall": 0.0,
+      "sunlight": 7.54
+    },
+    {
+      "date": "2026-06-17",
+      "temperature": 28.5,
+      "rainfall": 0.0,
+      "sunlight": 8.05
+    },
+    {
+      "date": "2026-06-18",
+      "temperature": 25.4,
+      "rainfall": 4.88,
+      "sunlight": 5.25
+    },
+    {
+      "date": "2026-06-19",
+      "temperature": 24.37,
+      "rainfall": 3.1,
+      "sunlight": 6.48
+    },
+    {
+      "date": "2026-06-20",
+      "temperature": 24.88,
+      "rainfall": 0.0,
+      "sunlight": 7.0
+    },
+    {
+      "date": "2026-06-21",
+      "temperature": 24.89,
+      "rainfall": 3.43,
+      "sunlight": 7.03
+    },
+    {
+      "date": "2026-06-22",
+      "temperature": 27.18,
+      "rainfall": 3.51,
+      "sunlight": 7.74
+    },
+    {
+      "date": "2026-06-23",
+      "temperature": 26.0,
+      "rainfall": 4.76,
+      "sunlight": 6.24
+    },
+    {
+      "date": "2026-06-24",
+      "temperature": 26.55,
+      "rainfall": 0.0,
+      "sunlight": 7.77
+    },
+    {
+      "date": "2026-06-25",
+      "temperature": 27.23,
+      "rainfall": 1.99,
+      "sunlight": 7.87
+    },
+    {
+      "date": "2026-06-26",
+      "temperature": 24.63,
+      "rainfall": 0.8,
+      "sunlight": 7.9
+    },
+    {
+      "date": "2026-06-27",
+      "temperature": 25.42,
+      "rainfall": 4.84,
+      "sunlight": 5.97
+    },
+    {
+      "date": "2026-06-28",
+      "temperature": 24.85,
+      "rainfall": 3.9,
+      "sunlight": 6.95
+    },
+    {
+      "date": "2026-06-29",
+      "temperature": 26.21,
+      "rainfall": 3.09,
+      "sunlight": 8.03
+    },
+    {
+      "date": "2026-06-30",
+      "temperature": 27.09,
+      "rainfall": 7.33,
+      "sunlight": 5.41
+    },
+    {
+      "date": "2026-07-01",
+      "temperature": 27.19,
+      "rainfall": 0.0,
+      "sunlight": 7.45
+    },
+    {
+      "date": "2026-07-02",
+      "temperature": 27.88,
+      "rainfall": 0.0,
+      "sunlight": 6.06
+    },
+    {
+      "date": "2026-07-03",
+      "temperature": 28.46,
+      "rainfall": 10.54,
+      "sunlight": 5.93
+    },
+    {
+      "date": "2026-07-04",
+      "temperature": 27.17,
+      "rainfall": 0.0,
+      "sunlight": 7.36
+    },
+    {
+      "date": "2026-07-05",
+      "temperature": 27.41,
+      "rainfall": 16.57,
+      "sunlight": 3.36
+    },
+    {
+      "date": "2026-07-06",
+      "temperature": 30.82,
+      "rainfall": 2.23,
+      "sunlight": 7.44
+    },
+    {
+      "date": "2026-07-07",
+      "temperature": 30.13,
+      "rainfall": 9.35,
+      "sunlight": 6.78
+    },
+    {
+      "date": "2026-07-08",
+      "temperature": 27.71,
+      "rainfall": 3.31,
+      "sunlight": 6.28
+    },
+    {
+      "date": "2026-07-09",
+      "temperature": 28.72,
+      "rainfall": 1.53,
+      "sunlight": 5.75
+    },
+    {
+      "date": "2026-07-10",
+      "temperature": 29.37,
+      "rainfall": 2.14,
+      "sunlight": 8.19
+    },
+    {
+      "date": "2026-07-11",
+      "temperature": 28.23,
+      "rainfall": 0.0,
+      "sunlight": 6.76
+    },
+    {
+      "date": "2026-07-12",
+      "temperature": 27.82,
+      "rainfall": 4.3,
+      "sunlight": 6.8
+    },
+    {
+      "date": "2026-07-13",
+      "temperature": 27.99,
+      "rainfall": 4.66,
+      "sunlight": 5.71
+    },
+    {
+      "date": "2026-07-14",
+      "temperature": 27.14,
+      "rainfall": 0.0,
+      "sunlight": 6.91
+    },
+    {
+      "date": "2026-07-15",
+      "temperature": 25.69,
+      "rainfall": 1.57,
+      "sunlight": 6.85
+    },
+    {
+      "date": "2026-07-16",
+      "temperature": 27.47,
+      "rainfall": 0.0,
+      "sunlight": 7.95
+    },
+    {
+      "date": "2026-07-17",
+      "temperature": 29.63,
+      "rainfall": 0.0,
+      "sunlight": 7.24
+    },
+    {
+      "date": "2026-07-18",
+      "temperature": 28.94,
+      "rainfall": 0.0,
+      "sunlight": 7.69
+    },
+    {
+      "date": "2026-07-19",
+      "temperature": 29.83,
+      "rainfall": 1.75,
+      "sunlight": 7.16
+    },
+    {
+      "date": "2026-07-20",
+      "temperature": 31.72,
+      "rainfall": 0.0,
+      "sunlight": 7.36
+    },
+    {
+      "date": "2026-07-21",
+      "temperature": 31.61,
+      "rainfall": 7.28,
+      "sunlight": 4.87
+    },
+    {
+      "date": "2026-07-22",
+      "temperature": 29.1,
+      "rainfall": 18.69,
+      "sunlight": 3.51
+    },
+    {
+      "date": "2026-07-23",
+      "temperature": 29.12,
+      "rainfall": 0.77,
+      "sunlight": 6.77
+    },
+    {
+      "date": "2026-07-24",
+      "temperature": 28.57,
+      "rainfall": 12.86,
+      "sunlight": 5.46
+    },
+    {
+      "date": "2026-07-25",
+      "temperature": 30.29,
+      "rainfall": 0.0,
+      "sunlight": 8.4
+    },
+    {
+      "date": "2026-07-26",
+      "temperature": 29.39,
+      "rainfall": 0.0,
+      "sunlight": 7.49
+    },
+    {
+      "date": "2026-07-27",
+      "temperature": 29.86,
+      "rainfall": 1.96,
+      "sunlight": 6.19
+    },
+    {
+      "date": "2026-07-28",
+      "temperature": 31.47,
+      "rainfall": 0.0,
+      "sunlight": 8.23
+    },
+    {
+      "date": "2026-07-29",
+      "temperature": 29.93,
+      "rainfall": 0.0,
+      "sunlight": 7.12
+    },
+    {
+      "date": "2026-07-30",
+      "temperature": 29.13,
+      "rainfall": 0.0,
+      "sunlight": 7.22
+    },
+    {
+      "date": "2026-07-31",
+      "temperature": 26.98,
+      "rainfall": 0.0,
+      "sunlight": 7.08
+    },
+    {
+      "date": "2026-08-01",
+      "temperature": 26.84,
+      "rainfall": 0.0,
+      "sunlight": 9.47
+    },
+    {
+      "date": "2026-08-02",
+      "temperature": 27.22,
+      "rainfall": 0.0,
+      "sunlight": 6.8
+    },
+    {
+      "date": "2026-08-03",
+      "temperature": 27.79,
+      "rainfall": 6.42,
+      "sunlight": 6.39
+    },
+    {
+      "date": "2026-08-04",
+      "temperature": 26.77,
+      "rainfall": 0.0,
+      "sunlight": 6.67
+    },
+    {
+      "date": "2026-08-05",
+      "temperature": 28.57,
+      "rainfall": 4.83,
+      "sunlight": 6.94
+    },
+    {
+      "date": "2026-08-06",
+      "temperature": 31.07,
+      "rainfall": 6.34,
+      "sunlight": 5.05
+    },
+    {
+      "date": "2026-08-07",
+      "temperature": 29.42,
+      "rainfall": 0.0,
+      "sunlight": 7.61
+    },
+    {
+      "date": "2026-08-08",
+      "temperature": 28.78,
+      "rainfall": 0.0,
+      "sunlight": 6.53
+    },
+    {
+      "date": "2026-08-09",
+      "temperature": 28.17,
+      "rainfall": 0.0,
+      "sunlight": 7.29
+    },
+    {
+      "date": "2026-08-10",
+      "temperature": 25.67,
+      "rainfall": 0.0,
+      "sunlight": 7.46
+    },
+    {
+      "date": "2026-08-11",
+      "temperature": 28.67,
+      "rainfall": 0.0,
+      "sunlight": 7.44
+    },
+    {
+      "date": "2026-08-12",
+      "temperature": 27.69,
+      "rainfall": 0.0,
+      "sunlight": 7.02
+    },
+    {
+      "date": "2026-08-13",
+      "temperature": 28.31,
+      "rainfall": 0.0,
+      "sunlight": 6.27
+    },
+    {
+      "date": "2026-08-14",
+      "temperature": 27.49,
+      "rainfall": 2.21,
+      "sunlight": 7.0
+    },
+    {
+      "date": "2026-08-15",
+      "temperature": 26.6,
+      "rainfall": 0.0,
+      "sunlight": 6.17
+    },
+    {
+      "date": "2026-08-16",
+      "temperature": 26.13,
+      "rainfall": 2.52,
+      "sunlight": 6.3
+    },
+    {
+      "date": "2026-08-17",
+      "temperature": 26.98,
+      "rainfall": 8.21,
+      "sunlight": 5.35
+    },
+    {
+      "date": "2026-08-18",
+      "temperature": 24.84,
+      "rainfall": 1.32,
+      "sunlight": 6.87
+    },
+    {
+      "date": "2026-08-19",
+      "temperature": 23.83,
+      "rainfall": 8.15,
+      "sunlight": 5.76
+    },
+    {
+      "date": "2026-08-20",
+      "temperature": 27.97,
+      "rainfall": 0.0,
+      "sunlight": 7.59
+    },
+    {
+      "date": "2026-08-21",
+      "temperature": 27.63,
+      "rainfall": 0.0,
+      "sunlight": 6.03
+    },
+    {
+      "date": "2026-08-22",
+      "temperature": 26.63,
+      "rainfall": 0.0,
+      "sunlight": 6.67
+    },
+    {
+      "date": "2026-08-23",
+      "temperature": 27.13,
+      "rainfall": 0.0,
+      "sunlight": 7.14
+    },
+    {
+      "date": "2026-08-24",
+      "temperature": 25.75,
+      "rainfall": 2.18,
+      "sunlight": 6.02
+    },
+    {
+      "date": "2026-08-25",
+      "temperature": 25.72,
+      "rainfall": 2.06,
+      "sunlight": 7.04
+    },
+    {
+      "date": "2026-08-26",
+      "temperature": 25.07,
+      "rainfall": 3.14,
+      "sunlight": 7.07
+    },
+    {
+      "date": "2026-08-27",
+      "temperature": 26.92,
+      "rainfall": 0.0,
+      "sunlight": 6.04
+    },
+    {
+      "date": "2026-08-28",
+      "temperature": 27.0,
+      "rainfall": 0.0,
+      "sunlight": 6.53
+    },
+    {
+      "date": "2026-08-29",
+      "temperature": 27.12,
+      "rainfall": 2.84,
+      "sunlight": 7.15
+    },
+    {
+      "date": "2026-08-30",
+      "temperature": 26.57,
+      "rainfall": 0.0,
+      "sunlight": 8.45
+    },
+    {
+      "date": "2026-08-31",
+      "temperature": 26.68,
+      "rainfall": 0.0,
+      "sunlight": 7.66
+    },
+    {
+      "date": "2026-09-01",
+      "temperature": 26.09,
+      "rainfall": 0.0,
+      "sunlight": 6.96
+    },
+    {
+      "date": "2026-09-02",
+      "temperature": 25.96,
+      "rainfall": 0.0,
+      "sunlight": 6.89
+    },
+    {
+      "date": "2026-09-03",
+      "temperature": 24.87,
+      "rainfall": 0.0,
+      "sunlight": 5.55
+    },
+    {
+      "date": "2026-09-04",
+      "temperature": 25.84,
+      "rainfall": 0.0,
+      "sunlight": 6.17
+    },
+    {
+      "date": "2026-09-05",
+      "temperature": 23.69,
+      "rainfall": 0.0,
+      "sunlight": 7.8
+    },
+    {
+      "date": "2026-09-06",
+      "temperature": 24.39,
+      "rainfall": 1.77,
+      "sunlight": 6.18
+    },
+    {
+      "date": "2026-09-07",
+      "temperature": 22.35,
+      "rainfall": 10.3,
+      "sunlight": 4.12
+    },
+    {
+      "date": "2026-09-08",
+      "temperature": 22.96,
+      "rainfall": 0.0,
+      "sunlight": 5.73
+    },
+    {
+      "date": "2026-09-09",
+      "temperature": 23.19,
+      "rainfall": 0.0,
+      "sunlight": 6.65
+    },
+    {
+      "date": "2026-09-10",
+      "temperature": 21.77,
+      "rainfall": 0.0,
+      "sunlight": 6.24
+    },
+    {
+      "date": "2026-09-11",
+      "temperature": 22.27,
+      "rainfall": 0.0,
+      "sunlight": 7.07
+    },
+    {
+      "date": "2026-09-12",
+      "temperature": 24.81,
+      "rainfall": 0.0,
+      "sunlight": 5.91
+    },
+    {
+      "date": "2026-09-13",
+      "temperature": 22.97,
+      "rainfall": 2.82,
+      "sunlight": 4.75
+    },
+    {
+      "date": "2026-09-14",
+      "temperature": 20.22,
+      "rainfall": 0.0,
+      "sunlight": 6.24
+    },
+    {
+      "date": "2026-09-15",
+      "temperature": 21.77,
+      "rainfall": 0.0,
+      "sunlight": 5.53
+    },
+    {
+      "date": "2026-09-16",
+      "temperature": 22.49,
+      "rainfall": 5.77,
+      "sunlight": 3.73
+    },
+    {
+      "date": "2026-09-17",
+      "temperature": 22.54,
+      "rainfall": 0.0,
+      "sunlight": 5.31
+    },
+    {
+      "date": "2026-09-18",
+      "temperature": 25.16,
+      "rainfall": 0.0,
+      "sunlight": 5.49
+    },
+    {
+      "date": "2026-09-19",
+      "temperature": 25.63,
+      "rainfall": 0.0,
+      "sunlight": 5.07
+    },
+    {
+      "date": "2026-09-20",
+      "temperature": 23.71,
+      "rainfall": 2.05,
+      "sunlight": 6.07
+    },
+    {
+      "date": "2026-09-21",
+      "temperature": 24.7,
+      "rainfall": 2.22,
+      "sunlight": 5.69
+    },
+    {
+      "date": "2026-09-22",
+      "temperature": 24.12,
+      "rainfall": 1.03,
+      "sunlight": 6.5
+    },
+    {
+      "date": "2026-09-23",
+      "temperature": 22.44,
+      "rainfall": 0.0,
+      "sunlight": 7.3
+    },
+    {
+      "date": "2026-09-24",
+      "temperature": 22.16,
+      "rainfall": 0.0,
+      "sunlight": 5.41
+    },
+    {
+      "date": "2026-09-25",
+      "temperature": 21.93,
+      "rainfall": 0.0,
+      "sunlight": 5.97
+    },
+    {
+      "date": "2026-09-26",
+      "temperature": 20.75,
+      "rainfall": 0.0,
+      "sunlight": 5.59
+    },
+    {
+      "date": "2026-09-27",
+      "temperature": 18.37,
+      "rainfall": 0.0,
+      "sunlight": 5.8
+    },
+    {
+      "date": "2026-09-28",
+      "temperature": 20.03,
+      "rainfall": 3.98,
+      "sunlight": 4.85
+    },
+    {
+      "date": "2026-09-29",
+      "temperature": 21.6,
+      "rainfall": 0.0,
+      "sunlight": 4.27
+    },
+    {
+      "date": "2026-09-30",
+      "temperature": 20.28,
+      "rainfall": 1.85,
+      "sunlight": 5.34
+    },
+    {
+      "date": "2026-10-01",
+      "temperature": 20.31,
+      "rainfall": 0.0,
+      "sunlight": 6.12
+    },
+    {
+      "date": "2026-10-02",
+      "temperature": 19.0,
+      "rainfall": 0.0,
+      "sunlight": 6.17
+    },
+    {
+      "date": "2026-10-03",
+      "temperature": 19.08,
+      "rainfall": 4.06,
+      "sunlight": 4.59
+    },
+    {
+      "date": "2026-10-04",
+      "temperature": 18.69,
+      "rainfall": 0.0,
+      "sunlight": 6.2
+    },
+    {
+      "date": "2026-10-05",
+      "temperature": 19.08,
+      "rainfall": 0.0,
+      "sunlight": 7.14
+    },
+    {
+      "date": "2026-10-06",
+      "temperature": 20.31,
+      "rainfall": 0.0,
+      "sunlight": 6.19
+    },
+    {
+      "date": "2026-10-07",
+      "temperature": 18.89,
+      "rainfall": 1.51,
+      "sunlight": 4.1
+    },
+    {
+      "date": "2026-10-08",
+      "temperature": 19.53,
+      "rainfall": 0.0,
+      "sunlight": 6.73
+    },
+    {
+      "date": "2026-10-09",
+      "temperature": 18.69,
+      "rainfall": 0.0,
+      "sunlight": 6.32
+    },
+    {
+      "date": "2026-10-10",
+      "temperature": 19.19,
+      "rainfall": 0.0,
+      "sunlight": 6.43
+    },
+    {
+      "date": "2026-10-11",
+      "temperature": 16.95,
+      "rainfall": 0.0,
+      "sunlight": 4.53
+    },
+    {
+      "date": "2026-10-12",
+      "temperature": 15.52,
+      "rainfall": 0.0,
+      "sunlight": 4.54
+    },
+    {
+      "date": "2026-10-13",
+      "temperature": 17.5,
+      "rainfall": 4.02,
+      "sunlight": 4.68
+    },
+    {
+      "date": "2026-10-14",
+      "temperature": 16.45,
+      "rainfall": 0.0,
+      "sunlight": 5.78
+    },
+    {
+      "date": "2026-10-15",
+      "temperature": 17.2,
+      "rainfall": 0.0,
+      "sunlight": 3.53
+    },
+    {
+      "date": "2026-10-16",
+      "temperature": 17.85,
+      "rainfall": 0.0,
+      "sunlight": 5.86
+    },
+    {
+      "date": "2026-10-17",
+      "temperature": 15.5,
+      "rainfall": 0.0,
+      "sunlight": 6.12
+    },
+    {
+      "date": "2026-10-18",
+      "temperature": 15.02,
+      "rainfall": 0.0,
+      "sunlight": 3.68
+    },
+    {
+      "date": "2026-10-19",
+      "temperature": 16.51,
+      "rainfall": 17.62,
+      "sunlight": 1.67
+    },
+    {
+      "date": "2026-10-20",
+      "temperature": 15.24,
+      "rainfall": 0.0,
+      "sunlight": 6.43
+    },
+    {
+      "date": "2026-10-21",
+      "temperature": 13.76,
+      "rainfall": 0.0,
+      "sunlight": 6.13
+    },
+    {
+      "date": "2026-10-22",
+      "temperature": 15.81,
+      "rainfall": 0.0,
+      "sunlight": 5.44
+    },
+    {
+      "date": "2026-10-23",
+      "temperature": 15.7,
+      "rainfall": 0.0,
+      "sunlight": 4.69
+    },
+    {
+      "date": "2026-10-24",
+      "temperature": 17.31,
+      "rainfall": 0.0,
+      "sunlight": 5.32
+    },
+    {
+      "date": "2026-10-25",
+      "temperature": 17.55,
+      "rainfall": 0.0,
+      "sunlight": 6.02
+    },
+    {
+      "date": "2026-10-26",
+      "temperature": 16.13,
+      "rainfall": 0.0,
+      "sunlight": 5.21
+    },
+    {
+      "date": "2026-10-27",
+      "temperature": 14.33,
+      "rainfall": 0.0,
+      "sunlight": 6.44
+    },
+    {
+      "date": "2026-10-28",
+      "temperature": 14.1,
+      "rainfall": 0.0,
+      "sunlight": 4.91
+    },
+    {
+      "date": "2026-10-29",
+      "temperature": 12.93,
+      "rainfall": 0.0,
+      "sunlight": 5.31
+    },
+    {
+      "date": "2026-10-30",
+      "temperature": 14.3,
+      "rainfall": 0.0,
+      "sunlight": 5.64
+    },
+    {
+      "date": "2026-10-31",
+      "temperature": 16.08,
+      "rainfall": 0.0,
+      "sunlight": 6.22
+    },
+    {
+      "date": "2026-11-01",
+      "temperature": 13.61,
+      "rainfall": 0.0,
+      "sunlight": 4.99
+    },
+    {
+      "date": "2026-11-02",
+      "temperature": 11.64,
+      "rainfall": 0.0,
+      "sunlight": 5.23
+    },
+    {
+      "date": "2026-11-03",
+      "temperature": 13.42,
+      "rainfall": 0.0,
+      "sunlight": 4.87
+    },
+    {
+      "date": "2026-11-04",
+      "temperature": 13.22,
+      "rainfall": 0.0,
+      "sunlight": 6.1
+    },
+    {
+      "date": "2026-11-05",
+      "temperature": 13.86,
+      "rainfall": 2.36,
+      "sunlight": 3.94
+    },
+    {
+      "date": "2026-11-06",
+      "temperature": 11.7,
+      "rainfall": 0.0,
+      "sunlight": 4.46
+    },
+    {
+      "date": "2026-11-07",
+      "temperature": 11.43,
+      "rainfall": 0.0,
+      "sunlight": 5.07
+    },
+    {
+      "date": "2026-11-08",
+      "temperature": 11.69,
+      "rainfall": 0.0,
+      "sunlight": 3.32
+    },
+    {
+      "date": "2026-11-09",
+      "temperature": 11.12,
+      "rainfall": 0.0,
+      "sunlight": 4.61
+    },
+    {
+      "date": "2026-11-10",
+      "temperature": 10.87,
+      "rainfall": 0.0,
+      "sunlight": 6.13
+    },
+    {
+      "date": "2026-11-11",
+      "temperature": 13.34,
+      "rainfall": 0.0,
+      "sunlight": 5.24
+    },
+    {
+      "date": "2026-11-12",
+      "temperature": 12.09,
+      "rainfall": 0.0,
+      "sunlight": 5.93
+    },
+    {
+      "date": "2026-11-13",
+      "temperature": 11.2,
+      "rainfall": 0.0,
+      "sunlight": 4.42
+    },
+    {
+      "date": "2026-11-14",
+      "temperature": 9.34,
+      "rainfall": 0.0,
+      "sunlight": 4.48
+    },
+    {
+      "date": "2026-11-15",
+      "temperature": 12.47,
+      "rainfall": 0.0,
+      "sunlight": 4.59
+    },
+    {
+      "date": "2026-11-16",
+      "temperature": 11.98,
+      "rainfall": 0.0,
+      "sunlight": 5.36
+    },
+    {
+      "date": "2026-11-17",
+      "temperature": 11.58,
+      "rainfall": 0.0,
+      "sunlight": 4.9
+    },
+    {
+      "date": "2026-11-18",
+      "temperature": 10.77,
+      "rainfall": 6.09,
+      "sunlight": 3.97
+    },
+    {
+      "date": "2026-11-19",
+      "temperature": 11.01,
+      "rainfall": 10.73,
+      "sunlight": 2.71
+    },
+    {
+      "date": "2026-11-20",
+      "temperature": 10.55,
+      "rainfall": 0.0,
+      "sunlight": 3.38
+    },
+    {
+      "date": "2026-11-21",
+      "temperature": 9.95,
+      "rainfall": 0.0,
+      "sunlight": 5.48
+    },
+    {
+      "date": "2026-11-22",
+      "temperature": 9.28,
+      "rainfall": 0.0,
+      "sunlight": 6.25
+    },
+    {
+      "date": "2026-11-23",
+      "temperature": 9.17,
+      "rainfall": 0.0,
+      "sunlight": 5.6
+    },
+    {
+      "date": "2026-11-24",
+      "temperature": 10.2,
+      "rainfall": 0.0,
+      "sunlight": 3.66
+    },
+    {
+      "date": "2026-11-25",
+      "temperature": 9.35,
+      "rainfall": 0.0,
+      "sunlight": 5.18
+    },
+    {
+      "date": "2026-11-26",
+      "temperature": 8.89,
+      "rainfall": 4.06,
+      "sunlight": 3.33
+    },
+    {
+      "date": "2026-11-27",
+      "temperature": 10.12,
+      "rainfall": 0.0,
+      "sunlight": 4.11
+    },
+    {
+      "date": "2026-11-28",
+      "temperature": 9.61,
+      "rainfall": 0.0,
+      "sunlight": 4.97
+    },
+    {
+      "date": "2026-11-29",
+      "temperature": 10.12,
+      "rainfall": 0.0,
+      "sunlight": 2.58
+    },
+    {
+      "date": "2026-11-30",
+      "temperature": 8.69,
+      "rainfall": 0.0,
+      "sunlight": 3.51
+    },
+    {
+      "date": "2026-12-01",
+      "temperature": 9.07,
+      "rainfall": 0.0,
+      "sunlight": 4.33
+    },
+    {
+      "date": "2026-12-02",
+      "temperature": 7.94,
+      "rainfall": 0.0,
+      "sunlight": 4.18
+    },
+    {
+      "date": "2026-12-03",
+      "temperature": 5.77,
+      "rainfall": 0.0,
+      "sunlight": 5.01
+    },
+    {
+      "date": "2026-12-04",
+      "temperature": 6.37,
+      "rainfall": 0.0,
+      "sunlight": 4.22
+    },
+    {
+      "date": "2026-12-05",
+      "temperature": 6.55,
+      "rainfall": 0.0,
+      "sunlight": 5.59
+    },
+    {
+      "date": "2026-12-06",
+      "temperature": 6.17,
+      "rainfall": 0.0,
+      "sunlight": 4.96
+    },
+    {
+      "date": "2026-12-07",
+      "temperature": 7.36,
+      "rainfall": 0.0,
+      "sunlight": 4.71
+    }
+  ],
+  "note": "Synthetic but seasonally realistic weather (deterministic seed 20261207).",
+  "note_zh": "季节性真实的合成气象数据（固定随机种子 20261207，可复现）。"
+}

@@ -1,0 +1,600 @@
+{
+  "title_en": "Hangzhou rural e-commerce product catalogue",
+  "title_zh": "杭州乡村电商本地产品库",
+  "note_en": "Eight real local products from Hangzhou's rural counties, with bilingual selling facts used by the script generator. Prices are demo values in CNY.",
+  "note_zh": "八个杭州周边真实农产品，含双语卖点，供脚本生成器装配。价格为人民币演示值。",
+  "products": [
+    {
+      "code": "linan_pecan",
+      "name_en": "Lin'an mountain pecan",
+      "name_zh": "临安山核桃",
+      "origin_en": "Daoshi town, Lin'an, on the north slope of the Tianmu mountains at about 700 m",
+      "origin_zh": "杭州临安岛石镇天目山北麓，海拔约 700 米",
+      "harvest_en": "hand-picked in the first week after White Dew in September",
+      "harvest_zh": "九月白露后第一周人工上树采收",
+      "taste_en": "creamy, lightly sweet, fresh pine aroma, never bitter",
+      "taste_zh": "奶香回甘、油脂清香、不涩口",
+      "certification_en": "National Geographical Indication, with a pesticide-residue report for every batch",
+      "certification_zh": "国家地理标志产品，每批附农残检测报告",
+      "price": 39.9,
+      "unit_en": "500 g vacuum can",
+      "unit_zh": "500 克真空罐装",
+      "audience_en": "office workers and parents buying healthy snacks for children",
+      "audience_zh": "办公室白领与给孩子买健康零食的家长",
+      "farmer_en": "Grandpa Wu, a third-generation grower who tends 200 mu of mountain forest",
+      "farmer_zh": "吴大爷，三代守着 200 亩山林的核桃农",
+      "story_en": "Grandpa Wu's family has worked this slope for three generations. Every September they climb the trees by hand, because shaking the fruit down bruises the kernels. The nuts are shelled, boiled in spring water and then baked at low temperature for 36 hours, so the oil stays inside instead of turning rancid.",
+      "story_zh": "吴大爷一家三代都守着这片山坡。每年九月他们徒手上树采摘，因为用杆子打落会把果仁磕伤。去壳后用山泉水煮过，再低温烘焙整整 36 小时，油脂锁在里面，不会回潮变味。",
+      "facts_en": [
+        "36-hour low-temperature bake, no oil or sugar coating",
+        "23% kernel yield: three jin of green nuts make one jin of kernels",
+        "This year's new harvest only, never mixed with old stock",
+        "Naturally rich in protein and unsaturated fat"
+      ],
+      "facts_zh": [
+        "36 小时低温慢烘，不加油不加糖",
+        "出仁率 23%：三斤青果才出一斤仁",
+        "只卖当年新货，绝不掺陈货",
+        "天然富含蛋白与不饱和脂肪酸"
+      ],
+      "offer_en": "Second can at half price, plus a free nutcracker for the first 100 orders",
+      "offer_zh": "第二罐半价，前 100 单送开果器",
+      "shipping_en": "Ships within 24 hours by SF Express, vacuum sealed",
+      "shipping_zh": "24 小时内顺丰发出，真空密封",
+      "batch_en": "2026 new harvest, batch LN-0921",
+      "batch_zh": "2026 年新货，批次 LN-0921",
+      "objections": [
+        {
+          "q_en": "Why is it more expensive than the supermarket?",
+          "q_zh": "为什么比超市贵？",
+          "a_en": "Supermarket cans are usually last year's stock blended with old kernels. Ours is this year's harvest, hand-shelled, with a 23% yield, so one can costs more to make than a blended can costs to buy.",
+          "a_zh": "超市罐装多是去年陈货掺配。我们的是当年新货、手工去壳，出仁率只有 23%，一罐的成本就比掺配货的售价高。"
+        },
+        {
+          "q_en": "What if some kernels are bad?",
+          "q_zh": "会不会有坏籽？",
+          "a_en": "We replace bad kernels one for one. Send a photo of the can bottom and we ship a replacement the same day, no argument.",
+          "a_zh": "坏籽一粒赔一粒。拍一下罐底照片，我们当天补发，不扯皮。"
+        }
+      ],
+      "keywords": [
+        "山核桃",
+        "临安",
+        "新货",
+        "低温烘焙",
+        "地标"
+      ],
+      "stock": 260,
+      "rating": 4.9,
+      "sales": 12800,
+      "tags_en": [
+        "Geographical Indication",
+        "New harvest",
+        "Healthy snack"
+      ],
+      "tags_zh": [
+        "地理标志",
+        "当年新货",
+        "健康零食"
+      ]
+    },
+    {
+      "code": "tianmu_bamboo",
+      "name_en": "Tianmu dried bamboo shoots",
+      "name_zh": "天目笋干",
+      "origin_en": "Taihuyuan town, Lin'an, in a 800 m bamboo forest",
+      "origin_zh": "杭州临安太湖源镇，海拔 800 米竹林",
+      "harvest_en": "dug during the 15 days around Qingming, when the shoots are still tender",
+      "harvest_zh": "清明前后 15 天采挖的嫩雷笋与石笋",
+      "taste_en": "savory, crisp, sweet aftertaste, no sulfur smell",
+      "taste_zh": "鲜香脆嫩、回甘明显、没有硫味",
+      "certification_en": "Sulfur-free test report and SC food production licence",
+      "certification_zh": "无硫检测报告，SC 食品生产许可",
+      "price": 29.9,
+      "unit_en": "500 g bag",
+      "unit_zh": "500 克袋装",
+      "audience_en": "families who cook soup, vegetarians, and homesick city workers",
+      "audience_zh": "爱煲汤的家庭、素食者与在外打工的浙江人",
+      "farmer_en": "Auntie Fang, who has dried shoots in the same charcoal shed for 26 years",
+      "farmer_zh": "方阿姨，在同一间炭焙房里烘了 26 年笋干",
+      "story_en": "Auntie Fang starts climbing at four in the morning, because shoots dug after sunrise lose their sweetness. The shoots are peeled, boiled and laid over a charcoal fire for 18 hours. Three jin of fresh shoots become one jin of dry shoots, and nothing else is added.",
+      "story_zh": "方阿姨凌晨四点就上山，因为太阳出来后再挖的笋会失去清甜。笋剥壳、焯水后铺在炭火上烘 18 小时，三斤鲜笋才出一斤笋干，什么都不加。",
+      "facts_en": [
+        "Charcoal-baked for 18 hours, zero sulfur",
+        "3 jin fresh shoots = 1 jin dried shoots",
+        "Rehydrates to about four times its dry weight",
+        "No salt, no preservative, no colouring"
+      ],
+      "facts_zh": [
+        "炭火烘焙 18 小时，零硫熏",
+        "三斤鲜笋才出一斤笋干",
+        "泡发率约 4 倍，一斤能泡四斤",
+        "不加盐、不加防腐剂、不染色"
+      ],
+      "offer_en": "Buy two get one free, with a printed rehydration guide in the box",
+      "offer_zh": "买二送一，随箱附泡发教程",
+      "shipping_en": "Vacuum bag inside a paper box, ships the same day",
+      "shipping_zh": "真空袋加纸箱，当天发出",
+      "batch_en": "Spring 2026 batch, TM-0405",
+      "batch_zh": "2026 年春笋批次 TM-0405",
+      "objections": [
+        {
+          "q_en": "Is it very salty or sulfur-smoked?",
+          "q_zh": "会不会很咸？是不是硫熏的？",
+          "a_en": "It is neither salted nor sulfur-smoked. Soak it in clean water for four hours and it is ready; the soup will taste of bamboo, not of chemicals.",
+          "a_zh": "既不腌盐也不硫熏。清水泡四小时就能下锅，汤里是笋香，不是药水味。"
+        },
+        {
+          "q_en": "How do I cook it if I am a beginner?",
+          "q_zh": "不会做怎么办？",
+          "a_en": "Soak, blanch for two minutes, then stew with pork or tofu for 40 minutes. The box includes a one-page recipe with photos.",
+          "a_zh": "泡发、焯水两分钟，再和五花肉或豆腐炖 40 分钟。箱子里有一页带图的菜谱。"
+        }
+      ],
+      "keywords": [
+        "笋干",
+        "天目山",
+        "无硫",
+        "炭焙",
+        "煲汤"
+      ],
+      "stock": 320,
+      "rating": 4.8,
+      "sales": 9600,
+      "tags_en": [
+        "Sulfur-free",
+        "Charcoal baked",
+        "Soup essential"
+      ],
+      "tags_zh": [
+        "无硫",
+        "炭火烘焙",
+        "煲汤必备"
+      ]
+    },
+    {
+      "code": "longjing_tea",
+      "name_en": "Pre-Qingming Longjing tea",
+      "name_zh": "明前龙井茶",
+      "origin_en": "Longwu tea village, West Lake district, Hangzhou, on a 200 m hillside",
+      "origin_zh": "杭州西湖区龙坞茶镇，海拔 200 米的山坡茶园",
+      "harvest_en": "first 15 days before Qingming, one bud and one leaf picked by hand",
+      "harvest_zh": "清明前 15 天，手工采摘一芽一叶",
+      "taste_en": "chestnut and soybean aroma, fresh and sweet, long aftertaste",
+      "taste_zh": "豆香栗香、鲜爽回甘、喉韵长",
+      "certification_en": "Geographical Indication, batch test report, no flavouring",
+      "certification_zh": "地理标志产品，批次检测报告，无香精",
+      "price": 128,
+      "unit_en": "250 g tin",
+      "unit_zh": "250 克罐装",
+      "audience_en": "people buying gifts and office workers who drink tea daily",
+      "audience_zh": "送礼人群与每天喝茶的上班族",
+      "farmer_en": "Master Chen, who still hand-fires every batch in a iron wok",
+      "farmer_zh": "陈师傅，至今坚持用铁锅手工辉锅",
+      "story_en": "Master Chen picks before sunrise, when the bud still holds the night's moisture. Four jin of fresh leaves become one jin of dry tea. The leaves are spread, withered, then pressed and turned by hand in a hot wok, which is why the aroma is chestnut-like rather than grassy.",
+      "story_zh": "陈师傅天不亮就上山，那时芽头还含着夜里的水汽。四斤鲜叶才炒一斤干茶，摊青、杀青后在热锅里手工压、翻、抖，所以泡出来是栗香豆香，不是青草味。",
+      "facts_en": [
+        "Pre-Qingming first pick, one bud and one leaf",
+        "4 jin fresh leaves = 1 jin dry tea",
+        "Hand-fired in an iron wok, no machine flattening",
+        "Zero flavouring, zero colouring"
+      ],
+      "facts_zh": [
+        "明前头采，一芽一叶",
+        "四斤鲜叶才出一斤干茶",
+        "铁锅手工辉锅，不用机器压扁",
+        "零香精、零色素"
+      ],
+      "offer_en": "Free glass brewing cup, and 20% off the second tin",
+      "offer_zh": "送玻璃杯，第二罐八折",
+      "shipping_en": "Sealed tin in a gift box, ships within 24 hours",
+      "shipping_zh": "密封罐加礼盒，24 小时内发出",
+      "batch_en": "2026 pre-Qingming batch, LJ-0328",
+      "batch_zh": "2026 年明前批次 LJ-0328",
+      "objections": [
+        {
+          "q_en": "Is it last year's tea or tea from another province?",
+          "q_zh": "是不是陈茶或者外地茶？",
+          "a_en": "Every tin carries the picking batch number LJ-0328 and the picking date. You can scan the code on the lid and compare it with the batch on this screen.",
+          "a_zh": "每罐都有采摘批次 LJ-0328 和采摘日期，扫罐盖上的码，和直播间这块牌子对得上。"
+        },
+        {
+          "q_en": "I am not good at brewing tea. Will it taste bitter?",
+          "q_zh": "不会泡，会不会很苦？",
+          "a_en": "Use 85 degree water, 3 g of tea for 200 ml, and steep for 40 seconds. The tin lid has the same instructions printed on it.",
+          "a_zh": "85 度水、3 克茶配 200 毫升、泡 40 秒。罐盖上就印着这三行字。"
+        }
+      ],
+      "keywords": [
+        "龙井",
+        "明前",
+        "手工辉锅",
+        "豆香",
+        "西湖"
+      ],
+      "stock": 120,
+      "rating": 4.9,
+      "sales": 5400,
+      "tags_en": [
+        "Pre-Qingming",
+        "Hand-fired",
+        "Gift ready"
+      ],
+      "tags_zh": [
+        "明前头采",
+        "手工辉锅",
+        "送礼体面"
+      ]
+    },
+    {
+      "code": "jiande_strawberry",
+      "name_en": "Jiande greenhouse strawberry",
+      "name_zh": "建德草莓",
+      "origin_en": "Yangcunqiao town, Jiande, in solar greenhouses along the Xinan river",
+      "origin_zh": "杭州建德杨村桥镇，新安江畔的日光大棚",
+      "harvest_en": "picked at dawn from December to April, same-day dispatch",
+      "harvest_zh": "12 月到次年 4 月清晨现摘，当日发出",
+      "taste_en": "Hongyan variety, 12-14 Brix, deep berry aroma, juicy",
+      "taste_zh": "红颜品种，糖度 12-14，果香浓、汁水足",
+      "certification_en": "Green Food certification and pesticide-residue test for each greenhouse",
+      "certification_zh": "绿色食品认证，每棚农残检测",
+      "price": 59.9,
+      "unit_en": "1 kg gift box",
+      "unit_zh": "2 斤礼盒装",
+      "audience_en": "young parents, couples and people buying fruit gifts",
+      "audience_zh": "宝妈、情侣与买水果礼盒的人",
+      "farmer_en": "Sister Xu, who runs 12 greenhouses with her husband",
+      "farmer_zh": "徐姐，和丈夫一起打理 12 个大棚",
+      "story_en": "Strawberries bruise if they are picked warm. Sister Xu's team starts at five in the morning, packs the fruit into individual trays, adds ice packs and hands the boxes to SF Express before nine. The fruit reaches most Yangtze delta cities within 48 hours.",
+      "story_zh": "草莓一热就软。徐姐的队伍凌晨五点下棚，一颗一颗放进独立果托，加冰袋，九点前交给顺丰。江浙沪大部分城市 48 小时内到家。",
+      "facts_en": [
+        "Picked at dawn and shipped the same morning",
+        "Individual fruit trays plus ice packs, no squeezing",
+        "Brix 12-14 measured on the farm",
+        "Damaged berries refunded without returning the box"
+      ],
+      "facts_zh": [
+        "清晨现摘，当天上午发出",
+        "独立果托加冰袋，不挤压",
+        "农场实测糖度 12-14",
+        "坏果直接赔，不用寄回"
+      ],
+      "offer_en": "Free SF Express and a one-for-one refund on damaged berries",
+      "offer_zh": "顺丰包邮，坏果包赔",
+      "shipping_en": "Foam box, ice packs, 48-hour cold chain",
+      "shipping_zh": "泡沫箱加冰袋，48 小时冷链",
+      "batch_en": "Winter 2026 batch, JD-1206",
+      "batch_zh": "2026 年冬季批次 JD-1206",
+      "objections": [
+        {
+          "q_en": "Will they be crushed in transit?",
+          "q_zh": "运输会不会压坏？",
+          "a_en": "Each berry sits in its own tray and the box is lined with foam. If any berry is crushed, photograph it and we refund that berry immediately.",
+          "a_zh": "每颗草莓有独立果托，箱子四周是泡沫。压坏几颗拍几张，我们按颗退款。"
+        },
+        {
+          "q_en": "Are they sweet or sour?",
+          "q_zh": "甜不甜，会不会酸？",
+          "a_en": "This batch measured 13.2 Brix this morning. We pick only fully red fruit, never pink shoulders.",
+          "a_zh": "今早这一批实测糖度 13.2。只摘全红的果，不留粉肩。"
+        }
+      ],
+      "keywords": [
+        "草莓",
+        "建德",
+        "红颜",
+        "现摘",
+        "冷链"
+      ],
+      "stock": 150,
+      "rating": 4.7,
+      "sales": 21000,
+      "tags_en": [
+        "Same-day picked",
+        "Cold chain",
+        "Damaged fruit refund"
+      ],
+      "tags_zh": [
+        "当日现摘",
+        "冷链直发",
+        "坏果包赔"
+      ]
+    },
+    {
+      "code": "tangqi_loquat",
+      "name_en": "Tangqi white loquat",
+      "name_zh": "塘栖白沙枇杷",
+      "origin_en": "Tangqi town, Yuhang, on the alluvial plain beside the Grand Canal",
+      "origin_zh": "杭州余杭塘栖镇，京杭大运河畔的沙壤地",
+      "harvest_en": "a 20-day window in mid-to-late May, hand-picked with stems",
+      "harvest_zh": "五月中下旬 20 天窗口期，带柄手工采摘",
+      "taste_en": "thin skin, juicy flesh, clean sweetness, small stone",
+      "taste_zh": "皮薄多汁、清甜不腻、核小肉厚",
+      "certification_en": "National Geographical Indication, green food base",
+      "certification_zh": "国家地理标志产品，绿色食品基地",
+      "price": 68,
+      "unit_en": "1 kg box",
+      "unit_zh": "2 斤装",
+      "audience_en": "families with elderly parents and young children",
+      "audience_zh": "有老人和小孩的家庭",
+      "farmer_en": "Uncle Shen, whose family has grown loquat in Tangqi for four generations",
+      "farmer_zh": "沈大伯，家里四代在塘栖种枇杷",
+      "story_en": "Tangqi loquat has been grown for more than a thousand years. Uncle Shen's family bags every cluster by hand in April so the fruit never touches pesticide or bird beaks. The picking window is only 20 days, and the fruit is packed the same afternoon.",
+      "story_zh": "塘栖枇杷种了一千多年。沈大伯家四月给每一串果手工套袋，果子不碰农药也不被鸟啄。采摘期只有 20 天，当天下午就装箱。",
+      "facts_en": [
+        "Hand-bagged clusters, no bird damage",
+        "Picked with the stem so the fruit keeps its juice",
+        "Single fruit 30 g and above",
+        "Damaged fruit refunded with a photo"
+      ],
+      "facts_zh": [
+        "手工套袋，没有鸟啄伤",
+        "带柄采摘，锁住汁水",
+        "单果 30 克以上",
+        "坏果拍照即赔"
+      ],
+      "offer_en": "Free SF Express and a free peeling tool",
+      "offer_zh": "顺丰包邮，送剥枇杷小工具",
+      "shipping_en": "Foam tray, ice pack, next-day delivery in the delta",
+      "shipping_zh": "泡沫托加冰袋，江浙沪次日达",
+      "batch_en": "May 2026 batch, TQ-0518",
+      "batch_zh": "2026 年五月批次 TQ-0518",
+      "objections": [
+        {
+          "q_en": "Will the fruit rot on the way?",
+          "q_zh": "路上会不会烂？",
+          "a_en": "Each fruit sits in a foam cup and the box has two ice packs. In the last 3,000 orders the damage rate was 1.8%, and every damaged fruit was refunded.",
+          "a_zh": "每颗果有泡沫杯托，箱内两个冰袋。最近三千单坏果率 1.8%，坏一颗赔一颗。"
+        },
+        {
+          "q_en": "Is it easy to peel?",
+          "q_zh": "好剥吗？",
+          "a_en": "The skin lifts off with the included tool in two seconds. It is a white loquat, so the flesh is soft enough for a two-year-old.",
+          "a_zh": "用送的剥皮器两秒一张皮。白沙枇杷果肉软，两岁小孩都能吃。"
+        }
+      ],
+      "keywords": [
+        "枇杷",
+        "塘栖",
+        "白沙",
+        "套袋",
+        "地标"
+      ],
+      "stock": 90,
+      "rating": 4.8,
+      "sales": 7600,
+      "tags_en": [
+        "Geographical Indication",
+        "Hand-bagged",
+        "Seasonal"
+      ],
+      "tags_zh": [
+        "地理标志",
+        "手工套袋",
+        "只卖 20 天"
+      ]
+    },
+    {
+      "code": "chunan_fish",
+      "name_en": "Qiandao Lake sun-dried fish",
+      "name_zh": "千岛湖日晒鱼干",
+      "origin_en": "Chun'an county, on the 573 square kilometre Qiandao Lake",
+      "origin_zh": "杭州淳安县，573 平方公里的千岛湖",
+      "harvest_en": "winter catch, cleaned at the dock and sun-dried for three days",
+      "harvest_zh": "冬季捕捞，码头现杀，日晒三天",
+      "taste_en": "savory, firm, no muddy smell, only salt and sunlight",
+      "taste_zh": "咸香有嚼劲、不腥、只有盐和太阳的味道",
+      "certification_en": "SC food production licence, no preservative",
+      "certification_zh": "SC 食品生产许可，无防腐剂",
+      "price": 45,
+      "unit_en": "500 g pack",
+      "unit_zh": "500 克装",
+      "audience_en": "people who want a rice companion, a beer snack, or a taste of home",
+      "audience_zh": "下饭、下酒、想念家乡味的打工人",
+      "farmer_en": "Fisherman Lao Yu, who has worked the lake for 30 years",
+      "farmer_zh": "余师傅，在湖上打了 30 年鱼",
+      "story_en": "Lao Yu lifts the nets before dawn, when the lake is calm and the fish are cold. The catch is cleaned on the dock within an hour, rubbed with salt and laid on bamboo racks under the winter sun for three days. Nothing else goes in.",
+      "story_zh": "余师傅天没亮就收网，湖面静、鱼身凉。一小时内码头现杀，抹盐，铺在竹架上晒三个冬天的太阳。别的什么都不加。",
+      "facts_en": [
+        "Live fish cleaned within one hour of landing",
+        "Only salt and three days of sun, no preservative",
+        "Firm texture that survives steaming",
+        "Soak 10 minutes to adjust saltiness"
+      ],
+      "facts_zh": [
+        "活鱼上岸一小时内处理",
+        "只有盐和三天日晒，无防腐剂",
+        "肉质紧实，蒸完不散",
+        "泡 10 分钟可自行调咸淡"
+      ],
+      "offer_en": "Buy two packs, get a small tasting pack free",
+      "offer_zh": "买两包送一包试吃装",
+      "shipping_en": "Vacuum pack, ships within 24 hours",
+      "shipping_zh": "真空包装，24 小时内发出",
+      "batch_en": "Winter 2026 batch, CA-0112",
+      "batch_zh": "2026 年冬捕批次 CA-0112",
+      "objections": [
+        {
+          "q_en": "Is it too salty or too fishy?",
+          "q_zh": "会不会太咸、太腥？",
+          "a_en": "It is lake fish, not sea fish, so there is no fishy edge. Soak it for ten minutes, steam with ginger and cooking wine, and the salt is fully under your control.",
+          "a_zh": "这是湖鱼不是海鱼，没有海腥味。泡十分钟、加姜片和料酒蒸，咸淡你自己定。"
+        },
+        {
+          "q_en": "How long does it keep?",
+          "q_zh": "能放多久？",
+          "a_en": "Vacuum packed, six months in the freezer. Once opened, keep it chilled and finish it within two weeks.",
+          "a_zh": "真空状态下冷冻六个月。开封后冷藏，两周内吃完。"
+        }
+      ],
+      "keywords": [
+        "鱼干",
+        "千岛湖",
+        "日晒",
+        "无添加",
+        "下饭"
+      ],
+      "stock": 210,
+      "rating": 4.7,
+      "sales": 8300,
+      "tags_en": [
+        "Sun-dried",
+        "No preservative",
+        "Rice companion"
+      ],
+      "tags_zh": [
+        "自然日晒",
+        "零防腐剂",
+        "下饭神器"
+      ]
+    },
+    {
+      "code": "yuhang_pear",
+      "name_en": "Yuhang honey pear",
+      "name_zh": "余杭蜜梨",
+      "origin_en": "Luniao town, Yuhang, at the foot of a 500 m ridge with a big day-night temperature swing",
+      "origin_zh": "杭州余杭鸬鸟镇，海拔 500 米山脚，昼夜温差大",
+      "harvest_en": "picked at dawn from late July to August",
+      "harvest_zh": "七月下旬到八月清晨采摘",
+      "taste_en": "Cuiguan variety, thin skin, 13 Brix, crisp and dripping",
+      "taste_zh": "翠冠品种，皮薄、糖度 13、脆甜多汁",
+      "certification_en": "Green Food certification, sugar measured before picking",
+      "certification_zh": "绿色食品认证，采摘前实测糖度",
+      "price": 49.9,
+      "unit_en": "2.5 kg box",
+      "unit_zh": "5 斤装",
+      "audience_en": "families buying summer fruit and offices stocking a fruit box",
+      "audience_zh": "夏天囤水果的家庭与给办公室买水果的人",
+      "farmer_en": "Brother Luo, a young grower who returned to the village in 2018",
+      "farmer_zh": "罗哥，2018 年回村的年轻果农",
+      "story_en": "The ridge cools down at night, so the pear grows slowly and stores more sugar. Brother Luo measures Brix in the orchard and picks only above 12.5. The pears are packed in foam trays the same morning and never enter a cold store.",
+      "story_zh": "山里夜里凉，梨长得慢、糖分存得住。罗哥在果园里测糖，只摘 12.5 以上的。当天上午装泡沫托，不进冷库。",
+      "facts_en": [
+        "Brix 13 measured in the orchard",
+        "Single fruit 250 g and above",
+        "Picked and packed the same morning",
+        "Foam tray plus damaged-fruit refund"
+      ],
+      "facts_zh": [
+        "果园实测糖度 13",
+        "单果 250 克以上",
+        "清晨采摘，当天装箱",
+        "泡沫托保护，坏果包赔"
+      ],
+      "offer_en": "Second box at half price, free shipping on both",
+      "offer_zh": "第二箱半价，两箱都包邮",
+      "shipping_en": "Foam box, ships the same day, 48-hour delivery",
+      "shipping_zh": "泡沫箱，当天发出，48 小时达",
+      "batch_en": "Summer 2026 batch, YH-0803",
+      "batch_zh": "2026 年夏季批次 YH-0803",
+      "objections": [
+        {
+          "q_en": "Will it be sweet enough?",
+          "q_zh": "够不够甜？",
+          "a_en": "We only pick above 12.5 Brix and this box measured 13.1. If you cut one and it is bland, send a photo and we refund the box.",
+          "a_zh": "只摘 12.5 以上的，这箱实测 13.1。切开一个觉得寡淡，拍照退款。"
+        },
+        {
+          "q_en": "Will the pears be bruised?",
+          "q_zh": "会不会磕碰？",
+          "a_en": "Each pear sits in its own foam cup. Bruised fruit is refunded by photo, and the box is strong enough to stack.",
+          "a_zh": "每个梨一个泡沫杯托。磕碰拍照即赔，箱子可以叠放。"
+        }
+      ],
+      "keywords": [
+        "蜜梨",
+        "余杭",
+        "翠冠",
+        "糖度",
+        "多汁"
+      ],
+      "stock": 180,
+      "rating": 4.8,
+      "sales": 15000,
+      "tags_en": [
+        "13 Brix",
+        "Same-day picked",
+        "Summer fruit"
+      ],
+      "tags_zh": [
+        "糖度 13",
+        "当天现摘",
+        "夏日多汁"
+      ]
+    },
+    {
+      "code": "fuyang_tofu",
+      "name_en": "Fuyang hand-lifted tofu skin",
+      "name_zh": "富阳东坞山豆腐皮",
+      "origin_en": "Dongwushan village, Fuyang, a 600-year handmade tofu skin tradition",
+      "origin_zh": "杭州富阳东坞山村，600 年手工豆腐皮技艺",
+      "harvest_en": "made every day before dawn, one sheet lifted at a time",
+      "harvest_zh": "每天凌晨三点起锅，一张一张手工揭皮",
+      "taste_en": "strong soybean aroma, paper thin, holds up in hot pot",
+      "taste_zh": "豆香浓、薄如纸、久煮不烂",
+      "certification_en": "Intangible Cultural Heritage craft and SC food production licence",
+      "certification_zh": "非物质文化遗产技艺，SC 食品生产许可",
+      "price": 36,
+      "unit_en": "250 g pack",
+      "unit_zh": "250 克装",
+      "audience_en": "hot pot families, soup cooks and vegetarians",
+      "audience_zh": "爱吃火锅、爱煲汤的家庭与素食者",
+      "farmer_en": "Master Zhou, the fifth generation in his family to lift tofu skin by hand",
+      "farmer_zh": "周师傅，家里第五代手工揭豆腐皮",
+      "story_en": "At three in the morning the soymilk is ready. Master Zhou skims the film off the surface with a bamboo stick, one sheet every few minutes, and hangs it to dry. A machine can make ten times more, but the sheet tears and the aroma flattens.",
+      "story_zh": "凌晨三点豆浆开锅。周师傅用竹签把表面那层膜挑起，几分钟一张，挂起来晾。机器一天能做十倍，但皮容易破，豆香也散了。",
+      "facts_en": [
+        "Non-GMO soybeans, no gypsum",
+        "Hand-lifted sheet by sheet, 600-year craft",
+        "45 g protein per 100 g",
+        "Holds together after 20 minutes in hot pot"
+      ],
+      "facts_zh": [
+        "非转基因黄豆，不加石膏",
+        "一张一张手工揭，600 年技艺",
+        "每 100 克含 45 克蛋白质",
+        "火锅煮 20 分钟不散"
+      ],
+      "offer_en": "Buy two get one free, plus a hot pot dipping sauce recipe card",
+      "offer_zh": "买二送一，送火锅蘸料配方卡",
+      "shipping_en": "Flat cardboard sleeve so the sheets do not crease",
+      "shipping_zh": "平铺纸板寄送，皮不折",
+      "batch_en": "Daily fresh batch, FY-1208",
+      "batch_zh": "每日鲜制批次 FY-1208",
+      "objections": [
+        {
+          "q_en": "Will the sheets break into pieces?",
+          "q_zh": "会不会碎？",
+          "a_en": "They ship flat between two cardboard sheets. If more than five sheets are broken, send a photo and we replace the pack.",
+          "a_zh": "两层纸板平铺寄送。碎超过五张，拍照补发一整包。"
+        },
+        {
+          "q_en": "Does it contain gypsum?",
+          "q_zh": "含不含石膏？",
+          "a_en": "No gypsum is used. The soymilk is set by heat and the skin is lifted naturally, which is why the sheet is thin but elastic.",
+          "a_zh": "不加石膏。靠豆浆结膜自然揭皮，所以薄却有韧性。"
+        }
+      ],
+      "keywords": [
+        "豆腐皮",
+        "富阳",
+        "非遗",
+        "手工",
+        "火锅"
+      ],
+      "stock": 240,
+      "rating": 4.9,
+      "sales": 6200,
+      "tags_en": [
+        "Intangible heritage",
+        "Handmade",
+        "High protein"
+      ],
+      "tags_zh": [
+        "非遗技艺",
+        "纯手工",
+        "高蛋白"
+      ]
+    }
+  ]
+}

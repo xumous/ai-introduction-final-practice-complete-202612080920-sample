@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "as_of": "2026-01-01",
+  "currency": "CNY",
+  "risk_free_rate": 0.02,
+  "note": "Illustrative long-run assumptions for teaching only. Expected returns are annual nominal geometric approximations; volatilities are annual standard deviations. The covariance matrix used by the optimiser is rebuilt from these volatilities and correlations at startup.",
+  "assets": [
+    {
+      "id": "cash",
+      "name_en": "Cash & money market",
+      "name_zh": "现金与货币市场",
+      "expected_return": 0.018,
+      "volatility": 0.005,
+      "min_weight": 0.0,
+      "max_weight": 0.50,
+      "color": "#94A3B8",
+      "description_en": "Deposits and money-market funds. Almost no duration or equity risk; the anchor of liquidity.",
+      "description_zh": "存款与货币基金。几乎没有久期和权益风险，是流动性的锚。"
+    },
+    {
+      "id": "bonds",
+      "name_en": "China bonds",
+      "name_zh": "中国债券",
+      "expected_return": 0.034,
+      "volatility": 0.045,
+      "min_weight": 0.0,
+      "max_weight": 0.75,
+      "color": "#0EA5E9",
+      "description_en": "Government and high-grade credit bonds. Duration risk only; the main diversifier against equity drawdowns.",
+      "description_zh": "国债与高等级信用债。主要承担久期风险，是对冲权益回撤的核心分散资产。"
+    },
+    {
+      "id": "gold",
+      "name_en": "Gold",
+      "name_zh": "黄金",
+      "expected_return": 0.042,
+      "volatility": 0.140,
+      "min_weight": 0.0,
+      "max_weight": 0.20,
+      "color": "#EAB308",
+      "description_en": "A real asset and crisis hedge. Low correlation to equities, but volatile and produces no cash flow.",
+      "description_zh": "实物资产与危机对冲工具。与权益相关性低，但波动较大且不产生现金流。"
+    },
+    {
+      "id": "cn_equity",
+      "name_en": "China equity",
+      "name_zh": "中国权益",
+      "expected_return": 0.075,
+      "volatility": 0.220,
+      "min_weight": 0.0,
+      "max_weight": 0.70,
+      "color": "#DC2626",
+      "description_en": "A-share broad market. Higher expected return and higher drawdown risk; the main growth engine.",
+      "description_zh": "A 股宽基市场。预期回报较高、回撤风险也较高，是主要的增长引擎。"
+    },
+    {
+      "id": "global_equity",
+      "name_en": "Global equity",
+      "name_zh": "全球权益",
+      "expected_return": 0.080,
+      "volatility": 0.170,
+      "min_weight": 0.0,
+      "max_weight": 0.70,
+      "color": "#15803D",
+      "description_en": "Developed and emerging markets outside China. Adds currency and region diversification.",
+      "description_zh": "中国以外的发达与新兴市场。增加汇率与区域分散化。"
+    },
+    {
+      "id": "reit",
+      "name_en": "REITs",
+      "name_zh": "公募 REITs",
+      "expected_return": 0.060,
+      "volatility": 0.190,
+      "min_weight": 0.0,
+      "max_weight": 0.25,
+      "color": "#7C3AED",
+      "description_en": "Listed real estate. Equity-like risk with property income exposure and moderate rate sensitivity.",
+      "description_zh": "上市不动产。风险接近权益，提供物业租金敞口，并对利率较敏感。"
+    }
+  ],
+  "correlation_matrix": [
+    [
+      1.00,
+      0.05,
+      0.02,
+      0.00,
+      0.00,
+      0.03
+    ],
+    [
+      0.05,
+      1.00,
+      0.15,
+      -0.05,
+      -0.03,
+      0.12
+    ],
+    [
+      0.02,
+      0.15,
+      1.00,
+      0.04,
+      0.06,
+      0.10
+    ],
+    [
+      0.00,
+      -0.05,
+      0.04,
+      1.00,
+      0.65,
+      0.45
+    ],
+    [
+      0.00,
+      -0.03,
+      0.06,
+      0.65,
+      1.00,
+      0.55
+    ],
+    [
+      0.03,
+      0.12,
+      0.10,
+      0.45,
+      0.55,
+      1.00
+    ]
+  ]
+}

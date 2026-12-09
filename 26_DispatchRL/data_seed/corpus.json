@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "mdp",
+      "title_en": "Markov decision process",
+      "title_zh": "马尔可夫决策过程",
+      "text_en": "A dispatch task is modelled as an MDP (S, A, P, R, gamma). The state records the courier cell, the index of the next delivery target and a local congestion signature. Actions are the four moves. The transition is deterministic except for injected congestion, which is sampled at the start or during an episode. The reward is negative for every step, more negative for entering a congested cell or a wall, positive for each waypoint and largest for the final target.",
+      "text_zh": "派件任务被建模为马尔可夫决策过程 (S, A, P, R, γ)。状态记录快递员所在格子、下一个目标序号以及局部拥堵特征；动作是上下左右四向移动；除注入的拥堵外转移是确定的；每走一步都有小惩罚，进入拥堵格或撞墙惩罚更大，每完成一个目标给正奖励，完成最后一个目标奖励最大。",
+      "tags": [
+        "mdp",
+        "state",
+        "action",
+        "reward"
+      ]
+    },
+    {
+      "id": "qlearning",
+      "title_en": "Tabular Q-Learning",
+      "title_zh": "表格型 Q-Learning",
+      "text_en": "The agent keeps Q(s,a) for every observed state-action pair. After each step it applies the Bellman update Q(s,a) <- Q(s,a) + alpha [r + gamma max Q(s',a') - Q(s,a)]. alpha controls how fast new evidence replaces old values; gamma controls how much future reward matters. A terminal state has no bootstrap term. Sparse states that were never visited keep value zero, so ties are broken randomly.",
+      "text_zh": "智能体为每个出现过的状态-动作对保存 Q(s,a)。每走一步按贝尔曼公式更新：Q(s,a) ← Q(s,a) + α [r + γ max Q(s',a') - Q(s,a)]。α 决定新证据覆盖旧值的速度，γ 决定未来收益的权重；终止状态没有自举项；从未访问的稀疏状态保持 0，平局时随机打破。",
+      "tags": [
+        "q-learning",
+        "bellman",
+        "td"
+      ]
+    },
+    {
+      "id": "epsilon",
+      "title_en": "Epsilon-greedy exploration",
+      "title_zh": "ε-贪婪探索",
+      "text_en": "With probability epsilon the agent picks a random action, otherwise it picks the action with the largest Q value. Epsilon decays after every episode down to a floor, so early episodes map the environment and later episodes exploit what was learned. In this project the default schedule starts at 0.30 and decays by 0.995 per episode.",
+      "text_zh": "智能体以 ε 的概率随机选动作，否则选择 Q 值最大的动作。ε 在每个回合结束后按比例衰减到下限，因此早期回合充分探索环境，后期回合利用已学到的策略。本项目默认从 0.30 开始，每回合乘以 0.995。",
+      "tags": [
+        "exploration",
+        "exploitation",
+        "epsilon"
+      ]
+    },
+    {
+      "id": "astar",
+      "title_en": "A* baseline",
+      "title_zh": "A* 基线",
+      "text_en": "A* plans on the full grid with f(n) = g(n) + h(n). g is the accumulated traversal cost, where a congested cell costs 1 + 2 * severity, and h is the Manhattan distance to the current waypoint. Because h never overestimates on a four-connected grid, the first time the goal is popped the path is optimal for that cost model. The route is planned leg by leg in delivery order and the legs are concatenated.",
+      "text_zh": "A* 在完整网格上用 f(n)=g(n)+h(n) 搜索。g 是累计通行代价，拥堵格代价为 1+2×严重度；h 是到当前目标点的曼哈顿距离。四连通网格上 h 不会高估，因此目标第一次出队时路径对该代价模型最优。路线按派送顺序逐段规划再拼接。",
+      "tags": [
+        "a-star",
+        "heuristic",
+        "baseline"
+      ]
+    },
+    {
+      "id": "congestion",
+      "title_en": "Dynamic congestion",
+      "title_zh": "动态拥堵",
+      "text_en": "Congestion is a severity in {1,2,3} attached to free cells. During training the density grows with a curriculum and the congestion map can be resampled mid-episode. During evaluation and replay each episode draws one congestion map, and the policy only observes congestion in the current cell and its four neighbours. This partial observation is deliberately harder than A*, which reads the whole map.",
+      "text_zh": "拥堵是附加在可通行格上的严重度 {1,2,3}。训练时密度按课程逐步提高，并可在回合中途重新采样拥堵图；评估与回放时每个回合抽取一张拥堵图，而策略只能观察当前格与上下左右四邻的拥堵。这个部分可观测设定故意比能读取整张地图的 A* 更难。",
+      "tags": [
+        "congestion",
+        "pomdp",
+        "curriculum"
+      ]
+    },
+    {
+      "id": "metrics",
+      "title_en": "Evaluation metrics",
+      "title_zh": "评估指标",
+      "text_en": "Success rate is the fraction of evaluation episodes that visit every target in order before the step limit. Steps is the number of moves. Reward is the sum of the identical reward function used during training, so the learned policy and the A* baseline are scored on the same scale. Total length is steps; total reward is the return. The comparison table also reports the number of non-zero Q states and the training wall-clock time.",
+      "text_zh": "成功率是在步数上限内按顺序访问全部目标的评估回合占比；步数是移动次数；奖励使用与训练完全相同的奖励函数求和，因此学习策略与 A* 基线在同一尺度上比较。总长度即步数，总奖励即回报。对比表还报告非零 Q 状态数与训练实际耗时。",
+      "tags": [
+        "metrics",
+        "success-rate",
+        "reward",
+        "steps"
+      ]
+    }
+  ]
+}

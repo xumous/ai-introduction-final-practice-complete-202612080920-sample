@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "note_en": "Short practical notes used by the offline retrieval model to add plain-language guidance.",
+    "note_zh": "供离线检索模型使用的实务要点，用于补充通俗解释。"
+  },
+  "documents": [
+    {
+      "text": "劳动争议一般要经过协商、调解、仲裁、诉讼四个阶段。仲裁是诉讼的前置程序，除法律另有规定外，未经仲裁不能直接向法院起诉。申请仲裁时应写明请求事项、事实理由和证据清单。"
+    },
+    {
+      "text": "劳动争议申请仲裁的时效期间为一年，从知道或者应当知道权利被侵害之日起计算。书面催告、向有关部门请求救济、对方同意履行都会中断时效，时效从中断时起重新计算。"
+    },
+    {
+      "text": "劳动关系存续期间因拖欠劳动报酬发生争议的，申请仲裁不受一年时效限制；但劳动关系终止后，应当自终止之日起一年内提出。因此离职后要尽快主张欠薪。"
+    },
+    {
+      "text": "证明劳动关系是劳动维权第一步。劳动合同、工资流水、考勤记录、工牌、工作聊天、社保缴费记录、同事证言都可以互相印证。没有书面合同时，尽量收集能证明管理从属关系的材料。"
+    },
+    {
+      "text": "未签书面劳动合同的二倍工资差额，一般从用工满一个月的次日起算，最长十一个月。主张时要证明实际入职时间和每月工资标准，工资流水与考勤记录最关键。"
+    },
+    {
+      "text": "违法解除劳动合同的赔偿金为经济补偿标准的二倍（2N）。经济补偿按工作年限计算，每满一年一个月工资，六个月以上不满一年按一年，不满六个月按半个月。"
+    },
+    {
+      "text": "用人单位以未及时足额支付劳动报酬、未依法缴纳社会保险为由被迫解除劳动合同的，劳动者可以主张经济补偿。解除通知要写明理由并保留送达证据，理由与后续仲裁请求应保持一致。"
+    },
+    {
+      "text": "加班费按工作日150%、休息日200%、法定节假日300%计算。举证时先证明存在加班事实，再证明工资未包含加班费；考勤记录由单位掌握的，可以要求单位提供。"
+    },
+    {
+      "text": "试用期长度与合同期限挂钩，同一单位同一劳动者只能约定一次试用期。试用期工资不得低于本单位相同岗位最低档工资或合同约定工资的80%，且不得低于当地最低工资标准。"
+    },
+    {
+      "text": "用人单位不得扣押身份证等证件，也不得以担保名义收取押金。已收取的应当退还，并可向劳动监察部门投诉；给劳动者造成损害的还应赔偿。"
+    },
+    {
+      "text": "书面催告函应写明双方身份、事实经过、金额计算、法律依据、履行期限和逾期后果，并通过快递、电子邮件或聊天工具送达，保留签收与发送记录。"
+    },
+    {
+      "text": "房屋租赁押金不是定金，退租时应在完成交接后及时结算。房东主张扣款的，应提供损坏事实、维修项目与费用凭证；不能证明的，一般应退还押金。"
+    },
+    {
+      "text": "出租人应当履行租赁物维修义务，当事人另有约定的除外。承租人报修后出租人未在合理期限内维修的，承租人可以自行维修，费用由出租人负担，并可主张减租或延长租期。"
+    },
+    {
+      "text": "租赁物危及承租人的安全或者健康的，即使承租人订立合同时明知质量不合格，仍然可以随时解除合同。甲醛超标、漏电、危房等情形应尽快拍照、检测并书面通知房东。"
+    },
+    {
+      "text": "租赁期限六个月以上应当采用书面形式；未采用书面形式且无法确定租赁期限的，视为不定期租赁。不定期租赁双方可以随时解除，但应在合理期限之前通知对方。"
+    },
+    {
+      "text": "买卖不破租赁：租赁物在承租人按照合同占有期限内发生所有权变动的，不影响租赁合同的效力。新业主不能以换房东为由单方要求承租人搬离。"
+    },
+    {
+      "text": "出租人出卖租赁房屋的，应在出卖前合理期限内通知承租人，承租人享有同等条件下的优先购买权；收到通知后十五日内未明确表示购买的，视为放弃。"
+    },
+    {
+      "text": "民事诉讼时效一般为三年。押金、租金、维修费等请求都应在时效内主张；书面催告、对方承诺履行、提起诉讼都会产生中断时效的效果。"
+    },
+    {
+      "text": "证据清单应按“证明目的”组织：每一组证据说明它能证明什么事实。原件、原始载体、完整聊天记录比截图更有说服力；录音录像要保证连续性。"
+    },
+    {
+      "text": "如果涉及暴力、威胁、非法限制人身自由、严重欠薪或时效即将届满，应优先联系当地法律援助中心、12348公共法律服务热线、12333劳动保障热线或报警，不要只依赖自助工具。"
+    },
+    {
+      "text": "Labor arbitration is generally a mandatory step before litigation. File with the labor dispute arbitration committee where the contract is performed or the employer is located, and include claims, facts, and an evidence list."
+    },
+    {
+      "text": "The limitation period for labor arbitration is one year from the date the worker knew or should have known of the infringement. A written demand or a request for relief interrupts the period."
+    },
+    {
+      "text": "Wage claims during an ongoing employment relationship are not subject to the one-year arbitration limit, but after termination they must be filed within one year of termination."
+    },
+    {
+      "text": "To prove an employment relationship, combine the contract, payroll records, bank statements, attendance data, badges, work chats, social-insurance records, and witness statements."
+    },
+    {
+      "text": "Double wages for failing to sign a written contract generally run from one month after starting work for up to eleven months. Prove the start date and the monthly wage."
+    },
+    {
+      "text": "Compensation for unlawful dismissal is twice the statutory severance (2N). Severance is one month's wage per full year of service, with six months or more counting as one year and less than six months as half a month."
+    },
+    {
+      "text": "Where the employer fails to pay wages or social insurance, the worker may terminate and claim economic compensation. State the reason in the termination notice and keep proof of service."
+    },
+    {
+      "text": "Overtime is paid at 150% on workdays, 200% on rest days, and 300% on statutory holidays. Attendance records controlled by the employer can be requested in arbitration."
+    },
+    {
+      "text": "A deposit for a rental is not the same as earnest money. After handover the landlord should settle it and provide itemised deductions with receipts for any damage."
+    },
+    {
+      "text": "The lessor must repair the leased property unless otherwise agreed. If the lessor refuses, the tenant may repair and recover the cost, and may claim a rent reduction or extension."
+    },
+    {
+      "text": "A lease of more than six months should be in writing. If no writing is used and the term cannot be determined, it is an indefinite lease terminable with reasonable notice."
+    },
+    {
+      "text": "A sale of the leased property does not terminate the lease. The new owner takes the property subject to the existing lease, and the tenant may assert the original term."
+    },
+    {
+      "text": "Civil claims are generally limited to three years. Written demands, acknowledgment by the other side, and filing a suit interrupt the limitation period."
+    },
+    {
+      "text": "Organise evidence by the fact it proves. Originals, complete chat threads, and continuous recordings are stronger than isolated screenshots."
+    }
+  ]
+}

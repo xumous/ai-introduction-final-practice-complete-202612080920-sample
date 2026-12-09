@@ -1,0 +1,304 @@
+{
+  "title_en": "Structured livestream script templates",
+  "title_zh": "结构化直播脚本模板",
+  "note_en": "Two persuasion angles share the same product facts. Angle A builds origin and trust; angle B builds value and urgency. Slots are filled by the generator from products.json.",
+  "note_zh": "两个说服角度共用同一套产品事实：A 侧重产地与信任，B 侧重性价比与紧迫感。占位符由生成器用 products.json 填充。",
+  "angles": {
+    "A": {
+      "en": "Origin and trust",
+      "zh": "产地与信任",
+      "desc_en": "Slow, documentary tone. The viewer should feel they know the grower before they see the price.",
+      "desc_zh": "纪录片式慢节奏，让观众先认识种植户，再看到价格。"
+    },
+    "B": {
+      "en": "Value and urgency",
+      "zh": "性价比与紧迫感",
+      "desc_en": "Fast, comparative tone. The viewer should feel the price is justified and the batch will run out.",
+      "desc_zh": "快节奏对比式表达，让观众觉得价格有依据、这批货会卖完。"
+    }
+  },
+  "sections": [
+    {
+      "key": "hook",
+      "order": 1,
+      "start": 0,
+      "end": 30,
+      "title_en": "Hook",
+      "title_zh": "开场钩子",
+      "goal_en": "Stop the scroll and give one concrete reason to stay for thirty seconds.",
+      "goal_zh": "拦住划走的手指，给出一个停留三十秒的具体理由。",
+      "technique_en": "Curiosity gap plus a specific place and date; specificity beats adjectives.",
+      "technique_zh": "好奇心缺口加具体产地与日期；具体信息比形容词更有说服力。",
+      "query_en": "livestream hook first three seconds retention specificity",
+      "variants": {
+        "A": {
+          "lines": [
+            {
+              "en": "Family, do not scroll away yet. Today's {name} comes from {origin}, {harvest}.",
+              "zh": "家人们先别划走。今天这批{name}来自{origin}，{harvest}。"
+            },
+            {
+              "en": "I only kept {stock} units for this room. When the cart closes, I cannot restock this batch.",
+              "zh": "这场我只留了 {stock} 份。购物车一关，这一批我就补不到了。"
+            }
+          ],
+          "cue_en": "Stand up, hold the pack at chest height with the label facing the lens, and slow down on the words 'picked' and 'straight from'.",
+          "cue_zh": "站起来，把包装举到胸口、标签朝向镜头，说到“采收”和“直接拉来”时放慢语速。"
+        },
+        "B": {
+          "lines": [
+            {
+              "en": "Give me ten seconds. I will show you why this {name} from {origin} is ¥{price} for {unit} and still has repeat buyers.",
+              "zh": "给我十秒钟。我让你看看，为什么{origin}的{name}，{unit}卖 {price} 元，还有人一直回购。"
+            },
+            {
+              "en": "I will open one on camera right now, so you can judge the goods before you spend a cent.",
+              "zh": "我现在就在镜头前开一包，你先看货，再决定要不要花钱。"
+            }
+          ],
+          "cue_en": "Open the seal on camera; let the pack make the first sound. Do not talk over it.",
+          "cue_zh": "当着镜头撕开封口，让包装的声音先出现，不要抢着说话。"
+        }
+      }
+    },
+    {
+      "key": "origin",
+      "order": 2,
+      "start": 30,
+      "end": 95,
+      "title_en": "Origin story",
+      "title_zh": "产地故事",
+      "goal_en": "Turn an anonymous product into a place and a person the audience can remember.",
+      "goal_zh": "把匿名商品变成一个观众记得住的地方和一个人。",
+      "technique_en": "Concrete narrative with a named grower, a time of day and one physical detail.",
+      "technique_zh": "具名人物、具体时间与一个可感知的细节，构成可记忆的叙事。",
+      "query_en": "origin story trust rural farmer narrative live commerce",
+      "variants": {
+        "A": {
+          "lines": [
+            {
+              "en": "Behind this pack is {farmer}.",
+              "zh": "这一包背后，是{farmer}。"
+            },
+            {
+              "en": "{fact1}. {fact2}. That is the part you cannot see in a product photo.",
+              "zh": "{fact1}。{fact2}。这些是商品图里看不到的部分。"
+            },
+            {
+              "en": "That is why {name} from {origin} tastes like {taste}, and not like a warehouse.",
+              "zh": "所以{origin}的{name}吃起来是{taste}，而不是仓库味。"
+            }
+          ],
+          "cue_en": "Hold up the printed photo of the grower, then point to the origin line on the label.",
+          "cue_zh": "举起种植户的照片，再指一下标签上的产地一行。"
+        },
+        "B": {
+          "lines": [
+            {
+              "en": "People ask why our {name} is not the cheapest on the shelf. Here is the honest maths.",
+              "zh": "总有人问，为什么我们的{name}不是货架上最便宜的。我给你算笔实在账。"
+            },
+            {
+              "en": "{fact1}, and {fact2}. That is where the price difference goes.",
+              "zh": "{fact1}，而且{fact2}。差价就花在这两件事上。"
+            },
+            {
+              "en": "You are paying for {taste}, a real harvest date, and a person who will answer the phone.",
+              "zh": "你买的是{taste}、一个真实的采收日期，和一个出了事能找到的人。"
+            }
+          ],
+          "cue_en": "Draw two columns on the whiteboard: 'cheap batch' versus 'this batch'. Fill them while speaking.",
+          "cue_zh": "在白板上画两栏：“低价批”和“这一批”，边说边填。"
+        }
+      }
+    },
+    {
+      "key": "proof",
+      "order": 3,
+      "start": 95,
+      "end": 160,
+      "title_en": "Quality proof",
+      "title_zh": "品质证明",
+      "goal_en": "Replace adjectives with checkable evidence: certificates, batch numbers and public ratings.",
+      "goal_zh": "用可核验的证据替代形容词：证书、批次号与公开评分。",
+      "technique_en": "Authority through documents plus social proof through public numbers.",
+      "technique_zh": "用文件建立权威，用公开数字建立社会认同。",
+      "query_en": "quality proof certification inspection report social proof ratings",
+      "variants": {
+        "A": {
+          "lines": [
+            {
+              "en": "{cert}. I am holding the paper, not describing it.",
+              "zh": "{cert}。我手里拿的是纸，不是在描述纸。"
+            },
+            {
+              "en": "{fact3}. So far {sales} packs have been sold, and the rating is {rating} out of 5.",
+              "zh": "{fact3}。到现在卖了 {sales} 份，评分 {rating} 分（满分 5 分）。"
+            },
+            {
+              "en": "If you want the batch number, it is {batch}; screenshot it and check it after the stream.",
+              "zh": "要批次号的看这里：{batch}，截图，下播后慢慢核。"
+            }
+          ],
+          "cue_en": "Turn the report to the camera and hold it still for five full seconds; do not wave it.",
+          "cue_zh": "把报告转向镜头，定住五秒，不要晃。"
+        },
+        "B": {
+          "lines": [
+            {
+              "en": "{cert}. I am not asking you to trust a slogan.",
+              "zh": "{cert}。我不是让你信一句口号。"
+            },
+            {
+              "en": "Every pack carries batch {batch}. {fact3}.",
+              "zh": "每一包都有批次号 {batch}。{fact3}。"
+            },
+            {
+              "en": "{rating} out of 5 across {sales} orders. That number is public, and I cannot edit it.",
+              "zh": "{rating} 分、{sales} 单，这个数字是公开的，我改不了。"
+            }
+          ],
+          "cue_en": "Zoom the camera into the batch code, then cut back to your face without saying anything for two seconds.",
+          "cue_zh": "镜头推进到批次号，再切回脸部，停两秒不说话。"
+        }
+      }
+    },
+    {
+      "key": "offer",
+      "order": 4,
+      "start": 160,
+      "end": 215,
+      "title_en": "Offer and price anchor",
+      "title_zh": "优惠与价格锚点",
+      "goal_en": "Make the price feel earned and the package easy to compare.",
+      "goal_zh": "让价格显得有依据，让套餐容易比较。",
+      "technique_en": "Price anchoring against a familiar reference, then a bundle that lowers perceived unit cost.",
+      "technique_zh": "先用熟悉参照物做价格锚点，再用组合装降低单位成本感。",
+      "query_en": "price anchoring bundle offer live commerce conversion",
+      "variants": {
+        "A": {
+          "lines": [
+            {
+              "en": "Today in this room: {name}, {unit}, ¥{price}.",
+              "zh": "今天直播间：{name}，{unit}，{price} 元。"
+            },
+            {
+              "en": "{offer}.",
+              "zh": "{offer}。"
+            },
+            {
+              "en": "{shipping}. That is the full price; there is no shipping surprise at checkout.",
+              "zh": "{shipping}。这就是到手价，结算时不会冒出运费。"
+            }
+          ],
+          "cue_en": "Write the price on the whiteboard, circle it, then write the unit size underneath so the comparison is visible.",
+          "cue_zh": "把价格写在白板上圈起来，下面再写规格，让比较一眼可见。"
+        },
+        "B": {
+          "lines": [
+            {
+              "en": "The same grade on a supermarket shelf costs more, and the batch date is usually hidden.",
+              "zh": "同等级在超市货架上更贵，而且批次日期通常藏着不写。"
+            },
+            {
+              "en": "In this room it is ¥{price} for {unit}, and {offer}.",
+              "zh": "直播间 {price} 元拿 {unit}，而且{offer}。"
+            },
+            {
+              "en": "Break it down per serving and it costs less than a bottle of water; the cart stays open for five minutes.",
+              "zh": "摊到每一份，比一瓶矿泉水还便宜；购物车只开五分钟。"
+            }
+          ],
+          "cue_en": "Hold up a supermarket receipt or a comparison card, then cross out the higher number with a marker.",
+          "cue_zh": "举起超市小票或对比卡，用马克笔把更高的数字划掉。"
+        }
+      }
+    },
+    {
+      "key": "objection",
+      "order": 5,
+      "start": 215,
+      "end": 270,
+      "title_en": "Objection handling",
+      "title_zh": "异议处理",
+      "goal_en": "Name the doubt before the audience types it, and answer with a policy rather than a promise.",
+      "goal_zh": "在观众打字之前先说出疑虑，用规则而不是保证来回答。",
+      "technique_en": "Inoculation: surfacing the objection first makes the rebuttal feel honest.",
+      "technique_zh": "预防接种式说服：先主动说出反对意见，再回应会显得诚实。",
+      "query_en": "objection handling price shipping quality doubts reassurance",
+      "variants": {
+        "A": {
+          "lines": [
+            {
+              "en": "I know what you are thinking, so let me answer it before you type it.",
+              "zh": "我知道你在想什么，所以你打字之前我先回答。"
+            },
+            {
+              "en": "You may ask: {obj_q} {obj_a}",
+              "zh": "你可能会问：{obj_q} {obj_a}"
+            }
+          ],
+          "cue_en": "Read the exact comment from the screen out loud, then answer in one sentence before the next question.",
+          "cue_zh": "把屏幕上那条评论原样念出来，然后用一句话回答，再进下一个问题。"
+        },
+        "B": {
+          "lines": [
+            {
+              "en": "The two questions in the comments are always the same, so I will take both head-on.",
+              "zh": "评论区的疑问永远是那两个，我一次说清楚。"
+            },
+            {
+              "en": "{obj_q} {obj_a}",
+              "zh": "{obj_q} {obj_a}"
+            }
+          ],
+          "cue_en": "Pin the objection comment to the top of the chat, answer it, then unpin it so the room sees you were not hiding it.",
+          "cue_zh": "把质疑评论置顶，回答完再取消置顶，让全场看到你没有回避。"
+        }
+      }
+    },
+    {
+      "key": "cta",
+      "order": 6,
+      "start": 270,
+      "end": 300,
+      "title_en": "Call to action",
+      "title_zh": "催单收口",
+      "goal_en": "Give one clear action, one reason to act now, and one way to verify afterwards.",
+      "goal_zh": "给出一个明确动作、一个现在行动的理由、一个事后核验的方式。",
+      "technique_en": "Single call to action with honest scarcity; never fake a countdown.",
+      "technique_zh": "单一行动指令加真实稀缺；绝不伪造倒计时。",
+      "query_en": "call to action urgency scarcity ethics conversion livestream",
+      "variants": {
+        "A": {
+          "lines": [
+            {
+              "en": "If you want this batch, tap the cart and choose your pack now; do not wait for a replay price that will not exist.",
+              "zh": "想要这一批的，现在点购物车选规格；不要等回放价，回放没有这个价。"
+            },
+            {
+              "en": "After the stream I will pin the batch number and the test report, so you can check everything at home.",
+              "zh": "下播后我会把批次号和检测报告置顶，你回家可以一条条核。"
+            }
+          ],
+          "cue_en": "Repeat the cart position three times, then stop talking for five seconds and let the order sound fill the room.",
+          "cue_zh": "把购物车位置重复三遍，然后停五秒不说话，让下单提示音自己响。"
+        },
+        "B": {
+          "lines": [
+            {
+              "en": "The countdown is for stock, not for pressure: {stock} units, then the link closes.",
+              "zh": "倒计时是给库存的，不是给你压力的：{stock} 份，卖完链接就关。"
+            },
+            {
+              "en": "Tap the cart, take the bundle, and I will read the next order number on air.",
+              "zh": "点购物车，拍组合装，我在直播间念下一位下单号。"
+            }
+          ],
+          "cue_en": "Show the remaining stock on the screen, update it live, and never say a number that is not on the screen.",
+          "cue_zh": "把剩余库存投到屏幕上实时更新，屏幕上没有的数字一个字都不要说。"
+        }
+      }
+    }
+  ]
+}

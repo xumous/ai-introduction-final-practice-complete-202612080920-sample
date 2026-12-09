@@ -1,0 +1,1134 @@
+{
+  "version": 1,
+  "note": "36 interview questions. 'a' is discrimination and 'b' is difficulty on the IRT logit scale; ml/train_hire.py re-calibrates both from simulated responses. Keywords drive keyword matching and the reference answers drive TF-IDF / LSA semantic similarity.",
+  "questions": [
+    {
+      "id": "py_01",
+      "topic": "python",
+      "difficulty": 1,
+      "a": 1.0,
+      "b": -1.3,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "What is the difference between a list and a tuple in Python, and when would you pick one over the other?",
+      "text_zh": "Python 中列表（list）和元组（tuple）有什么区别？你在什么场景下会选择其中一个？",
+      "reference_en": "A list is mutable: you can append, remove and reassign items after creation. A tuple is immutable, so its contents cannot change, which makes it hashable and safe to use as a dictionary key or set element. I use tuples for fixed records or function return values, and lists for collections that grow or change. Tuples are also slightly cheaper because they need less memory and no over-allocation.",
+      "reference_zh": "列表是可变的，创建后可以追加、删除或重新赋值；元组是不可变的，内容不能修改，因此可哈希，能作为字典键或集合元素。固定结构的记录、函数返回多个值时我会用元组，需要增删元素时用列表。元组内存更省、开销略小。",
+      "keywords_en": [
+        "mutable",
+        "immutable",
+        "tuple",
+        "list",
+        "hashable",
+        "memory"
+      ],
+      "keywords_zh": [
+        "可变",
+        "不可变",
+        "元组",
+        "列表",
+        "哈希",
+        "内存"
+      ]
+    },
+    {
+      "id": "py_02",
+      "topic": "python",
+      "difficulty": 3,
+      "a": 1.4,
+      "b": 0.2,
+      "roles": [
+        "python_backend",
+        "data_ai"
+      ],
+      "text_en": "Why is a mutable default argument such as def add(item, bucket=[]) dangerous, and how do you fix it?",
+      "text_zh": "为什么 def add(item, bucket=[]) 这种可变默认参数是危险的？应该怎么修复？",
+      "reference_en": "Default arguments are evaluated once when the function is defined, not per call. A shared list therefore persists across calls and silently accumulates data, which creates bugs that are hard to reproduce. The fix is to use None as the default and create a new list inside the function, or to pass the container explicitly from the caller.",
+      "reference_zh": "默认参数只在函数定义时求值一次，而不是每次调用都求值。共享的列表会跨调用保留并悄悄累积数据，产生很难复现的 bug。修复方法是用 None 作为默认值，在函数内部新建列表，或者由调用方显式传入容器。",
+      "keywords_en": [
+        "evaluated once",
+        "shared",
+        "mutable",
+        "default argument",
+        "None",
+        "new list"
+      ],
+      "keywords_zh": [
+        "只求值一次",
+        "共享",
+        "可变",
+        "默认参数",
+        "None",
+        "新建列表"
+      ]
+    },
+    {
+      "id": "py_03",
+      "topic": "python",
+      "difficulty": 3,
+      "a": 1.3,
+      "b": 0.3,
+      "roles": [
+        "python_backend",
+        "data_ai"
+      ],
+      "text_en": "When would you use a generator instead of building a list, and what does the yield keyword change?",
+      "text_zh": "什么时候应该用生成器而不是直接构造列表？yield 关键字改变了什么？",
+      "reference_en": "A generator produces values lazily: the function pauses at yield and resumes on the next iteration, so memory stays proportional to one item rather than the whole collection. That matters for large files, streams or pipelines. The trade-off is that a generator can only be consumed once and you cannot index it without materialising it.",
+      "reference_zh": "生成器是惰性产出值的：函数在 yield 处暂停，下一次迭代时继续，因此内存只与单个元素有关，而不是整个集合。处理大文件、流式数据或管道时很有价值。代价是生成器只能消费一次，不能直接按下标访问，除非先转成列表。",
+      "keywords_en": [
+        "lazy",
+        "yield",
+        "memory",
+        "iterator",
+        "one pass",
+        "stream"
+      ],
+      "keywords_zh": [
+        "惰性",
+        "yield",
+        "内存",
+        "迭代器",
+        "只能遍历一次",
+        "流式"
+      ]
+    },
+    {
+      "id": "py_04",
+      "topic": "python",
+      "difficulty": 4,
+      "a": 1.5,
+      "b": 0.9,
+      "roles": [
+        "python_backend",
+        "data_ai"
+      ],
+      "text_en": "What is the GIL in CPython, and how does it affect CPU-bound versus I/O-bound Python programs?",
+      "text_zh": "CPython 的 GIL 是什么？它分别如何影响 CPU 密集和 I/O 密集的 Python 程序？",
+      "reference_en": "The global interpreter lock lets only one thread execute Python bytecode at a time. For I/O-bound work the lock is released during blocking calls, so threads still help. For CPU-bound work threads do not give real parallelism; you use multiprocessing, native extensions or vectorised NumPy code instead.",
+      "reference_zh": "全局解释器锁同一时刻只允许一个线程执行 Python 字节码。I/O 密集任务在阻塞调用时会释放锁，因此多线程仍然有效；CPU 密集任务用多线程拿不到真正的并行，应该改用多进程、原生扩展或 NumPy 向量化。",
+      "keywords_en": [
+        "global interpreter lock",
+        "one thread",
+        "bytecode",
+        "CPU-bound",
+        "I/O-bound",
+        "multiprocessing"
+      ],
+      "keywords_zh": [
+        "全局解释器锁",
+        "单线程",
+        "字节码",
+        "CPU 密集",
+        "I/O 密集",
+        "多进程"
+      ]
+    },
+    {
+      "id": "py_05",
+      "topic": "python",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.5,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "What problem does a context manager (the with statement) solve, and what methods must a class implement to support it?",
+      "text_zh": "上下文管理器（with 语句）解决什么问题？一个类要实现哪些方法才能支持它？",
+      "reference_en": "A context manager guarantees that cleanup runs even if an exception is raised, so files, locks and database transactions are released reliably. The class implements __enter__ to acquire the resource and __exit__ to release it and optionally suppress or propagate the exception.",
+      "reference_zh": "上下文管理器保证即使发生异常也会执行清理，因此文件、锁和数据库事务能够可靠释放。类需要实现 __enter__ 获取资源，以及 __exit__ 释放资源，并可选择吞掉或继续抛出异常。",
+      "keywords_en": [
+        "cleanup",
+        "exception",
+        "__enter__",
+        "__exit__",
+        "release",
+        "with"
+      ],
+      "keywords_zh": [
+        "清理",
+        "异常",
+        "__enter__",
+        "__exit__",
+        "释放",
+        "with"
+      ]
+    },
+    {
+      "id": "py_06",
+      "topic": "python",
+      "difficulty": 4,
+      "a": 1.4,
+      "b": 1.0,
+      "roles": [
+        "python_backend",
+        "data_ai"
+      ],
+      "text_en": "Explain how a Python decorator works. Why is functools.wraps usually needed?",
+      "text_zh": "解释 Python 装饰器的原理。为什么通常需要 functools.wraps？",
+      "reference_en": "A decorator is a higher-order function: it receives a function, defines an inner wrapper that adds behaviour before or after the call, and returns the wrapper. The original function is captured in a closure. functools.wraps copies the name, docstring and signature metadata onto the wrapper so debugging, documentation and frameworks that inspect functions still work correctly.",
+      "reference_zh": "装饰器是高阶函数：接收一个函数，定义内部包装函数在调用前后添加行为，然后返回包装函数，原函数被闭包捕获。functools.wraps 会把名称、文档字符串和签名元数据复制到包装函数上，保证调试、文档和依赖反射的框架正常工作。",
+      "keywords_en": [
+        "higher-order",
+        "wrapper",
+        "closure",
+        "function",
+        "functools.wraps",
+        "metadata"
+      ],
+      "keywords_zh": [
+        "高阶函数",
+        "包装",
+        "闭包",
+        "函数",
+        "functools.wraps",
+        "元数据"
+      ]
+    },
+    {
+      "id": "be_01",
+      "topic": "backend",
+      "difficulty": 1,
+      "a": 1.0,
+      "b": -1.2,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "In REST, what is the practical difference between GET and POST, and why should GET not change data?",
+      "text_zh": "在 REST 中，GET 和 POST 的实际区别是什么？为什么 GET 不应该修改数据？",
+      "reference_en": "GET reads a resource and is defined as safe and idempotent; browsers, proxies and crawlers may repeat it freely. POST creates a resource or triggers a non-idempotent action and carries a request body. If GET mutates data, a prefetch, refresh or retry can silently change state, so writes belong in POST, PUT, PATCH or DELETE.",
+      "reference_zh": "GET 用于读取资源，被定义为安全且幂等，浏览器、代理和爬虫可以随意重复请求。POST 用于创建资源或触发非幂等操作，并携带请求体。如果 GET 修改数据，预取、刷新或重试都可能悄悄改变状态，因此写操作应放在 POST、PUT、PATCH 或 DELETE 中。",
+      "keywords_en": [
+        "safe",
+        "idempotent",
+        "read",
+        "create",
+        "body",
+        "retry",
+        "mutation"
+      ],
+      "keywords_zh": [
+        "安全",
+        "幂等",
+        "读取",
+        "创建",
+        "请求体",
+        "重试",
+        "修改"
+      ]
+    },
+    {
+      "id": "be_02",
+      "topic": "backend",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.6,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "When should an API return 401 Unauthorized and when 403 Forbidden?",
+      "text_zh": "API 什么时候返回 401 Unauthorized，什么时候返回 403 Forbidden？",
+      "reference_en": "401 means the request lacks valid authentication: no token, an expired token or bad credentials. 403 means the caller is authenticated but does not have permission for this resource. Mixing them up confuses clients: a frontend may redirect to login on 401 but should show an access-denied message on 403.",
+      "reference_zh": "401 表示请求缺少有效的身份认证：没有令牌、令牌过期或凭据错误。403 表示调用者已经通过认证，但没有访问该资源的权限。两者混用会让客户端困惑：前端在 401 时通常跳转登录，在 403 时应显示无权限提示。",
+      "keywords_en": [
+        "authentication",
+        "authorization",
+        "credentials",
+        "token",
+        "permission",
+        "login"
+      ],
+      "keywords_zh": [
+        "认证",
+        "授权",
+        "凭据",
+        "令牌",
+        "权限",
+        "登录"
+      ]
+    },
+    {
+      "id": "be_03",
+      "topic": "backend",
+      "difficulty": 4,
+      "a": 1.4,
+      "b": 0.8,
+      "roles": [
+        "python_backend"
+      ],
+      "text_en": "What does idempotency mean for an API, and how would you make a payment endpoint safe to retry?",
+      "text_zh": "接口的幂等性是什么意思？你会如何让支付接口可以安全重试？",
+      "reference_en": "Idempotency means repeating the same request produces the same final state. A payment endpoint can be retried by the client or a proxy, so we accept an idempotency key per attempt, store the key with the result, and return the stored response for duplicates. PUT is naturally idempotent for full updates; POST needs this explicit key mechanism.",
+      "reference_zh": "幂等性指重复发送同一请求会得到相同的最终状态。客户端或代理可能重试支付请求，因此我们为每次尝试携带幂等键，把键与处理结果一起存储，遇到重复键时直接返回已保存的响应。PUT 做完整更新时天然幂等；POST 需要这种显式的键机制。",
+      "keywords_en": [
+        "idempotency key",
+        "retry",
+        "duplicate",
+        "same state",
+        "store result",
+        "PUT"
+      ],
+      "keywords_zh": [
+        "幂等键",
+        "重试",
+        "重复",
+        "相同状态",
+        "保存结果",
+        "PUT"
+      ]
+    },
+    {
+      "id": "be_04",
+      "topic": "backend",
+      "difficulty": 3,
+      "a": 1.3,
+      "b": 0.1,
+      "roles": [
+        "python_backend",
+        "frontend"
+      ],
+      "text_en": "Compare cookie-based sessions with JWT tokens. What are the security trade-offs?",
+      "text_zh": "比较基于 Cookie 的会话与 JWT 令牌，它们的安全取舍是什么？",
+      "reference_en": "Server-side sessions store state and a random session id in an HttpOnly cookie, which is easy to revoke but needs shared storage across servers. JWTs are self-contained and signed, which scales statelessly but cannot be revoked before expiry without a denylist, and a stolen token grants access. In both cases use HTTPS, HttpOnly or secure storage, short expiry and rotation.",
+      "reference_zh": "服务端会话保存状态，只在 HttpOnly Cookie 中放随机会话 ID，撤销方便但多台服务器需要共享存储。JWT 自包含且带签名，便于无状态扩展，但在过期前难以撤销，除非维护黑名单；令牌一旦泄露即可被使用。两者都应使用 HTTPS、HttpOnly 或安全存储、较短有效期与轮换。",
+      "keywords_en": [
+        "session",
+        "cookie",
+        "jwt",
+        "signature",
+        "stateless",
+        "revoke",
+        "expiry"
+      ],
+      "keywords_zh": [
+        "会话",
+        "Cookie",
+        "JWT",
+        "签名",
+        "无状态",
+        "撤销",
+        "过期"
+      ]
+    },
+    {
+      "id": "be_05",
+      "topic": "backend",
+      "difficulty": 3,
+      "a": 1.3,
+      "b": 0.4,
+      "roles": [
+        "python_backend"
+      ],
+      "text_en": "How would you add caching to a slow read endpoint, and what makes cache invalidation hard?",
+      "text_zh": "你会如何给一个慢的读接口加缓存？缓存失效为什么困难？",
+      "reference_en": "I would measure first, then cache the expensive query result in Redis with a key that includes the resource id and a TTL. Invalidation is hard because writes can happen from several paths and stale data must not leak: use explicit delete-on-write, versioned keys, or short TTLs for acceptable staleness. Also watch thundering herds and add single-flight or jitter.",
+      "reference_zh": "先测量热点，再把昂贵查询的结果写入 Redis，键包含资源 ID 并设置 TTL。失效困难在于写操作可能来自多条路径，旧数据不能泄漏：可以在写入时显式删除、使用带版本号的键，或接受短 TTL 的短暂陈旧。还要防止缓存击穿，可加单飞或随机抖动。",
+      "keywords_en": [
+        "cache",
+        "Redis",
+        "TTL",
+        "invalidation",
+        "stale",
+        "write-through",
+        "key"
+      ],
+      "keywords_zh": [
+        "缓存",
+        "Redis",
+        "TTL",
+        "失效",
+        "陈旧",
+        "写时更新",
+        "键"
+      ]
+    },
+    {
+      "id": "be_06",
+      "topic": "backend",
+      "difficulty": 3,
+      "a": 1.2,
+      "b": 0.3,
+      "roles": [
+        "python_backend",
+        "frontend"
+      ],
+      "text_en": "How do you version a public REST API without breaking existing clients?",
+      "text_zh": "如何给公开的 REST 接口做版本管理，同时不破坏已有客户端？",
+      "reference_en": "Put the version in the URL such as /api/v1 or in a header, and treat a version as a contract. Additive changes are safe; removing or renaming fields is a breaking change that requires a new version. Keep old versions running for a deprecation window, document the timeline, and monitor usage before switching off.",
+      "reference_zh": "把版本放在 URL 如 /api/v1 或请求头中，并把一个版本视为契约。新增字段是安全的；删除或重命名字段属于破坏性变更，需要新版本。旧版本在弃用窗口内继续运行，公开时间表，并在下线前监控使用量。",
+      "keywords_en": [
+        "version",
+        "contract",
+        "breaking change",
+        "backward compatible",
+        "deprecation",
+        "header"
+      ],
+      "keywords_zh": [
+        "版本",
+        "契约",
+        "破坏性变更",
+        "向后兼容",
+        "弃用",
+        "请求头"
+      ]
+    },
+    {
+      "id": "db_01",
+      "topic": "database",
+      "difficulty": 1,
+      "a": 1.0,
+      "b": -1.1,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "What is the difference between a primary key and a foreign key?",
+      "text_zh": "主键（primary key）和外键（foreign key）有什么区别？",
+      "reference_en": "A primary key uniquely identifies each row in its own table and cannot be null. A foreign key stores a reference to a primary key in another table and enforces referential integrity, so you cannot insert an order for a customer that does not exist. Together they express one-to-many and many-to-many relationships.",
+      "reference_zh": "主键唯一标识本表的每一行，不能为空。外键保存对另一张表主键的引用，并维护参照完整性，因此不能插入一个不存在的客户对应的订单。两者共同表达一对多与多对多关系。",
+      "keywords_en": [
+        "unique",
+        "identify",
+        "reference",
+        "foreign key",
+        "primary key",
+        "integrity"
+      ],
+      "keywords_zh": [
+        "唯一",
+        "标识",
+        "引用",
+        "外键",
+        "主键",
+        "完整性"
+      ]
+    },
+    {
+      "id": "db_02",
+      "topic": "database",
+      "difficulty": 3,
+      "a": 1.3,
+      "b": 0.2,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "Why does adding an index speed up some queries, and what does it cost?",
+      "text_zh": "为什么加索引能加速某些查询？它的代价是什么？",
+      "reference_en": "An index is usually a B-tree that lets the database find matching rows without scanning the whole table, which turns a linear scan into a logarithmic lookup. The cost is extra storage and slower writes because every insert, update and delete must also maintain the index. An index only helps when the query filter, join or sort matches its leading columns.",
+      "reference_zh": "索引通常是 B 树，让数据库不必全表扫描就能找到匹配行，把线性扫描变成对数级查找。代价是额外存储，并且每次插入、更新、删除都要维护索引，写操作变慢。只有查询的过滤、连接或排序条件匹配索引的前导列时，索引才有效。",
+      "keywords_en": [
+        "B-tree",
+        "lookup",
+        "scan",
+        "storage",
+        "write cost",
+        "query plan"
+      ],
+      "keywords_zh": [
+        "B 树",
+        "查找",
+        "扫描",
+        "存储",
+        "写代价",
+        "执行计划"
+      ]
+    },
+    {
+      "id": "db_03",
+      "topic": "database",
+      "difficulty": 3,
+      "a": 1.3,
+      "b": 0.4,
+      "roles": [
+        "python_backend",
+        "data_ai"
+      ],
+      "text_en": "Explain ACID in the context of a bank transfer.",
+      "text_zh": "结合银行转账解释数据库的 ACID 特性。",
+      "reference_en": "Atomicity means the debit and credit either both commit or both roll back. Consistency keeps invariants such as total balance valid. Isolation prevents concurrent transactions from seeing each other's partial writes, and durability guarantees committed data survives a crash. A transfer that debits one account but crashes before crediting the other would violate atomicity.",
+      "reference_zh": "原子性指扣款与入账要么都提交、要么都回滚；一致性保证总额等不变量成立；隔离性避免并发事务看到彼此的中间状态；持久性保证已提交数据在崩溃后仍然存在。只扣款还没入账就崩溃的转账会破坏原子性。",
+      "keywords_en": [
+        "atomicity",
+        "consistency",
+        "isolation",
+        "durability",
+        "transaction",
+        "rollback"
+      ],
+      "keywords_zh": [
+        "原子性",
+        "一致性",
+        "隔离性",
+        "持久性",
+        "事务",
+        "回滚"
+      ]
+    },
+    {
+      "id": "db_04",
+      "topic": "database",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.4,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "What is the difference between INNER JOIN and LEFT JOIN? Give an example where the choice changes the result.",
+      "text_zh": "INNER JOIN 和 LEFT JOIN 有什么区别？举一个选择不同会导致结果不同的例子。",
+      "reference_en": "INNER JOIN keeps only rows that match on both sides. LEFT JOIN keeps every row from the left table and fills unmatched right-side columns with NULL. For a report of all customers and their orders, LEFT JOIN keeps customers with zero orders, while INNER JOIN silently drops them.",
+      "reference_zh": "INNER JOIN 只保留两边都匹配的行；LEFT JOIN 保留左表所有行，右表没有匹配时用 NULL 填充。统计所有客户及其订单时，LEFT JOIN 会保留没有订单的客户，而 INNER JOIN 会把它们悄悄丢掉。",
+      "keywords_en": [
+        "inner join",
+        "left join",
+        "match",
+        "null",
+        "all rows",
+        "unmatched"
+      ],
+      "keywords_zh": [
+        "内连接",
+        "左连接",
+        "匹配",
+        "NULL",
+        "所有行",
+        "未匹配"
+      ]
+    },
+    {
+      "id": "dv_01",
+      "topic": "devops",
+      "difficulty": 3,
+      "a": 1.2,
+      "b": 0.1,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "When should you use git merge instead of git rebase, and why is rebasing a shared branch risky?",
+      "text_zh": "什么时候应该用 git merge 而不是 git rebase？为什么对共享分支做 rebase 有风险？",
+      "reference_en": "Merge preserves history and creates a merge commit, which is safe on shared branches. Rebase rewrites commits onto a new base for a linear history and is best for cleaning up your own local branch before review. Rebasing a branch others already pulled changes commit hashes, so their history diverges and they must recover manually.",
+      "reference_zh": "merge 保留历史并产生合并提交，在共享分支上更安全。rebase 会把自己的提交重写到新的基点上，形成线性历史，适合在提交评审前整理本地分支。对别人已经拉取的分支做 rebase 会改变提交哈希，导致对方历史分叉，只能手工恢复。",
+      "keywords_en": [
+        "merge commit",
+        "history",
+        "rebase",
+        "rewrite",
+        "shared branch",
+        "hash"
+      ],
+      "keywords_zh": [
+        "合并提交",
+        "历史",
+        "rebase",
+        "重写",
+        "共享分支",
+        "哈希"
+      ]
+    },
+    {
+      "id": "dv_02",
+      "topic": "devops",
+      "difficulty": 2,
+      "a": 1.1,
+      "b": -0.5,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "What is the difference between a Docker image and a Docker container?",
+      "text_zh": "Docker 镜像和容器有什么区别？",
+      "reference_en": "An image is an immutable, layered filesystem plus metadata built from a Dockerfile. A container is a running instance of that image with its own writable layer, process namespace and network. You build one image and run many containers from it, similar to a class and its objects.",
+      "reference_zh": "镜像是由 Dockerfile 构建出来的不可变分层文件系统与元数据；容器是该镜像的运行实例，拥有可写层、进程命名空间和网络。一个镜像可以启动很多容器，类似类与对象的关系。",
+      "keywords_en": [
+        "image",
+        "container",
+        "immutable",
+        "layers",
+        "runtime",
+        "Dockerfile"
+      ],
+      "keywords_zh": [
+        "镜像",
+        "容器",
+        "不可变",
+        "分层",
+        "运行时",
+        "Dockerfile"
+      ]
+    },
+    {
+      "id": "dv_03",
+      "topic": "devops",
+      "difficulty": 2,
+      "a": 1.1,
+      "b": -0.3,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "Walk through a basic CI/CD pipeline for a small web service.",
+      "text_zh": "描述一个小型 Web 服务的基本 CI/CD 流水线。",
+      "reference_en": "On every push, CI installs dependencies, runs linters and tests, builds an artifact or container image, and scans it. CD then deploys to staging automatically, runs smoke tests, and promotes to production behind an approval or a canary. The pipeline should fail fast, cache dependencies and keep secrets in the platform's secret store.",
+      "reference_zh": "每次推送后，CI 安装依赖、运行代码检查与测试、构建产物或容器镜像并做安全扫描；CD 自动部署到预发环境，跑冒烟测试，再通过人工审批或金丝雀发布进入生产。流水线应快速失败、缓存依赖，并把密钥放在平台的密钥管理中。",
+      "keywords_en": [
+        "build",
+        "test",
+        "deploy",
+        "staging",
+        "artifact",
+        "automation",
+        "secrets"
+      ],
+      "keywords_zh": [
+        "构建",
+        "测试",
+        "部署",
+        "预发",
+        "产物",
+        "自动化",
+        "密钥"
+      ]
+    },
+    {
+      "id": "cs_01",
+      "topic": "cs",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.6,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "What is the time complexity of binary search, and what precondition must the input satisfy?",
+      "text_zh": "二分查找的时间复杂度是多少？输入必须满足什么前提？",
+      "reference_en": "Binary search is O(log n) because each comparison halves the remaining range. The array must be sorted by the same key and support random access. If the data is unsorted, sorting first costs O(n log n), which may be worse than a linear scan for a one-off search.",
+      "reference_zh": "二分查找是 O(log n)，因为每次比较都会把剩余区间减半。数组必须按同一个键有序，并且支持随机访问。如果数据无序，先排序需要 O(n log n)，一次性的查找可能还不如线性扫描。",
+      "keywords_en": [
+        "O(log n)",
+        "sorted",
+        "halve",
+        "midpoint",
+        "random access",
+        "complexity"
+      ],
+      "keywords_zh": [
+        "O(log n)",
+        "有序",
+        "减半",
+        "中点",
+        "随机访问",
+        "复杂度"
+      ]
+    },
+    {
+      "id": "cs_02",
+      "topic": "cs",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.3,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "How does a hash table achieve average O(1) lookup, and what happens on a collision?",
+      "text_zh": "哈希表如何做到平均 O(1) 查找？发生冲突时会发生什么？",
+      "reference_en": "A hash function maps a key to a bucket index, so lookup jumps directly to the bucket instead of scanning. Collisions happen when two keys map to the same bucket; they are resolved by chaining or open addressing. With a good hash and a reasonable load factor the average chain stays short, but worst case degrades to O(n).",
+      "reference_zh": "哈希函数把键映射到桶下标，查找可以直接跳到对应桶而不用扫描。两个键映射到同一个桶时发生冲突，可用链地址法或开放寻址解决。哈希函数良好且负载因子合理时平均链长很短，但最坏情况会退化为 O(n)。",
+      "keywords_en": [
+        "hash function",
+        "bucket",
+        "collision",
+        "chaining",
+        "load factor",
+        "O(1)"
+      ],
+      "keywords_zh": [
+        "哈希函数",
+        "桶",
+        "冲突",
+        "链地址法",
+        "负载因子",
+        "O(1)"
+      ]
+    },
+    {
+      "id": "cs_03",
+      "topic": "cs",
+      "difficulty": 1,
+      "a": 1.0,
+      "b": -1.3,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "What is the difference between a stack and a queue? Give one real use for each.",
+      "text_zh": "栈和队列有什么区别？各自举一个实际用途。",
+      "reference_en": "A stack is LIFO: the last item pushed is the first popped, used for undo history, call frames or depth-first search. A queue is FIFO: the first item enqueued is the first dequeued, used for task scheduling, message buffers or breadth-first search.",
+      "reference_zh": "栈是后进先出（LIFO），最后压入的最先弹出，用于撤销历史、函数调用栈或深度优先搜索。队列是先进先出（FIFO），最早入队的最先出队，用于任务调度、消息缓冲或广度优先搜索。",
+      "keywords_en": [
+        "LIFO",
+        "FIFO",
+        "push",
+        "pop",
+        "enqueue",
+        "scheduling"
+      ],
+      "keywords_zh": [
+        "后进先出",
+        "先进先出",
+        "压栈",
+        "出栈",
+        "入队",
+        "调度"
+      ]
+    },
+    {
+      "id": "cs_04",
+      "topic": "cs",
+      "difficulty": 4,
+      "a": 1.4,
+      "b": 1.0,
+      "roles": [
+        "python_backend",
+        "frontend",
+        "data_ai"
+      ],
+      "text_en": "What is a race condition? Describe a concrete example and one way to prevent it.",
+      "text_zh": "什么是竞态条件？举一个具体例子并说明一种避免方法。",
+      "reference_en": "A race condition occurs when the result depends on the unpredictable timing of concurrent operations. For example, two threads read a counter, both add one and both write back, so one increment is lost. Prevention requires making the read-modify-write atomic with a lock, a database transaction or an atomic instruction.",
+      "reference_zh": "竞态条件指结果取决于并发操作不可预测的时序。例如两个线程同时读取计数器、各自加一后写回，就会丢失一次自增。避免方法是把读-改-写变成原子操作，可使用锁、数据库事务或原子指令。",
+      "keywords_en": [
+        "concurrency",
+        "timing",
+        "shared state",
+        "lock",
+        "atomic",
+        "lost update"
+      ],
+      "keywords_zh": [
+        "并发",
+        "时序",
+        "共享状态",
+        "锁",
+        "原子",
+        "丢失更新"
+      ]
+    },
+    {
+      "id": "fe_01",
+      "topic": "frontend",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.6,
+      "roles": [
+        "frontend",
+        "python_backend"
+      ],
+      "text_en": "Why do Vue and React use a virtual DOM instead of updating the real DOM directly?",
+      "text_zh": "Vue 和 React 为什么使用虚拟 DOM，而不是直接更新真实 DOM？",
+      "reference_en": "Real DOM mutations are expensive and can trigger layout and paint. The framework keeps a lightweight virtual tree, compares the previous and next trees, and applies the minimal set of real DOM operations. This makes declarative rendering predictable, although hand-tuned direct updates can still be faster for very small changes.",
+      "reference_zh": "真实 DOM 修改代价高，可能触发布局与重绘。框架维护一棵轻量的虚拟树，比较前后两棵树，只把最小的差异应用到真实 DOM。这让声明式渲染更可预测，不过对于很小的改动，手工优化的直接更新仍可能更快。",
+      "keywords_en": [
+        "real DOM",
+        "virtual DOM",
+        "diff",
+        "minimal update",
+        "re-render",
+        "performance"
+      ],
+      "keywords_zh": [
+        "真实 DOM",
+        "虚拟 DOM",
+        "diff",
+        "最小更新",
+        "重渲染",
+        "性能"
+      ]
+    },
+    {
+      "id": "fe_02",
+      "topic": "frontend",
+      "difficulty": 3,
+      "a": 1.3,
+      "b": 0.2,
+      "roles": [
+        "frontend"
+      ],
+      "text_en": "What is event delegation, and why is it useful for a list with many dynamic items?",
+      "text_zh": "什么是事件委托？为什么它对包含大量动态元素的列表很有用？",
+      "reference_en": "Event delegation attaches one listener to a common ancestor and uses event bubbling plus event.target to decide which child was clicked. It saves memory and automatically covers items added later, so you do not rebind listeners after every render. It only works for events that bubble, and you must check the target carefully.",
+      "reference_zh": "事件委托把监听器挂在共同祖先上，利用事件冒泡和 event.target 判断实际点击的子元素。它节省内存，并且自动覆盖之后新增的元素，不需要每次渲染后重新绑定。它只适用于会冒泡的事件，而且必须仔细检查 target。",
+      "keywords_en": [
+        "bubbling",
+        "parent listener",
+        "event.target",
+        "dynamic",
+        "memory",
+        "delegation"
+      ],
+      "keywords_zh": [
+        "冒泡",
+        "父元素监听",
+        "event.target",
+        "动态",
+        "内存",
+        "委托"
+      ]
+    },
+    {
+      "id": "fe_03",
+      "topic": "frontend",
+      "difficulty": 3,
+      "a": 1.3,
+      "b": 0.4,
+      "roles": [
+        "frontend"
+      ],
+      "text_en": "In Vue, when do you use a computed property and when do you use a watcher?",
+      "text_zh": "在 Vue 中，什么时候用计算属性（computed），什么时候用侦听器（watch）？",
+      "reference_en": "Computed properties derive a value from reactive state and cache it until dependencies change; they are ideal for formatting, filtering and combining data used in the template. Watchers are for side effects such as fetching data, writing storage or running validation when a value changes. Prefer computed for pure derivation and watch for imperative reactions.",
+      "reference_zh": "计算属性从响应式状态派生值，并在依赖变化前缓存，适合模板中的格式化、过滤与组合数据。侦听器用于副作用，例如值变化时请求数据、写入存储或执行校验。纯派生优先用 computed，命令式反应优先用 watch。",
+      "keywords_en": [
+        "computed",
+        "cached",
+        "derive",
+        "watch",
+        "side effect",
+        "reactive"
+      ],
+      "keywords_zh": [
+        "计算属性",
+        "缓存",
+        "派生",
+        "侦听器",
+        "副作用",
+        "响应式"
+      ]
+    },
+    {
+      "id": "fe_04",
+      "topic": "frontend",
+      "difficulty": 1,
+      "a": 1.0,
+      "b": -1.4,
+      "roles": [
+        "frontend",
+        "python_backend",
+        "data_ai"
+      ],
+      "text_en": "Describe the CSS box model and what box-sizing: border-box changes.",
+      "text_zh": "描述 CSS 盒模型，以及 box-sizing: border-box 改变了什么。",
+      "reference_en": "Every element is a box made of content, padding, border and margin. By default width applies to the content box, so padding and border add to the rendered size. border-box makes width include padding and border, which makes layout maths predictable and is why many resets apply it globally.",
+      "reference_zh": "每个元素都是一个由内容、内边距、边框和外边距组成的盒子。默认情况下 width 只作用于内容区，内边距和边框会额外增加渲染尺寸。border-box 让 width 包含内边距与边框，布局计算更可预测，因此很多重置样式会全局启用。",
+      "keywords_en": [
+        "content",
+        "padding",
+        "border",
+        "margin",
+        "box-sizing",
+        "border-box"
+      ],
+      "keywords_zh": [
+        "内容",
+        "内边距",
+        "边框",
+        "外边距",
+        "box-sizing",
+        "border-box"
+      ]
+    },
+    {
+      "id": "fe_05",
+      "topic": "frontend",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.4,
+      "roles": [
+        "frontend"
+      ],
+      "text_en": "When would you choose CSS Flexbox and when CSS Grid?",
+      "text_zh": "什么时候选择 CSS Flexbox，什么时候选择 CSS Grid？",
+      "reference_en": "Flexbox is one-dimensional: it distributes items along a row or a column and is ideal for toolbars, button groups and simple card rows. Grid is two-dimensional: it defines rows and columns together and suits page layouts, dashboards and any design where alignment happens on both axes. They compose well; use Grid for the page and Flexbox inside components.",
+      "reference_zh": "Flexbox 是一维布局，沿一行或一列分配元素，适合工具栏、按钮组和简单卡片行。Grid 是二维布局，同时定义行与列，适合页面骨架、仪表盘以及需要在两个方向对齐的设计。两者可以组合：页面用 Grid，组件内部用 Flexbox。",
+      "keywords_en": [
+        "one-dimensional",
+        "two-dimensional",
+        "flex",
+        "grid",
+        "rows",
+        "columns"
+      ],
+      "keywords_zh": [
+        "一维",
+        "二维",
+        "flex",
+        "grid",
+        "行",
+        "列"
+      ]
+    },
+    {
+      "id": "fe_06",
+      "topic": "frontend",
+      "difficulty": 4,
+      "a": 1.4,
+      "b": 0.9,
+      "roles": [
+        "frontend"
+      ],
+      "text_en": "Explain the difference between debounce and throttle, and where you would use each.",
+      "text_zh": "解释防抖（debounce）与节流（throttle）的区别，并说明各自的使用场景。",
+      "reference_en": "Debounce waits until events stop for a delay, then runs once; it suits search input where you only want the final value. Throttle runs at most once per interval while events keep firing; it suits scroll or resize handlers that must update regularly. Both reduce work, but debounce can starve updates during continuous input while throttle keeps a steady cadence.",
+      "reference_zh": "防抖会等到事件停止触发一段时间后才执行一次，适合搜索框只在输入结束后请求。节流在事件持续触发时每个时间间隔最多执行一次，适合滚动或窗口尺寸变化这类需要定期更新的处理。两者都能减少工作量，但防抖在持续输入时可能一直不更新，而节流保持稳定节奏。",
+      "keywords_en": [
+        "debounce",
+        "throttle",
+        "delay",
+        "interval",
+        "search input",
+        "scroll"
+      ],
+      "keywords_zh": [
+        "防抖",
+        "节流",
+        "延迟",
+        "间隔",
+        "搜索框",
+        "滚动"
+      ]
+    },
+    {
+      "id": "ai_01",
+      "topic": "data_ai",
+      "difficulty": 1,
+      "a": 1.0,
+      "b": -1.2,
+      "roles": [
+        "data_ai"
+      ],
+      "text_en": "What is the difference between supervised and unsupervised learning? Give one example of each.",
+      "text_zh": "监督学习和无监督学习有什么区别？各举一个例子。",
+      "reference_en": "Supervised learning trains on labelled examples and learns a mapping from features to a target, such as predicting churn from customer history. Unsupervised learning works without labels and looks for structure, such as clustering customers into segments. Evaluation also differs: supervised models use held-out labels, while unsupervised results need internal metrics or human judgement.",
+      "reference_zh": "监督学习使用带标签的样本，学习从特征到目标值的映射，例如根据客户历史预测流失。无监督学习没有标签，寻找数据结构，例如把客户聚类成分群。评估方式也不同：监督模型用留出标签评估，无监督结果需要内部指标或人工判断。",
+      "keywords_en": [
+        "labels",
+        "supervised",
+        "unsupervised",
+        "classification",
+        "clustering",
+        "structure"
+      ],
+      "keywords_zh": [
+        "标签",
+        "监督",
+        "无监督",
+        "分类",
+        "聚类",
+        "结构"
+      ]
+    },
+    {
+      "id": "ai_02",
+      "topic": "data_ai",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.5,
+      "roles": [
+        "data_ai"
+      ],
+      "text_en": "What is overfitting, how do you detect it, and what can you do about it?",
+      "text_zh": "什么是过拟合？如何发现它？可以采取哪些措施？",
+      "reference_en": "Overfitting means the model memorises training noise and fails to generalise. You detect it when training performance is much better than validation or test performance. Remedies include more or cleaner data, simpler models, regularisation, early stopping, dropout and cross-validation to get a more reliable estimate.",
+      "reference_zh": "过拟合指模型记住了训练集中的噪声，泛化能力差。训练集表现明显优于验证集或测试集时就要怀疑过拟合。应对方法包括更多或更干净的数据、更简单的模型、正则化、早停、dropout，以及用交叉验证获得更可靠的估计。",
+      "keywords_en": [
+        "overfit",
+        "generalisation",
+        "train",
+        "validation",
+        "regularisation",
+        "more data"
+      ],
+      "keywords_zh": [
+        "过拟合",
+        "泛化",
+        "训练",
+        "验证",
+        "正则化",
+        "更多数据"
+      ]
+    },
+    {
+      "id": "ai_03",
+      "topic": "data_ai",
+      "difficulty": 3,
+      "a": 1.3,
+      "b": 0.3,
+      "roles": [
+        "data_ai"
+      ],
+      "text_en": "What is data leakage, and how can it inflate your reported accuracy?",
+      "text_zh": "什么是数据泄漏？它如何让报告的准确率虚高？",
+      "reference_en": "Data leakage happens when information from the test set or the future leaks into training. Examples are fitting a scaler on the full dataset before splitting, using a target-derived feature, or random splitting time-series data. The model looks excellent in validation but fails in production, so preprocessing must be fitted only on training folds and splits must respect time.",
+      "reference_zh": "数据泄漏指测试集或未来的信息进入了训练过程。例如在划分之前用全量数据拟合标准化器、使用由目标值派生出的特征，或对时间序列做随机划分。模型在验证集上看起来很好，上线却失败，因此预处理只能在训练折上拟合，划分也必须尊重时间顺序。",
+      "keywords_en": [
+        "leakage",
+        "test set",
+        "preprocessing",
+        "split",
+        "time series",
+        "pipeline"
+      ],
+      "keywords_zh": [
+        "泄漏",
+        "测试集",
+        "预处理",
+        "划分",
+        "时间序列",
+        "管道"
+      ]
+    },
+    {
+      "id": "ai_04",
+      "topic": "data_ai",
+      "difficulty": 3,
+      "a": 1.3,
+      "b": 0.5,
+      "roles": [
+        "data_ai"
+      ],
+      "text_en": "Explain precision and recall. When would you optimise for one over the other?",
+      "text_zh": "解释精确率和召回率。什么情况下会优先优化其中一个？",
+      "reference_en": "Precision is the share of predicted positives that are truly positive; recall is the share of actual positives that were found. They trade off through the decision threshold. Optimise recall when missing a positive is costly, such as fraud or disease screening; optimise precision when false alarms are expensive, such as automatically blocking users.",
+      "reference_zh": "精确率是预测为正的样本中真正为正的比例；召回率是实际正样本中被找出来的比例。两者通过分类阈值互相权衡。漏掉正例代价高时（如欺诈、疾病筛查）优先召回率；误报代价高时（如自动封禁用户）优先精确率。",
+      "keywords_en": [
+        "precision",
+        "recall",
+        "false positive",
+        "false negative",
+        "threshold",
+        "trade-off"
+      ],
+      "keywords_zh": [
+        "精确率",
+        "召回率",
+        "假阳性",
+        "假阴性",
+        "阈值",
+        "权衡"
+      ]
+    },
+    {
+      "id": "ai_05",
+      "topic": "data_ai",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.2,
+      "roles": [
+        "data_ai",
+        "python_backend"
+      ],
+      "text_en": "How does TF-IDF turn text into vectors, and why does it down-weight common words?",
+      "text_zh": "TF-IDF 如何把文本变成向量？为什么要降低常见词的权重？",
+      "reference_en": "TF-IDF multiplies term frequency in a document by inverse document frequency across the corpus. A word that appears in almost every document has low IDF, because it does not discriminate between documents. The result is a sparse vector; after L2 normalisation, the dot product of two vectors is their cosine similarity, which is useful for matching a resume to a job description.",
+      "reference_zh": "TF-IDF 把文档中的词频乘以整个语料上的逆文档频率。几乎出现在所有文档中的词 IDF 很低，因为它无法区分文档。结果是稀疏向量；做 L2 归一化后，两个向量的点积就是余弦相似度，适合计算简历与岗位描述的匹配程度。",
+      "keywords_en": [
+        "term frequency",
+        "inverse document frequency",
+        "rare",
+        "weight",
+        "cosine",
+        "vector"
+      ],
+      "keywords_zh": [
+        "词频",
+        "逆文档频率",
+        "稀有",
+        "权重",
+        "余弦",
+        "向量"
+      ]
+    },
+    {
+      "id": "ai_06",
+      "topic": "data_ai",
+      "difficulty": 2,
+      "a": 1.2,
+      "b": -0.1,
+      "roles": [
+        "data_ai",
+        "python_backend"
+      ],
+      "text_en": "Why does logistic regression output a probability, and how do you turn it into a decision?",
+      "text_zh": "逻辑回归为什么能输出概率？如何把概率转成决策？",
+      "reference_en": "Logistic regression computes a linear score and passes it through the sigmoid function, which maps any real number to a value between 0 and 1. The score is interpreted as log-odds, so coefficients are additive effects on the log-odds. To decide, compare the probability with a threshold chosen from the cost of false positives and false negatives.",
+      "reference_zh": "逻辑回归先计算线性得分，再通过 sigmoid 函数把任意实数映射到 0 到 1 之间。得分可解释为对数几率，因此系数是对对数几率的加性影响。做决策时，把概率与根据假阳性、假阴性代价选定的阈值比较。",
+      "keywords_en": [
+        "sigmoid",
+        "probability",
+        "linear",
+        "log-odds",
+        "threshold",
+        "coefficient"
+      ],
+      "keywords_zh": [
+        "sigmoid",
+        "概率",
+        "线性",
+        "对数几率",
+        "阈值",
+        "系数"
+      ]
+    },
+    {
+      "id": "ai_07",
+      "topic": "data_ai",
+      "difficulty": 4,
+      "a": 1.4,
+      "b": 0.9,
+      "roles": [
+        "data_ai"
+      ],
+      "text_en": "Compare L1 and L2 regularisation. Which one produces sparse coefficients and why?",
+      "text_zh": "比较 L1 和 L2 正则化。哪一个会产生稀疏系数？为什么？",
+      "reference_en": "L1 adds the sum of absolute weights to the loss, which has a diamond-shaped constraint whose corners lie on axes, so the optimum often sets some weights exactly to zero. That is why L1 (lasso) performs feature selection. L2 adds squared weights, shrinking coefficients smoothly toward zero but rarely exactly to zero, which stabilises correlated features.",
+      "reference_zh": "L1 在损失中加入权重绝对值之和，其约束区域是菱形，顶点落在坐标轴上，因此最优解常把部分权重压到恰好为 0，所以 L1（lasso）能起到特征选择作用。L2 加入权重平方，平滑地把系数收缩到接近 0 但很少恰好为 0，能稳定共线特征。",
+      "keywords_en": [
+        "lasso",
+        "ridge",
+        "sparsity",
+        "shrinkage",
+        "absolute",
+        "squared"
+      ],
+      "keywords_zh": [
+        "lasso",
+        "ridge",
+        "稀疏",
+        "收缩",
+        "绝对值",
+        "平方"
+      ]
+    }
+  ]
+}

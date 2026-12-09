@@ -1,0 +1,1514 @@
+{
+  "version": "1.0",
+  "start": "goal",
+  "max_steps": 10,
+  "note": {
+    "en": "A clarification decision tree. Each answer routes to the next question; branch questions appear only for the chosen task, and every path ends at `success`, which routes to `__done__`.",
+    "zh": "澄清决策树。每次回答都会路由到下一问；分支问题只在对应任务下出现；所有路径最终到达 `success` 并路由到 `__done__`。"
+  },
+  "questions": [
+    {
+      "key": "goal",
+      "phase": "goal",
+      "question": {
+        "en": "What should the assistant actually produce for you?",
+        "zh": "你希望助手最终为你产出什么？"
+      },
+      "help": {
+        "en": "Pick the closest task. This decides the template and the follow-up branch.",
+        "zh": "选择最接近的任务；这会决定使用哪个模板以及后续分支问题。"
+      },
+      "options": [
+        {
+          "id": "code",
+          "label": {
+            "en": "Write or fix code",
+            "zh": "编写或修复代码"
+          },
+          "value": {
+            "en": "generate or repair working code",
+            "zh": "生成或修复可运行的代码"
+          },
+          "next": "code_detail"
+        },
+        {
+          "id": "debug",
+          "label": {
+            "en": "Debug an error or bad output",
+            "zh": "排查报错或结果异常"
+          },
+          "value": {
+            "en": "diagnose and fix a bug",
+            "zh": "诊断并修复缺陷"
+          },
+          "next": "debug_detail"
+        },
+        {
+          "id": "summarize",
+          "label": {
+            "en": "Summarize a long text",
+            "zh": "总结长文本"
+          },
+          "value": {
+            "en": "summarize source material",
+            "zh": "总结原始材料"
+          },
+          "next": "summarize_detail"
+        },
+        {
+          "id": "translate",
+          "label": {
+            "en": "Translate text",
+            "zh": "翻译文本"
+          },
+          "value": {
+            "en": "translate text into another language",
+            "zh": "把文本翻译成另一种语言"
+          },
+          "next": "translate_target"
+        },
+        {
+          "id": "analyze",
+          "label": {
+            "en": "Analyze data or a situation",
+            "zh": "分析数据或情况"
+          },
+          "value": {
+            "en": "analyze data and recommend a decision",
+            "zh": "分析数据并给出决策建议"
+          },
+          "next": "analyze_detail"
+        },
+        {
+          "id": "roleplay",
+          "label": {
+            "en": "Role-play a persona or interview",
+            "zh": "角色扮演或模拟面试"
+          },
+          "value": {
+            "en": "run an interactive role-play",
+            "zh": "进行互动式角色扮演"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "extract",
+          "label": {
+            "en": "Extract structured facts",
+            "zh": "抽取结构化信息"
+          },
+          "value": {
+            "en": "extract structured fields",
+            "zh": "抽取结构化字段"
+          },
+          "next": "extract_detail"
+        },
+        {
+          "id": "classify",
+          "label": {
+            "en": "Classify or label items",
+            "zh": "分类或打标签"
+          },
+          "value": {
+            "en": "classify items into labels",
+            "zh": "把条目归入标签"
+          },
+          "next": "classify_detail"
+        },
+        {
+          "id": "brainstorm",
+          "label": {
+            "en": "Brainstorm ideas",
+            "zh": "头脑风暴想法"
+          },
+          "value": {
+            "en": "generate and rank ideas",
+            "zh": "生成并筛选点子"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "teach",
+          "label": {
+            "en": "Explain or teach a concept",
+            "zh": "讲解或教学"
+          },
+          "value": {
+            "en": "teach a concept clearly",
+            "zh": "把概念讲清楚"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "transform",
+          "label": {
+            "en": "Transform a data format",
+            "zh": "转换数据格式"
+          },
+          "value": {
+            "en": "transform data from one schema to another",
+            "zh": "把数据从一种结构转换为另一种"
+          },
+          "next": "transform_detail"
+        },
+        {
+          "id": "evaluate",
+          "label": {
+            "en": "Evaluate or review something",
+            "zh": "评估或评审"
+          },
+          "value": {
+            "en": "review an artifact against criteria",
+            "zh": "按标准评审一个对象"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "write",
+          "label": {
+            "en": "Write an article or message",
+            "zh": "撰写文章或文案"
+          },
+          "value": {
+            "en": "write polished copy",
+            "zh": "撰写打磨过的文案"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "other",
+          "label": {
+            "en": "Something else",
+            "zh": "其他任务"
+          },
+          "value": {
+            "en": "complete a general task",
+            "zh": "完成一个通用任务"
+          },
+          "next": "audience"
+        }
+      ],
+      "next": "audience"
+    },
+    {
+      "key": "code_detail",
+      "phase": "goal",
+      "question": {
+        "en": "What kind of code deliverable do you need?",
+        "zh": "你需要哪种代码交付物？"
+      },
+      "help": {
+        "en": "This controls how much structure and testing the final prompt asks for.",
+        "zh": "这决定最终提示词要求多少结构与测试。"
+      },
+      "options": [
+        {
+          "id": "script",
+          "label": {
+            "en": "A standalone script",
+            "zh": "独立可运行脚本"
+          },
+          "value": {
+            "en": "a standalone runnable script",
+            "zh": "一个独立可运行的脚本"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "function",
+          "label": {
+            "en": "One function or module",
+            "zh": "单个函数或模块"
+          },
+          "value": {
+            "en": "one well-documented function or module",
+            "zh": "一个文档清晰的函数或模块"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "api",
+          "label": {
+            "en": "A web API endpoint",
+            "zh": "Web API 接口"
+          },
+          "value": {
+            "en": "an HTTP API endpoint with validation",
+            "zh": "带校验的 HTTP API 接口"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "pipeline",
+          "label": {
+            "en": "A data-processing pipeline",
+            "zh": "数据处理流水线"
+          },
+          "value": {
+            "en": "a data-processing pipeline",
+            "zh": "一条数据处理流水线"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "tests",
+          "label": {
+            "en": "Tests for existing code",
+            "zh": "为现有代码补测试"
+          },
+          "value": {
+            "en": "unit tests for existing code",
+            "zh": "为现有代码编写单元测试"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "Not sure yet",
+            "zh": "还不确定"
+          },
+          "value": {
+            "en": "the simplest working implementation",
+            "zh": "最简单可用的实现"
+          },
+          "next": "audience"
+        }
+      ],
+      "next": "audience"
+    },
+    {
+      "key": "debug_detail",
+      "phase": "goal",
+      "question": {
+        "en": "What kind of problem are you debugging?",
+        "zh": "你在排查哪类问题？"
+      },
+      "help": {
+        "en": "Different symptoms need different evidence. Pick the closest one.",
+        "zh": "不同现象需要不同证据，选择最接近的一项。"
+      },
+      "options": [
+        {
+          "id": "error_message",
+          "label": {
+            "en": "A crash with an error message",
+            "zh": "带报错的崩溃"
+          },
+          "value": {
+            "en": "a crash with a stack trace",
+            "zh": "带堆栈的崩溃"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "wrong_output",
+          "label": {
+            "en": "Runs but the output is wrong",
+            "zh": "能运行但结果不对"
+          },
+          "value": {
+            "en": "incorrect output without a crash",
+            "zh": "不崩溃但结果错误"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "performance",
+          "label": {
+            "en": "Too slow or too much memory",
+            "zh": "太慢或占用内存过高"
+          },
+          "value": {
+            "en": "a performance or memory problem",
+            "zh": "性能或内存问题"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "tests_failing",
+          "label": {
+            "en": "Tests fail intermittently",
+            "zh": "测试间歇性失败"
+          },
+          "value": {
+            "en": "flaky or failing tests",
+            "zh": "不稳定或失败的测试"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "environment",
+          "label": {
+            "en": "Works on one machine only",
+            "zh": "只在某台机器上正常"
+          },
+          "value": {
+            "en": "an environment or dependency problem",
+            "zh": "环境或依赖问题"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "I am not sure",
+            "zh": "我不确定"
+          },
+          "value": {
+            "en": "an unclear failure mode",
+            "zh": "尚不明确的故障"
+          },
+          "next": "audience"
+        }
+      ],
+      "next": "audience"
+    },
+    {
+      "key": "summarize_detail",
+      "phase": "goal",
+      "question": {
+        "en": "What is the source material?",
+        "zh": "原文是什么类型的材料？"
+      },
+      "help": {
+        "en": "The source type decides what must be preserved: decisions, numbers or arguments.",
+        "zh": "材料类型决定必须保留什么：决策、数字还是论证。"
+      },
+      "options": [
+        {
+          "id": "meeting_notes",
+          "label": {
+            "en": "Meeting notes",
+            "zh": "会议记录"
+          },
+          "value": {
+            "en": "meeting notes with decisions and action items",
+            "zh": "包含决策与行动项的会议记录"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "article",
+          "label": {
+            "en": "An article or blog post",
+            "zh": "文章或博客"
+          },
+          "value": {
+            "en": "an article with arguments and examples",
+            "zh": "含论点与例子的文章"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "report",
+          "label": {
+            "en": "A formal report",
+            "zh": "正式报告"
+          },
+          "value": {
+            "en": "a formal report with findings",
+            "zh": "带结论的正式报告"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "chat_log",
+          "label": {
+            "en": "A chat or support log",
+            "zh": "聊天或客服记录"
+          },
+          "value": {
+            "en": "a chat log with requests and resolutions",
+            "zh": "含诉求与处理结果的聊天记录"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "paper",
+          "label": {
+            "en": "A research paper",
+            "zh": "研究论文"
+          },
+          "value": {
+            "en": "a research paper with method and results",
+            "zh": "含方法与结果的研究论文"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "Something else",
+            "zh": "其他材料"
+          },
+          "value": {
+            "en": "a general long text",
+            "zh": "一般长文本"
+          },
+          "next": "audience"
+        }
+      ],
+      "next": "audience"
+    },
+    {
+      "key": "translate_target",
+      "phase": "goal",
+      "question": {
+        "en": "Which language should the result be in?",
+        "zh": "译文应该使用哪种语言？"
+      },
+      "help": {
+        "en": "Naming the target language prevents the model from answering in the source language.",
+        "zh": "明确目标语言可以避免模型用源语言作答。"
+      },
+      "options": [
+        {
+          "id": "zh",
+          "label": {
+            "en": "Simplified Chinese",
+            "zh": "简体中文"
+          },
+          "value": {
+            "en": "Simplified Chinese",
+            "zh": "简体中文"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "en",
+          "label": {
+            "en": "English",
+            "zh": "英语"
+          },
+          "value": {
+            "en": "English",
+            "zh": "英语"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "ja",
+          "label": {
+            "en": "Japanese",
+            "zh": "日语"
+          },
+          "value": {
+            "en": "Japanese",
+            "zh": "日语"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "es",
+          "label": {
+            "en": "Spanish",
+            "zh": "西班牙语"
+          },
+          "value": {
+            "en": "Spanish",
+            "zh": "西班牙语"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "de",
+          "label": {
+            "en": "German",
+            "zh": "德语"
+          },
+          "value": {
+            "en": "German",
+            "zh": "德语"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "other",
+          "label": {
+            "en": "Another language",
+            "zh": "其他语言"
+          },
+          "value": {
+            "en": "the target language I will specify",
+            "zh": "我稍后指定的目标语言"
+          },
+          "next": "audience"
+        }
+      ],
+      "next": "audience"
+    },
+    {
+      "key": "analyze_detail",
+      "phase": "goal",
+      "question": {
+        "en": "What are you analyzing?",
+        "zh": "你要分析的对象是什么？"
+      },
+      "help": {
+        "en": "This decides whether the answer should use statistics, qualitative coding or code review.",
+        "zh": "这决定答案应使用统计、定性编码还是代码审查。"
+      },
+      "options": [
+        {
+          "id": "numeric_table",
+          "label": {
+            "en": "A numeric table",
+            "zh": "数值表格"
+          },
+          "value": {
+            "en": "a numeric table with a decision question",
+            "zh": "围绕决策问题的数值表格"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "survey_text",
+          "label": {
+            "en": "Survey or interview text",
+            "zh": "问卷或访谈文本"
+          },
+          "value": {
+            "en": "qualitative survey responses",
+            "zh": "定性问卷回答"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "logs",
+          "label": {
+            "en": "Logs or events",
+            "zh": "日志或事件记录"
+          },
+          "value": {
+            "en": "event logs and error patterns",
+            "zh": "事件日志与错误模式"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "code_quality",
+          "label": {
+            "en": "Code quality",
+            "zh": "代码质量"
+          },
+          "value": {
+            "en": "code quality and maintainability",
+            "zh": "代码质量与可维护性"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "business_case",
+          "label": {
+            "en": "A business situation",
+            "zh": "业务情况"
+          },
+          "value": {
+            "en": "a business situation with trade-offs",
+            "zh": "存在取舍的业务情况"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "Not sure yet",
+            "zh": "还不确定"
+          },
+          "value": {
+            "en": "an unspecified dataset",
+            "zh": "尚未明确的数据"
+          },
+          "next": "audience"
+        }
+      ],
+      "next": "audience"
+    },
+    {
+      "key": "extract_detail",
+      "phase": "goal",
+      "question": {
+        "en": "Where does the source text come from?",
+        "zh": "原始文本来自哪里？"
+      },
+      "help": {
+        "en": "The source format determines how strict the extraction rules must be.",
+        "zh": "来源格式决定抽取规则需要多严格。"
+      },
+      "options": [
+        {
+          "id": "emails",
+          "label": {
+            "en": "Emails",
+            "zh": "邮件"
+          },
+          "value": {
+            "en": "emails with free-form text",
+            "zh": "自由格式的邮件"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "contracts",
+          "label": {
+            "en": "Contracts or policies",
+            "zh": "合同或制度"
+          },
+          "value": {
+            "en": "contracts with legal clauses",
+            "zh": "含法律条款的合同"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "web_pages",
+          "label": {
+            "en": "Web pages",
+            "zh": "网页"
+          },
+          "value": {
+            "en": "web pages with noisy markup",
+            "zh": "带噪声标记的网页"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "tables",
+          "label": {
+            "en": "Tables or CSV",
+            "zh": "表格或 CSV"
+          },
+          "value": {
+            "en": "semi-structured tables",
+            "zh": "半结构化表格"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "resumes",
+          "label": {
+            "en": "Resumes",
+            "zh": "简历"
+          },
+          "value": {
+            "en": "resumes with varied layouts",
+            "zh": "版式各异的简历"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "Mixed sources",
+            "zh": "混合来源"
+          },
+          "value": {
+            "en": "mixed unstructured sources",
+            "zh": "混合的非结构化来源"
+          },
+          "next": "audience"
+        }
+      ],
+      "next": "audience"
+    },
+    {
+      "key": "classify_detail",
+      "phase": "goal",
+      "question": {
+        "en": "Do you already have the label set?",
+        "zh": "你已经确定标签集了吗？"
+      },
+      "help": {
+        "en": "A closed label set produces consistent output; open discovery produces suggestions instead.",
+        "zh": "封闭标签集能得到一致输出；开放发现则更像建议。"
+      },
+      "options": [
+        {
+          "id": "fixed_labels",
+          "label": {
+            "en": "Yes, fixed labels",
+            "zh": "是，标签固定"
+          },
+          "value": {
+            "en": "a fixed label set",
+            "zh": "固定的标签集"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "discover_labels",
+          "label": {
+            "en": "No, discover the labels",
+            "zh": "否，需要发现标签"
+          },
+          "value": {
+            "en": "an open label-discovery pass",
+            "zh": "开放式的标签发现"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "binary",
+          "label": {
+            "en": "A yes/no decision",
+            "zh": "是/否二分类"
+          },
+          "value": {
+            "en": "a binary judgment",
+            "zh": "二元判断"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "multi_label",
+          "label": {
+            "en": "Multiple labels per item",
+            "zh": "每条可有多个标签"
+          },
+          "value": {
+            "en": "multi-label annotation",
+            "zh": "多标签标注"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "Not sure yet",
+            "zh": "还不确定"
+          },
+          "value": {
+            "en": "an unspecified taxonomy",
+            "zh": "尚未确定的分类体系"
+          },
+          "next": "audience"
+        }
+      ],
+      "next": "audience"
+    },
+    {
+      "key": "transform_detail",
+      "phase": "goal",
+      "question": {
+        "en": "What transformation do you need?",
+        "zh": "你需要哪种数据转换？"
+      },
+      "help": {
+        "en": "The transformation type decides which validation rules the prompt must include.",
+        "zh": "转换类型决定提示词必须包含哪些校验规则。"
+      },
+      "options": [
+        {
+          "id": "csv_json",
+          "label": {
+            "en": "CSV to JSON (or back)",
+            "zh": "CSV 与 JSON 互转"
+          },
+          "value": {
+            "en": "a CSV to JSON conversion",
+            "zh": "CSV 与 JSON 之间的转换"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "clean_text",
+          "label": {
+            "en": "Clean and normalize text",
+            "zh": "清洗与规范化文本"
+          },
+          "value": {
+            "en": "text cleaning and normalization",
+            "zh": "文本清洗与规范化"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "spreadsheet",
+          "label": {
+            "en": "Reshape a spreadsheet",
+            "zh": "重塑表格结构"
+          },
+          "value": {
+            "en": "a spreadsheet reshape (wide to long)",
+            "zh": "表格结构重塑（宽表转长表）"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "rename_fields",
+          "label": {
+            "en": "Rename and remap fields",
+            "zh": "重命名字段并重映射"
+          },
+          "value": {
+            "en": "field renaming and remapping",
+            "zh": "字段重命名与重映射"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "merge_files",
+          "label": {
+            "en": "Merge files",
+            "zh": "合并多个文件"
+          },
+          "value": {
+            "en": "merging multiple files with a key",
+            "zh": "按主键合并多个文件"
+          },
+          "next": "audience"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "Something else",
+            "zh": "其他转换"
+          },
+          "value": {
+            "en": "a custom data transformation",
+            "zh": "自定义数据转换"
+          },
+          "next": "audience"
+        }
+      ],
+      "next": "audience"
+    },
+    {
+      "key": "audience",
+      "phase": "audience",
+      "question": {
+        "en": "Who will read the output?",
+        "zh": "谁会阅读最终输出？"
+      },
+      "help": {
+        "en": "Audience controls vocabulary, assumed knowledge and how much context you must supply.",
+        "zh": "受众决定用词、默认知识水平以及你需要补充多少背景。"
+      },
+      "options": [
+        {
+          "id": "beginner",
+          "label": {
+            "en": "A beginner who needs plain language",
+            "zh": "需要通俗语言的初学者"
+          },
+          "value": {
+            "en": "a beginner who needs plain language",
+            "zh": "需要通俗语言的初学者"
+          },
+          "next": "format"
+        },
+        {
+          "id": "developer",
+          "label": {
+            "en": "A developer or technical peer",
+            "zh": "开发者或技术同行"
+          },
+          "value": {
+            "en": "a developer or technical peer",
+            "zh": "开发者或技术同行"
+          },
+          "next": "format"
+        },
+        {
+          "id": "executive",
+          "label": {
+            "en": "An executive who wants decisions",
+            "zh": "只关心决策的管理者"
+          },
+          "value": {
+            "en": "an executive who wants a decision",
+            "zh": "只关心决策的管理者"
+          },
+          "next": "format"
+        },
+        {
+          "id": "customer",
+          "label": {
+            "en": "A customer or end user",
+            "zh": "客户或最终用户"
+          },
+          "value": {
+            "en": "a customer or end user",
+            "zh": "客户或最终用户"
+          },
+          "next": "format"
+        },
+        {
+          "id": "students",
+          "label": {
+            "en": "Students in a class",
+            "zh": "课堂上的学生"
+          },
+          "value": {
+            "en": "students in a class",
+            "zh": "课堂上的学生"
+          },
+          "next": "format"
+        },
+        {
+          "id": "machine",
+          "label": {
+            "en": "A machine or downstream system",
+            "zh": "机器或下游系统"
+          },
+          "value": {
+            "en": "a machine or downstream system",
+            "zh": "机器或下游系统"
+          },
+          "next": "format"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "Not sure — choose a sensible default",
+            "zh": "不确定——请选择合理默认"
+          },
+          "value": {
+            "en": "a general professional reader",
+            "zh": "一般专业读者"
+          },
+          "next": "format"
+        }
+      ],
+      "next": "format"
+    },
+    {
+      "key": "format",
+      "phase": "format",
+      "question": {
+        "en": "What output format do you need?",
+        "zh": "你需要什么输出格式？"
+      },
+      "help": {
+        "en": "A named format removes half of the ambiguity in a prompt. JSON triggers one extra schema question.",
+        "zh": "明确格式能消除一半歧义；选择 JSON 会触发一个额外的结构问题。"
+      },
+      "options": [
+        {
+          "id": "markdown",
+          "label": {
+            "en": "Markdown with headings",
+            "zh": "带小标题的 Markdown"
+          },
+          "value": {
+            "en": "Markdown with short headings",
+            "zh": "带简短小标题的 Markdown"
+          },
+          "next": "constraints"
+        },
+        {
+          "id": "bullets",
+          "label": {
+            "en": "A short bullet list",
+            "zh": "简短要点列表"
+          },
+          "value": {
+            "en": "a short bullet list",
+            "zh": "简短的要点列表"
+          },
+          "next": "constraints"
+        },
+        {
+          "id": "table",
+          "label": {
+            "en": "A comparison table",
+            "zh": "对比表格"
+          },
+          "value": {
+            "en": "a comparison table",
+            "zh": "对比表格"
+          },
+          "next": "constraints"
+        },
+        {
+          "id": "json",
+          "label": {
+            "en": "Valid JSON",
+            "zh": "合法 JSON"
+          },
+          "value": {
+            "en": "valid JSON that parses without edits",
+            "zh": "可直接解析的合法 JSON"
+          },
+          "next": "json_schema"
+        },
+        {
+          "id": "code_block",
+          "label": {
+            "en": "A code block plus notes",
+            "zh": "代码块加说明"
+          },
+          "value": {
+            "en": "one code block followed by short notes",
+            "zh": "一个代码块加简短说明"
+          },
+          "next": "constraints"
+        },
+        {
+          "id": "prose",
+          "label": {
+            "en": "Continuous prose",
+            "zh": "连贯的段落文字"
+          },
+          "value": {
+            "en": "continuous prose in paragraphs",
+            "zh": "分段的连贯文字"
+          },
+          "next": "constraints"
+        },
+        {
+          "id": "slides",
+          "label": {
+            "en": "A slide outline",
+            "zh": "幻灯片大纲"
+          },
+          "value": {
+            "en": "a slide-by-slide outline",
+            "zh": "逐页幻灯片大纲"
+          },
+          "next": "constraints"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "Whatever fits best",
+            "zh": "选最合适的即可"
+          },
+          "value": {
+            "en": "the format that communicates most clearly",
+            "zh": "最能清楚表达的格式"
+          },
+          "next": "constraints"
+        }
+      ],
+      "next": "constraints"
+    },
+    {
+      "key": "json_schema",
+      "phase": "format",
+      "question": {
+        "en": "What JSON shape should it have?",
+        "zh": "JSON 应该是什么结构？"
+      },
+      "help": {
+        "en": "Choosing JSON adds this branch. A named shape prevents the model from inventing keys.",
+        "zh": "选择 JSON 会进入这个分支；明确结构能防止模型自创字段。"
+      },
+      "options": [
+        {
+          "id": "object",
+          "label": {
+            "en": "One object",
+            "zh": "单个对象"
+          },
+          "value": {
+            "en": "one JSON object",
+            "zh": "单个 JSON 对象"
+          },
+          "next": "constraints"
+        },
+        {
+          "id": "array",
+          "label": {
+            "en": "An array of records",
+            "zh": "记录数组"
+          },
+          "value": {
+            "en": "a JSON array of records",
+            "zh": "JSON 记录数组"
+          },
+          "next": "constraints"
+        },
+        {
+          "id": "nested",
+          "label": {
+            "en": "Nested groups",
+            "zh": "嵌套分组"
+          },
+          "value": {
+            "en": "nested JSON groups",
+            "zh": "嵌套的 JSON 分组"
+          },
+          "next": "constraints"
+        },
+        {
+          "id": "unsure",
+          "label": {
+            "en": "Not sure yet",
+            "zh": "还不确定"
+          },
+          "value": {
+            "en": "the simplest valid JSON shape",
+            "zh": "最简单的合法 JSON 结构"
+          },
+          "next": "constraints"
+        }
+      ],
+      "next": "constraints"
+    },
+    {
+      "key": "constraints",
+      "phase": "constraints",
+      "question": {
+        "en": "What hard constraints must the answer respect?",
+        "zh": "答案必须遵守哪些硬性约束？"
+      },
+      "help": {
+        "en": "Pick the most important one. Choosing a length limit triggers one extra question.",
+        "zh": "选择最重要的一项；选择长度限制会触发一个额外问题。"
+      },
+      "options": [
+        {
+          "id": "length",
+          "label": {
+            "en": "A strict length limit",
+            "zh": "严格的长度限制"
+          },
+          "value": {
+            "en": "a strict length limit",
+            "zh": "严格的长度限制"
+          },
+          "next": "length"
+        },
+        {
+          "id": "no_deps",
+          "label": {
+            "en": "No external libraries / fully offline",
+            "zh": "不用外部库或完全离线"
+          },
+          "value": {
+            "en": "no external libraries and full offline operation",
+            "zh": "不使用外部库且完全离线"
+          },
+          "next": "tone"
+        },
+        {
+          "id": "style",
+          "label": {
+            "en": "Follow a style guide",
+            "zh": "遵循风格规范"
+          },
+          "value": {
+            "en": "a stated style guide",
+            "zh": "指定的风格规范"
+          },
+          "next": "tone"
+        },
+        {
+          "id": "cite",
+          "label": {
+            "en": "Cite sources for every claim",
+            "zh": "每个结论都要引用来源"
+          },
+          "value": {
+            "en": "a citation for every factual claim",
+            "zh": "每个事实性结论都必须引用来源"
+          },
+          "next": "tone"
+        },
+        {
+          "id": "privacy",
+          "label": {
+            "en": "Do not expose private data",
+            "zh": "不得暴露隐私数据"
+          },
+          "value": {
+            "en": "no private or identifying data in the output",
+            "zh": "输出中不得包含隐私或身份信息"
+          },
+          "next": "tone"
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "No special constraints",
+            "zh": "没有特殊约束"
+          },
+          "value": {
+            "en": "no extra constraints beyond common sense",
+            "zh": "除常识外没有额外约束"
+          },
+          "next": "tone"
+        }
+      ],
+      "next": "tone"
+    },
+    {
+      "key": "length",
+      "phase": "constraints",
+      "question": {
+        "en": "About how long should the answer be?",
+        "zh": "答案大概多长？"
+      },
+      "help": {
+        "en": "A concrete budget forces the model to choose what matters. Pick the closest band.",
+        "zh": "具体长度会迫使模型做取舍；选择最接近的区间。"
+      },
+      "options": [
+        {
+          "id": "short",
+          "label": {
+            "en": "Very short (under 150 words)",
+            "zh": "很短（150 词以内）"
+          },
+          "value": {
+            "en": "under 150 words",
+            "zh": "150 词以内"
+          },
+          "next": "tone"
+        },
+        {
+          "id": "medium",
+          "label": {
+            "en": "Medium (300-500 words)",
+            "zh": "中等（300-500 词）"
+          },
+          "value": {
+            "en": "between 300 and 500 words",
+            "zh": "300 至 500 词"
+          },
+          "next": "tone"
+        },
+        {
+          "id": "long",
+          "label": {
+            "en": "Long (800+ words)",
+            "zh": "较长（800 词以上）"
+          },
+          "value": {
+            "en": "at least 800 words",
+            "zh": "至少 800 词"
+          },
+          "next": "tone"
+        }
+      ],
+      "next": "tone"
+    },
+    {
+      "key": "tone",
+      "phase": "tone",
+      "question": {
+        "en": "What tone should the answer use?",
+        "zh": "答案应该用什么语气？"
+      },
+      "help": {
+        "en": "Tone changes word choice more than structure. Pick one; mixing tones reads as inconsistent.",
+        "zh": "语气主要影响用词而非结构；只选一种，混用会显得不一致。"
+      },
+      "options": [
+        {
+          "id": "neutral",
+          "label": {
+            "en": "Neutral and professional",
+            "zh": "中性、专业"
+          },
+          "value": {
+            "en": "neutral and professional",
+            "zh": "中性且专业"
+          },
+          "next": "examples"
+        },
+        {
+          "id": "concise",
+          "label": {
+            "en": "Concise and direct",
+            "zh": "简洁直接"
+          },
+          "value": {
+            "en": "concise and direct",
+            "zh": "简洁直接"
+          },
+          "next": "examples"
+        },
+        {
+          "id": "friendly",
+          "label": {
+            "en": "Friendly and encouraging",
+            "zh": "友好、鼓励"
+          },
+          "value": {
+            "en": "friendly and encouraging",
+            "zh": "友好且鼓励"
+          },
+          "next": "examples"
+        },
+        {
+          "id": "formal",
+          "label": {
+            "en": "Formal and precise",
+            "zh": "正式、严谨"
+          },
+          "value": {
+            "en": "formal and precise",
+            "zh": "正式且严谨"
+          },
+          "next": "examples"
+        },
+        {
+          "id": "persuasive",
+          "label": {
+            "en": "Persuasive",
+            "zh": "有说服力"
+          },
+          "value": {
+            "en": "persuasive without exaggeration",
+            "zh": "有说服力但不夸大"
+          },
+          "next": "examples"
+        },
+        {
+          "id": "academic",
+          "label": {
+            "en": "Academic",
+            "zh": "学术风格"
+          },
+          "value": {
+            "en": "academic and hedged",
+            "zh": "学术化且措辞审慎"
+          },
+          "next": "examples"
+        }
+      ],
+      "next": "examples"
+    },
+    {
+      "key": "examples",
+      "phase": "examples",
+      "question": {
+        "en": "Should the final prompt include an example?",
+        "zh": "最终提示词是否应包含示例？"
+      },
+      "help": {
+        "en": "A worked example is the strongest signal for format. Choose how strict it should be.",
+        "zh": "完整示例是格式最强的信号；选择示例的严格程度。"
+      },
+      "options": [
+        {
+          "id": "strict",
+          "label": {
+            "en": "Yes, follow my example exactly",
+            "zh": "是，严格照我的示例"
+          },
+          "value": {
+            "en": "follow the provided example exactly",
+            "zh": "严格遵循所给示例"
+          },
+          "next": "success"
+        },
+        {
+          "id": "style",
+          "label": {
+            "en": "Yes, match the style only",
+            "zh": "是，只匹配风格"
+          },
+          "value": {
+            "en": "match the style of the example, not its content",
+            "zh": "只匹配示例风格，不照搬内容"
+          },
+          "next": "success"
+        },
+        {
+          "id": "describe",
+          "label": {
+            "en": "Describe the example instead",
+            "zh": "改为文字描述示例"
+          },
+          "value": {
+            "en": "a described example in words",
+            "zh": "用文字描述的示例"
+          },
+          "next": "success"
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "No example needed",
+            "zh": "不需要示例"
+          },
+          "value": {
+            "en": "no example; follow the written format",
+            "zh": "不需要示例，按文字格式执行"
+          },
+          "next": "success"
+        }
+      ],
+      "next": "success"
+    },
+    {
+      "key": "success",
+      "phase": "success",
+      "question": {
+        "en": "How will you judge whether the answer is good?",
+        "zh": "你会怎样判断答案是否合格？"
+      },
+      "help": {
+        "en": "This becomes the verification section. Every path ends here, so the coaching always terminates.",
+        "zh": "这会进入验收部分；所有路径都在此结束，因此澄清流程一定会终止。"
+      },
+      "options": [
+        {
+          "id": "runnable",
+          "label": {
+            "en": "It runs without errors",
+            "zh": "能运行且不报错"
+          },
+          "value": {
+            "en": "the code runs and the tests pass",
+            "zh": "代码可运行且测试通过"
+          },
+          "next": "__done__"
+        },
+        {
+          "id": "format_ok",
+          "label": {
+            "en": "It matches the required format",
+            "zh": "符合要求的格式"
+          },
+          "value": {
+            "en": "the output exactly matches the required format",
+            "zh": "输出完全符合要求的格式"
+          },
+          "next": "__done__"
+        },
+        {
+          "id": "covers",
+          "label": {
+            "en": "It covers every required point",
+            "zh": "覆盖所有必需要点"
+          },
+          "value": {
+            "en": "every required point is covered with evidence",
+            "zh": "每个必需要点都有证据覆盖"
+          },
+          "next": "__done__"
+        },
+        {
+          "id": "review",
+          "label": {
+            "en": "A human reviewer approves it",
+            "zh": "人工评审通过"
+          },
+          "value": {
+            "en": "a human reviewer can approve it without edits",
+            "zh": "人工评审无需修改即可通过"
+          },
+          "next": "__done__"
+        },
+        {
+          "id": "test",
+          "label": {
+            "en": "It passes a concrete test",
+            "zh": "通过具体测试"
+          },
+          "value": {
+            "en": "it passes the concrete test I will run",
+            "zh": "通过我会执行的具体测试"
+          },
+          "next": "__done__"
+        }
+      ],
+      "next": "__done__"
+    }
+  ]
+}

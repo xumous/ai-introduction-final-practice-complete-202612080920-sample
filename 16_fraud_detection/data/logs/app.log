@@ -1,0 +1,10 @@
+2026-12-08 00:49:43,215 [INFO] seeded account: admin
+2026-12-08 00:49:43,271 [INFO] seeded account: student
+2026-12-08 00:49:43,283 [INFO] launching Fraud Detection Agent on 17846
+2026-12-08 00:49:43,284 [INFO] starting Fraud Detection Agent v1.0.0
+2026-12-08 00:49:43,665 [INFO] http server serving on 0.0.0.0:17846
+2026-12-08 00:49:43,720 [INFO] ready at http://127.0.0.1:17846/ (LAN: http://10.133.87.111:17846/)
+2026-12-08 00:51:20,980 [INFO] launching Fraud Detection Agent on 17846
+2026-12-08 00:51:20,981 [INFO] starting Fraud Detection Agent v1.0.0
+2026-12-08 00:51:21,351 [INFO] http server serving on 0.0.0.0:17846
+2026-12-08 00:51:21,415 [INFO] ready at http://127.0.0.1:17846/ (LAN: http://10.133.87.111:17846/)

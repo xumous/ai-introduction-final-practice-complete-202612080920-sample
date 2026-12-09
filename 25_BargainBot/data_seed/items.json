@@ -1,0 +1,196 @@
+{
+  "items": [
+    {
+      "id": "ipad9",
+      "emoji": "▣",
+      "category": "tablet",
+      "name_en": "iPad 9th Gen 64GB",
+      "name_zh": "iPad 第九代 64G",
+      "desc_en": "Bought for online classes, screen has no scratches, battery health 91%. Selling because I switched to a laptop.",
+      "desc_zh": "上网课买的，屏幕无划痕，电池健康 91%，换笔记本所以出。",
+      "cost": 2499,
+      "expected_price": 1680,
+      "condition": {
+        "label_en": "Excellent (95%)",
+        "label_zh": "95 新",
+        "score": 0.92
+      },
+      "floor_ratio": 0.66,
+      "ceiling_ratio": 0.92,
+      "seller_persona": "grad_mover",
+      "buyer_persona": "budget_freshman",
+      "tags": [
+        "digital",
+        "popular"
+      ]
+    },
+    {
+      "id": "xm4",
+      "emoji": "◉",
+      "category": "audio",
+      "name_en": "Sony WH-1000XM4 Headphones",
+      "name_zh": "索尼 WH-1000XM4 头戴降噪耳机",
+      "desc_en": "Two years old, ear pads replaced in spring, noise cancelling still perfect. Includes hard case and cable.",
+      "desc_zh": "用了两年，今年春天换了耳罩，降噪正常，附硬壳包和线材。",
+      "cost": 1999,
+      "expected_price": 980,
+      "condition": {
+        "label_en": "Good (85%)",
+        "label_zh": "85 新",
+        "score": 0.85
+      },
+      "floor_ratio": 0.62,
+      "ceiling_ratio": 0.93,
+      "seller_persona": "frugal_senior",
+      "buyer_persona": "collector",
+      "tags": [
+        "audio",
+        "popular"
+      ]
+    },
+    {
+      "id": "atx720",
+      "emoji": "◎",
+      "category": "bicycle",
+      "name_en": "Giant ATX 720 Mountain Bike",
+      "name_zh": "捷安特 ATX 720 山地车",
+      "desc_en": "Commuted for one year, new chain and brake pads, lock included. Frame size M, fits 170-182 cm.",
+      "desc_zh": "通勤骑了一年，刚换链条和刹车片，送车锁。M 码，适合 170-182cm。",
+      "cost": 1299,
+      "expected_price": 620,
+      "condition": {
+        "label_en": "Used (75%)",
+        "label_zh": "75 新",
+        "score": 0.75
+      },
+      "floor_ratio": 0.68,
+      "ceiling_ratio": 0.90,
+      "seller_persona": "grad_mover",
+      "buyer_persona": "careful_parent",
+      "tags": [
+        "transport",
+        "bulky"
+      ]
+    },
+    {
+      "id": "casio991",
+      "emoji": "▤",
+      "category": "stationery",
+      "name_en": "Casio fx-991CN X Calculator",
+      "name_zh": "卡西欧 fx-991CN X 科学计算器",
+      "desc_en": "Used for one semester of calculus, keys all responsive, exam-approved model. Battery replaced.",
+      "desc_zh": "微积分用了一学期，按键正常，考试允许型号，刚换电池。",
+      "cost": 168,
+      "expected_price": 85,
+      "condition": {
+        "label_en": "Like new (90%)",
+        "label_zh": "9 成新",
+        "score": 0.90
+      },
+      "floor_ratio": 0.70,
+      "ceiling_ratio": 0.95,
+      "seller_persona": "frugal_senior",
+      "buyer_persona": "budget_freshman",
+      "tags": [
+        "study",
+        "small"
+      ]
+    },
+    {
+      "id": "fridge45",
+      "emoji": "▢",
+      "category": "appliance",
+      "name_en": "Midea 45L Mini Fridge",
+      "name_zh": "美的 45L 宿舍小冰箱",
+      "desc_en": "Works quietly, no frost, door seal intact. Moving out of the dorm so it must go this week.",
+      "desc_zh": "静音制冷正常，无结霜，门封完好。要搬出宿舍，这周必须出掉。",
+      "cost": 499,
+      "expected_price": 260,
+      "condition": {
+        "label_en": "Good (80%)",
+        "label_zh": "8 成新",
+        "score": 0.80
+      },
+      "floor_ratio": 0.64,
+      "ceiling_ratio": 0.92,
+      "seller_persona": "grad_mover",
+      "buyer_persona": "budget_freshman",
+      "tags": [
+        "appliance",
+        "bulky"
+      ]
+    },
+    {
+      "id": "switch_lite",
+      "emoji": "◧",
+      "category": "gaming",
+      "name_en": "Nintendo Switch Lite",
+      "name_zh": "任天堂 Switch Lite",
+      "desc_en": "Turquoise, includes charger and two physical games. No drift, screen protector applied since day one.",
+      "desc_zh": "青色，含充电器和两张卡带，摇杆无漂移，一直贴膜使用。",
+      "cost": 1299,
+      "expected_price": 720,
+      "condition": {
+        "label_en": "Very good (88%)",
+        "label_zh": "88 新",
+        "score": 0.88
+      },
+      "floor_ratio": 0.67,
+      "ceiling_ratio": 0.91,
+      "seller_persona": "reseller_pro",
+      "buyer_persona": "collector",
+      "tags": [
+        "gaming",
+        "popular"
+      ]
+    },
+    {
+      "id": "mx3",
+      "emoji": "◍",
+      "category": "accessory",
+      "name_en": "Logitech MX Master 3 Mouse",
+      "name_zh": "罗技 MX Master 3 无线鼠标",
+      "desc_en": "Grey, scroll wheel and side buttons all work, dongle included. Slight shine on the palm rest.",
+      "desc_zh": "灰色，滚轮和侧键正常，含接收器，掌托有轻微油光。",
+      "cost": 699,
+      "expected_price": 320,
+      "condition": {
+        "label_en": "Good (78%)",
+        "label_zh": "78 新",
+        "score": 0.78
+      },
+      "floor_ratio": 0.63,
+      "ceiling_ratio": 0.93,
+      "seller_persona": "reseller_pro",
+      "buyer_persona": "flipper",
+      "tags": [
+        "digital",
+        "small"
+      ]
+    },
+    {
+      "id": "lamp_xiaomi",
+      "emoji": "◒",
+      "category": "dorm",
+      "name_en": "Xiaomi Smart Desk Lamp",
+      "name_zh": "小米智能台灯",
+      "desc_en": "Adjustable brightness, phone app control works, no flicker. Perfect for late-night reading.",
+      "desc_zh": "亮度可调，手机 App 控制正常，无频闪，适合晚上看书。",
+      "cost": 229,
+      "expected_price": 110,
+      "condition": {
+        "label_en": "Very good (86%)",
+        "label_zh": "86 新",
+        "score": 0.86
+      },
+      "floor_ratio": 0.65,
+      "ceiling_ratio": 0.94,
+      "seller_persona": "club_organizer",
+      "buyer_persona": "careful_parent",
+      "tags": [
+        "dorm",
+        "small"
+      ]
+    }
+  ]
+}

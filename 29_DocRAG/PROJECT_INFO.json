@@ -1,0 +1,40 @@
+{
+  "num": 29,
+  "folder": "29_DocRAG",
+  "app_name": "DocRAG",
+  "app_id": "doc_rag",
+  "title_en": "Document Q&A (RAG)",
+  "title_zh": "智能文档问答系统（RAG）",
+  "tagline_en": "Finds the exact protocol clause and answers with citations, not guesses.",
+  "tagline_zh": "精准定位协议条款，带引用回答，显著减少幻觉。",
+  "port": 47157,
+  "accent": "#0F766E",
+  "brand": "DG",
+  "domain": "community",
+  "default_view": "qa",
+  "summary_en": "A retrieval-augmented QA system for a networking protocol handbook. Chunking, BM25 + TF-IDF hybrid recall, LSA re-ranking, and extractive answering with paragraph citations keep answers grounded.",
+  "summary_zh": "面向《计算机网络协议手册》的 RAG 问答：文档切分、BM25 + TF-IDF 混合召回、LSA 重排、带段落引用的抽取式回答，保证有据可查。",
+  "features_en": [
+    "Document upload and chunking",
+    "Hybrid retrieval with scores",
+    "Citation highlighting",
+    "Extractive answer with confidence",
+    "Unanswerable detection",
+    "Knowledge base statistics"
+  ],
+  "features_zh": [
+    "文档上传与切分",
+    "带分数的混合检索",
+    "引用高亮",
+    "带置信度的抽取式回答",
+    "无法回答检测",
+    "知识库统计"
+  ],
+  "ai_methods": [
+    "BM25",
+    "TF-IDF",
+    "LSA (latent semantic analysis)",
+    "Hybrid re-ranking",
+    "Extractive QA / hallucination guard"
+  ]
+}

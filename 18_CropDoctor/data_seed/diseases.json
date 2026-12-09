@@ -1,0 +1,1247 @@
+{
+  "version": 1,
+  "classes": [
+    "rice_blast",
+    "rice_bacterial_blight",
+    "wheat_rust",
+    "corn_leaf_spot",
+    "tomato_early_blight",
+    "grape_downy_mildew",
+    "potato_late_blight",
+    "healthy"
+  ],
+  "diseases": [
+    {
+      "key": "rice_blast",
+      "crop_en": "Rice",
+      "crop_zh": "水稻",
+      "name_en": "Rice blast",
+      "name_zh": "稻瘟病",
+      "pathogen_en": "Fungus Magnaporthe oryzae",
+      "pathogen_zh": "稻瘟病菌（真菌）",
+      "type_en": "Fungal leaf and neck disease",
+      "type_zh": "真菌性叶瘟与穗颈瘟",
+      "description_en": "Rice blast is the most destructive fungal disease of rice worldwide. Diamond-shaped lesions appear on leaves, and when the fungus reaches the neck node the whole panicle can turn white and empty. Warm, humid nights with long dew periods favor explosive spread.",
+      "description_zh": "稻瘟病是全球水稻最具破坏性的真菌病害。叶片上出现梭形（纺锤形）病斑，病菌侵染穗颈后会造成白穗、空秕。温暖高湿、夜间长时间结露最容易导致快速流行。",
+      "symptoms_en": [
+        "Spindle or diamond-shaped lesions with gray-white centers and brown margins",
+        "Small brown water-soaked dots that enlarge into classic eye-shaped spots",
+        "Lesions merge and dry the leaf tip and margins",
+        "Brown-black neck rot below the panicle, causing white empty heads",
+        "Infected nodes and panicle branches turn gray with fuzzy sporulation"
+      ],
+      "symptoms_zh": [
+        "梭形或纺锤形病斑，中央灰白、边缘褐色",
+        "初期为暗褐色水渍状小点，随后扩大为典型的眼状病斑",
+        "病斑连片后叶片尖端与边缘干枯",
+        "穗颈出现褐黑色腐烂，形成白穗与空秕",
+        "节部与穗枝受侵后变灰并长出霉层"
+      ],
+      "causes_en": [
+        "Infected seed, straw and stubble carry the fungus between seasons",
+        "Long leaf wetness and relative humidity above 90 percent",
+        "Night temperatures around 20-26 C with heavy dew",
+        "Excessive nitrogen makes leaves soft and susceptible",
+        "Dense planting and poor airflow keep the canopy humid"
+      ],
+      "causes_zh": [
+        "带菌种子、稻草和病残体是主要的越冬侵染源",
+        "叶面长时间湿润、相对湿度高于 90%",
+        "夜间温度约 20-26 摄氏度且露水重",
+        "氮肥过量导致叶片柔嫩、抗性下降",
+        "种植过密、通风不良使冠层长期潮湿"
+      ],
+      "organic_en": [
+        "Remove and compost infected straw and stubble away from the field",
+        "Use certified disease-free seed and hot-water seed treatment at 52-54 C for 10 minutes",
+        "Apply balanced nitrogen with potassium and silicon to thicken leaf cuticles",
+        "Keep 20-30 cm row spacing and drain fields between irrigation events",
+        "Spray compost tea or silicon extract preventively at tillering and booting",
+        "Avoid overhead irrigation in the evening so leaves dry before night"
+      ],
+      "organic_zh": [
+        "清除并远离田块堆沤病稻草与病残体",
+        "使用无病认证种子，并用 52-54 摄氏度温水浸种 10 分钟",
+        "氮肥配施钾肥与硅肥，增厚叶片角质层",
+        "保持 20-30 厘米行距，灌溉之间适度落干",
+        "分蘖期与孕穗期预防性喷施堆肥茶或硅提取物",
+        "避免傍晚喷灌，让叶面在入夜前干燥"
+      ],
+      "biocontrol_en": [
+        "Bacillus subtilis formulations on leaves at early lesion stage",
+        "Trichoderma seed and straw treatment to reduce inoculum",
+        "Pseudomonas fluorescens foliar spray as a resistance inducer",
+        "Plant extracts such as neem and giant knotweed in rotation",
+        "Conserve predatory insects and spiders; avoid broad-spectrum sprays"
+      ],
+      "biocontrol_zh": [
+        "发病初期叶面喷施枯草芽孢杆菌制剂",
+        "用木霉菌处理种子与稻草，降低初侵染菌源",
+        "喷施荧光假单胞菌作为抗性诱导剂",
+        "轮换使用苦楝、虎杖等植物提取物",
+        "保护蜘蛛与捕食性昆虫，避免广谱杀伤性药剂"
+      ],
+      "chemical_safety_en": [
+        "Reserve tricyclazole or similar systemic fungicides for confirmed outbreaks",
+        "Apply only at the labeled dose and growth stage; never mix extra products",
+        "Rotate active ingredients to slow resistance",
+        "Wear gloves, mask and eye protection; keep children and livestock away",
+        "Respect the pre-harvest interval and never spray before heavy rain"
+      ],
+      "chemical_safety_zh": [
+        "仅在确认流行时使用三环唑等内吸杀菌剂，不作为常规预防",
+        "严格按标签剂量与生育期施用，不随意混配",
+        "轮换有效成分，延缓抗药性",
+        "穿戴手套、口罩与护目镜，远离儿童与畜禽",
+        "遵守安全间隔期，大雨前不要喷药"
+      ],
+      "prevention": [
+        {
+          "stage_en": "Pre-season",
+          "stage_zh": "播前",
+          "action_en": "Use resistant varieties and certified clean seed; treat seed with hot water or Trichoderma.",
+          "action_zh": "选用抗病品种与无病种子，用温水或木霉菌处理种子。"
+        },
+        {
+          "stage_en": "Seedling",
+          "stage_zh": "苗期",
+          "action_en": "Keep nursery shallow-flooded, ventilated and free of dense shade.",
+          "action_zh": "秧田浅水勤灌、保持通风，避免郁闭遮阴。"
+        },
+        {
+          "stage_en": "Tillering",
+          "stage_zh": "分蘖期",
+          "action_en": "Split nitrogen applications; add potassium and silicon; scout for diamond spots twice a week.",
+          "action_zh": "氮肥分次施用，配施钾硅肥，每周巡田两次查找梭形病斑。"
+        },
+        {
+          "stage_en": "Booting",
+          "stage_zh": "孕穗期",
+          "action_en": "Avoid evening irrigation; apply biocontrol spray if dew periods exceed 10 hours.",
+          "action_zh": "避免傍晚灌溉；结露超过 10 小时时喷施生物制剂。"
+        },
+        {
+          "stage_en": "Heading",
+          "stage_zh": "抽穗期",
+          "action_en": "Protect the neck: inspect panicle bases daily and remove severely infected hills.",
+          "action_zh": "重点保护穗颈：每日检查穗基部，拔除严重病株。"
+        },
+        {
+          "stage_en": "Post-harvest",
+          "stage_zh": "收获后",
+          "action_en": "Deep-plough stubble, compost straw away from the field and rotate with a non-host crop.",
+          "action_zh": "深翻稻桩，稻草离田堆沤，与非寄主作物轮作。"
+        }
+      ],
+      "traits": {
+        "spot": 0.95,
+        "streak": 0.10,
+        "rust": 0.02,
+        "ring": 0.15,
+        "mildew": 0.05,
+        "wilt": 0.25,
+        "yellow": 0.20,
+        "dark": 0.15
+      },
+      "visual": {
+        "green": 0.55,
+        "yellow": 0.12,
+        "brown": 0.18,
+        "white": 0.08,
+        "orange": 0.02,
+        "dark": 0.05
+      },
+      "severity_base": 2,
+      "spread_risk": "high",
+      "urgency_en": "Act within 48 hours; check neighbouring hills the same day.",
+      "urgency_zh": "48 小时内处理，并当天检查周边稻丛。",
+      "tags_en": [
+        "fungal",
+        "spindle lesions",
+        "neck rot"
+      ],
+      "tags_zh": [
+        "真菌",
+        "梭形病斑",
+        "穗颈瘟"
+      ]
+    },
+    {
+      "key": "rice_bacterial_blight",
+      "crop_en": "Rice",
+      "crop_zh": "水稻",
+      "name_en": "Rice bacterial blight",
+      "name_zh": "水稻白叶枯病",
+      "pathogen_en": "Bacterium Xanthomonas oryzae pv. oryzae",
+      "pathogen_zh": "水稻黄单胞菌（细菌）",
+      "type_en": "Bacterial vascular disease",
+      "type_zh": "细菌性维管束病害",
+      "description_en": "Bacterial blight starts as water-soaked stripes at the leaf margin that turn yellow-white and wavy. In the morning, milky bacterial ooze may appear on the lesion. It spreads through irrigation water, wind-driven rain and wounds, and can dry entire fields in weeks.",
+      "description_zh": "白叶枯病从叶缘水渍状条斑开始，随后变成黄白色、边缘波浪状的枯斑。清晨病斑上可能出现乳白色菌脓。病菌随灌溉水、风雨和伤口传播，数周内可导致大片田块枯死。",
+      "symptoms_en": [
+        "Water-soaked yellow stripes along leaf margins and veins",
+        "Wavy lesion margins that dry to white-gray in the center",
+        "Milky or honey-colored bacterial ooze in early morning",
+        "Leaves roll, wilt and turn straw-colored from the tip",
+        "Severe cases show rapid field-wide drying after storms"
+      ],
+      "symptoms_zh": [
+        "叶缘与叶脉方向出现水渍状黄色条斑",
+        "病斑边缘呈波浪状，中央干枯后变白灰色",
+        "清晨可见乳白色或蜜黄色菌脓",
+        "叶片卷曲、萎蔫，并从叶尖开始变成稻草色",
+        "严重时暴雨后全田迅速枯黄"
+      ],
+      "causes_en": [
+        "Contaminated seed, straw and irrigation water",
+        "Warm weather at 25-30 C with frequent rain and strong wind",
+        "Leaf wounds from insects, transplanting or hail",
+        "Flooding and continuous irrigation that moves bacteria between fields",
+        "High nitrogen and dense canopy"
+      ],
+      "causes_zh": [
+        "带菌种子、稻草与灌溉水",
+        "25-30 摄氏度温暖天气，伴随频繁降雨与大风",
+        "昆虫、移栽或冰雹造成的叶片伤口",
+        "串灌、漫灌使病菌在田块之间流动",
+        "氮肥偏高与冠层郁闭"
+      ],
+      "organic_en": [
+        "Use resistant varieties and certified bacteria-free seed",
+        "Drain fields for several days after rain and avoid continuous flooding",
+        "Remove infected stubble and avoid returning straw to the same field",
+        "Apply balanced fertilizer; avoid late nitrogen top-dressing",
+        "Reduce leaf wounds by managing leaf-feeding insects",
+        "Disinfect tools and boots between fields"
+      ],
+      "organic_zh": [
+        "选用抗病品种与无菌认证种子",
+        "雨后落干田水数天，避免长期淹灌",
+        "清除病残体，不把病稻草直接还田",
+        "平衡施肥，避免后期偏施氮肥",
+        "防治食叶害虫，减少叶片伤口",
+        "农具与雨靴在田块之间消毒"
+      ],
+      "biocontrol_en": [
+        "Bacillus and Pseudomonas antagonists sprayed at first stripe symptoms",
+        "Chitosan or plant resistance inducers to strengthen leaf defenses",
+        "Trichoderma compost applied to straw to suppress survival",
+        "Bacteriophage research products where locally registered",
+        "Conserve natural enemies of leafhoppers and planthoppers"
+      ],
+      "biocontrol_zh": [
+        "初见条斑时喷施芽孢杆菌或假单胞菌拮抗菌",
+        "使用壳聚糖或植物抗性诱导剂增强叶片防御",
+        "在稻草上施用木霉堆肥，抑制病菌存活",
+        "在允许的地区使用噬菌体制剂",
+        "保护叶蝉、飞虱的天敌"
+      ],
+      "chemical_safety_en": [
+        "Bactericides are a last resort and often only partially effective",
+        "Copper products may burn young leaves; test on a small area first",
+        "Follow label rates, protective equipment and pre-harvest intervals",
+        "Do not apply during flowering to protect pollinators",
+        "Record every application for traceability"
+      ],
+      "chemical_safety_zh": [
+        "细菌性病害药剂只能作为最后手段，且效果有限",
+        "铜制剂可能灼伤嫩叶，先小面积试用",
+        "遵守标签剂量、防护要求与安全间隔期",
+        "开花期避免施药以保护传粉昆虫",
+        "记录每次用药以便追溯"
+      ],
+      "prevention": [
+        {
+          "stage_en": "Pre-season",
+          "stage_zh": "播前",
+          "action_en": "Choose resistant varieties and disinfect seed; remove volunteer rice.",
+          "action_zh": "选择抗病品种、进行种子消毒，清除自生稻。"
+        },
+        {
+          "stage_en": "Transplanting",
+          "stage_zh": "移栽期",
+          "action_en": "Avoid wounding roots; keep transplant water separate from other fields.",
+          "action_zh": "减少伤根，移栽水不与其它田块串灌。"
+        },
+        {
+          "stage_en": "Tillering",
+          "stage_zh": "分蘖期",
+          "action_en": "Scout margins after storms; drain and dry for 2-3 days if stripes appear.",
+          "action_zh": "雨后检查叶缘；发现条斑后落干 2-3 天。"
+        },
+        {
+          "stage_en": "Booting",
+          "stage_zh": "孕穗期",
+          "action_en": "Stop late nitrogen; maintain moderate water depth and good airflow.",
+          "action_zh": "停止后期氮肥，保持适度水层与良好通风。"
+        },
+        {
+          "stage_en": "Heading",
+          "stage_zh": "抽穗期",
+          "action_en": "Avoid walking through wet fields; disinfect boots and tools.",
+          "action_zh": "避免在露水未干时下田，消毒雨靴与农具。"
+        },
+        {
+          "stage_en": "Post-harvest",
+          "stage_zh": "收获后",
+          "action_en": "Deep-plough, compost infected straw and rotate with upland crops.",
+          "action_zh": "深翻、堆沤病稻草，与旱作轮作。"
+        }
+      ],
+      "traits": {
+        "spot": 0.15,
+        "streak": 0.95,
+        "rust": 0.02,
+        "ring": 0.05,
+        "mildew": 0.05,
+        "wilt": 0.60,
+        "yellow": 0.85,
+        "dark": 0.15
+      },
+      "visual": {
+        "green": 0.50,
+        "yellow": 0.30,
+        "brown": 0.08,
+        "white": 0.10,
+        "orange": 0.01,
+        "dark": 0.01
+      },
+      "severity_base": 3,
+      "spread_risk": "high",
+      "urgency_en": "Act immediately: drain the field and isolate the affected block.",
+      "urgency_zh": "立即处理：落干田水并隔离发病区块。",
+      "tags_en": [
+        "bacterial",
+        "leaf streaks",
+        "water-soaked"
+      ],
+      "tags_zh": [
+        "细菌",
+        "条斑",
+        "水渍状"
+      ]
+    },
+    {
+      "key": "wheat_rust",
+      "crop_en": "Wheat",
+      "crop_zh": "小麦",
+      "name_en": "Wheat rust",
+      "name_zh": "小麦锈病",
+      "pathogen_en": "Fungi Puccinia species (stripe, leaf and stem rust)",
+      "pathogen_zh": "柄锈菌属真菌（条锈、叶锈、秆锈）",
+      "type_en": "Wind-borne fungal rust",
+      "type_zh": "气流传播的真菌锈病",
+      "description_en": "Wheat rust produces powdery orange to brown pustules on leaves and stems. Spores rub off on fingers and travel hundreds of kilometres on wind. Cool nights with dew and warm days favor rapid build-up; early detection is critical.",
+      "description_zh": "小麦锈病在叶片和茎秆上产生橙黄色至褐色的粉状孢子堆，孢子可沾在手指上并随风传播数百公里。凉爽有露的夜晚与温暖的白天利于快速流行，早期发现至关重要。",
+      "symptoms_en": [
+        "Small orange-yellow powdery pustules scattered on the leaf surface",
+        "Pustules rupture the epidermis and leave dusty spores on fingers",
+        "Yellow halos around pustules; leaves yellow and senesce early",
+        "Stem and leaf sheath may show dark brown to black pustules later",
+        "Severe infection reduces grain filling and causes shrivelled kernels"
+      ],
+      "symptoms_zh": [
+        "叶面散布橙黄色粉状小疱斑",
+        "疱斑破裂后散出粉末状孢子，可沾在手指上",
+        "疱斑周围有黄色晕圈，叶片提早黄化衰老",
+        "后期茎秆与叶鞘出现深褐色至黑色疱斑",
+        "严重时灌浆不足，籽粒秕瘦"
+      ],
+      "causes_en": [
+        "Wind-borne spores from distant fields and volunteer wheat",
+        "Cool nights at 15-20 C with long dew and warm dry days",
+        "Dense sowing and excessive nitrogen",
+        "Continuous wheat cropping and volunteer plants bridging seasons",
+        "Late sowing that shifts the susceptible stage into rust season"
+      ],
+      "causes_zh": [
+        "来自远方田块与自生麦苗的气流传播孢子",
+        "夜间 15-20 摄氏度、结露时间长，白天温暖干燥",
+        "播种过密与氮肥过量",
+        "连作小麦，自生麦苗在季节间桥梁传病",
+        "播期过晚使易感期与锈病流行期重合"
+      ],
+      "organic_en": [
+        "Grow resistant or tolerant wheat varieties and avoid a single variety over large areas",
+        "Remove volunteer wheat and alternate hosts before sowing",
+        "Sow at the recommended date and reduce seed rate to improve airflow",
+        "Balance nitrogen with phosphorus and potassium; avoid late top-dressing",
+        "Apply approved sulfur or potassium bicarbonate sprays at first pustules",
+        "Irrigate in the morning so leaves dry before night"
+      ],
+      "organic_zh": [
+        "种植抗病或耐病品种，避免大面积单一品种",
+        "播前清除自生麦苗与转主寄主",
+        "适期播种并降低播量，改善通风",
+        "氮磷钾平衡，避免后期追氮",
+        "初见疱斑时喷施允许使用的硫制剂或碳酸氢钾",
+        "上午灌溉，让叶片在入夜前干燥"
+      ],
+      "biocontrol_en": [
+        "Bacillus subtilis and Trichoderma sprays to suppress pustule development",
+        "Plant extracts such as neem and garlic in rotation",
+        "Compost tea to support leaf surface antagonists",
+        "Conserve ladybirds and parasitic wasps that reduce aphid wounds",
+        "Remove infected lower leaves early where practical"
+      ],
+      "biocontrol_zh": [
+        "喷施枯草芽孢杆菌与木霉抑制疱斑发展",
+        "轮换使用苦楝、大蒜等植物提取物",
+        "使用堆肥茶促进叶面拮抗微生物",
+        "保护瓢虫与寄生蜂，减少蚜虫造成的伤口",
+        "条件允许时尽早摘除病叶"
+      ],
+      "chemical_safety_en": [
+        "Triazole or strobilurin fungicides only when pustules exceed the local threshold",
+        "Rotate modes of action to avoid resistance",
+        "Apply with calibrated equipment and full protective gear",
+        "Observe the pre-harvest interval strictly",
+        "Do not spray during flowering or strong wind"
+      ],
+      "chemical_safety_zh": [
+        "仅在疱斑超过当地防治指标时使用三唑类或甲氧基丙烯酸酯类",
+        "轮换作用机理，避免抗药性",
+        "使用校准器械并做好全身防护",
+        "严格遵守安全间隔期",
+        "开花期或大风天禁止施药"
+      ],
+      "prevention": [
+        {
+          "stage_en": "Pre-season",
+          "stage_zh": "播前",
+          "action_en": "Select resistant varieties, clean seed and destroy volunteer wheat.",
+          "action_zh": "选用抗病品种、清选种子并清除自生麦苗。"
+        },
+        {
+          "stage_en": "Sowing",
+          "stage_zh": "播种期",
+          "action_en": "Sow on time with moderate seed rate; avoid excessive nitrogen base fertilizer.",
+          "action_zh": "适期适量播种，避免基肥氮过高。"
+        },
+        {
+          "stage_en": "Tillering",
+          "stage_zh": "分蘖期",
+          "action_en": "Scout lower leaves weekly; remove early rust foci.",
+          "action_zh": "每周检查下部叶片，清除早期锈病发病中心。"
+        },
+        {
+          "stage_en": "Stem elongation",
+          "stage_zh": "拔节期",
+          "action_en": "Improve airflow; apply biocontrol if pustules are found.",
+          "action_zh": "改善通风；发现疱斑即施用生物制剂。"
+        },
+        {
+          "stage_en": "Heading",
+          "stage_zh": "抽穗期",
+          "action_en": "Protect the flag leaf; avoid late nitrogen and evening irrigation.",
+          "action_zh": "保护旗叶，避免后期氮肥与傍晚灌溉。"
+        },
+        {
+          "stage_en": "Post-harvest",
+          "stage_zh": "收获后",
+          "action_en": "Plough under stubble and rotate with a non-cereal crop for one season.",
+          "action_zh": "深翻麦茬，与非禾本科作物轮作一季。"
+        }
+      ],
+      "traits": {
+        "spot": 0.35,
+        "streak": 0.20,
+        "rust": 0.98,
+        "ring": 0.10,
+        "mildew": 0.05,
+        "wilt": 0.20,
+        "yellow": 0.55,
+        "dark": 0.10
+      },
+      "visual": {
+        "green": 0.40,
+        "yellow": 0.15,
+        "brown": 0.20,
+        "white": 0.03,
+        "orange": 0.20,
+        "dark": 0.02
+      },
+      "severity_base": 2,
+      "spread_risk": "high",
+      "urgency_en": "Act within 24-48 hours: rust can double every week.",
+      "urgency_zh": "24-48 小时内处理，锈病约每周可翻一倍。",
+      "tags_en": [
+        "fungal",
+        "orange pustules",
+        "wind spread"
+      ],
+      "tags_zh": [
+        "真菌",
+        "橙黄疱斑",
+        "气流传播"
+      ]
+    },
+    {
+      "key": "corn_leaf_spot",
+      "crop_en": "Maize",
+      "crop_zh": "玉米",
+      "name_en": "Northern corn leaf blight",
+      "name_zh": "玉米大斑病",
+      "pathogen_en": "Fungus Exserohilum turcicum",
+      "pathogen_zh": "大斑凸脐蠕孢（真菌）",
+      "type_en": "Fungal leaf blight",
+      "type_zh": "真菌性叶斑病",
+      "description_en": "Northern corn leaf blight forms long cigar-shaped gray-green to tan lesions with dark borders. It begins on lower leaves and moves upward, killing photosynthetic area before grain fill. Cool, humid weather and continuous maize favour epidemics.",
+      "description_zh": "玉米大斑病形成长梭形、雪茄状的灰绿至黄褐色病斑，边缘深褐。病斑从下部叶片开始向上扩展，在灌浆前破坏光合面积。凉爽高湿与连作玉米有利于流行。",
+      "symptoms_en": [
+        "Long elliptical or cigar-shaped lesions 5-15 cm long",
+        "Tan or gray-green centers with dark brown margins",
+        "Lesions run parallel to the leaf veins and may coalesce",
+        "Lower leaves affected first, then the disease moves upward",
+        "Heavy infection causes premature leaf death and light ears"
+      ],
+      "symptoms_zh": [
+        "长椭圆形或雪茄形病斑，长 5-15 厘米",
+        "病斑中央黄褐或灰绿色，边缘深褐色",
+        "病斑沿叶脉方向延伸并可连片",
+        "先从下部叶片发病，逐渐向上蔓延",
+        "严重时叶片提前枯死，果穗变小"
+      ],
+      "causes_en": [
+        "Crop residue on the soil surface shelters the fungus",
+        "Moderate temperatures of 18-27 C with prolonged leaf wetness",
+        "Continuous maize cropping and reduced tillage",
+        "Dense plant population and low light penetration",
+        "Excessive nitrogen and potassium deficiency"
+      ],
+      "causes_zh": [
+        "地表残茬为病菌提供越冬场所",
+        "18-27 摄氏度且叶面长时间湿润",
+        "玉米连作与少耕免耕",
+        "种植密度过大、透光差",
+        "氮肥过量与缺钾"
+      ],
+      "organic_en": [
+        "Rotate maize with soybean, peanut or another non-host for at least one season",
+        "Bury or remove residue; compost infested stubble thoroughly",
+        "Plant resistant hybrids and avoid the most susceptible ones",
+        "Use balanced NPK with adequate potassium",
+        "Widen row spacing and avoid excessive plant density",
+        "Remove the lowest infected leaves before they sporulate"
+      ],
+      "organic_zh": [
+        "与大豆、花生等非寄主轮作至少一季",
+        "深埋或清除残茬，病残体充分堆沤",
+        "种植抗病杂交种，避免高感品种",
+        "氮磷钾平衡，保证钾肥充足",
+        "适当放宽行距，避免密度过大",
+        "在产孢前摘除最下部病叶"
+      ],
+      "biocontrol_en": [
+        "Trichoderma applied to residue accelerates decomposition",
+        "Bacillus subtilis foliar spray at early lesion stage",
+        "Compost tea to support beneficial leaf microbes",
+        "Conserve earwig and ladybird populations that feed on vector insects",
+        "Use plant extracts in rotation where locally approved"
+      ],
+      "biocontrol_zh": [
+        "在残茬上施用木霉，加速分解并抑制病菌",
+        "发病初期叶面喷施枯草芽孢杆菌",
+        "使用堆肥茶促进有益叶面微生物",
+        "保护取食媒介昆虫的蠼螋与瓢虫",
+        "在当地允许范围内轮换植物提取物"
+      ],
+      "chemical_safety_en": [
+        "Fungicides are justified only when lesions reach the upper leaves before tasselling",
+        "Rotate strobilurin and triazole groups to manage resistance",
+        "Follow label dose, water volume and protective equipment",
+        "Observe the pre-harvest interval; do not spray silage maize late",
+        "Avoid spraying during flowering to protect pollinators"
+      ],
+      "chemical_safety_zh": [
+        "仅当病斑在抽雄前到达上部叶片时才考虑杀菌剂",
+        "轮换甲氧基丙烯酸酯类与三唑类，管理抗药性",
+        "遵守标签剂量、用水量与防护要求",
+        "遵守安全间隔期，青贮玉米后期不要施药",
+        "开花期避免施药以保护传粉昆虫"
+      ],
+      "prevention": [
+        {
+          "stage_en": "Pre-season",
+          "stage_zh": "播前",
+          "action_en": "Choose resistant hybrids; plan rotation away from last year's maize field.",
+          "action_zh": "选择抗病杂交种，规划与非玉米田块轮作。"
+        },
+        {
+          "stage_en": "Sowing",
+          "stage_zh": "播种期",
+          "action_en": "Use clean seed, moderate density and balanced base fertilizer.",
+          "action_zh": "使用干净种子、合理密度与平衡基肥。"
+        },
+        {
+          "stage_en": "Vegetative",
+          "stage_zh": "营养生长期",
+          "action_en": "Scout lower leaves weekly; remove early lesions and keep field margins clean.",
+          "action_zh": "每周检查下部叶片，摘除早期病斑并清理田边。"
+        },
+        {
+          "stage_en": "Tasselling",
+          "stage_zh": "抽雄期",
+          "action_en": "Protect the ear leaf; avoid late nitrogen and overhead irrigation.",
+          "action_zh": "保护穗位叶，避免后期氮肥与喷灌。"
+        },
+        {
+          "stage_en": "Grain fill",
+          "stage_zh": "灌浆期",
+          "action_en": "Maintain potassium and water balance; record lesion severity.",
+          "action_zh": "保持钾素与水分平衡，记录病斑严重度。"
+        },
+        {
+          "stage_en": "Post-harvest",
+          "stage_zh": "收获后",
+          "action_en": "Chop and incorporate residue; compost before returning to the field.",
+          "action_zh": "粉碎翻埋残茬，堆沤腐熟后再还田。"
+        }
+      ],
+      "traits": {
+        "spot": 0.90,
+        "streak": 0.35,
+        "rust": 0.05,
+        "ring": 0.10,
+        "mildew": 0.05,
+        "wilt": 0.40,
+        "yellow": 0.45,
+        "dark": 0.20
+      },
+      "visual": {
+        "green": 0.50,
+        "yellow": 0.12,
+        "brown": 0.25,
+        "white": 0.08,
+        "orange": 0.03,
+        "dark": 0.02
+      },
+      "severity_base": 2,
+      "spread_risk": "moderate",
+      "urgency_en": "Act within 3-5 days; protect the ear leaf before tasselling.",
+      "urgency_zh": "3-5 天内处理，抽雄前重点保护穗位叶。",
+      "tags_en": [
+        "fungal",
+        "cigar lesions",
+        "residue-borne"
+      ],
+      "tags_zh": [
+        "真菌",
+        "雪茄形病斑",
+        "残茬传播"
+      ]
+    },
+    {
+      "key": "tomato_early_blight",
+      "crop_en": "Tomato",
+      "crop_zh": "番茄",
+      "name_en": "Tomato early blight",
+      "name_zh": "番茄早疫病",
+      "pathogen_en": "Fungus Alternaria solani",
+      "pathogen_zh": "茄链格孢（真菌）",
+      "type_en": "Fungal leaf spot with concentric rings",
+      "type_zh": "同心轮纹型真菌叶斑",
+      "description_en": "Early blight produces dark brown spots with concentric rings and a yellow halo, mostly on older lower leaves. It spreads upward during warm humid weather and can defoliate plants, exposing fruit to sunscald.",
+      "description_zh": "早疫病在老叶上形成深褐色、带同心轮纹的病斑，外围有黄色晕圈。温暖高湿时向上蔓延，可造成大量落叶，使果实暴露在日灼之下。",
+      "symptoms_en": [
+        "Dark brown circular spots with concentric target-like rings",
+        "Yellow halo around each lesion",
+        "Lower and older leaves affected first",
+        "Lesions enlarge and merge, causing leaf yellowing and drop",
+        "Dark sunken lesions on stems and fruit shoulders"
+      ],
+      "symptoms_zh": [
+        "深褐色圆形病斑，具同心轮纹，似靶心",
+        "每个病斑外围有黄色晕圈",
+        "先侵染下部老叶",
+        "病斑扩大连片，导致叶片黄化脱落",
+        "茎部与果实肩部出现深色凹陷病斑"
+      ],
+      "causes_en": [
+        "Infested seed, crop debris and volunteer solanaceous plants",
+        "Warm humid weather at 24-29 C with leaf wetness over 8 hours",
+        "Splashing rain or overhead irrigation spreading spores",
+        "Poor airflow, dense foliage and low light in the lower canopy",
+        "Plant stress from low calcium, drought or heavy fruit load"
+      ],
+      "causes_zh": [
+        "带菌种子、病残体与自生茄科植物",
+        "24-29 摄氏度高湿，叶面湿润超过 8 小时",
+        "雨水飞溅或喷灌传播孢子",
+        "通风不良、枝叶过密、下部光照不足",
+        "缺钙、干旱或结果过多造成的植株胁迫"
+      ],
+      "organic_en": [
+        "Stake and prune lower leaves to keep them off the soil",
+        "Mulch with clean straw and use drip irrigation instead of overhead watering",
+        "Rotate away from tomato, potato, pepper and eggplant for 2-3 years",
+        "Remove and compost infected leaves; do not leave them on the ground",
+        "Apply compost tea and seaweed extract to support plant vigor",
+        "Maintain calcium and balanced potassium nutrition"
+      ],
+      "organic_zh": [
+        "搭架并摘除下部叶片，使叶片不接触土壤",
+        "用干净稻草覆盖，采用滴灌代替喷灌",
+        "与番茄、马铃薯、辣椒、茄子轮作 2-3 年",
+        "摘除病叶并堆沤，不留在田间地面",
+        "施用堆肥茶与海藻提取物增强植株长势",
+        "保持钙素与钾素平衡"
+      ],
+      "biocontrol_en": [
+        "Bacillus subtilis spray at the first target spots",
+        "Trichoderma soil and compost application to reduce inoculum",
+        "Gliocladium or Gliocladium-like antagonists in the root zone",
+        "Neem or garlic extracts in rotation for mild pressure",
+        "Conserve predatory mites and parasitoids; avoid broad-spectrum sprays"
+      ],
+      "biocontrol_zh": [
+        "初见靶心状病斑时喷施枯草芽孢杆菌",
+        "在土壤与堆肥中施用木霉，降低菌源",
+        "根区使用绿粘帚霉等拮抗菌",
+        "轻度发生时轮换苦楝或大蒜提取物",
+        "保护捕食螨与寄生蜂，避免广谱药剂"
+      ],
+      "chemical_safety_en": [
+        "Use protectant fungicides only after removing infected leaves",
+        "Rotate active ingredients; Alternaria develops resistance quickly",
+        "Wear gloves and mask; keep spray off skin and eyes",
+        "Respect the pre-harvest interval; wash fruit before eating",
+        "Do not spray open flowers or during bee activity"
+      ],
+      "chemical_safety_zh": [
+        "先摘除病叶，再考虑使用保护性杀菌剂",
+        "轮换有效成分，链格孢很容易产生抗药性",
+        "戴手套与口罩，避免药液接触皮肤和眼睛",
+        "遵守安全间隔期，食用前清洗果实",
+        "开花期或蜜蜂活动时不要施药"
+      ],
+      "prevention": [
+        {
+          "stage_en": "Pre-season",
+          "stage_zh": "定植前",
+          "action_en": "Rotate crops, solarize soil and use clean transplants.",
+          "action_zh": "轮作、土壤日晒消毒，使用无病壮苗。"
+        },
+        {
+          "stage_en": "Transplanting",
+          "stage_zh": "定植期",
+          "action_en": "Space plants for airflow; stake early and mulch the soil surface.",
+          "action_zh": "合理密植保证通风，及早搭架并覆盖地面。"
+        },
+        {
+          "stage_en": "Vegetative",
+          "stage_zh": "营养生长期",
+          "action_en": "Prune lower leaves monthly; water at the base in the morning.",
+          "action_zh": "每月摘除下部老叶，上午在基部浇水。"
+        },
+        {
+          "stage_en": "Flowering",
+          "stage_zh": "开花期",
+          "action_en": "Scout weekly; apply biocontrol when humidity stays high.",
+          "action_zh": "每周巡田，湿度持续偏高时施用生物制剂。"
+        },
+        {
+          "stage_en": "Fruiting",
+          "stage_zh": "结果期",
+          "action_en": "Maintain calcium and potassium; remove infected leaves promptly.",
+          "action_zh": "保持钙钾供应，及时摘除病叶。"
+        },
+        {
+          "stage_en": "Post-harvest",
+          "stage_zh": "收获后",
+          "action_en": "Remove debris, compost it and rotate with a cereal crop.",
+          "action_zh": "清除病残体并堆沤，与禾本科作物轮作。"
+        }
+      ],
+      "traits": {
+        "spot": 0.85,
+        "streak": 0.05,
+        "rust": 0.05,
+        "ring": 0.98,
+        "mildew": 0.05,
+        "wilt": 0.30,
+        "yellow": 0.60,
+        "dark": 0.30
+      },
+      "visual": {
+        "green": 0.45,
+        "yellow": 0.20,
+        "brown": 0.22,
+        "white": 0.06,
+        "orange": 0.05,
+        "dark": 0.02
+      },
+      "severity_base": 2,
+      "spread_risk": "moderate",
+      "urgency_en": "Act within 3 days; remove lower infected leaves first.",
+      "urgency_zh": "3 天内处理，先摘除下部病叶。",
+      "tags_en": [
+        "fungal",
+        "concentric rings",
+        "lower leaves"
+      ],
+      "tags_zh": [
+        "真菌",
+        "同心轮纹",
+        "下部叶片"
+      ]
+    },
+    {
+      "key": "grape_downy_mildew",
+      "crop_en": "Grape",
+      "crop_zh": "葡萄",
+      "name_en": "Grape downy mildew",
+      "name_zh": "葡萄霜霉病",
+      "pathogen_en": "Oomycete Plasmopara viticola",
+      "pathogen_zh": "葡萄生单轴霉（卵菌）",
+      "type_en": "Downy mildew of foliage and fruit",
+      "type_zh": "叶片与果穗霜霉病",
+      "description_en": "Downy mildew creates yellow oil spots on the upper leaf surface and a white cottony growth on the underside. It thrives in wet, mild weather and can destroy shoots, flowers and berries within days.",
+      "description_zh": "霜霉病在叶正面形成黄色油渍状病斑，叶背长出白色棉絮状霉层。温暖潮湿天气下可迅速摧毁新梢、花序与果穗。",
+      "symptoms_en": [
+        "Pale yellow oil spots on the upper leaf surface",
+        "White downy or cottony growth on the leaf underside",
+        "Spots turn brown and necrotic as tissue dies",
+        "Curled, distorted shoot tips and infected flower clusters",
+        "Berries become gray-brown and covered with downy growth"
+      ],
+      "symptoms_zh": [
+        "叶正面出现淡黄色油渍状病斑",
+        "叶背长出白色霜状或棉絮状霉层",
+        "组织坏死后病斑转为褐色",
+        "新梢顶端卷曲畸形，花序受侵",
+        "果粒变灰褐色并覆盖霜状霉层"
+      ],
+      "causes_en": [
+        "Overwintering oospores in fallen leaves and soil",
+        "Rain splash and free water on leaves for several hours",
+        "Mild temperatures of 15-25 C and high humidity",
+        "Dense canopy with poor ventilation and shaded fruit zones",
+        "Excessive nitrogen producing soft, rapidly growing shoots"
+      ],
+      "causes_zh": [
+        "病落叶与土壤中的卵孢子越冬",
+        "雨水飞溅、叶面自由水持续数小时",
+        "15-25 摄氏度温和气温与高湿",
+        "冠层郁闭、通风差、果穗区遮阴",
+        "氮肥过量导致新梢柔嫩徒长"
+      ],
+      "organic_en": [
+        "Remove and bury fallen leaves; keep the vineyard floor clean",
+        "Open the canopy: shoot thinning, leaf removal around fruit zones",
+        "Use drip irrigation and avoid evening overhead watering",
+        "Apply sulfur-based sprays in cool weather before symptoms appear",
+        "Use potassium phosphite where allowed by organic standards",
+        "Avoid excessive nitrogen; balance with potassium and magnesium"
+      ],
+      "organic_zh": [
+        "清除并深埋病落叶，保持园地整洁",
+        "打开冠层：疏梢、摘除果穗周围叶片",
+        "采用滴灌，避免傍晚喷灌",
+        "凉爽天气在发病前使用硫制剂",
+        "在有机标准允许处使用亚磷酸钾",
+        "避免氮肥过量，配施钾镁"
+      ],
+      "biocontrol_en": [
+        "Bacillus subtilis and Trichoderma sprays on leaves and bunches",
+        "Milk or whey spray as a mild surface protectant",
+        "Compost tea to enhance leaf-surface antagonists",
+        "Plant extracts such as grapefruit seed or neem in rotation",
+        "Conserve predatory mites and beneficial insects"
+      ],
+      "biocontrol_zh": [
+        "在叶片与果穗上喷施枯草芽孢杆菌与木霉",
+        "使用牛奶或乳清作为温和的表面保护剂",
+        "使用堆肥茶增强叶面拮抗微生物",
+        "轮换葡萄柚籽或苦楝等植物提取物",
+        "保护捕食螨与有益昆虫"
+      ],
+      "chemical_safety_en": [
+        "Use downy-mildew-specific fungicides only when weather models predict infection",
+        "Rotate systemic and contact products to prevent resistance",
+        "Respect the pre-harvest interval for wine and table grapes",
+        "Wear protective equipment and avoid drift to water bodies",
+        "Do not spray during bloom when bees are active"
+      ],
+      "chemical_safety_zh": [
+        "仅在预测到侵染风险时使用专性霜霉药剂",
+        "轮换内吸与触杀产品，防止抗药性",
+        "严格遵守鲜食与酿酒葡萄的安全间隔期",
+        "做好防护，避免药液漂移到水体",
+        "开花期蜜蜂活动时不要施药"
+      ],
+      "prevention": [
+        {
+          "stage_en": "Dormancy",
+          "stage_zh": "休眠期",
+          "action_en": "Remove fallen leaves, prune for airflow and clean trellis wires.",
+          "action_zh": "清除落叶、修剪通风并清洁架线。"
+        },
+        {
+          "stage_en": "Bud break",
+          "stage_zh": "萌芽期",
+          "action_en": "Apply protective biocontrol or sulfur before the first rain.",
+          "action_zh": "首场雨前施用保护性生物制剂或硫制剂。"
+        },
+        {
+          "stage_en": "Shoot growth",
+          "stage_zh": "新梢生长期",
+          "action_en": "Thin shoots and remove leaves around fruit zones; scout undersides weekly.",
+          "action_zh": "疏梢并摘除果穗区叶片，每周检查叶背。"
+        },
+        {
+          "stage_en": "Flowering",
+          "stage_zh": "开花期",
+          "action_en": "Keep the canopy dry; avoid irrigation during bloom.",
+          "action_zh": "保持冠层干燥，花期避免灌溉。"
+        },
+        {
+          "stage_en": "Berry development",
+          "stage_zh": "果实膨大期",
+          "action_en": "Maintain protectant coverage after rain; remove infected bunches.",
+          "action_zh": "雨后补施保护剂，摘除病果穗。"
+        },
+        {
+          "stage_en": "Post-harvest",
+          "stage_zh": "采收后",
+          "action_en": "Clean the floor, compost debris and avoid late nitrogen.",
+          "action_zh": "清洁园地、堆沤病残体，避免后期施氮。"
+        }
+      ],
+      "traits": {
+        "spot": 0.45,
+        "streak": 0.05,
+        "rust": 0.02,
+        "ring": 0.10,
+        "mildew": 0.98,
+        "wilt": 0.20,
+        "yellow": 0.75,
+        "dark": 0.10
+      },
+      "visual": {
+        "green": 0.50,
+        "yellow": 0.22,
+        "brown": 0.08,
+        "white": 0.16,
+        "orange": 0.01,
+        "dark": 0.03
+      },
+      "severity_base": 3,
+      "spread_risk": "high",
+      "urgency_en": "Act within 24 hours in wet weather; downy mildew can explode after rain.",
+      "urgency_zh": "潮湿天气下 24 小时内处理，雨后霜霉可暴发。",
+      "tags_en": [
+        "oomycete",
+        "oil spots",
+        "white down"
+      ],
+      "tags_zh": [
+        "卵菌",
+        "油渍斑",
+        "白色霜霉"
+      ]
+    },
+    {
+      "key": "potato_late_blight",
+      "crop_en": "Potato",
+      "crop_zh": "马铃薯",
+      "name_en": "Potato late blight",
+      "name_zh": "马铃薯晚疫病",
+      "pathogen_en": "Oomycete Phytophthora infestans",
+      "pathogen_zh": "致病疫霉（卵菌）",
+      "type_en": "Destructive foliar and tuber blight",
+      "type_zh": "毁灭性叶部与块茎病害",
+      "description_en": "Late blight causes irregular water-soaked dark patches that expand rapidly in cool wet weather, with white mold on the underside. It can destroy a field in days and also rot tubers in storage.",
+      "description_zh": "晚疫病形成不规则水渍状暗色病斑，在凉爽潮湿天气下迅速扩大，叶背可见白色霉层。数天内可毁掉整片田块，并导致贮藏期块茎腐烂。",
+      "symptoms_en": [
+        "Irregular water-soaked dark green to black patches on leaves",
+        "Pale green or yellow halo around the lesion margin",
+        "White fuzzy mold on the leaf underside in humid conditions",
+        "Lesions spread rapidly and the whole canopy collapses",
+        "Tubers show reddish-brown dry rot under the skin"
+      ],
+      "symptoms_zh": [
+        "叶片出现不规则水渍状暗绿至黑色病斑",
+        "病斑边缘有浅绿或黄色晕圈",
+        "潮湿时叶背出现白色绒毛状霉层",
+        "病斑迅速扩展，整株冠层塌陷",
+        "块茎表皮下出现红褐色干腐"
+      ],
+      "causes_en": [
+        "Infected seed tubers and cull piles",
+        "Cool wet weather at 15-20 C with rain, fog or heavy dew",
+        "Dense canopy and long leaf wetness",
+        "Overhead irrigation and poor field drainage",
+        "Volunteer potatoes bridging seasons"
+      ],
+      "causes_zh": [
+        "带菌种薯与废弃薯堆",
+        "15-20 摄氏度凉爽潮湿，伴降雨、雾或重露",
+        "冠层郁闭、叶面湿润时间长",
+        "喷灌与田间排水不良",
+        "自生马铃薯在季节间桥梁传病"
+      ],
+      "organic_en": [
+        "Use certified disease-free seed potatoes and cut out infected tubers",
+        "Remove cull piles and volunteer plants before planting",
+        "Hill soil around stems and keep foliage dry with drip irrigation",
+        "Plant resistant varieties and increase spacing for airflow",
+        "Destroy infected haulm before harvest to protect tubers",
+        "Rotate with a non-solanaceous crop for at least two seasons"
+      ],
+      "organic_zh": [
+        "使用无病认证种薯，剔除带病块茎",
+        "播前清除废弃薯堆与自生植株",
+        "培土围茎，采用滴灌保持叶面干燥",
+        "种植抗病品种并加大株行距改善通风",
+        "收获前销毁病秧，保护块茎",
+        "与非茄科作物轮作至少两季"
+      ],
+      "biocontrol_en": [
+        "Bacillus subtilis and Trichoderma applied to foliage and soil",
+        "Compost extracts to support antagonistic microbes",
+        "Copper-based protectants where organic standards permit",
+        "Plant extracts in rotation for mild pressure",
+        "Conserve beneficial insects; avoid broad-spectrum sprays"
+      ],
+      "biocontrol_zh": [
+        "叶面与土壤施用枯草芽孢杆菌与木霉",
+        "使用堆肥提取液促进拮抗微生物",
+        "在有机标准允许处使用铜基保护剂",
+        "轻度发生时轮换植物提取物",
+        "保护有益昆虫，避免广谱药剂"
+      ],
+      "chemical_safety_en": [
+        "Late blight requires immediate action; do not wait for perfect weather",
+        "Rotate systemic fungicides by mode of action to slow resistance",
+        "Copper products can accumulate in soil; follow seasonal limits",
+        "Wear full protective gear and respect the pre-harvest interval",
+        "Never spray near water bodies or during rain"
+      ],
+      "chemical_safety_zh": [
+        "晚疫病必须立即处置，不能等待理想天气",
+        "按作用机理轮换内吸杀菌剂，延缓抗药性",
+        "铜制剂会在土壤中累积，遵守季节用量上限",
+        "做好全身防护并遵守安全间隔期",
+        "禁止在水体附近或降雨时施药"
+      ],
+      "prevention": [
+        {
+          "stage_en": "Pre-season",
+          "stage_zh": "播前",
+          "action_en": "Use certified seed, rotate fields and destroy cull piles.",
+          "action_zh": "使用认证种薯、轮作并销毁废弃薯堆。"
+        },
+        {
+          "stage_en": "Emergence",
+          "stage_zh": "出苗期",
+          "action_en": "Scout daily in wet weather; remove infected volunteers.",
+          "action_zh": "潮湿天气每日巡田，拔除病株与自生苗。"
+        },
+        {
+          "stage_en": "Vegetative",
+          "stage_zh": "营养生长期",
+          "action_en": "Hill soil, maintain airflow and avoid evening irrigation.",
+          "action_zh": "培土、保持通风，避免傍晚灌溉。"
+        },
+        {
+          "stage_en": "Tuber bulking",
+          "stage_zh": "块茎膨大期",
+          "action_en": "Protect foliage with biocontrol or approved protectants after rain.",
+          "action_zh": "雨后用生物制剂或允许的保护剂保护叶片。"
+        },
+        {
+          "stage_en": "Pre-harvest",
+          "stage_zh": "收获前",
+          "action_en": "Cut and destroy haulm 2-3 weeks before harvest to protect tubers.",
+          "action_zh": "收获前 2-3 周割除并销毁病秧，保护块茎。"
+        },
+        {
+          "stage_en": "Storage",
+          "stage_zh": "贮藏期",
+          "action_en": "Cure tubers, discard diseased ones and keep storage cool and dry.",
+          "action_zh": "块茎预贮愈伤，剔除病薯，保持贮藏低温干燥。"
+        }
+      ],
+      "traits": {
+        "spot": 0.80,
+        "streak": 0.10,
+        "rust": 0.03,
+        "ring": 0.15,
+        "mildew": 0.55,
+        "wilt": 0.85,
+        "yellow": 0.35,
+        "dark": 0.80
+      },
+      "visual": {
+        "green": 0.40,
+        "yellow": 0.12,
+        "brown": 0.18,
+        "white": 0.08,
+        "orange": 0.02,
+        "dark": 0.20
+      },
+      "severity_base": 3,
+      "spread_risk": "high",
+      "urgency_en": "Act immediately; late blight can destroy a field within a week.",
+      "urgency_zh": "立即处理，晚疫病可在一周内毁掉整片田。",
+      "tags_en": [
+        "oomycete",
+        "water-soaked patches",
+        "tuber rot"
+      ],
+      "tags_zh": [
+        "卵菌",
+        "水渍斑",
+        "块茎腐烂"
+      ]
+    },
+    {
+      "key": "healthy",
+      "crop_en": "Mixed crops",
+      "crop_zh": "多种作物",
+      "name_en": "Healthy leaf",
+      "name_zh": "健康叶片",
+      "pathogen_en": "No pathogen detected",
+      "pathogen_zh": "未检测到病原",
+      "type_en": "Healthy reference class",
+      "type_zh": "健康对照类别",
+      "description_en": "The leaf shows uniform green color, intact margins, normal vein pattern and no lesions. Continue preventive monitoring; healthy tissue is the best baseline for spotting early disease.",
+      "description_zh": "叶片颜色均匀、边缘完整、叶脉正常、没有病斑。请继续保持预防性监测；健康组织是发现早期病害的最佳基线。",
+      "symptoms_en": [
+        "Uniform green color without necrotic spots",
+        "Turgid leaf with intact margins",
+        "Normal vein network and no distortion",
+        "No powdery, downy or rust-like growth",
+        "No wilting or yellowing of the leaf tip"
+      ],
+      "symptoms_zh": [
+        "颜色均匀，无坏死斑点",
+        "叶片挺立，边缘完整",
+        "叶脉网络正常，无畸形",
+        "没有粉状、霜状或锈状霉层",
+        "叶尖不萎蔫、不黄化"
+      ],
+      "causes_en": [
+        "Balanced nutrition and adequate water",
+        "Good airflow and appropriate plant density",
+        "Regular scouting and early removal of diseased tissue",
+        "Crop rotation and clean field sanitation"
+      ],
+      "causes_zh": [
+        "营养平衡与水分适宜",
+        "通风良好、种植密度合理",
+        "定期巡田并及时清除病残组织",
+        "合理轮作与田间卫生"
+      ],
+      "organic_en": [
+        "Maintain balanced compost and mineral nutrition",
+        "Mulch to stabilize soil moisture and suppress splash dispersal",
+        "Scout weekly, especially after rain",
+        "Encourage beneficial insects with flowering border plants",
+        "Keep tools and boots clean between fields"
+      ],
+      "organic_zh": [
+        "保持堆肥与矿质营养平衡",
+        "覆盖地面以稳定土壤湿度、抑制雨水飞溅",
+        "每周巡田，雨后重点检查",
+        "用开花边行植物吸引天敌昆虫",
+        "农具与雨靴在田块间保持清洁"
+      ],
+      "biocontrol_en": [
+        "Preventive Bacillus sprays at high-risk weather windows",
+        "Compost tea to support beneficial leaf microbes",
+        "Conserve natural enemies and pollinators",
+        "Use flowering strips to increase biodiversity"
+      ],
+      "biocontrol_zh": [
+        "在高风险天气窗口预防性喷施芽孢杆菌",
+        "使用堆肥茶促进有益叶面微生物",
+        "保护天敌与传粉昆虫",
+        "种植开花带提高生物多样性"
+      ],
+      "chemical_safety_en": [
+        "No chemical treatment is needed for a healthy leaf",
+        "Avoid unnecessary preventive sprays that disrupt natural enemies",
+        "If a neighbour field is treated, respect buffer zones and drift warnings",
+        "Always read labels before any future application"
+      ],
+      "chemical_safety_zh": [
+        "健康叶片不需要化学防治",
+        "避免不必要的预防性喷药，以免破坏天敌",
+        "邻田施药时注意缓冲带与漂移警示",
+        "未来任何用药前都要阅读标签"
+      ],
+      "prevention": [
+        {
+          "stage_en": "Pre-season",
+          "stage_zh": "播前",
+          "action_en": "Choose suitable varieties and plan rotation.",
+          "action_zh": "选择适宜品种并规划轮作。"
+        },
+        {
+          "stage_en": "Seedling",
+          "stage_zh": "苗期",
+          "action_en": "Check transplants and remove weak or damaged plants.",
+          "action_zh": "检查幼苗，剔除弱苗与伤苗。"
+        },
+        {
+          "stage_en": "Vegetative",
+          "stage_zh": "营养生长期",
+          "action_en": "Maintain balanced water and nutrition; scout weekly.",
+          "action_zh": "保持水肥平衡，每周巡田。"
+        },
+        {
+          "stage_en": "Flowering",
+          "stage_zh": "开花期",
+          "action_en": "Protect pollinators and avoid unnecessary sprays.",
+          "action_zh": "保护传粉昆虫，避免不必要的喷药。"
+        },
+        {
+          "stage_en": "Harvest",
+          "stage_zh": "收获期",
+          "action_en": "Harvest at the right maturity and handle fruit gently.",
+          "action_zh": "适期收获，轻拿轻放减少伤口。"
+        },
+        {
+          "stage_en": "Post-harvest",
+          "stage_zh": "收获后",
+          "action_en": "Clean debris, compost residues and record the season.",
+          "action_zh": "清理病残体、堆沤还田并记录本季情况。"
+        }
+      ],
+      "traits": {
+        "spot": 0.02,
+        "streak": 0.02,
+        "rust": 0.02,
+        "ring": 0.02,
+        "mildew": 0.02,
+        "wilt": 0.02,
+        "yellow": 0.05,
+        "dark": 0.02
+      },
+      "visual": {
+        "green": 0.88,
+        "yellow": 0.03,
+        "brown": 0.02,
+        "white": 0.04,
+        "orange": 0.01,
+        "dark": 0.02
+      },
+      "severity_base": 0,
+      "spread_risk": "low",
+      "urgency_en": "No urgency; keep routine monitoring.",
+      "urgency_zh": "无需紧急处理，保持常规监测。",
+      "tags_en": [
+        "healthy",
+        "baseline",
+        "monitoring"
+      ],
+      "tags_zh": [
+        "健康",
+        "基线",
+        "监测"
+      ]
+    }
+  ]
+}

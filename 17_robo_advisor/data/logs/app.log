@@ -1,0 +1,10 @@
+2026-12-08 00:57:32,259 [INFO] seeded account: admin
+2026-12-08 00:57:32,321 [INFO] seeded account: student
+2026-12-08 00:57:32,335 [INFO] launching Robo Advisor on 17847
+2026-12-08 00:57:32,336 [INFO] starting Robo Advisor v1.0.0
+2026-12-08 00:57:32,710 [INFO] http server serving on 0.0.0.0:17847
+2026-12-08 00:57:32,772 [INFO] ready at http://127.0.0.1:17847/ (LAN: http://10.133.87.111:17847/)
+2026-12-08 01:02:31,280 [INFO] launching Robo Advisor on 17847
+2026-12-08 01:02:31,281 [INFO] starting Robo Advisor v1.0.0
+2026-12-08 01:02:31,656 [INFO] http server serving on 0.0.0.0:17847
+2026-12-08 01:02:31,728 [INFO] ready at http://127.0.0.1:17847/ (LAN: http://10.133.87.111:17847/)

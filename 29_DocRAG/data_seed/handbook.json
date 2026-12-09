@@ -1,0 +1,479 @@
+{
+  "id": "handbook",
+  "title_en": "Networking Protocol Handbook",
+  "title_zh": "计算机网络协议手册",
+  "description_en": "A compact reference for Ethernet, IP, TCP, UDP, HTTP, DNS and related protocols.",
+  "description_zh": "覆盖以太网、IP、TCP、UDP、HTTP、DNS 等协议的简明参考手册。",
+  "sections": [
+    {
+      "id": "osi_model",
+      "chapter": 1,
+      "chapter_en": "Foundations",
+      "chapter_zh": "基础",
+      "title_en": "OSI and TCP/IP Layering",
+      "title_zh": "OSI 与 TCP/IP 分层模型",
+      "body_en": "The OSI reference model divides network communication into seven layers: physical, data link, network, transport, session, presentation, and application. The TCP/IP model condenses these into four practical layers: link, internet, transport, and application. Each layer adds a header and hands a protocol data unit to the layer below. Encapsulation means an application message becomes a TCP segment, then an IP packet, then an Ethernet frame. Decapsulation reverses the process at the receiver. Layering keeps changes local: Ethernet can be replaced without rewriting HTTP. The internet layer is connectionless and forwards packets independently, while the transport layer decides whether reliability is required.",
+      "summary_zh": "OSI 七层与 TCP/IP 四层模型；封装与解封装让各层独立演进。"
+    },
+    {
+      "id": "ethernet_frame",
+      "chapter": 2,
+      "chapter_en": "Data Link",
+      "chapter_zh": "数据链路层",
+      "title_en": "Ethernet II Frame Format",
+      "title_zh": "以太网 II 帧格式",
+      "body_en": "The Ethernet II frame begins with a 6-byte destination MAC address and a 6-byte source MAC address, followed by a 2-byte EtherType field. The payload carries 46 to 1500 bytes by default, and a 4-byte frame check sequence detects corruption. The preamble and start frame delimiter synchronize the receiver and are not counted in the frame length. EtherType 0x0800 means IPv4, 0x86DD means IPv6, and 0x8100 marks an 802.1Q VLAN tag. The minimum frame size is 64 bytes including the FCS, so short payloads are padded. Switches forward frames by destination MAC address and never modify the FCS without recomputing it.",
+      "summary_zh": "以太网 II 帧由目的/源 MAC、EtherType、46-1500 字节载荷与 4 字节 FCS 组成。"
+    },
+    {
+      "id": "mac_address",
+      "chapter": 2,
+      "chapter_en": "Data Link",
+      "chapter_zh": "数据链路层",
+      "title_en": "MAC Addressing",
+      "title_zh": "MAC 地址",
+      "body_en": "A MAC address is a 48-bit identifier assigned to a network interface, usually written as six hexadecimal octets such as 00:1A:2B:3C:4D:5E. The first three octets form the organizationally unique identifier assigned to the vendor, and the last three identify the interface. The least significant bit of the first octet distinguishes unicast from multicast, and the second bit marks locally administered addresses. A broadcast address has all 48 bits set to one. Switches learn source MAC addresses and build a forwarding table, while routers strip the incoming link header and build a new one for the next hop.",
+      "summary_zh": "MAC 地址 48 位结构、单播/组播/广播标志与厂商 OUI。"
+    },
+    {
+      "id": "ethernet_switch",
+      "chapter": 2,
+      "chapter_en": "Data Link",
+      "chapter_zh": "数据链路层",
+      "title_en": "Ethernet Switching and Loop Protection",
+      "title_zh": "以太网交换与防环",
+      "body_en": "An Ethernet switch is a transparent bridge that learns which MAC address is reachable on each port. When a frame arrives, the switch records the source MAC address and the ingress port in its forwarding table. If the destination MAC address is known, the frame is forwarded only to that port; if it is unknown, the frame is flooded to all ports in the same VLAN. Broadcast and multicast frames are always flooded. The table entries age out after a few minutes so that moved devices are relearned. Spanning Tree Protocol prevents loops by blocking redundant links while keeping a loop-free active topology.",
+      "summary_zh": "交换机学习源 MAC、未知单播泛洪、表项老化与 STP 防环。"
+    },
+    {
+      "id": "vlan",
+      "chapter": 2,
+      "chapter_en": "Data Link",
+      "chapter_zh": "数据链路层",
+      "title_en": "VLAN and 802.1Q Tagging",
+      "title_zh": "VLAN 与 802.1Q 标签",
+      "body_en": "A virtual LAN groups switch ports into separate broadcast domains without separate hardware. Port-based VLANs assign each access port to one VLAN, and trunk ports carry several VLANs using 802.1Q tags. The tag inserts a 4-byte field after the source MAC address, containing a 12-bit VLAN identifier and a priority code point. Frames on access ports are usually untagged, while trunk frames keep the tag so the receiving switch knows the VLAN. VLANs improve security and reduce broadcast traffic, but traffic between VLANs must be routed by a layer-3 device or a multilayer switch.",
+      "summary_zh": "VLAN 划分广播域；802.1Q 用 12 位 VID 在干道链路上标识 VLAN。"
+    },
+    {
+      "id": "arp",
+      "chapter": 3,
+      "chapter_en": "Network Layer",
+      "chapter_zh": "网络层",
+      "title_en": "Address Resolution Protocol (ARP)",
+      "title_zh": "地址解析协议 ARP",
+      "body_en": "Address Resolution Protocol maps an IPv4 address to a MAC address on the same local network. The sender broadcasts an ARP request asking who owns the target IPv4 address. The owner replies with a unicast ARP response containing its MAC address, and both sides cache the mapping for a few minutes. Before sending an IP packet, a host compares the destination with its subnet mask; if the destination is local it resolves the destination directly, otherwise it resolves the default gateway. ARP has no authentication, so ARP spoofing can redirect traffic. IPv6 replaces ARP with Neighbor Discovery over ICMPv6.",
+      "summary_zh": "ARP 通过广播请求与单播应答完成 IPv4 到 MAC 的映射并缓存。"
+    },
+    {
+      "id": "ipv4_header",
+      "chapter": 3,
+      "chapter_en": "Network Layer",
+      "chapter_zh": "网络层",
+      "title_en": "IPv4 Header Fields",
+      "title_zh": "IPv4 首部字段",
+      "body_en": "The IPv4 header is normally 20 bytes and contains version, header length, differentiated services, total length, identification, flags, fragment offset, time to live, protocol, header checksum, source address, and destination address. The time to live field is decremented by every router and the packet is discarded when it reaches zero, which prevents forwarding loops. The protocol field identifies the payload, for example 6 for TCP, 17 for UDP, and 1 for ICMP. Identification, flags, and fragment offset support fragmentation. The header checksum covers only the header, so each router must recompute it after changing the TTL.",
+      "summary_zh": "IPv4 首部 20 字节：TTL 防环、协议号标识上层、校验和仅覆盖首部。"
+    },
+    {
+      "id": "ipv4_addressing",
+      "chapter": 3,
+      "chapter_en": "Network Layer",
+      "chapter_zh": "网络层",
+      "title_en": "IPv4 Addressing and Private Ranges",
+      "title_zh": "IPv4 地址与私有地址",
+      "body_en": "An IPv4 address is 32 bits long and is written as four decimal octets. Private ranges are 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16; they are not routed on the public internet and require NAT for external access. The loopback range is 127.0.0.0/8, and 169.254.0.0/16 is link-local. Each interface needs an address and a subnet mask that defines which bits identify the network. The network address has all host bits zero, and the broadcast address has all host bits one. Hosts on the same subnet communicate directly through ARP, while different subnets require a router.",
+      "summary_zh": "IPv4 32 位地址、三段私有地址、回环与链路本地地址。"
+    },
+    {
+      "id": "subnetting_cidr",
+      "chapter": 3,
+      "chapter_en": "Network Layer",
+      "chapter_zh": "网络层",
+      "title_en": "Subnetting and CIDR",
+      "title_zh": "子网划分与 CIDR",
+      "body_en": "CIDR notation writes an IPv4 prefix as an address followed by a slash and the number of network bits, such as 192.168.10.0/24. The prefix length determines the subnet mask and the number of usable hosts, which is two to the power of the host bits minus two. Subnetting borrows bits from the host portion to create smaller broadcast domains, while supernetting or route summarization combines contiguous prefixes. Longest prefix match means a router always chooses the most specific route, so a /32 host route wins over a /24 network route. CIDR reduced the size of global routing tables and removed the old class A, B, and C boundaries.",
+      "summary_zh": "CIDR 前缀长度决定掩码与可用主机数；最长前缀匹配选最具体路由。"
+    },
+    {
+      "id": "default_gateway",
+      "chapter": 3,
+      "chapter_en": "Network Layer",
+      "chapter_zh": "网络层",
+      "title_en": "Default Gateway and Local Delivery",
+      "title_zh": "默认网关与本地转发",
+      "body_en": "A default gateway is the router address a host uses when the destination is outside its own subnet. The host applies the subnet mask, compares the network portion, and either resolves the destination MAC address with ARP or resolves the gateway MAC address. The IP packet keeps the final destination address, while the Ethernet frame uses the gateway MAC address as its destination. The gateway then performs a route lookup and forwards the packet to the next hop. A missing or incorrect default gateway is a common cause of local connectivity working while internet access fails.",
+      "summary_zh": "默认网关用于跨子网转发；IP 目的地址保持不变，而帧的目的 MAC 改为网关。"
+    },
+    {
+      "id": "nat",
+      "chapter": 3,
+      "chapter_en": "Network Layer",
+      "chapter_zh": "网络层",
+      "title_en": "Network Address Translation (NAT)",
+      "title_zh": "网络地址转换 NAT",
+      "body_en": "Network Address Translation rewrites the source or destination address in IP packets as they cross a boundary. Source NAT, often called masquerading or PAT, lets many private hosts share one public IPv4 address by translating both the address and the source port. The NAT device keeps a translation table so return traffic can be mapped back to the correct internal host. Destination NAT publishes an internal server through a public address and is often called port forwarding. NAT conserves IPv4 space but breaks end-to-end transparency, complicates peer-to-peer applications, and interferes with protocols that embed addresses in payloads.",
+      "summary_zh": "NAT/PAT 转换地址与端口以共享公网 IPv4；端口映射发布内部服务。"
+    },
+    {
+      "id": "icmp",
+      "chapter": 3,
+      "chapter_en": "Network Layer",
+      "chapter_zh": "网络层",
+      "title_en": "ICMP Control and Error Messages",
+      "title_zh": "ICMP 控制与差错报文",
+      "body_en": "ICMP carries control and error messages for IP. Echo request and echo reply implement the ping utility. Time exceeded messages are used by traceroute, which sends packets with increasing TTL values and records the routers that report expiry. Destination unreachable messages report that a network, host, port, or protocol cannot be reached. ICMP is not used to carry application data and is not a transport protocol. Blocking all ICMP can break path MTU discovery, because the ICMP fragmentation needed message is how routers tell a sender to reduce its packet size.",
+      "summary_zh": "ICMP 承载 ping、traceroute、不可达等控制信息；全封锁会破坏 PMTUD。"
+    },
+    {
+      "id": "ipv6_addressing",
+      "chapter": 4,
+      "chapter_en": "IPv6",
+      "chapter_zh": "IPv6",
+      "title_en": "IPv6 Address Types",
+      "title_zh": "IPv6 地址类型",
+      "body_en": "IPv6 addresses are 128 bits long and are written as eight groups of four hexadecimal digits, with double colon compression for one run of zeros. Global unicast addresses start with 2000::/3 and are routable on the internet. Link-local addresses start with fe80::/10 and are automatically configured on every interface for neighbor discovery. Unique local addresses use fc00::/7 for private networks. Multicast addresses start with ff00::/8, and there is no broadcast address in IPv6. A typical subnet uses a /64 prefix, leaving 64 bits for interface identifiers.",
+      "summary_zh": "IPv6 128 位地址：全球单播 2000::/3、链路本地 fe80::/10、无广播。"
+    },
+    {
+      "id": "ipv6_header",
+      "chapter": 4,
+      "chapter_en": "IPv6",
+      "chapter_zh": "IPv6",
+      "title_en": "IPv6 Header and Extension Headers",
+      "title_zh": "IPv6 首部与扩展首部",
+      "body_en": "The fixed IPv6 header is 40 bytes and removes several fields found in IPv4. It contains version, traffic class, flow label, payload length, next header, hop limit, source address, and destination address. The hop limit replaces the IPv4 time to live. Optional features such as fragmentation, routing, and destination options are carried in extension headers chained by the next header field. IPv6 routers do not fragment packets; only the source fragments, and path MTU discovery is mandatory in practice. The simplified header speeds up forwarding and makes extension processing more flexible.",
+      "summary_zh": "IPv6 固定首部 40 字节；Hop Limit 替代 TTL，扩展首部按需链式挂载。"
+    },
+    {
+      "id": "ndp",
+      "chapter": 4,
+      "chapter_en": "IPv6",
+      "chapter_zh": "IPv6",
+      "title_en": "IPv6 Neighbor Discovery",
+      "title_zh": "IPv6 邻居发现",
+      "body_en": "Neighbor Discovery Protocol is the IPv6 replacement for ARP and several ICMP functions. It uses ICMPv6 messages including router solicitation, router advertisement, neighbor solicitation, neighbor advertisement, and redirect. Hosts send a router solicitation to ask for prefixes and default routers, and routers answer with router advertisements that may include prefix information and flags for stateless address autoconfiguration. Neighbor solicitation and advertisement resolve link-layer addresses and detect unreachable neighbors. Duplicate address detection uses neighbor solicitation before an address is assigned, preventing address conflicts.",
+      "summary_zh": "NDP 用 ICMPv6 完成路由器发现、地址解析、DAD 与重定向。"
+    },
+    {
+      "id": "ipv6_transition",
+      "chapter": 4,
+      "chapter_en": "IPv6",
+      "chapter_zh": "IPv6",
+      "title_en": "IPv4 to IPv6 Transition",
+      "title_zh": "IPv4 到 IPv6 过渡",
+      "body_en": "IPv4 and IPv6 coexist through dual stack, tunneling, and translation. Dual stack runs both protocols on the same interface and prefers IPv6 when a destination is reachable over both. Tunneling encapsulates IPv6 packets inside IPv4 packets, for example 6in4 or Teredo, so isolated IPv6 islands can communicate across an IPv4-only core. Translation techniques such as NAT64 map IPv6 addresses to IPv4 addresses and are often combined with DNS64. Applications should use address-family independent APIs so that the same code works over either protocol. Transition mechanisms add complexity and should be documented in troubleshooting.",
+      "summary_zh": "双栈、6in4/Teredo 隧道与 NAT64/DNS64 翻译是主要过渡手段。"
+    },
+    {
+      "id": "routing_table",
+      "chapter": 5,
+      "chapter_en": "Routing",
+      "chapter_zh": "路由",
+      "title_en": "Routing Tables and Longest Prefix Match",
+      "title_zh": "路由表与最长前缀匹配",
+      "body_en": "A router forwards packets by consulting its routing table, which contains destination prefixes, next hops, outgoing interfaces, metrics, and administrative distances. The router performs longest prefix match, so 10.1.2.0/24 is preferred over 10.1.0.0/16 for a packet destined to 10.1.2.5. If no specific route matches, the default route 0.0.0.0/0 is used. Connected routes are added automatically when an interface has an address, and static routes are configured manually. Dynamic routing protocols exchange reachability information and install the best paths according to their metrics and administrative distance.",
+      "summary_zh": "路由器查询路由表，按最长前缀匹配选择最具体的路由；无匹配时使用默认路由。"
+    },
+    {
+      "id": "rip",
+      "chapter": 5,
+      "chapter_en": "Routing",
+      "chapter_zh": "路由",
+      "title_en": "RIP Distance-Vector Routing",
+      "title_zh": "RIP 距离矢量路由",
+      "body_en": "Routing Information Protocol is a distance-vector protocol that uses hop count as its metric. RIP versions 1 and 2 have a maximum hop count of 15, and 16 means unreachable, which limits it to small networks. RIP sends its complete routing table to neighbors every 30 seconds, which converges slowly and consumes bandwidth. Split horizon, route poisoning, and triggered updates reduce counting-to-infinity loops. RIP version 2 supports classless prefixes, multicast updates to 224.0.0.9, and simple authentication. OSPF or IS-IS is preferred for larger enterprise networks.",
+      "summary_zh": "RIP 以跳数为度量，最大 15 跳，30 秒周期更新，适合小型网络。"
+    },
+    {
+      "id": "ospf",
+      "chapter": 5,
+      "chapter_en": "Routing",
+      "chapter_zh": "路由",
+      "title_en": "OSPF Link-State Routing",
+      "title_zh": "OSPF 链路状态路由",
+      "body_en": "Open Shortest Path First is a link-state routing protocol. Routers flood link-state advertisements within an area so that every router builds an identical topology database, then run Dijkstra's shortest path first algorithm to compute loop-free routes. OSPF uses cost, usually derived from interface bandwidth, as its metric. Areas reduce flooding scope and topology size; area 0 is the backbone and other areas connect through it. Hello packets establish adjacencies, and designated routers reduce adjacency count on broadcast segments. OSPF converges faster than RIP and supports equal-cost multipath.",
+      "summary_zh": "OSPF 泛洪 LSA 建立拓扑数据库，用 Dijkstra 算法按开销计算最短路径。"
+    },
+    {
+      "id": "bgp",
+      "chapter": 5,
+      "chapter_en": "Routing",
+      "chapter_zh": "路由",
+      "title_en": "BGP Path-Vector Routing",
+      "title_zh": "BGP 路径矢量路由",
+      "body_en": "Border Gateway Protocol is the path-vector protocol that exchanges routes between autonomous systems on the internet. A BGP speaker advertises network prefixes together with an AS path, next hop, and attributes. Loop prevention compares the AS path, and best-path selection considers weight, local preference, AS path length, origin, multi-exit discriminator, and IGP cost in a defined order. eBGP runs between autonomous systems, while iBGP distributes external routes inside one AS. BGP is policy driven rather than purely shortest path, and a misconfiguration can affect global reachability.",
+      "summary_zh": "BGP 在自治系统间交换前缀与 AS_PATH，按策略属性选择最佳路径。"
+    },
+    {
+      "id": "administrative_distance",
+      "chapter": 5,
+      "chapter_en": "Routing",
+      "chapter_zh": "路由",
+      "title_en": "Administrative Distance and Metrics",
+      "title_zh": "管理距离与度量值",
+      "body_en": "When multiple routing sources offer a route to the same prefix, a router prefers the source with the lowest administrative distance: connected routes, static routes, eBGP, OSPF, and RIP are typical values of 0, 1, 20, 110, and 120. Among routes from the same protocol, the lowest metric wins. Equal-cost routes can be installed together for load balancing. A floating static route uses a deliberately high administrative distance so it is used only when the dynamic route disappears. Understanding distance and metric is essential when troubleshooting why an apparently valid path is not selected.",
+      "summary_zh": "管理距离决定不同路由来源的优先级，度量值决定同一协议内的优劣。"
+    },
+    {
+      "id": "udp",
+      "chapter": 6,
+      "chapter_en": "Transport",
+      "chapter_zh": "传输层",
+      "title_en": "User Datagram Protocol (UDP)",
+      "title_zh": "用户数据报协议 UDP",
+      "body_en": "User Datagram Protocol is a connectionless transport protocol with an 8-byte header containing source port, destination port, length, and checksum. It provides no handshake, no acknowledgment, no retransmission, and no ordering guarantees. Applications that need low latency or implement their own reliability, such as DNS, DHCP, VoIP, and many games, use UDP. Because there is no congestion control in UDP itself, heavy UDP traffic can starve TCP flows unless the application or network applies pacing and queue management. The checksum is optional in IPv4 but mandatory in IPv6.",
+      "summary_zh": "UDP 无连接、8 字节首部、不保证可靠与顺序，适合低时延场景。"
+    },
+    {
+      "id": "tcp_header",
+      "chapter": 6,
+      "chapter_en": "Transport",
+      "chapter_zh": "传输层",
+      "title_en": "TCP Segment Header",
+      "title_zh": "TCP 段首部",
+      "body_en": "A TCP segment header is at least 20 bytes and contains source port, destination port, sequence number, acknowledgment number, data offset, flags, window size, checksum, urgent pointer, and options. The sequence number identifies the first data byte in the segment, and the acknowledgment number is the next byte the sender expects. Flags include SYN, ACK, FIN, RST, PSH, and URG. The window size advertises receive buffer space for flow control. Options carry maximum segment size, selective acknowledgment, timestamps, and window scaling, which is required for high-bandwidth long-delay networks.",
+      "summary_zh": "TCP 首部至少 20 字节：序号/确认号、标志位、窗口与 MSS/SACK 等选项。"
+    },
+    {
+      "id": "tcp_handshake",
+      "chapter": 6,
+      "chapter_en": "Transport",
+      "chapter_zh": "传输层",
+      "title_en": "TCP Three-Way Handshake",
+      "title_zh": "TCP 三次握手",
+      "body_en": "TCP establishes a connection with a three-way handshake. The client sends a SYN segment with an initial sequence number. The server replies with SYN and ACK, acknowledging the client sequence and advertising its own initial sequence number. The client sends the final ACK, and both sides enter the established state. The handshake synchronizes sequence numbers, negotiates options such as maximum segment size, and confirms that both directions are reachable. A SYN flood attack exploits the half-open state by sending many SYNs without completing the handshake; SYN cookies mitigate it.",
+      "summary_zh": "TCP 三次握手：SYN、SYN+ACK、ACK，用于同步序号并确认双向可达。"
+    },
+    {
+      "id": "tcp_teardown",
+      "chapter": 6,
+      "chapter_en": "Transport",
+      "chapter_zh": "传输层",
+      "title_en": "TCP Connection Teardown and TIME_WAIT",
+      "title_zh": "TCP 连接释放与 TIME_WAIT",
+      "body_en": "TCP closes a connection with FIN segments because a full-duplex connection has two independent directions. The active closer sends FIN, the peer acknowledges it, and the peer later sends its own FIN, which is acknowledged. The side that sends the final ACK enters TIME_WAIT for twice the maximum segment lifetime, commonly 60 seconds, so that delayed duplicate segments expire and the final ACK can be retransmitted if lost. A reset segment aborts a connection immediately without orderly shutdown. Applications should close sockets gracefully to avoid data loss and port exhaustion.",
+      "summary_zh": "TCP 四次挥手；TIME_WAIT 等待 2MSL 以清理重复报文并保护最后 ACK。"
+    },
+    {
+      "id": "tcp_reliability",
+      "chapter": 6,
+      "chapter_en": "Transport",
+      "chapter_zh": "传输层",
+      "title_en": "TCP Reliability and Retransmission",
+      "title_zh": "TCP 可靠传输与重传",
+      "body_en": "TCP provides reliable byte-stream delivery using sequence numbers, acknowledgments, and retransmission timers. The receiver acknowledges bytes received, and cumulative acknowledgments indicate that all bytes before the acknowledgment number arrived. If an acknowledgment does not arrive before the retransmission timeout, the sender retransmits the segment. Fast retransmit triggers after three duplicate acknowledgments, avoiding a full timeout. Selective acknowledgment allows the receiver to report non-contiguous blocks so only missing segments are retransmitted. Checksums detect corruption, and the receiver discards damaged segments.",
+      "summary_zh": "TCP 通过序号、累计确认、超时重传、快速重传与 SACK 实现可靠性。"
+    },
+    {
+      "id": "tcp_flow_control",
+      "chapter": 6,
+      "chapter_en": "Transport",
+      "chapter_zh": "传输层",
+      "title_en": "TCP Flow Control and Sliding Window",
+      "title_zh": "TCP 流量控制与滑动窗口",
+      "body_en": "TCP flow control prevents a fast sender from overwhelming a slow receiver. Each acknowledgment carries a receive window that tells the sender how many additional bytes it may transmit. A zero window stops transmission until the receiver advertises space again, and a persist timer probes for window updates to avoid deadlock. The sliding window allows multiple unacknowledged segments in flight, improving throughput on long-delay links. Window scaling extends the 16-bit window field for high bandwidth-delay products. Flow control protects the receiver, while congestion control protects the network.",
+      "summary_zh": "TCP 通过接收窗口与滑动窗口做流量控制；零窗口用 persist 定时器探测。"
+    },
+    {
+      "id": "tcp_congestion",
+      "chapter": 6,
+      "chapter_en": "Transport",
+      "chapter_zh": "传输层",
+      "title_en": "TCP Congestion Control",
+      "title_zh": "TCP 拥塞控制",
+      "body_en": "TCP congestion control adapts the sending rate to available network capacity. Slow start begins with a small congestion window and doubles it every round-trip time until the slow-start threshold. Congestion avoidance then increases the window by roughly one segment per round-trip time, which is additive increase. On packet loss, multiplicative decrease halves the window, producing the additive increase multiplicative decrease behavior. Fast recovery avoids returning to slow start after isolated losses. Modern algorithms estimate bandwidth and delay instead of relying only on loss.",
+      "summary_zh": "TCP 拥塞控制包含慢启动、拥塞避免、AIMD 乘法减小与快速恢复。"
+    },
+    {
+      "id": "tcp_cc_variants",
+      "chapter": 6,
+      "chapter_en": "Transport",
+      "chapter_zh": "传输层",
+      "title_en": "Congestion Control Variants: Reno, CUBIC, BBR",
+      "title_zh": "拥塞控制变体：Reno、CUBIC、BBR",
+      "body_en": "Reno implements the classic slow start, congestion avoidance, fast retransmit, and fast recovery behavior. CUBIC uses a cubic function of time since the last congestion event, which scales better on high bandwidth-delay paths and is the default on many Linux systems. BBR models the bottleneck bandwidth and round-trip propagation delay, pacing packets to avoid filling buffers, which reduces bufferbloat and performs well on lossy links. Vegas uses measured delay to detect congestion earlier. No single algorithm is optimal for every path, and the choice affects fairness among competing flows.",
+      "summary_zh": "Reno 经典 AIMD；CUBIC 适合高带宽时延积；BBR 基于带宽与时延建模。"
+    },
+    {
+      "id": "tcp_vs_udp",
+      "chapter": 6,
+      "chapter_en": "Transport",
+      "chapter_zh": "传输层",
+      "title_en": "TCP vs UDP",
+      "title_zh": "TCP 与 UDP 对比",
+      "body_en": "TCP and UDP differ in guarantees and overhead. TCP is connection-oriented, reliable, ordered, and byte-stream oriented; it performs handshakes, acknowledgments, retransmission, flow control, and congestion control. UDP is connectionless and message-oriented, with only a checksum and ports, so it is faster and simpler but can lose, duplicate, or reorder datagrams. Use TCP for HTTP, email, file transfer, and anything that cannot tolerate missing bytes. Use UDP for DNS queries, DHCP, real-time voice and video, and applications that implement reliability or timeliness above the transport layer.",
+      "summary_zh": "TCP 面向连接、可靠有序；UDP 无连接、按报文、开销小但可能丢序。"
+    },
+    {
+      "id": "dns_resolution",
+      "chapter": 7,
+      "chapter_en": "Application Protocols",
+      "chapter_zh": "应用层协议",
+      "title_en": "DNS Resolution Process",
+      "title_zh": "DNS 解析过程",
+      "body_en": "DNS resolution translates a domain name into resource records such as IPv4 and IPv6 addresses. A stub resolver asks a recursive resolver, which checks its cache and then walks the hierarchy if necessary. The recursive resolver queries a root server, which refers it to the appropriate top-level domain server, which refers it to the authoritative name server for the zone. The authoritative server returns the answer, and the resolver caches it for the record time to live. Iterative queries are performed by the resolver, while the stub resolver typically makes a single recursive request.",
+      "summary_zh": "DNS 解析由递归解析器逐级查询根、顶级域与权威服务器，并按 TTL 缓存。"
+    },
+    {
+      "id": "dns_records",
+      "chapter": 7,
+      "chapter_en": "Application Protocols",
+      "chapter_zh": "应用层协议",
+      "title_en": "DNS Record Types",
+      "title_zh": "DNS 记录类型",
+      "body_en": "DNS stores several record types. An A record maps a name to an IPv4 address, and an AAAA record maps it to an IPv6 address. A CNAME creates an alias to another canonical name. An MX record identifies mail exchangers with a preference value. NS records delegate a zone to authoritative name servers. TXT records carry arbitrary text such as SPF, DKIM, and domain verification. SOA records define the start of authority, including the primary server and timing values. PTR records support reverse lookup from an address to a name.",
+      "summary_zh": "常见 DNS 记录：A/AAAA、CNAME、MX、NS、TXT、SOA 与 PTR。"
+    },
+    {
+      "id": "dns_caching",
+      "chapter": 7,
+      "chapter_en": "Application Protocols",
+      "chapter_zh": "应用层协议",
+      "title_en": "DNS Caching and TTL",
+      "title_zh": "DNS 缓存与 TTL",
+      "body_en": "DNS caching reduces latency and load by storing answers for their time to live. A resolver must not reuse an expired record, and negative answers can also be cached according to the SOA minimum. TTL values balance freshness against query volume: short TTLs allow fast failover and migration, while long TTLs reduce traffic. Clients, operating systems, recursive resolvers, and applications may each keep a cache, so a change can take effect at different times. Cache poisoning is an attack in which forged answers are inserted; DNSSEC adds cryptographic signatures to detect tampering.",
+      "summary_zh": "TTL 决定缓存有效期与变更生效速度；负缓存按 SOA 最小值；DNSSEC 防篡改。"
+    },
+    {
+      "id": "dhcp",
+      "chapter": 7,
+      "chapter_en": "Application Protocols",
+      "chapter_zh": "应用层协议",
+      "title_en": "DHCP Address Assignment",
+      "title_zh": "DHCP 地址分配",
+      "body_en": "DHCP automatically provides IPv4 configuration to hosts. The process uses four messages: discover, offer, request, and acknowledgment, often called DORA. The client broadcasts a discover message, servers offer an address and options, the client requests one offer, and the selected server acknowledges the lease. Options include subnet mask, default gateway, DNS servers, domain name, and lease duration. Before the lease expires, the client renews it; if renewal fails it may rebind with any server. Static reservations map a MAC address to a fixed address, combining central management with stable addresses.",
+      "summary_zh": "DHCP 通过 DORA 四步分配地址与选项，并按租约续租或重新绑定。"
+    },
+    {
+      "id": "dhcp_relay",
+      "chapter": 7,
+      "chapter_en": "Application Protocols",
+      "chapter_zh": "应用层协议",
+      "title_en": "DHCP Relay Agents",
+      "title_zh": "DHCP 中继代理",
+      "body_en": "DHCP discover messages are broadcasts, which routers do not forward by default. A DHCP relay agent on the client subnet receives the broadcast and forwards it as a unicast packet to a configured DHCP server, inserting the client subnet information in the giaddr field. The server selects an address pool based on that field and sends the offer back through the relay. This design allows one central DHCP server to serve many subnets. Relay configuration must be correct on every subnet, and firewall rules must permit the relay traffic.",
+      "summary_zh": "DHCP 中继把广播转为单播并写入 giaddr，使集中式服务器服务多个子网。"
+    },
+    {
+      "id": "http11",
+      "chapter": 8,
+      "chapter_en": "HTTP",
+      "chapter_zh": "HTTP",
+      "title_en": "HTTP/1.1 Fundamentals",
+      "title_zh": "HTTP/1.1 基础",
+      "body_en": "HTTP/1.1 is a text-based request-response protocol. A request contains a method, request target, version, headers, and an optional body. Common methods are GET, POST, PUT, PATCH, DELETE, HEAD, and OPTIONS. Status codes are grouped into informational, success, redirection, client error, and server error classes. HTTP/1.1 made persistent connections the default, added the Host header for virtual hosting, introduced chunked transfer encoding, and defined caching and conditional requests. It is stateless, so cookies or tokens carry session state.",
+      "summary_zh": "HTTP/1.1 文本请求响应、方法/状态码、Host 头、分块传输与无状态。"
+    },
+    {
+      "id": "http11_keepalive",
+      "chapter": 8,
+      "chapter_en": "HTTP",
+      "chapter_zh": "HTTP",
+      "title_en": "HTTP/1.1 Persistent Connections and Pipelining",
+      "title_zh": "HTTP/1.1 持久连接与流水线",
+      "body_en": "HTTP/1.1 uses persistent connections by default so that multiple requests can reuse one TCP connection, reducing handshake and slow-start overhead. The Connection header can request close or keep-alive. Pipelining allows a client to send several requests without waiting for responses, but responses must return in order, so head-of-line blocking remains. Browsers often open several parallel connections per origin to work around this limit. Keep-alive reduces latency but consumes server resources, so idle timeouts and connection limits are necessary.",
+      "summary_zh": "HTTP/1.1 默认持久连接；流水线仍受按序响应导致的队头阻塞限制。"
+    },
+    {
+      "id": "http2",
+      "chapter": 8,
+      "chapter_en": "HTTP",
+      "chapter_zh": "HTTP",
+      "title_en": "HTTP/2 Multiplexing and HPACK",
+      "title_zh": "HTTP/2 多路复用与 HPACK",
+      "body_en": "HTTP/2 changes the wire format to binary framing and multiplexes many streams over a single TCP connection. Each stream carries one request and response, and frames from different streams can be interleaved, eliminating HTTP/1.1 application-level head-of-line blocking. HPACK compresses headers by maintaining dynamic tables on both ends, reducing repeated header overhead. HTTP/2 supports stream prioritization, server push, and flow control at both connection and stream levels. It does not change HTTP semantics: methods, status codes, and headers remain the same. Because it runs over TCP, packet loss can still block all streams at the transport layer.",
+      "summary_zh": "HTTP/2 二进制分帧、单连接多路复用、HPACK 头压缩与流优先级。"
+    },
+    {
+      "id": "http2_flow",
+      "chapter": 8,
+      "chapter_en": "HTTP",
+      "chapter_zh": "HTTP",
+      "title_en": "HTTP/2 Streams and Flow Control",
+      "title_zh": "HTTP/2 流与流量控制",
+      "body_en": "HTTP/2 flow control is credit based and works at both the connection and stream levels. Each receiver advertises a window, and a sender may transmit only as much data as the window allows. The receiver returns WINDOW_UPDATE frames as it consumes data, so a slow stream cannot exhaust the whole connection. Stream priorities express relative importance, though modern implementations often use simpler schemes. A stream can be reset with RST_STREAM without closing the connection. Setting an initial window that is too small limits throughput on high-latency links.",
+      "summary_zh": "HTTP/2 连接级与流级信用窗口；用 WINDOW_UPDATE 补充额度，RST_STREAM 可单独重置。"
+    },
+    {
+      "id": "tls_handshake",
+      "chapter": 9,
+      "chapter_en": "Security",
+      "chapter_zh": "安全",
+      "title_en": "TLS Handshake and Certificate Verification",
+      "title_zh": "TLS 握手与证书校验",
+      "body_en": "TLS establishes confidentiality, integrity, and authentication for a connection. In TLS 1.2 the client sends a ClientHello with supported versions, cipher suites, and a random value. The server replies with ServerHello and its certificate, and may request a client certificate. The client verifies the certificate chain against trusted roots and the hostname, then performs a key exchange. Both sides derive session keys and exchange Finished messages protected by those keys. TLS 1.3 reduces this to one round trip by combining key share and authentication, and encrypts more of the handshake.",
+      "summary_zh": "TLS 握手协商算法与随机数，校验证书链后进行密钥交换并验证 Finished。"
+    },
+    {
+      "id": "tls13",
+      "chapter": 9,
+      "chapter_en": "Security",
+      "chapter_zh": "安全",
+      "title_en": "TLS 1.3 Improvements",
+      "title_zh": "TLS 1.3 的改进",
+      "body_en": "TLS 1.3 simplifies and hardens the handshake. It removes static RSA key exchange and legacy ciphers, requires forward secrecy through ephemeral Diffie-Hellman, and supports 0-RTT resumption with replay caveats. The handshake completes in one round trip, and the server can send application data earlier. Most handshake messages after ServerHello are encrypted. Session tickets allow resumption without a full handshake. TLS 1.3 also removes renegotiation and compression, reducing attack surface. Deployments must still keep certificates valid and configure modern cipher suites.",
+      "summary_zh": "TLS 1.3 一轮握手、强制前向保密、0-RTT 恢复，并移除旧算法与重协商。"
+    },
+    {
+      "id": "https",
+      "chapter": 9,
+      "chapter_en": "Security",
+      "chapter_zh": "安全",
+      "title_en": "HTTPS and Certificate Trust",
+      "title_zh": "HTTPS 与证书信任",
+      "body_en": "HTTPS is HTTP carried inside TLS. The client opens a TCP connection, performs a TLS handshake, verifies the server certificate, and then sends HTTP requests through the encrypted channel. Certificates bind a public key to a domain name and are signed by a certificate authority; the client checks the chain, validity period, revocation status where supported, and name match. HSTS tells browsers to use HTTPS for a site and can include subdomains and preload. HTTPS protects against eavesdropping, tampering, and server impersonation, but it does not protect a compromised endpoint or hide the destination IP address.",
+      "summary_zh": "HTTPS 在 TLS 内传输 HTTP；证书链与域名校验建立信任，HSTS 强制加密。"
+    },
+    {
+      "id": "http3_quic",
+      "chapter": 9,
+      "chapter_en": "Security",
+      "chapter_zh": "安全",
+      "title_en": "HTTP/3 and QUIC",
+      "title_zh": "HTTP/3 与 QUIC",
+      "body_en": "HTTP/3 runs over QUIC instead of TCP. QUIC is built on UDP and implements streams, reliability, congestion control, and encryption in user space. Because each stream is independent at the transport layer, losing one packet does not block unrelated streams, removing TCP head-of-line blocking. QUIC combines the transport and TLS 1.3 handshake, reducing connection setup latency, and supports connection migration when a client changes networks. HTTP/3 maps HTTP semantics onto QUIC streams and uses QPACK for header compression. Some networks block UDP, so fallback to HTTP/2 remains important.",
+      "summary_zh": "HTTP/3 基于 QUIC(UDP)：独立流消除队头阻塞、握手合并与连接迁移。"
+    },
+    {
+      "id": "mtu_fragmentation",
+      "chapter": 10,
+      "chapter_en": "Operations",
+      "chapter_zh": "运维",
+      "title_en": "MTU, Fragmentation and Path MTU Discovery",
+      "title_zh": "MTU、分片与路径 MTU 发现",
+      "body_en": "The maximum transmission unit is the largest IP packet an interface can carry. Ethernet typically uses 1500 bytes. If an application sends more than the path can handle, IPv4 routers may fragment the packet, but IPv6 routers do not; the source must fragment or reduce its size. Path MTU discovery sends packets with the don't-fragment flag and relies on ICMP fragmentation-needed messages to learn the smallest MTU along the path. Tunnels reduce the usable MTU because of encapsulation overhead. Black holes occur when such ICMP messages are blocked, causing large packets to disappear while small packets work.",
+      "summary_zh": "以太网 MTU 通常 1500；IPv6 只允许源端分片；PMTUD 依赖 ICMP 通知避免黑洞。"
+    },
+    {
+      "id": "qos",
+      "chapter": 10,
+      "chapter_en": "Operations",
+      "chapter_zh": "运维",
+      "title_en": "Quality of Service and Queuing",
+      "title_zh": "服务质量与队列调度",
+      "body_en": "Quality of service classifies and schedules traffic to meet latency, jitter, loss, and bandwidth goals. Classification marks packets using DSCP or 802.1p priority, and queuing disciplines decide which packets leave first. Priority queuing favors latency-sensitive traffic but can starve other classes; weighted fair queuing shares bandwidth by weight. Policing drops or marks excess traffic, while shaping buffers and delays it. Congestion avoidance such as weighted random early detection drops packets before queues overflow. QoS only controls contention; it cannot create bandwidth.",
+      "summary_zh": "QoS 通过 DSCP/802.1p 分类、队列调度、整形/监管与拥塞避免管理竞争。"
+    },
+    {
+      "id": "troubleshooting_tools",
+      "chapter": 10,
+      "chapter_en": "Operations",
+      "chapter_zh": "运维",
+      "title_en": "Network Troubleshooting Tools",
+      "title_zh": "网络排障工具",
+      "body_en": "Network troubleshooting usually starts with the layer that is easiest to verify. Ping checks reachability and round-trip time with ICMP echo. Traceroute reveals the path and where packets stop by increasing the TTL. ip or ifconfig shows interface addresses, routes, and counters, while netstat or ss lists sockets and listening ports. dig or nslookup tests DNS answers and timing. tcpdump or Wireshark captures packets for detailed analysis of handshakes, retransmissions, and application payloads. Compare the observed behavior with the expected path at each layer to isolate the fault.",
+      "summary_zh": "按层排障：ping 通断、traceroute 路径、ip 接口路由、dig 解析、tcpdump 抓包。"
+    },
+    {
+      "id": "load_balancing",
+      "chapter": 10,
+      "chapter_en": "Operations",
+      "chapter_zh": "运维",
+      "title_en": "Load Balancing",
+      "title_zh": "负载均衡",
+      "body_en": "A load balancer distributes client requests across multiple backend servers to improve availability and capacity. A layer-4 balancer forwards TCP or UDP flows based on addresses and ports, while a layer-7 balancer parses HTTP and can route by path, header, or cookie. Algorithms include round robin, least connections, weighted distribution, and consistent hashing. Health checks remove failed servers from rotation. Session persistence can be achieved with source address affinity or cookies. The balancer itself must be highly available, often deployed as an active-passive pair with a floating address.",
+      "summary_zh": "四层/七层负载均衡、轮询/最少连接/一致性哈希、健康检查与会话保持。"
+    }
+  ]
+}

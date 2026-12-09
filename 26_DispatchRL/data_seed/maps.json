@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "grid_defaults": {
+    "rows": 12,
+    "cols": 12,
+    "max_targets": 4
+  },
+  "maps": [
+    {
+      "key": "open",
+      "name": {
+        "en": "Open grid",
+        "zh": "开阔新城"
+      },
+      "description": {
+        "en": "A new district with wide avenues and a few construction blocks. The agent can learn short detours around congestion.",
+        "zh": "道路宽阔的新城区，只有少量施工围挡。智能体可以学会绕开拥堵的小幅绕行。"
+      },
+      "rows": 12,
+      "cols": 12,
+      "start": [
+        0,
+        0
+      ],
+      "targets": [
+        [
+          1,
+          10
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "obstacles": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "congestion": {
+        "density_start": 0.015,
+        "density_end": 0.05,
+        "rate": 0.65,
+        "max_severity": 3,
+        "switch_every": 30
+      }
+    },
+    {
+      "key": "oldtown",
+      "name": {
+        "en": "Old town",
+        "zh": "老城窄巷"
+      },
+      "description": {
+        "en": "Narrow lanes and two long walls with single gaps. A blocked gap forces a much longer route, so planning matters.",
+        "zh": "窄巷与两道只留单口的长墙。一旦唯一缺口拥堵，绕行代价会显著增加，因此规划更重要。"
+      },
+      "rows": 12,
+      "cols": 12,
+      "start": [
+        0,
+        0
+      ],
+      "targets": [
+        [
+          1,
+          9
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          11,
+          10
+        ]
+      ],
+      "obstacles": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          10
+        ]
+      ],
+      "congestion": {
+        "density_start": 0.012,
+        "density_end": 0.045,
+        "rate": 0.7,
+        "max_severity": 3,
+        "switch_every": 25
+      }
+    },
+    {
+      "key": "river",
+      "name": {
+        "en": "River crossing",
+        "zh": "跨河配送"
+      },
+      "description": {
+        "en": "A river splits the city in two and only two bridges connect the banks. Congestion on a bridge changes the whole order.",
+        "zh": "河流把城区一分为二，只有两座桥连通两岸。桥面一旦拥堵，整个派送顺序都要重新权衡。"
+      },
+      "rows": 12,
+      "cols": 12,
+      "start": [
+        0,
+        0
+      ],
+      "targets": [
+        [
+          1,
+          10
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "obstacles": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "congestion": {
+        "density_start": 0.012,
+        "density_end": 0.05,
+        "rate": 0.7,
+        "max_severity": 3,
+        "switch_every": 25
+      }
+    }
+  ]
+}

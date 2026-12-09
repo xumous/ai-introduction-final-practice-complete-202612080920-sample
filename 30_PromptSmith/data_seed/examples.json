@@ -1,0 +1,169 @@
+{
+  "version": "1.0",
+  "note": {
+    "en": "Eight vague requests paired with a stronger version produced by the same seven-section template the coach uses.",
+    "zh": "八组模糊请求与改进版本。改进版使用与教练相同的七段式模板。"
+  },
+  "items": [
+    {
+      "id": "ex_code",
+      "goal": "code",
+      "title": {
+        "en": "A vague coding request",
+        "zh": "模糊的编程请求"
+      },
+      "vague": {
+        "en": "帮我写个代码",
+        "zh": "帮我写个代码"
+      },
+      "improved": {
+        "en": "You are a senior Python engineer. Write a function `top_words(text, k=5)` that returns the k most frequent words, ignoring punctuation, case and a small stop-word list.\nInput: `\"The cat and the dog. The cat wins!\"`, k = 2.\nExpected output: `[(\"the\", 3), (\"cat\", 2)]`.\nConstraints: standard library only; O(n log n); handle empty text by returning `[]`; add type hints.\nReturn one Python code block, then two bullet points on complexity and edge cases. Include three `assert` tests.",
+        "zh": "你是一名资深 Python 工程师。请编写函数 `top_words(text, k=5)`，返回出现次数最多的 k 个单词，忽略标点、大小写与一个小型停用词表。\n输入：`\"The cat and the dog. The cat wins!\"`，k = 2。\n期望输出：`[(\"the\", 3), (\"cat\", 2)]`。\n约束：只用标准库；时间复杂度 O(n log n)；空文本返回 `[]`；必须写类型注解。\n输出一个 Python 代码块，再用两条要点说明复杂度与边界情况，并附三个 `assert` 测试。"
+      },
+      "note": {
+        "en": "Adds role, concrete input/output, library policy, edge cases and tests.",
+        "zh": "补充了角色、具体输入输出、依赖策略、边界情况与测试。"
+      }
+    },
+    {
+      "id": "ex_summary",
+      "goal": "summarize",
+      "title": {
+        "en": "A vague summary request",
+        "zh": "模糊的总结请求"
+      },
+      "vague": {
+        "en": "帮我总结一下这个会议记录",
+        "zh": "帮我总结一下这个会议记录"
+      },
+      "improved": {
+        "en": "You are an editor who never adds facts. Summarize the meeting notes below for a manager who has 60 seconds.\nKeep decisions, owners, deadlines and unresolved risks. Write `not stated` when a date or owner is missing.\nOutput exactly: (1) a three-sentence summary, (2) a decision table with owner and date, (3) a bullet list of open questions. Maximum 180 words in total.\n---\n(paste the notes)",
+        "zh": "你是一名绝不添加事实的编辑。请把下面的会议记录总结给只有 60 秒的管理者。\n保留决策、责任人、截止日期与未解决风险；日期或责任人缺失时写“原文未说明”。\n严格输出：（1）三句话摘要；（2）含责任人与日期的决策表；（3）未决问题列表。全文不超过 180 字。\n---\n（粘贴会议记录）"
+      },
+      "note": {
+        "en": "Adds audience, must-keep items, a hard length budget and a fixed output shape.",
+        "zh": "补充了受众、必须保留项、硬性长度与固定输出结构。"
+      }
+    },
+    {
+      "id": "ex_translate",
+      "goal": "translate",
+      "title": {
+        "en": "A vague translation request",
+        "zh": "模糊的翻译请求"
+      },
+      "vague": {
+        "en": "把这段翻译成英文",
+        "zh": "把这段翻译成英文"
+      },
+      "improved": {
+        "en": "You are a professional translator into English and a native speaker. Translate the customer email below into English.\nRegister: concise and professional. Keep product names and code identifiers unchanged. Preserve line breaks.\nDo not add explanations or improve the original argument. If a phrase is ambiguous, list it after the translation with a short note.\nOutput: the translation first, then an `Ambiguities` section with at most three bullets.\n---\n(paste the email)",
+        "zh": "你是一名以英语为母语的专业译者。请把下面的客户邮件翻译成英文。\n语体：简洁、专业；产品名与代码标识符保持不变；保留原有换行。\n不要添加解释，也不要“改进”原文观点；如有歧义短语，在译文后列出并简短说明。\n输出：先给译文，再给一个最多三条的 `Ambiguities` 部分。\n---\n（粘贴邮件）"
+      },
+      "note": {
+        "en": "Adds direction, register, glossary rules, fidelity rules and ambiguity reporting.",
+        "zh": "补充了翻译方向、语体、术语规则、忠实度与歧义报告。"
+      }
+    },
+    {
+      "id": "ex_analysis",
+      "goal": "analyze",
+      "title": {
+        "en": "A vague analysis request",
+        "zh": "模糊的分析请求"
+      },
+      "vague": {
+        "en": "分析一下这个销售数据",
+        "zh": "分析一下这个销售数据"
+      },
+      "improved": {
+        "en": "You are a data analyst. Decide whether we should stop selling product B next quarter.\nData: the CSV below contains monthly revenue, units and returns for 12 months.\nMethod: compare the trend before and after the last price change, then segment by channel. State every assumption and do not invent numbers.\nOutput: (1) a one-paragraph recommendation, (2) an evidence table, (3) a confidence level with reasons, (4) the next check that would change your conclusion.\n---\n(paste CSV)",
+        "zh": "你是一名数据分析师。请判断下个季度是否应停止销售 B 产品。\n数据：下面的 CSV 包含 12 个月的收入、销量与退货数据。\n方法：先对比上次调价前后的趋势，再按渠道分群；写出每个假设，不得编造数字。\n输出：（1）一段话建议；（2）证据表；（3）置信度及理由；（4）能改变结论的下一步验证。\n---\n（粘贴 CSV）"
+      },
+      "note": {
+        "en": "Turns a topic into a decision question with method, evidence and confidence.",
+        "zh": "把话题变成决策问题，并加入方法、证据与置信度。"
+      }
+    },
+    {
+      "id": "ex_roleplay",
+      "goal": "roleplay",
+      "title": {
+        "en": "A vague role-play request",
+        "zh": "模糊的角色扮演请求"
+      },
+      "vague": {
+        "en": "扮演面试官问我问题",
+        "zh": "扮演面试官问我问题"
+      },
+      "improved": {
+        "en": "You are a skeptical hiring manager interviewing me for a junior data analyst role at a fintech company.\nStay in character, ask one question at a time, and do not give feedback during the interview.\nAfter 8 exchanges, or when I type `debrief`, stop and give three strengths, three weaknesses, and a rewritten version of my weakest answer.\nStart by introducing yourself and asking the first question.",
+        "zh": "你是一名为金融科技公司招聘初级数据分析师的挑剔面试官。\n保持角色，一次只问一个问题，面试过程中不要给反馈。\n进行 8 轮对话，或当我输入“复盘”时停止，并给出三个优点、三个不足，以及我最弱回答的改写版本。\n请先自我介绍并提出第一个问题。"
+      },
+      "note": {
+        "en": "Adds persona, difficulty, turn limit, stop word and debrief format.",
+        "zh": "补充了人物设定、难度、轮数上限、停止词与复盘格式。"
+      }
+    },
+    {
+      "id": "ex_extract",
+      "goal": "extract",
+      "title": {
+        "en": "A vague extraction request",
+        "zh": "模糊的抽取请求"
+      },
+      "vague": {
+        "en": "把这些邮件里的信息提取出来",
+        "zh": "把这些邮件里的信息提取出来"
+      },
+      "improved": {
+        "en": "You are an information-extraction specialist. Extract one record per email from the text below.\nSchema: `sender` (string), `company` (string or null), `request` (string, one sentence), `deadline` (YYYY-MM-DD or null), `amount` (number or null).\nCopy values exactly; never infer a missing date or amount; use null instead.\nOutput a JSON array only, then one line with the record count. Put unparseable emails in `skipped` with a reason.\n---\n(paste emails)",
+        "zh": "你是一名信息抽取专家。请从下面文本中为每封邮件抽取一条记录。\n字段：`sender`（字符串）、`company`（字符串或 null）、`request`（一句话字符串）、`deadline`（YYYY-MM-DD 或 null）、`amount`（数字或 null）。\n数值照抄；缺失日期或金额绝不推断，用 null 表示。\n只输出 JSON 数组，最后一行给记录数；无法解析的邮件放入 `skipped` 并说明原因。\n---\n（粘贴邮件）"
+      },
+      "note": {
+        "en": "Adds a schema, null policy, output shape and a skipped-record report.",
+        "zh": "补充了字段表、空值策略、输出结构与跳过项报告。"
+      }
+    },
+    {
+      "id": "ex_teach",
+      "goal": "teach",
+      "title": {
+        "en": "A vague explanation request",
+        "zh": "模糊的讲解请求"
+      },
+      "vague": {
+        "en": "讲讲什么是过拟合",
+        "zh": "讲讲什么是过拟合"
+      },
+      "improved": {
+        "en": "You are a patient teacher. Explain overfitting to a second-year student who knows linear regression but has not studied regularization.\nUse one everyday analogy, then state its limits. Explain in four ordered steps why a model can fit noise.\nInclude one worked example with a small polynomial and three data points. Avoid undefined jargon.\nEnd with two short questions that check my understanding, without revealing the answers.",
+        "zh": "你是一位耐心的老师。请向一名大二学生讲解过拟合；他学过线性回归，但没学过正则化。\n先用一个生活类比，再说明类比的局限；用四个有序步骤解释模型为何会拟合噪声。\n给出一个含三个数据点的小型多项式例子。不要使用未定义的术语。\n最后提出两个检查我是否理解的小问题，暂时不要给答案。"
+      },
+      "note": {
+        "en": "Adds learner level, analogy limits, a worked example and a comprehension check.",
+        "zh": "补充了学习者水平、类比局限、完整例子与理解检查。"
+      }
+    },
+    {
+      "id": "ex_write",
+      "goal": "write",
+      "title": {
+        "en": "A vague writing request",
+        "zh": "模糊的写作请求"
+      },
+      "vague": {
+        "en": "写一个产品更新公告",
+        "zh": "写一个产品更新公告"
+      },
+      "improved": {
+        "en": "You are a product writer with a warm, plain-spoken voice. Write a 120-word in-app announcement telling existing users that export now supports CSV.\nReader: non-technical small-business owners who use the app weekly. Purpose: encourage one export attempt.\nVoice: warm, concrete, no hype; avoid `revolutionary`, `seamless` and `game-changing`.\nStructure: one-sentence benefit, two usage steps, one call to action. Do not invent features beyond CSV export.",
+        "zh": "你是一名文风温暖、表达直白的产品文案。请写一篇 120 字以内的应用内公告，告诉老用户导出功能现已支持 CSV。\n读者：每周使用应用、非技术背景的小微企业主；目的：鼓励他们尝试一次导出。\n语气：温暖、具体、不夸张；禁用“革命性”“无缝”“颠覆”。\n结构：一句好处、两步用法、一句行动号召；除 CSV 导出外不得编造功能。"
+      },
+      "note": {
+        "en": "Adds reader, purpose, voice anti-examples, structure and a hard word limit.",
+        "zh": "补充了读者、目的、语气反例、结构与硬性字数。"
+      }
+    }
+  ]
+}

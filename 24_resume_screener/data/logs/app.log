@@ -1,0 +1,10 @@
+2026-12-08 01:09:08,042 [INFO] seeded account: admin
+2026-12-08 01:09:08,103 [INFO] seeded account: student
+2026-12-08 01:09:08,109 [INFO] launching Resume Screener & Interviewer on 17854
+2026-12-08 01:09:08,111 [INFO] starting Resume Screener & Interviewer v1.0.0
+2026-12-08 01:09:08,478 [INFO] http server serving on 0.0.0.0:17854
+2026-12-08 01:09:08,517 [INFO] ready at http://127.0.0.1:17854/ (LAN: http://10.133.87.111:17854/)
+2026-12-08 01:13:49,454 [INFO] launching Resume Screener & Interviewer on 17854
+2026-12-08 01:13:49,456 [INFO] starting Resume Screener & Interviewer v1.0.0
+2026-12-08 01:13:49,839 [INFO] http server serving on 0.0.0.0:17854
+2026-12-08 01:13:49,911 [INFO] ready at http://127.0.0.1:17854/ (LAN: http://10.133.87.111:17854/)

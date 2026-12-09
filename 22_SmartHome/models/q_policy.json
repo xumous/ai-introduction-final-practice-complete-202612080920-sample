@@ -1,0 +1,533 @@
+{
+  "algorithm": "Tabular Q-Learning",
+  "n_actions": 3,
+  "actions": [
+    {
+      "id": "eco",
+      "target": 27.0,
+      "light": 0.45,
+      "label_en": "Eco",
+      "label_zh": "节能"
+    },
+    {
+      "id": "balanced",
+      "target": 25.0,
+      "light": 0.75,
+      "label_en": "Balanced",
+      "label_zh": "均衡"
+    },
+    {
+      "id": "comfort",
+      "target": 23.0,
+      "light": 1.0,
+      "label_en": "Comfort",
+      "label_zh": "舒适"
+    }
+  ],
+  "q": {
+    "[0, 1]": [
+      8.50429,
+      8.89892,
+      9.99937
+    ],
+    "[1, 1]": [
+      9.86994,
+      9.39495,
+      7.48145
+    ],
+    "[2, 1]": [
+      8.30767,
+      8.68722,
+      9.97495
+    ],
+    "[3, 1]": [
+      8.62477,
+      9.21154,
+      9.60714
+    ],
+    "[4, 1]": [
+      9.47609,
+      9.37672,
+      8.14984
+    ],
+    "[5, 1]": [
+      9.32078,
+      7.36388,
+      9.03739
+    ],
+    "[6, 1]": [
+      8.95157,
+      8.88623,
+      9.52382
+    ],
+    "[7, 0]": [
+      8.4471,
+      9.28331,
+      8.57501
+    ],
+    "[8, 0]": [
+      8.28406,
+      8.33649,
+      8.28995
+    ],
+    "[9, 0]": [
+      7.16267,
+      7.17182,
+      7.25512
+    ],
+    "[10, 0]": [
+      6.12675,
+      6.12255,
+      5.97374
+    ],
+    "[11, 0]": [
+      4.91099,
+      4.90796,
+      4.9066
+    ],
+    "[12, 0]": [
+      3.60008,
+      3.6391,
+      3.63686
+    ],
+    "[13, 0]": [
+      2.35085,
+      2.29277,
+      2.34826
+    ],
+    "[14, 0]": [
+      0.98808,
+      0.98979,
+      0.98692
+    ],
+    "[15, 0]": [
+      -0.49509,
+      -0.49324,
+      -0.48905
+    ],
+    "[16, 0]": [
+      -2.02225,
+      -2.03451,
+      -2.03456
+    ],
+    "[17, 0]": [
+      -3.57256,
+      -3.58814,
+      -3.59164
+    ],
+    "[18, 1]": [
+      -5.07661,
+      -5.75908,
+      -5.83189
+    ],
+    "[19, 1]": [
+      -2.66133,
+      -2.84064,
+      -3.35068
+    ],
+    "[20, 1]": [
+      -0.82317,
+      -0.866,
+      -1.39128
+    ],
+    "[21, 1]": [
+      0.20335,
+      0.46132,
+      -0.0332
+    ],
+    "[22, 1]": [
+      0.70468,
+      1.12749,
+      1.03513
+    ],
+    "[23, 1]": [
+      0.22246,
+      0.60944,
+      0.58448
+    ]
+  },
+  "policy": [
+    2,
+    0,
+    2,
+    2,
+    0,
+    0,
+    2,
+    1,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "episodes": 600,
+  "alpha": 0.18,
+  "gamma": 0.95,
+  "epsilon_start": 0.25,
+  "epsilon_final": 0.02,
+  "seed": 42,
+  "states_visited": 24,
+  "metrics": {
+    "avg_reward_last_50": 14.3829,
+    "daily_energy_kwh": 10.181,
+    "baseline_energy_kwh": 13.92,
+    "daily_cost": 4.656,
+    "baseline_cost": 7.035,
+    "savings_pct": 26.9,
+    "avg_comfort": 0.793,
+    "total_reward": 14.323,
+    "peak_eco_rate": 0.75
+  },
+  "hourly_policy": [
+    {
+      "hour": 0,
+      "action": "comfort",
+      "label_en": "Comfort",
+      "label_zh": "舒适",
+      "target": 23.0,
+      "light": 1.0,
+      "energy": 0.69,
+      "cost": 0.2139,
+      "comfort": 0.98,
+      "price": 0.31,
+      "occupied": true,
+      "indoor": 24.08
+    },
+    {
+      "hour": 1,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.461,
+      "cost": 0.1429,
+      "comfort": 0.615,
+      "price": 0.31,
+      "occupied": true,
+      "indoor": 25.54
+    },
+    {
+      "hour": 2,
+      "action": "comfort",
+      "label_en": "Comfort",
+      "label_zh": "舒适",
+      "target": 23.0,
+      "light": 1.0,
+      "energy": 0.54,
+      "cost": 0.1674,
+      "comfort": 0.95,
+      "price": 0.31,
+      "occupied": true,
+      "indoor": 23.8
+    },
+    {
+      "hour": 3,
+      "action": "comfort",
+      "label_en": "Comfort",
+      "label_zh": "舒适",
+      "target": 23.0,
+      "light": 1.0,
+      "energy": 0.53,
+      "cost": 0.1643,
+      "comfort": 0.7793,
+      "price": 0.31,
+      "occupied": true,
+      "indoor": 23.12
+    },
+    {
+      "hour": 4,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.431,
+      "cost": 0.1336,
+      "comfort": 0.7243,
+      "price": 0.31,
+      "occupied": true,
+      "indoor": 25.1
+    },
+    {
+      "hour": 5,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.451,
+      "cost": 0.1398,
+      "comfort": 0.5346,
+      "price": 0.31,
+      "occupied": true,
+      "indoor": 25.86
+    },
+    {
+      "hour": 6,
+      "action": "comfort",
+      "label_en": "Comfort",
+      "label_zh": "舒适",
+      "target": 23.0,
+      "light": 1.0,
+      "energy": 0.69,
+      "cost": 0.2139,
+      "comfort": 0.991,
+      "price": 0.31,
+      "occupied": true,
+      "indoor": 24.04
+    },
+    {
+      "hour": 7,
+      "action": "balanced",
+      "label_en": "Balanced",
+      "label_zh": "均衡",
+      "target": 25.0,
+      "light": 0.75,
+      "energy": 0.28,
+      "cost": 0.1456,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 24.53
+    },
+    {
+      "hour": 8,
+      "action": "balanced",
+      "label_en": "Balanced",
+      "label_zh": "均衡",
+      "target": 25.0,
+      "light": 0.75,
+      "energy": 0.24,
+      "cost": 0.1248,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 25.4
+    },
+    {
+      "hour": 9,
+      "action": "comfort",
+      "label_en": "Comfort",
+      "label_zh": "舒适",
+      "target": 23.0,
+      "light": 1.0,
+      "energy": 0.23,
+      "cost": 0.1196,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 26.55
+    },
+    {
+      "hour": 10,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.22,
+      "cost": 0.1144,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 27.91
+    },
+    {
+      "hour": 11,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.23,
+      "cost": 0.1196,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 29.18
+    },
+    {
+      "hour": 12,
+      "action": "balanced",
+      "label_en": "Balanced",
+      "label_zh": "均衡",
+      "target": 25.0,
+      "light": 0.75,
+      "energy": 0.26,
+      "cost": 0.1352,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 30.38
+    },
+    {
+      "hour": 13,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.26,
+      "cost": 0.1352,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 31.29
+    },
+    {
+      "hour": 14,
+      "action": "balanced",
+      "label_en": "Balanced",
+      "label_zh": "均衡",
+      "target": 25.0,
+      "light": 0.75,
+      "energy": 0.24,
+      "cost": 0.1248,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 31.72
+    },
+    {
+      "hour": 15,
+      "action": "comfort",
+      "label_en": "Comfort",
+      "label_zh": "舒适",
+      "target": 23.0,
+      "light": 1.0,
+      "energy": 0.25,
+      "cost": 0.13,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 31.79
+    },
+    {
+      "hour": 16,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.28,
+      "cost": 0.1456,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 31.34
+    },
+    {
+      "hour": 17,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.34,
+      "cost": 0.1768,
+      "comfort": 1.0,
+      "price": 0.52,
+      "occupied": false,
+      "indoor": 30.75
+    },
+    {
+      "hour": 18,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.671,
+      "cost": 0.4563,
+      "comfort": 0.0,
+      "price": 0.68,
+      "occupied": true,
+      "indoor": 28.32
+    },
+    {
+      "hour": 19,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.601,
+      "cost": 0.4087,
+      "comfort": 0.146,
+      "price": 0.68,
+      "occupied": true,
+      "indoor": 27.42
+    },
+    {
+      "hour": 20,
+      "action": "eco",
+      "label_en": "Eco",
+      "label_zh": "节能",
+      "target": 27.0,
+      "light": 0.45,
+      "energy": 0.581,
+      "cost": 0.3951,
+      "comfort": 0.2507,
+      "price": 0.68,
+      "occupied": true,
+      "indoor": 27.0
+    },
+    {
+      "hour": 21,
+      "action": "balanced",
+      "label_en": "Balanced",
+      "label_zh": "均衡",
+      "target": 25.0,
+      "light": 0.75,
+      "energy": 0.595,
+      "cost": 0.4046,
+      "comfort": 0.5925,
+      "price": 0.68,
+      "occupied": true,
+      "indoor": 25.63
+    },
+    {
+      "hour": 22,
+      "action": "balanced",
+      "label_en": "Balanced",
+      "label_zh": "均衡",
+      "target": 25.0,
+      "light": 0.75,
+      "energy": 0.565,
+      "cost": 0.1752,
+      "comfort": 0.7004,
+      "price": 0.31,
+      "occupied": true,
+      "indoor": 25.2
+    },
+    {
+      "hour": 23,
+      "action": "balanced",
+      "label_en": "Balanced",
+      "label_zh": "均衡",
+      "target": 25.0,
+      "light": 0.75,
+      "energy": 0.545,
+      "cost": 0.169,
+      "comfort": 0.768,
+      "price": 0.31,
+      "occupied": true,
+      "indoor": 24.93
+    }
+  ],
+  "trained_at": "2026-12-07T20:00:18Z",
+  "note": "Simulated 24-hour day; reward = 1.9*comfort - 5.0*cost + 0.6*(baseline-energy)."
+}

@@ -1,0 +1,552 @@
+/* style.css —— 项目 21《智慧社区养老陪伴机器人》的专属样式。
+ *
+ * 这个项目的首要设计约束是“老人友好”，因此本文件有意覆盖 base.css 的部分默认值：
+ * 1. 全局字号放大到 17px，正文 18px，按钮文字 17px，最小可点区域 48px；
+ * 2. 提高对比度：重要文字用纯亮色，说明文字也保持较高亮度；
+ * 3. 按钮更宽更高、圆角更大，错误/危险操作使用醒目的红色；
+ * 4. 首页大卡片式布局，一块区域只做一件事；SOS 按钮占据显著位置。
+ */
+
+/* ---------- 全局字号与对比度（老人友好） ---------- */
+body { /* 页面基准 */
+    font-size: 17px; /* 基准字号放大 */
+    line-height: 1.65; /* 行高加大，中文更好读 */
+}
+
+.topbar h1 {
+    font-size: 20px;
+}
+
+/* 顶栏标题更大 */
+.page-head h2 {
+    font-size: 27px;
+}
+
+/* 页面标题更大 */
+.page-head p {
+    font-size: 15px;
+    color: var(--muted);
+}
+
+/* 页面说明更大 */
+.nav-item {
+    padding: 12px 12px;
+    font-size: 16px;
+}
+
+/* 导航项更大 */
+.nav-label {
+    font-size: 11.5px;
+}
+
+/* 分组标签 */
+.card {
+    padding: 22px;
+}
+
+/* 卡片内边距更大 */
+.card-title {
+    font-size: 16.5px;
+}
+
+/* 卡片标题更大 */
+.label {
+    font-size: 14px;
+}
+
+/* 表单标签更大 */
+.input, .select, .textarea { /* 输入控件 */
+    padding: 13px 14px; /* 更大的内边距 */
+    font-size: 17px; /* 更大的字号 */
+    border-radius: 11px; /* 更圆的角 */
+}
+
+.btn { /* 按钮 */
+    padding: 12px 18px; /* 更大的点击区域 */
+    font-size: 16px; /* 更大的字号 */
+    border-radius: 11px; /* 圆角 */
+    min-height: 48px; /* 最小可点高度（无障碍） */
+}
+
+.btn.sm {
+    padding: 9px 13px;
+    font-size: 14.5px;
+    min-height: 40px;
+}
+
+/* 小按钮也保证可点 */
+.btn.big {
+    padding: 16px 22px;
+    font-size: 19px;
+    min-height: 60px;
+    border-radius: 14px;
+}
+
+/* 大按钮 */
+.table {
+    font-size: 15px;
+}
+
+/* 表格字号 */
+.table th {
+    font-size: 12.5px;
+}
+
+/* 表头 */
+.chip {
+    font-size: 13px;
+    padding: 4px 11px;
+}
+
+/* 标签更大 */
+.small {
+    font-size: 14px;
+}
+
+/* 小字放大 */
+.tiny {
+    font-size: 12.5px;
+}
+
+/* 极小字放大 */
+.faint {
+    color: var(--muted);
+}
+
+/* 说明文字提高亮度 */
+
+/* ---------- 首页大卡 ---------- */
+.home-hero { /* 首页头卡 */
+    background: linear-gradient(135deg, var(--accent-soft), transparent 70%), var(--surface); /* 渐变 + 卡片底 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 18px; /* 大圆角 */
+    padding: 26px 28px; /* 内边距 */
+    display: flex; /* 横向布局 */
+    gap: 22px; /* 间距 */
+    align-items: center; /* 垂直居中 */
+    flex-wrap: wrap; /* 窄屏换行 */
+    margin-bottom: 18px; /* 下边距 */
+}
+
+.home-clock { /* 时间显示 */
+    font-size: 46px; /* 超大字号 */
+    font-weight: 750; /* 粗体 */
+    letter-spacing: -0.02em; /* 收紧字距 */
+    line-height: 1.05; /* 行高 */
+    font-variant-numeric: tabular-nums; /* 数字等宽，跳动不抖 */
+}
+
+.home-date {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* 日期 */
+.home-greet {
+    font-size: 22px;
+    font-weight: 650;
+}
+
+/* 问候语 */
+.home-sub {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* 问候说明 */
+
+/* ---------- 快捷大按钮网格 ---------- */
+.quick-grid { /* 快捷入口 */
+    display: grid; /* 栅格 */
+    grid-template-columns: repeat(4, minmax(0, 1fr)); /* 四列 */
+    gap: 14px; /* 间距 */
+    margin-bottom: 18px; /* 下边距 */
+}
+
+.quick-tile { /* 单个入口 */
+    background: var(--surface); /* 卡片底 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 16px; /* 圆角 */
+    padding: 20px 16px; /* 内边距 */
+    text-align: center; /* 居中 */
+    cursor: pointer; /* 手型 */
+    transition: transform 0.08s ease, border-color 0.15s ease, background 0.15s ease; /* 过渡 */
+}
+
+.quick-tile:hover {
+    background: var(--surface-2);
+    border-color: var(--accent);
+}
+
+/* 悬浮 */
+.quick-tile:active {
+    transform: translateY(2px);
+}
+
+/* 按下 */
+.quick-tile .ico {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* 图标 */
+.quick-tile .name {
+    font-size: 17px;
+    font-weight: 650;
+}
+
+/* 名称 */
+.quick-tile .desc {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+/* 说明 */
+
+/* ---------- SOS 呼救 ---------- */
+.sos-panel { /* 呼救面板 */
+    border: 2px solid rgba(239, 91, 107, 0.55); /* 红色边框 */
+    border-radius: 18px; /* 圆角 */
+    background: linear-gradient(180deg, rgba(239, 91, 107, 0.10), transparent); /* 红色渐变 */
+    padding: 22px; /* 内边距 */
+    text-align: center; /* 居中 */
+}
+
+.sos-btn { /* 呼救大按钮 */
+    width: 190px;
+    height: 190px; /* 正方形大按钮 */
+    border-radius: 50%; /* 圆形 */
+    border: none; /* 无边框 */
+    background: radial-gradient(circle at 35% 30%, #ff7d8a, #d7263d); /* 红色球体渐变 */
+    color: #fff; /* 白字 */
+    font-size: 30px; /* 大字号 */
+    font-weight: 800; /* 极粗 */
+    letter-spacing: 0.06em; /* 字距 */
+    cursor: pointer; /* 手型 */
+    box-shadow: 0 12px 34px rgba(215, 38, 61, 0.42); /* 红色光晕 */
+    transition: transform 0.08s ease, box-shadow 0.15s ease; /* 过渡 */
+}
+
+.sos-btn:hover {
+    box-shadow: 0 16px 44px rgba(215, 38, 61, 0.55);
+}
+
+/* 悬浮加强光晕 */
+.sos-btn:active {
+    transform: scale(0.97);
+}
+
+/* 按下缩小 */
+.sos-hint {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/* 提示 */
+.sos-result { /* 呼救结果卡 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 14px; /* 圆角 */
+    background: var(--surface-2); /* 底色 */
+    padding: 16px; /* 内边距 */
+    text-align: left; /* 左对齐 */
+}
+
+.contact-row { /* 联系人行 */
+    display: flex; /* 横向 */
+    justify-content: space-between; /* 两端 */
+    align-items: center; /* 居中 */
+    padding: 10px 0; /* 内边距 */
+    border-bottom: 1px solid var(--line-soft); /* 分隔线 */
+}
+
+.contact-row:last-child {
+    border-bottom: none;
+}
+
+/* 最后一行无线 */
+
+/* ---------- 用药提醒 ---------- */
+.med-card { /* 用药卡 */
+    border: 1px solid var(--line); /* 边框 */
+    border-left: 5px solid var(--accent); /* 左侧强调条 */
+    border-radius: 0 14px 14px 0; /* 圆角 */
+    background: var(--surface-2); /* 底色 */
+    padding: 16px 18px; /* 内边距 */
+    margin-bottom: 12px; /* 下边距 */
+}
+
+.med-name {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+/* 药名 */
+.med-dose {
+    color: var(--accent);
+    font-weight: 650;
+    font-size: 16px;
+}
+
+/* 剂量 */
+.time-pill { /* 时间胶囊 */
+    display: inline-flex; /* 行内弹性 */
+    align-items: center; /* 居中 */
+    padding: 5px 13px; /* 内边距 */
+    border-radius: 99px; /* 胶囊 */
+    background: var(--accent-soft); /* 淡底 */
+    color: var(--accent); /* 强调字 */
+    font-weight: 650; /* 加粗 */
+    font-size: 15.5px; /* 字号 */
+    font-variant-numeric: tabular-nums; /* 等宽数字 */
+    margin-right: 6px; /* 右间距 */
+}
+
+.med-due { /* 到点提示 */
+    background: rgba(240, 180, 41, 0.16); /* 黄色底 */
+    border: 1px solid rgba(240, 180, 41, 0.45); /* 黄色边框 */
+    color: var(--warn); /* 黄色字 */
+    border-radius: 10px; /* 圆角 */
+    padding: 10px 14px; /* 内边距 */
+    margin-bottom: 12px; /* 下边距 */
+    font-size: 16px; /* 字号 */
+}
+
+/* ---------- 聊天 ---------- */
+.elder-chat { /* 聊天列表 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 从上到下 */
+    gap: 14px; /* 间距 */
+    max-height: 460px; /* 最大高度 */
+    overflow-y: auto; /* 滚动 */
+    padding: 4px; /* 内边距 */
+}
+
+.elder-bubble { /* 气泡 */
+    border-radius: 16px; /* 大圆角 */
+    padding: 14px 18px; /* 内边距 */
+    font-size: 19px; /* 大字号 */
+    line-height: 1.7; /* 行高 */
+    max-width: 82%; /* 最大宽度 */
+}
+
+.elder-bubble.bot { /* 机器人气泡 */
+    background: var(--surface-2); /* 底色 */
+    border: 1px solid var(--line); /* 边框 */
+    border-bottom-left-radius: 5px; /* 左下角小圆角 */
+    align-self: flex-start; /* 靠左 */
+}
+
+.elder-bubble.me { /* 老人气泡 */
+    background: var(--accent-soft); /* 淡强调底 */
+    border: 1px solid rgba(2, 132, 199, 0.32); /* 强调边框 */
+    border-bottom-right-radius: 5px; /* 右下角小圆角 */
+    align-self: flex-end; /* 靠右 */
+}
+
+.bubble-meta { /* 气泡下方的算法信息 */
+    font-size: 12.5px; /* 小字 */
+    color: var(--muted); /* 次要色 */
+    margin-top: 6px; /* 上边距 */
+    display: flex; /* 横向 */
+    gap: 8px; /* 间距 */
+    flex-wrap: wrap; /* 换行 */
+}
+
+.speak-btn { /* 朗读按钮 */
+    border: 1px solid var(--line); /* 边框 */
+    background: var(--surface); /* 底色 */
+    color: var(--muted); /* 字色 */
+    border-radius: 99px; /* 胶囊 */
+    padding: 5px 12px; /* 内边距 */
+    font-size: 13px; /* 字号 */
+    cursor: pointer; /* 手型 */
+}
+
+.speak-btn:hover {
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+/* 悬浮 */
+
+/* ---------- 意图概率条 ---------- */
+.prob-row { /* 一行概率 */
+    display: grid; /* 栅格 */
+    grid-template-columns: 96px minmax(0, 1fr) 62px; /* 三列 */
+    gap: 10px; /* 间距 */
+    align-items: center; /* 居中 */
+    margin-bottom: 8px; /* 下边距 */
+    font-size: 14px; /* 字号 */
+}
+
+.prob-row .bar {
+    height: 12px;
+}
+
+/* 更高的条 */
+.prob-row.hit .name {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* 命中的意图高亮 */
+
+/* ---------- 健康打卡 ---------- */
+.metric-big { /* 大数值卡 */
+    text-align: center; /* 居中 */
+    padding: 14px 8px; /* 内边距 */
+}
+
+.metric-big .v {
+    font-size: 32px;
+    font-weight: 750;
+    line-height: 1.1;
+}
+
+/* 数值 */
+.metric-big .k {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+/* 名称 */
+.mood-picker { /* 心情选择 */
+    display: grid; /* 三列 */
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 等宽 */
+    gap: 10px; /* 间距 */
+}
+
+.mood-picker button { /* 心情按钮 */
+    border: 2px solid var(--line); /* 边框 */
+    background: var(--surface-2); /* 底色 */
+    border-radius: 14px; /* 圆角 */
+    padding: 14px 8px; /* 内边距 */
+    font-size: 17px; /* 字号 */
+    color: var(--muted); /* 字色 */
+    cursor: pointer; /* 手型 */
+}
+
+.mood-picker button.on { /* 选中 */
+    border-color: var(--accent); /* 强调边框 */
+    color: var(--text); /* 亮字 */
+    background: var(--accent-soft); /* 淡底 */
+}
+
+.advice-item { /* 一条建议 */
+    display: flex; /* 横向 */
+    gap: 10px; /* 间距 */
+    align-items: flex-start; /* 顶部对齐 */
+    padding: 10px 0; /* 内边距 */
+    border-bottom: 1px solid var(--line-soft); /* 分隔线 */
+    font-size: 16px; /* 字号 */
+}
+
+.advice-item:last-child {
+    border-bottom: none;
+}
+
+/* 最后一条无线 */
+
+/* ---------- 家属视图 ---------- */
+.family-item { /* 一条动态 */
+    display: flex; /* 横向 */
+    gap: 12px; /* 间距 */
+    padding: 10px 0; /* 内边距 */
+    border-bottom: 1px solid var(--line-soft); /* 分隔线 */
+    font-size: 15.5px; /* 字号 */
+}
+
+.family-item .ts {
+    color: var(--faint);
+    font-size: 13px;
+    flex: none;
+    width: 116px;
+}
+
+/* 时间列 */
+
+/* ---------- 到点提醒弹窗 ---------- */
+.reminder-mask { /* 提醒遮罩 */
+    position: fixed;
+    inset: 0; /* 铺满 */
+    background: rgba(4, 8, 15, 0.7); /* 暗底 */
+    display: grid;
+    place-items: center; /* 居中 */
+    z-index: 95; /* 高于普通内容 */
+    padding: 20px; /* 内边距 */
+}
+
+.reminder-box { /* 提醒框 */
+    background: var(--surface); /* 底色 */
+    border: 2px solid var(--accent); /* 强调边框 */
+    border-radius: 20px; /* 圆角 */
+    padding: 28px; /* 内边距 */
+    max-width: 460px; /* 最大宽度 */
+    text-align: center; /* 居中 */
+    animation: pop 0.18s ease; /* 弹出动画 */
+}
+
+.reminder-box h3 {
+    font-size: 26px;
+    margin: 0 0 8px;
+}
+
+/* 标题 */
+.reminder-box .drug {
+    font-size: 22px;
+    font-weight: 750;
+    color: var(--accent);
+}
+
+/* 药名 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 中屏 */
+    .quick-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 两列 */
+    .home-clock {
+        font-size: 38px;
+    }
+
+    /* 时间略小 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    body {
+        font-size: 16px;
+    }
+
+    /* 仍保持较大字号 */
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .sos-btn {
+        width: 150px;
+        height: 150px;
+        font-size: 24px;
+    }
+
+    /* 按钮缩小 */
+    .elder-bubble {
+        max-width: 92%;
+        font-size: 17.5px;
+    }
+
+    /* 气泡更宽 */
+    .prob-row {
+        grid-template-columns: 78px minmax(0, 1fr) 54px;
+    }
+
+    /* 概率条收窄 */
+}

@@ -1,0 +1,309 @@
+/* style.css —— 项目 17「智能投顾理财助手」的专属样式（通用外观在 base.css 中）。 */
+
+/* ---------- 测评题目 ---------- */
+.q-title { /* 题干 */
+    font-size: 17px; /* 比正文大一号 */
+    font-weight: 650; /* 加粗 */
+    line-height: 1.5; /* 行高 */
+    margin: 4px 0 16px; /* 上下间距 */
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+/* 选项纵向排列 */
+.option { /* 单个选项 */
+    display: flex;
+    align-items: center;
+    gap: 10px; /* 横向布局 */
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 10px; /* 外观 */
+    background: var(--surface-2);
+    cursor: pointer; /* 可点击 */
+    transition: border-color 0.14s ease, background 0.14s ease; /* 过渡 */
+}
+
+.option:hover {
+    border-color: var(--accent);
+}
+
+/* 悬浮高亮边框 */
+.option.on {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+}
+
+/* 选中态 */
+.option .key { /* 选项字母 */
+    width: 24px;
+    height: 24px;
+    border-radius: 7px;
+    flex: none; /* 尺寸 */
+    display: grid;
+    place-items: center;
+    background: var(--surface-3); /* 背景 */
+    font-size: 11px;
+    color: var(--muted); /* 文字 */
+}
+
+.option.on .key {
+    background: var(--accent);
+    color: #fff;
+}
+
+/* 选中时字母反色 */
+
+/* ---------- 资产配置环 ---------- */
+.alloc-wrap {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* 环 + 图例 */
+.alloc-wrap .ring {
+    flex: none;
+}
+
+/* 环不压缩 */
+.alloc-legend {
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+/* 图例 */
+.alloc-row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12.5px;
+}
+
+/* 一行 */
+.alloc-row i {
+    width: 9px;
+    height: 9px;
+    border-radius: 2px;
+    flex: none;
+}
+
+/* 色块 */
+.alloc-row .name {
+    width: 118px;
+    color: var(--muted);
+    flex: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* 名称 */
+.bar-mini {
+    flex: 1;
+    height: 7px;
+    border-radius: 99px;
+    background: var(--surface-3);
+    overflow: hidden;
+}
+
+/* 迷你条 */
+.bar-mini b {
+    display: block;
+    height: 100%;
+    border-radius: 99px;
+    transition: width 0.4s ease;
+}
+
+/* 填充 */
+.alloc-row .val {
+    width: 48px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: var(--text);
+}
+
+/* 权重数值 */
+
+/* ---------- 画像卡 ---------- */
+.ring-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+/* 环 + 分数 */
+.score-big {
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -0.02em;
+}
+
+/* 大分数 */
+.score-big .small {
+    font-weight: 500;
+}
+
+/* 分号后的 /100 */
+
+/* ---------- 方案表格 ---------- */
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* 窄屏横向滚动 */
+.table .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+/* 数字右对齐 */
+
+/* ---------- 投影小指标 ---------- */
+.grid.cols-4.mt-12 {
+    gap: 10px;
+}
+
+/* 紧凑网格 */
+.mini-stat { /* 小统计块 */
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 9px; /* 外观 */
+    padding: 9px 11px;
+    min-width: 0; /* 内边距 */
+}
+
+.mini-stat .k {
+    font-size: 10.5px;
+    color: var(--faint);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* 指标名 */
+.mini-stat .v {
+    font-size: 14px;
+    font-weight: 650;
+    margin-top: 3px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* 指标值 */
+
+/* ---------- 资讯列表 ---------- */
+.news { /* 单条资讯 */
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px; /* 外观 */
+    background: var(--surface-2);
+    margin-bottom: 8px; /* 间距 */
+}
+
+.news:last-child {
+    margin-bottom: 0;
+}
+
+/* 最后一条去间距 */
+.news-title {
+    font-size: 12.8px;
+    font-weight: 550;
+    line-height: 1.5;
+}
+
+/* 标题 */
+.news-meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 5px;
+}
+
+/* 元信息 */
+.news .chip {
+    flex: none;
+}
+
+/* 情绪标签不压缩 */
+
+/* ---------- 历史卡片 ---------- */
+.history-card {
+    transition: border-color 0.14s ease, transform 0.1s ease;
+}
+
+/* 过渡 */
+.history-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* 悬浮反馈 */
+
+/* ---------- 管理端 ---------- */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 用户单元格 */
+.user-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* 头像 */
+.actions {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+/* 操作按钮组 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 中等屏幕 */
+    .alloc-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 环形图上下堆叠 */
+    .grid.cols-4.mt-12 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 四列变两列 */
+}
+
+@media (max-width: 760px) {
+    /* 手机屏幕 */
+    .alloc-row .name {
+        width: 86px;
+    }
+
+    /* 名称变窄 */
+    .score-big {
+        font-size: 24px;
+    }
+
+    /* 分数变小 */
+}

@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "note": "Four offline debate motions with both sides, burdens and shared value frames. All text is local; no network access is used.",
+  "motions": [
+    {
+      "id": "ai_good",
+      "title_en": "AI does more good than harm",
+      "title_zh": "人工智能利大于弊",
+      "domain_en": "Technology and society",
+      "domain_zh": "技术与社会",
+      "debate_type": "value",
+      "resolution_en": "This house believes that artificial intelligence does more good than harm.",
+      "resolution_zh": "本院认为，人工智能带来的好处大于坏处。",
+      "context_en": "Artificial intelligence now shapes work, healthcare, education and public information. The question is not whether AI changes society, but whether the net effect is positive.",
+      "context_zh": "人工智能正在重塑工作、医疗、教育与公共信息。问题不是 AI 是否改变社会，而是它的净效应是否为正。",
+      "definitions_en": [
+        "Artificial intelligence: systems that perform tasks requiring perception, prediction, language or planning.",
+        "More good than harm: the expected benefits to human welfare outweigh the expected harms, allowing for regulation.",
+        "Net effect: measured across productivity, health, access, safety and distribution, not a single metric."
+      ],
+      "definitions_zh": [
+        "人工智能：能够完成感知、预测、语言或规划任务的系统。",
+        "利大于弊：对人类福祉的预期收益超过预期损害，并允许以监管降低风险。",
+        "净效应：综合生产率、健康、可及性、安全与分配，而不是单一指标。"
+      ],
+      "sides": {
+        "pro": {
+          "label_en": "Proposition",
+          "label_zh": "正方",
+          "burden_en": "Show a credible net benefit and explain how harms can be governed.",
+          "burden_zh": "证明存在可信的净收益，并说明如何治理风险。"
+        },
+        "con": {
+          "label_en": "Opposition",
+          "label_zh": "反方",
+          "burden_en": "Show that structural harms dominate, or that benefits are overstated and poorly distributed.",
+          "burden_zh": "证明结构性危害占主导，或收益被夸大且分配不公。"
+        }
+      },
+      "key_values": [
+        {
+          "en": "Human welfare",
+          "zh": "人类福祉"
+        },
+        {
+          "en": "Accountability",
+          "zh": "可问责性"
+        },
+        {
+          "en": "Equity",
+          "zh": "公平"
+        },
+        {
+          "en": "Innovation",
+          "zh": "创新"
+        }
+      ],
+      "weighing_en": "Weigh expected magnitude, reversibility and distribution. A large but reversible benefit can outweigh a small but concentrated harm.",
+      "weighing_zh": "比较预期规模、可逆性与分配。规模大且可逆的收益，可以超过集中但有限的损害。"
+    },
+    {
+      "id": "school_phones",
+      "title_en": "Schools should ban smartphones during class time",
+      "title_zh": "学校应在课堂时间禁止智能手机",
+      "domain_en": "Education policy",
+      "domain_zh": "教育政策",
+      "debate_type": "policy",
+      "resolution_en": "This house would ban smartphone use during class time in secondary schools.",
+      "resolution_zh": "本院主张，中学应在课堂时间禁止使用智能手机。",
+      "context_en": "Nearly every secondary student owns a phone. Schools must balance focus, safety, digital skills and family communication.",
+      "context_zh": "几乎每个中学生都拥有手机。学校必须平衡专注、安全、数字技能与家庭沟通。",
+      "definitions_en": [
+        "Ban: a school-wide rule that phones are stored during instructional time, with exceptions for emergencies and accessibility.",
+        "Class time: scheduled lessons and supervised study, not breaks or extracurricular activities.",
+        "Smartphone: a internet-connected mobile device with apps and messaging."
+      ],
+      "definitions_zh": [
+        "禁止：在授课时间统一收纳手机的全校规则，紧急情况与无障碍需求除外。",
+        "课堂时间：正式课程与有监督的自习，不包括课间与课外活动。",
+        "智能手机：可联网、可安装应用与收发消息的移动设备。"
+      ],
+      "sides": {
+        "pro": {
+          "label_en": "Proposition",
+          "label_zh": "正方",
+          "burden_en": "Show that a ban improves learning and safety more than it costs.",
+          "burden_zh": "证明禁令带来的学习与安全收益大于其成本。"
+        },
+        "con": {
+          "label_en": "Opposition",
+          "label_zh": "反方",
+          "burden_en": "Show that a blanket ban is ineffective, harmful, or inferior to targeted rules.",
+          "burden_zh": "证明全面禁令无效、有害，或不如有针对性的规则。"
+        }
+      },
+      "key_values": [
+        {
+          "en": "Attention",
+          "zh": "注意力"
+        },
+        {
+          "en": "Safety",
+          "zh": "安全"
+        },
+        {
+          "en": "Digital literacy",
+          "zh": "数字素养"
+        },
+        {
+          "en": "Fairness",
+          "zh": "公平"
+        }
+      ],
+      "weighing_en": "Weigh learning gains against enforcement costs and lost teaching opportunities. Distribution matters: the weakest students may gain the most.",
+      "weighing_zh": "比较学习收益与执行成本及失去的教学机会。分配同样重要：最弱势的学生可能获益最大。"
+    },
+    {
+      "id": "remote_work",
+      "title_en": "Remote work is better for productivity than office work",
+      "title_zh": "远程办公比办公室办公更有利于生产率",
+      "domain_en": "Work and management",
+      "domain_zh": "工作与管理",
+      "debate_type": "fact",
+      "resolution_en": "This house believes that remote work produces higher productivity than office work for knowledge workers.",
+      "resolution_zh": "本院认为，对知识型员工而言，远程办公的生产率高于办公室办公。",
+      "context_en": "Hybrid and remote arrangements became normal after 2020. Firms now decide which tasks are better done at home and which need proximity.",
+      "context_zh": "2020 年后混合与远程办公成为常态。企业正在判断哪些任务适合在家完成，哪些需要面对面。",
+      "definitions_en": [
+        "Remote work: work performed outside the employer's office for most of the week.",
+        "Productivity: output per hour at equal or better quality, not merely hours worked.",
+        "Knowledge worker: roles whose main input is information, analysis or communication."
+      ],
+      "definitions_zh": [
+        "远程办公：一周大部分时间在雇主办公室之外工作。",
+        "生产率：在质量不下降前提下的每小时产出，而不只是工作时长。",
+        "知识型员工：主要投入为信息、分析或沟通的岗位。"
+      ],
+      "sides": {
+        "pro": {
+          "label_en": "Proposition",
+          "label_zh": "正方",
+          "burden_en": "Show higher or equal output per hour with evidence and explain the mechanism.",
+          "burden_zh": "用证据证明每小时产出更高或不下降，并解释机制。"
+        },
+        "con": {
+          "label_en": "Opposition",
+          "label_zh": "反方",
+          "burden_en": "Show that measured gains are illusory, uneven, or outweighed by collaboration losses.",
+          "burden_zh": "证明测得的收益是假象、不均衡，或被协作损失抵消。"
+        }
+      },
+      "key_values": [
+        {
+          "en": "Output",
+          "zh": "产出"
+        },
+        {
+          "en": "Autonomy",
+          "zh": "自主"
+        },
+        {
+          "en": "Collaboration",
+          "zh": "协作"
+        },
+        {
+          "en": "Well-being",
+          "zh": "福祉"
+        }
+      ],
+      "weighing_en": "Weigh short-run individual output against long-run organizational learning. Innovation is a productivity variable, not a soft benefit.",
+      "weighing_zh": "比较短期个人产出与长期组织学习。创新是生产率变量，而不是软性收益。"
+    },
+    {
+      "id": "space_exploration",
+      "title_en": "Governments should prioritize space exploration over immediate social programs",
+      "title_zh": "政府应优先发展太空探索而非眼前的社会项目",
+      "domain_en": "Public budget and science",
+      "domain_zh": "公共预算与科学",
+      "debate_type": "policy",
+      "resolution_en": "This house would increase public spending on space exploration even at the cost of some current social programs.",
+      "resolution_zh": "本院主张，即使牺牲部分当前社会项目，政府也应增加太空探索支出。",
+      "context_en": "Space budgets compete with health, education and poverty reduction. Supporters cite spillovers and long-term survival; critics cite opportunity cost.",
+      "context_zh": "太空预算与医疗、教育、减贫竞争。支持者强调技术溢出与长期生存，反对者强调机会成本。",
+      "definitions_en": [
+        "Space exploration: public funding for science missions, launch systems, telescopes and planetary research.",
+        "Prioritize: allocate additional marginal funding before expanding other discretionary programs.",
+        "Immediate social programs: current spending on health, education, housing and income support."
+      ],
+      "definitions_zh": [
+        "太空探索：对科学任务、运载系统、望远镜与行星研究的公共投入。",
+        "优先：在扩大其它可支配项目之前，先增加边际预算。",
+        "眼前社会项目：当前用于医疗、教育、住房与收入支持的支出。"
+      ],
+      "sides": {
+        "pro": {
+          "label_en": "Proposition",
+          "label_zh": "正方",
+          "burden_en": "Show that marginal space spending produces higher long-run social returns than the displaced spending.",
+          "burden_zh": "证明边际太空支出带来的长期社会回报高于被替代的支出。"
+        },
+        "con": {
+          "label_en": "Opposition",
+          "label_zh": "反方",
+          "burden_en": "Show that urgent needs and opportunity costs dominate, or that spillovers are overstated.",
+          "burden_zh": "证明紧迫需求与机会成本占主导，或技术溢出被夸大。"
+        }
+      },
+      "key_values": [
+        {
+          "en": "Long-term survival",
+          "zh": "长期生存"
+        },
+        {
+          "en": "Scientific discovery",
+          "zh": "科学发现"
+        },
+        {
+          "en": "Urgent need",
+          "zh": "紧迫需求"
+        },
+        {
+          "en": "Fiscal responsibility",
+          "zh": "财政责任"
+        }
+      ],
+      "weighing_en": "Weigh marginal returns and urgency. A small budget share can still have a large opportunity cost if needs are acute.",
+      "weighing_zh": "比较边际回报与紧迫性。即使预算占比很小，在需求紧迫时也可能有巨大的机会成本。"
+    }
+  ]
+}

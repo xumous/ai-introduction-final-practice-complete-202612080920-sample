@@ -1,0 +1,353 @@
+/* style.css —— 提示词工程优化师的专属样式。
+ *
+ * 设计目标：
+ * 1. 界面像一个“访谈工作台”：左边澄清对话，右边槽位与质量，底部提示词预览；
+ * 2. 品红（--accent）表示“待澄清/需要关注”，琥珀（--accent-2）表示“已就绪/质量良好”；
+ * 3. 槽位状态、完成度、质量雷达都必须一眼可读，且支持 1080px / 760px 断点。
+ */
+
+/* ---------- 工作区布局 ---------- */
+.pe-grid { /* 主分栏 */
+    display: grid; /* 网格 */
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); /* 左对话、右槽位 */
+    gap: 16px; /* 间距 */
+    align-items: start; /* 顶部对齐 */
+}
+
+/* ---------- 需求输入 ---------- */
+.need-box { /* 初始需求卡片 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: var(--radius); /* 圆角 */
+    background: linear-gradient(135deg, var(--accent-soft), transparent 60%), var(--surface-2); /* 品红微光 */
+    padding: 14px; /* 内边距 */
+    margin-bottom: 16px; /* 下间距 */
+}
+
+.need-box textarea { /* 需求输入 */
+    width: 100%; /* 占满 */
+    min-height: 74px; /* 高度 */
+    background: transparent; /* 透明 */
+    border: none; /* 无边框 */
+    outline: none; /* 无轮廓 */
+    color: var(--text); /* 文字色 */
+    resize: vertical; /* 可拉伸 */
+    line-height: 1.6; /* 行高 */
+}
+
+/* ---------- 澄清对话 ---------- */
+.pe-chat { /* 对话区 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 消息列表 */
+    gap: 10px; /* 间距 */
+    max-height: 430px; /* 最大高度 */
+    overflow-y: auto; /* 滚动 */
+    padding: 4px; /* 内边距 */
+}
+
+.pe-msg { /* 一条消息 */
+    display: flex; /* 横向 */
+    gap: 9px; /* 间距 */
+    align-items: flex-start; /* 顶部对齐 */
+}
+
+.pe-msg.user {
+    flex-direction: row-reverse;
+}
+
+/* 用户靠右 */
+
+.pe-bubble { /* 气泡 */
+    background: var(--surface-2); /* 底色 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 12px; /* 圆角 */
+    padding: 10px 13px; /* 内边距 */
+    max-width: 84%; /* 最大宽度 */
+    font-size: 13.5px; /* 字号 */
+    line-height: 1.6; /* 行高 */
+}
+
+.pe-msg.user .pe-bubble { /* 用户气泡 */
+    background: var(--accent-soft); /* 品红淡底 */
+    border-color: rgba(192, 38, 211, 0.3); /* 边框 */
+}
+
+.pe-slot-tag { /* 气泡上的槽位标签 */
+    display: inline-block; /* 行内块 */
+    font-size: 10.5px; /* 小字 */
+    color: var(--accent); /* 强调色 */
+    border: 1px solid rgba(192, 38, 211, 0.35); /* 边框 */
+    border-radius: 99px; /* 圆角 */
+    padding: 0 7px; /* 内边距 */
+    margin-bottom: 5px; /* 下间距 */
+}
+
+/* ---------- 槽位面板 ---------- */
+.slot-list { /* 槽位列表 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 排列 */
+    gap: 8px; /* 间距 */
+}
+
+.slot-item { /* 单个槽位 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 9px; /* 圆角 */
+    padding: 9px 10px; /* 内边距 */
+    background: var(--surface-2); /* 底色 */
+    transition: border-color 0.15s ease, background 0.15s ease; /* 过渡 */
+}
+
+.slot-item.filled {
+    border-left: 3px solid var(--ok);
+}
+
+/* 已填 */
+.slot-item.missing {
+    border-left: 3px solid var(--accent);
+}
+
+/* 缺失 */
+.slot-item.skipped {
+    border-left: 3px solid var(--faint);
+    opacity: 0.75;
+}
+
+/* 跳过 */
+
+.slot-head { /* 槽位头部 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 8px; /* 间距 */
+    cursor: pointer; /* 可展开编辑 */
+}
+
+.slot-head .name { /* 名称 */
+    font-weight: 600; /* 加粗 */
+    font-size: 12.5px; /* 字号 */
+}
+
+.slot-head .value { /* 值预览 */
+    flex: 1; /* 占满 */
+    min-width: 0; /* 允许收缩 */
+    font-size: 11.5px; /* 小字 */
+    color: var(--muted); /* 次要色 */
+    overflow: hidden; /* 隐藏 */
+    text-overflow: ellipsis; /* 省略号 */
+    white-space: nowrap; /* 不换行 */
+}
+
+.slot-edit { /* 编辑区 */
+    margin-top: 8px; /* 上间距 */
+}
+
+.slot-edit textarea { /* 编辑文本域 */
+    width: 100%; /* 占满 */
+    min-height: 58px; /* 高度 */
+    font-size: 12.5px; /* 字号 */
+    resize: vertical; /* 可拉伸 */
+}
+
+/* ---------- 质量仪表 ---------- */
+.quality-hero { /* 质量总分区 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 16px; /* 间距 */
+}
+
+.quality-num { /* 大分数 */
+    font-size: 34px; /* 字号 */
+    font-weight: 800; /* 加粗 */
+    letter-spacing: -0.03em; /* 收紧 */
+    line-height: 1; /* 行高 */
+}
+
+.dim-grid { /* 维度网格 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 排列 */
+    gap: 8px; /* 间距 */
+    margin-top: 12px; /* 上间距 */
+}
+
+.dim-row { /* 维度行 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 10px; /* 间距 */
+}
+
+.dim-row .dim-name { /* 维度名 */
+    width: 96px; /* 固定宽 */
+    flex: none; /* 不压缩 */
+    font-size: 12px; /* 字号 */
+    color: var(--muted); /* 颜色 */
+}
+
+.dim-row .bar {
+    flex: 1;
+}
+
+/* 进度条 */
+.dim-row .dim-val {
+    width: 40px;
+    text-align: right;
+    font-size: 11.5px;
+    color: var(--muted);
+}
+
+/* 数值 */
+
+/* ---------- 提示词预览 ---------- */
+.prompt-preview { /* 预览容器 */
+    font-family: var(--mono); /* 等宽 */
+    font-size: 12.5px; /* 字号 */
+    line-height: 1.7; /* 行高 */
+    background: var(--bg-2); /* 深底 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 14px; /* 内边距 */
+    max-height: 420px; /* 高度 */
+    overflow: auto; /* 滚动 */
+    white-space: pre-wrap; /* 保留换行 */
+    word-break: break-word; /* 换行 */
+}
+
+.prompt-tabs { /* 提示词语言切换 */
+    display: flex; /* 横向 */
+    gap: 8px; /* 间距 */
+    align-items: center; /* 居中 */
+    flex-wrap: wrap; /* 换行 */
+}
+
+/* ---------- 建议列表 ---------- */
+.suggest-list { /* 建议容器 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 排列 */
+    gap: 8px; /* 间距 */
+}
+
+.suggest-item { /* 单条建议 */
+    display: flex; /* 横向 */
+    gap: 9px; /* 间距 */
+    padding: 9px 10px; /* 内边距 */
+    border-radius: 8px; /* 圆角 */
+    background: var(--surface-2); /* 底色 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    font-size: 12.5px; /* 字号 */
+    color: var(--muted); /* 颜色 */
+    line-height: 1.6; /* 行高 */
+}
+
+.suggest-item .num { /* 序号 */
+    width: 20px; /* 宽 */
+    height: 20px; /* 高 */
+    border-radius: 50%; /* 圆形 */
+    background: var(--accent-soft); /* 淡底 */
+    color: var(--accent); /* 文字 */
+    display: grid; /* 居中 */
+    place-items: center; /* 居中 */
+    font-size: 10.5px; /* 字号 */
+    flex: none; /* 不压缩 */
+}
+
+/* ---------- 库 / 模板卡片 ---------- */
+.lib-grid { /* 卡片网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* 两列 */
+    gap: 14px; /* 间距 */
+}
+
+.lib-card { /* 库卡片 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: var(--radius); /* 圆角 */
+    padding: 14px; /* 内边距 */
+    background: var(--surface); /* 底色 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 排列 */
+    gap: 8px; /* 间距 */
+}
+
+.lib-card:hover {
+    border-color: var(--accent);
+}
+
+/* 悬浮强调 */
+
+.lib-title { /* 卡片标题 */
+    font-weight: 650; /* 加粗 */
+    font-size: 13.5px; /* 字号 */
+    line-height: 1.4; /* 行高 */
+}
+
+.lib-prompt { /* 卡片提示词预览 */
+    font-family: var(--mono); /* 等宽 */
+    font-size: 11.5px; /* 字号 */
+    color: var(--muted); /* 颜色 */
+    line-height: 1.6; /* 行高 */
+    max-height: 96px; /* 高度 */
+    overflow: hidden; /* 隐藏 */
+    white-space: pre-wrap; /* 换行 */
+    border-left: 2px solid var(--line); /* 左侧线 */
+    padding-left: 9px; /* 左内边距 */
+}
+
+.tpl-card { /* 模板卡片 */
+    border: 1px dashed var(--line); /* 虚线边框 */
+    border-radius: 10px; /* 圆角 */
+    padding: 12px; /* 内边距 */
+    background: var(--surface-2); /* 底色 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 排列 */
+    gap: 6px; /* 间距 */
+}
+
+/* ---------- 管理端用户表格 ---------- */
+.user-cell { /* 用户单元格 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 9px; /* 间距 */
+}
+
+.user-avatar { /* 用户头像 */
+    width: 28px; /* 宽 */
+    height: 28px; /* 高 */
+    border-radius: 8px; /* 圆角 */
+    background: var(--accent-soft); /* 淡品红底 */
+    color: var(--accent); /* 品红文字 */
+    display: grid; /* 网格 */
+    place-items: center; /* 居中 */
+    font-size: 11px; /* 字号 */
+    font-weight: 700; /* 加粗 */
+}
+
+.actions { /* 操作按钮组 */
+    display: flex; /* 横向 */
+    gap: 5px; /* 间距 */
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 中等屏 */
+    .pe-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .lib-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .quality-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 纵向 */
+    .pe-bubble {
+        max-width: 94%;
+    }
+
+    /* 更宽 */
+}

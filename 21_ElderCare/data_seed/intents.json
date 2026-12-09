@@ -1,0 +1,660 @@
+{
+  "version": "1.0",
+  "note": "Intent catalogue for ElderCare. Every intent carries Mandarin phrasings, dialect-like phrasings, keywords and warm bilingual responses. The training script synthesises labelled utterances from these variants.",
+  "intents": [
+    {
+      "id": "greet",
+      "label_en": "Greeting",
+      "label_zh": "打招呼",
+      "risk": false,
+      "keywords": [
+        "你好",
+        "您好",
+        "早上好",
+        "hello",
+        "hi",
+        "morning"
+      ],
+      "variants_mandarin": [
+        "你好",
+        "您好",
+        "早上好",
+        "下午好",
+        "晚上好",
+        "小助手你好",
+        "在吗",
+        "嗨"
+      ],
+      "variants_dialect": [
+        "侬好",
+        "侬好呀",
+        "吃过饭了伐",
+        "老早好",
+        "哈喽啊",
+        "小助手，侬在伐"
+      ],
+      "responses_en": [
+        "Hello! I am right here with you. How are you feeling today?",
+        "Good to hear from you. Would you like to check your medicine or just chat for a while?",
+        "Hello dear, I am listening. Tell me how your day is going."
+      ],
+      "responses_zh": [
+        "你好呀，我一直在这儿陪着你。今天感觉怎么样？",
+        "听到你的声音真好。要不要看看今天吃什么药，还是先聊一会儿？",
+        "您好，我在听着呢。跟我说说今天过得怎么样？"
+      ]
+    },
+    {
+      "id": "med_taken",
+      "label_en": "Medicine taken",
+      "label_zh": "已经吃药",
+      "risk": false,
+      "keywords": [
+        "吃过药",
+        "药吃了",
+        "服药",
+        "took my medicine",
+        "medicine taken",
+        "pill"
+      ],
+      "variants_mandarin": [
+        "我吃过药了",
+        "药已经吃了",
+        "今天的药吃完了",
+        "我刚吃完药",
+        "药吃过了",
+        "已经服药了"
+      ],
+      "variants_dialect": [
+        "药喫过了",
+        "药片子喫脱了",
+        "药吃好了",
+        "已经喫药嘞",
+        "药喫勒",
+        "刚刚喫过药"
+      ],
+      "responses_en": [
+        "Well done! I marked today's medicine as taken. Drink a little warm water and rest for a moment.",
+        "That is great. I will remember it for today. Is there anything else you need?",
+        "Thank you for telling me. Your family can see that the medicine was taken."
+      ],
+      "responses_zh": [
+        "真棒！我已经把今天的药标记为吃过了。喝点温水，稍微休息一下。",
+        "太好了，我记住了。还有别的事情要我帮忙吗？",
+        "谢谢你告诉我，家人也能看到今天的药已经吃了。"
+      ]
+    },
+    {
+      "id": "med_reminder",
+      "label_en": "Medicine reminder",
+      "label_zh": "吃药提醒",
+      "risk": false,
+      "keywords": [
+        "吃药",
+        "提醒",
+        "药",
+        "medicine",
+        "reminder",
+        "pill"
+      ],
+      "variants_mandarin": [
+        "提醒我吃药",
+        "该吃药了吗",
+        "我什么时候吃药",
+        "今天的药吃了吗",
+        "帮我记着吃药",
+        "药放在哪里"
+      ],
+      "variants_dialect": [
+        "提醒我喫药",
+        "啥辰光喫药",
+        "药片要吃伐",
+        "到喫药辰光了吗",
+        "药好吃勒伐",
+        "帮我记牢喫药"
+      ],
+      "responses_en": [
+        "Your next medicine is at the time shown in Reminders. I can read it out loud when the time comes.",
+        "Let me check your schedule. You can also open the Reminders page to see every time clearly.",
+        "I will remind you with a large message and a gentle voice. Please take the medicine exactly as the doctor told you."
+      ],
+      "responses_zh": [
+        "下一次吃药的时间在“提醒”页面里。到点时我会大声读出来。",
+        "我帮你看看时间表。你也可以打开“提醒”页面，上面写得很清楚。",
+        "我会用大字号和温和的声音提醒你。请按医生说的剂量吃药。"
+      ]
+    },
+    {
+      "id": "appointment",
+      "label_en": "Appointment",
+      "label_zh": "看病预约",
+      "risk": false,
+      "keywords": [
+        "预约",
+        "看病",
+        "复诊",
+        "医生",
+        "appointment",
+        "doctor",
+        "clinic"
+      ],
+      "variants_mandarin": [
+        "我什么时候看医生",
+        "帮我预约复诊",
+        "下周要去医院",
+        "复诊是哪一天",
+        "帮我约医生",
+        "社区医院怎么走"
+      ],
+      "variants_dialect": [
+        "几时去看病",
+        "约医生",
+        "复诊哪能安排",
+        "上医院哪能走",
+        "帮我约只号",
+        "啥辰光去看病"
+      ],
+      "responses_en": [
+        "Your clinic visit is listed on the Reminders page. Would you like me to remind you one day before?",
+        "I can add an appointment reminder for you. Tell me the day and time, and I will keep it safe.",
+        "Please bring your medicine list and health card. Your family contact can also be notified before the visit."
+      ],
+      "responses_zh": [
+        "你的复诊安排写在“提醒”页面里。要不要我提前一天提醒你？",
+        "我可以帮你添加预约提醒。告诉我日期和时间，我会记好。",
+        "出门记得带上用药清单和医保卡。也可以让家属在出发前收到通知。"
+      ]
+    },
+    {
+      "id": "mood_good",
+      "label_en": "Good mood",
+      "label_zh": "心情很好",
+      "risk": false,
+      "keywords": [
+        "开心",
+        "高兴",
+        "舒服",
+        "happy",
+        "great",
+        "good mood"
+      ],
+      "variants_mandarin": [
+        "我今天很开心",
+        "心情很好",
+        "今天过得很舒服",
+        "我觉得很幸福",
+        "今天精神不错",
+        "我挺高兴的"
+      ],
+      "variants_dialect": [
+        "老开心额",
+        "心里交关适意",
+        "今天蛮开心",
+        "心情老好",
+        "适意得勿得了",
+        "今朝心情交关好"
+      ],
+      "responses_en": [
+        "That makes me happy too. What was the best part of your day?",
+        "Wonderful. A good mood is good medicine. Would you like to tell your family about it?",
+        "I am glad to hear that. Let us keep this happy feeling and do something you enjoy."
+      ],
+      "responses_zh": [
+        "那我听着也开心。今天最让你高兴的是哪件事？",
+        "真好，好心情也是一味良药。要不要跟家人分享一下？",
+        "听到你开心我也高兴。我们做点你喜欢的事，把这份好心情留住。"
+      ]
+    },
+    {
+      "id": "mood_bad",
+      "label_en": "Low mood",
+      "label_zh": "心情低落",
+      "risk": false,
+      "keywords": [
+        "难过",
+        "不开心",
+        "孤独",
+        "烦",
+        "sad",
+        "lonely",
+        "upset"
+      ],
+      "variants_mandarin": [
+        "我有点难过",
+        "心情不好",
+        "我觉得很孤单",
+        "今天心里很烦",
+        "没有人陪我说话",
+        "我有点想哭"
+      ],
+      "variants_dialect": [
+        "心里勿开心",
+        "有点鬱卒",
+        "闷得慌",
+        "伐开心",
+        "心里向勿适意",
+        "一个人老冷清"
+      ],
+      "responses_en": [
+        "I am sorry you feel this way. You are not alone; I am here. Would you like to call a family member?",
+        "Thank you for telling me. Let us take a slow breath together. Would a short chat help?",
+        "That sounds heavy. Please tell me more, or I can contact your family if you prefer."
+      ],
+      "responses_zh": [
+        "听到你难受，我很心疼。你不是一个人，我陪着你。要不要给家人打个电话？",
+        "谢谢你愿意说出来。我们一起慢慢深呼吸一下，聊几句会不会好一点？",
+        "心里闷着很难受。愿意多跟我说说吗？也可以让我联系家人来陪你。"
+      ]
+    },
+    {
+      "id": "sos",
+      "label_en": "Emergency SOS",
+      "label_zh": "紧急呼救",
+      "risk": true,
+      "keywords": [
+        "救命",
+        "摔倒",
+        "跌倒",
+        "急救",
+        "help",
+        "emergency",
+        "fall",
+        "ambulance"
+      ],
+      "variants_mandarin": [
+        "救命",
+        "我摔倒了",
+        "快来人帮我",
+        "我不行了",
+        "请马上叫救护车",
+        "我站不起来了"
+      ],
+      "variants_dialect": [
+        "救命啊",
+        "我跌倒了",
+        "快来帮忙",
+        "勿来塞了",
+        "人勿适意煞了",
+        "快点来呀"
+      ],
+      "responses_en": [
+        "I am alerting your emergency contacts now. Please stay where you are and do not stand up alone. Help is coming.",
+        "I have started the SOS alert. Keep your phone or this screen close to you and breathe slowly.",
+        "Stay calm. Your family and community contacts are being notified. If you can, press the red emergency button again to confirm."
+      ],
+      "responses_zh": [
+        "我现在就通知紧急联系人。请你待在原地，不要一个人站起来，救援马上来。",
+        "紧急求助已经发出。把手机或这个屏幕放在身边，慢慢呼吸。",
+        "别慌，我正在通知家属和社区联系人。如果还能操作，再按一次红色求助按钮确认。"
+      ]
+    },
+    {
+      "id": "weather",
+      "label_en": "Weather",
+      "label_zh": "天气",
+      "risk": false,
+      "keywords": [
+        "天气",
+        "下雨",
+        "冷",
+        "热",
+        "weather",
+        "rain",
+        "cold"
+      ],
+      "variants_mandarin": [
+        "今天天气怎么样",
+        "会下雨吗",
+        "外面冷吗",
+        "今天热不热",
+        "需要带伞吗",
+        "明天天气如何"
+      ],
+      "variants_dialect": [
+        "今朝天气哪能",
+        "落雨伐",
+        "外头冷不冷",
+        "天气好伐",
+        "要带伞伐",
+        "明朝天好伐"
+      ],
+      "responses_en": [
+        "I can only read the local forecast stored on this device, so please check the window too. Dress warmly and keep your phone with you.",
+        "The offline helper has no live weather feed. Before going out, look outside and ask your family if the road is slippery.",
+        "I cannot reach the internet, but I can remind you to take an umbrella and walk slowly."
+      ],
+      "responses_zh": [
+        "我只能读取本机保存的天气提示，出门前也看看窗外。穿暖和些，手机带在身边。",
+        "离线助手没有实时天气，出门前看看外面，也问问家人路滑不滑。",
+        "我连不上网络，不过可以提醒你带伞、走路慢一点。"
+      ]
+    },
+    {
+      "id": "call_family",
+      "label_en": "Call family",
+      "label_zh": "联系家人",
+      "risk": false,
+      "keywords": [
+        "打电话",
+        "儿子",
+        "女儿",
+        "家人",
+        "call",
+        "family",
+        "son",
+        "daughter"
+      ],
+      "variants_mandarin": [
+        "帮我给儿子打电话",
+        "我想联系女儿",
+        "给家人打个电话",
+        "让我儿子来看看我",
+        "帮我拨电话",
+        "联系一下家属"
+      ],
+      "variants_dialect": [
+        "打个电话拨儿子",
+        "帮我寻囡囡",
+        "叫伢儿来看看我",
+        "联系我女儿",
+        "拨只电话给儿子",
+        "喊我屋里人来"
+      ],
+      "responses_en": [
+        "I can show your family contacts with large buttons. Tap the person you want, and the phone number will be read out clearly.",
+        "Your family list is on the Family and Safety page. Would you like me to read the first contact aloud?",
+        "Of course. Please open the contact panel; calling is one big press away."
+      ],
+      "responses_zh": [
+        "我把家人联系人做成大按钮给你看。点一下想联系的人，号码会清楚地读出来。",
+        "家人名单在“家庭与安全”页面。要不要我把第一个联系人念给你听？",
+        "当然可以。打开联系人面板，按一个大按钮就能打电话。"
+      ]
+    },
+    {
+      "id": "entertainment",
+      "label_en": "Entertainment",
+      "label_zh": "娱乐消遣",
+      "risk": false,
+      "keywords": [
+        "听戏",
+        "音乐",
+        "评弹",
+        "沪剧",
+        "music",
+        "opera",
+        "radio"
+      ],
+      "variants_mandarin": [
+        "我想听戏",
+        "放点音乐",
+        "有什么好听的",
+        "开一下收音机",
+        "我想听老歌",
+        "给我唱首歌"
+      ],
+      "variants_dialect": [
+        "听沪剧",
+        "放只评弹听听",
+        "唱只歌",
+        "开收音机",
+        "听点老调",
+        "放段戏曲听听"
+      ],
+      "responses_en": [
+        "Let us put on something you like. I cannot play live radio offline, but I can suggest a calm programme and keep you company while it plays.",
+        "A little music lifts the heart. Tell me which opera you like, and I will remember it for next time.",
+        "I will note your favourite show. Would you like to listen now or after your medicine?"
+      ],
+      "responses_zh": [
+        "我们放点你喜欢的。离线不能收听实时电台，不过我可以推荐一段安静的节目，陪你一起听。",
+        "听点音乐心情会好。告诉我你喜欢哪出戏，我下次记住。",
+        "我把你喜欢的节目记下来。想现在听，还是吃完药再听？"
+      ]
+    },
+    {
+      "id": "meal",
+      "label_en": "Meal",
+      "label_zh": "吃饭",
+      "risk": false,
+      "keywords": [
+        "吃饭",
+        "饿",
+        "早饭",
+        "午饭",
+        "晚饭",
+        "meal",
+        "hungry",
+        "eat"
+      ],
+      "variants_mandarin": [
+        "我饿了",
+        "什么时候吃饭",
+        "今天吃什么",
+        "该做午饭了吗",
+        "我想喝点粥",
+        "早饭吃过了"
+      ],
+      "variants_dialect": [
+        "肚皮饿了",
+        "啥辰光吃饭",
+        "要喫饭嘞",
+        "今朝喫啥",
+        "肚皮咕咕叫",
+        "喫点啥好"
+      ],
+      "responses_en": [
+        "Let us eat something warm and simple. Please avoid skipping meals, especially when you take medicine.",
+        "Would you like porridge, noodles, or something soft? Tell me and I will write it in your notes.",
+        "It is important to eat on time. Your family can also bring a meal if cooking is tiring."
+      ],
+      "responses_zh": [
+        "我们吃点热乎、简单的东西。吃药期间尽量不要漏餐。",
+        "想喝粥、吃面，还是来点软的？告诉我，我记在小本子上。",
+        "按时吃饭很重要。如果做饭太累，也可以让家人送饭来。"
+      ]
+    },
+    {
+      "id": "sleep",
+      "label_en": "Sleep",
+      "label_zh": "睡觉",
+      "risk": false,
+      "keywords": [
+        "睡觉",
+        "晚安",
+        "困",
+        "休息",
+        "sleep",
+        "good night",
+        "tired"
+      ],
+      "variants_mandarin": [
+        "我想睡觉了",
+        "晚安",
+        "我困了",
+        "该休息了",
+        "我想躺一会儿",
+        "今天早点睡"
+      ],
+      "variants_dialect": [
+        "困觉了",
+        "我要睏了",
+        "睏高",
+        "早点睏",
+        "眼睛睁勿开了",
+        "要睏觉嘞"
+      ],
+      "responses_en": [
+        "Rest well. I will keep the night quiet. If you need help, the red emergency button is still on the screen.",
+        "Good night. Please put your medicine and water within reach before lying down.",
+        "Sleep is important. Let us turn down the light and keep the phone nearby."
+      ],
+      "responses_zh": [
+        "好好休息。夜里我会保持安静。如果需要帮助，屏幕上的红色求助按钮一直在。",
+        "晚安。躺下前把药和温水放在伸手够得到的地方。",
+        "睡觉很重要。把灯调暗，手机放在身边。"
+      ]
+    },
+    {
+      "id": "pain",
+      "label_en": "Pain or discomfort",
+      "label_zh": "身体不适",
+      "risk": true,
+      "keywords": [
+        "疼",
+        "痛",
+        "不舒服",
+        "头晕",
+        "pain",
+        "hurt",
+        "dizzy",
+        "sick"
+      ],
+      "variants_mandarin": [
+        "我头疼",
+        "身体不舒服",
+        "我肚子疼",
+        "有点头晕",
+        "腰酸背痛",
+        "我喘不上气"
+      ],
+      "variants_dialect": [
+        "头有点痛",
+        "肚皮痛",
+        "浑身勿适意",
+        "头晕眼花",
+        "胸口闷得慌",
+        "人有点发虚"
+      ],
+      "responses_en": [
+        "I am sorry you are in pain. If the pain is strong, sudden, or comes with chest tightness, use the red SOS button now.",
+        "Please sit down and rest. Would you like me to call a family member or the community nurse?",
+        "Tell me where it hurts and how long it has lasted. I will write it down for the doctor."
+      ],
+      "responses_zh": [
+        "你难受我很担心。如果疼得厉害、来得突然，或者胸口发闷，请马上按红色求助按钮。",
+        "先坐下休息。要不要我叫家人或社区护士？",
+        "告诉我哪里疼、疼了多久，我记下来给医生看。"
+      ]
+    },
+    {
+      "id": "thanks",
+      "label_en": "Thanks",
+      "label_zh": "感谢",
+      "risk": false,
+      "keywords": [
+        "谢谢",
+        "感谢",
+        "thank",
+        "thanks"
+      ],
+      "variants_mandarin": [
+        "谢谢你",
+        "太感谢了",
+        "真是麻烦你了",
+        "谢谢你的帮助",
+        "你真好",
+        "多谢了"
+      ],
+      "variants_dialect": [
+        "谢谢侬",
+        "多谢",
+        "劳烦侬",
+        "谢谢啊",
+        "真是麻烦侬了",
+        "侬真好"
+      ],
+      "responses_en": [
+        "You are very welcome. I am happy to help. Take care of yourself today.",
+        "It is my pleasure. Remember, I am here whenever you need me.",
+        "No trouble at all. Would you like to do anything else together?"
+      ],
+      "responses_zh": [
+        "不用谢，能帮上忙我很高兴。今天也要照顾好自己。",
+        "这是我应该做的。记住，需要我的时候我一直在。",
+        "一点都不麻烦。还想一起做点什么吗？"
+      ]
+    },
+    {
+      "id": "goodbye",
+      "label_en": "Goodbye",
+      "label_zh": "道别",
+      "risk": false,
+      "keywords": [
+        "再见",
+        "拜拜",
+        "走了",
+        "goodbye",
+        "bye",
+        "see you"
+      ],
+      "variants_mandarin": [
+        "再见",
+        "我先走了",
+        "下次再聊",
+        "拜拜",
+        "回头见",
+        "我去休息了"
+      ],
+      "variants_dialect": [
+        "再会",
+        "拜拜",
+        "我走勒",
+        "明朝会",
+        "下趟再讲",
+        "我去睏了"
+      ],
+      "responses_en": [
+        "Goodbye for now. Take your time, and come back whenever you want to talk.",
+        "See you soon. Remember to take your medicine and keep warm.",
+        "Take care. I will be right here when you return."
+      ],
+      "responses_zh": [
+        "先再见啦。慢慢来，想聊天的时候随时回来。",
+        "回头见。记得按时吃药，注意保暖。",
+        "保重身体。你回来的时候，我还在这儿。"
+      ]
+    },
+    {
+      "id": "smalltalk",
+      "label_en": "Small talk",
+      "label_zh": "闲聊",
+      "risk": false,
+      "keywords": [
+        "今天几号",
+        "讲故事",
+        "笑话",
+        "孙子",
+        "chat",
+        "story",
+        "joke"
+      ],
+      "variants_mandarin": [
+        "今天几号",
+        "你会讲故事吗",
+        "给我讲个笑话",
+        "我孙子叫什么名字",
+        "你今年几岁",
+        "陪我聊聊天"
+      ],
+      "variants_dialect": [
+        "今朝几号",
+        "讲只笑话听听",
+        "侬会讲故事伐",
+        "陪我讲讲闲话",
+        "我孙子叫啥",
+        "说点有趣的事"
+      ],
+      "responses_en": [
+        "I am a small offline companion, so I may not know every name. But I am always ready to listen. Tell me about your family.",
+        "Here is a gentle thought: a cup of warm tea and a short walk can make an afternoon brighter. Would you like to chat more?",
+        "I like hearing your stories. What did you do this morning?"
+      ],
+      "responses_zh": [
+        "我是个小小的离线陪伴助手，不一定记得每个人的名字，但我很愿意听你说。跟我说说家里人吧。",
+        "送你一句温和的话：一杯热茶、一小段散步，就能让下午亮起来。还想聊点什么？",
+        "我喜欢听你讲过去的事。今天上午你做了什么呀？"
+      ]
+    }
+  ]
+}

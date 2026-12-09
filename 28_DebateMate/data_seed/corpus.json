@@ -1,0 +1,1068 @@
+{
+  "version": 1,
+  "note": "Offline evidence corpus. URLs are citation identifiers for the report and are never fetched at runtime.",
+  "documents": [
+    {
+      "id": "C01",
+      "motion": "ai_good",
+      "source": "Stanford HAI AI Index Report",
+      "year": 2024,
+      "kind": "report",
+      "credibility": 0.92,
+      "title_en": "AI Index Report 2024: investment, adoption and performance",
+      "title_zh": "2024 年人工智能指数报告：投资、采用与性能",
+      "quote_en": "Private AI investment reached 252.3 billion dollars in 2023, while generative AI adoption spread across industries within a single year.",
+      "quote_zh": "2023 年私营部门 AI 投资达到 2523 亿美元，生成式 AI 在一年内扩散到多个行业。",
+      "url": "https://aiindex.stanford.edu/report/",
+      "tags": [
+        "investment",
+        "adoption",
+        "productivity"
+      ]
+    },
+    {
+      "id": "C02",
+      "motion": "ai_good",
+      "source": "McKinsey Global Institute",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.84,
+      "title_en": "The economic potential of generative AI",
+      "title_zh": "生成式人工智能的经济潜力",
+      "quote_en": "Generative AI could add the equivalent of 2.6 to 4.4 trillion dollars annually to the global economy across 63 use cases.",
+      "quote_zh": "生成式 AI 在 63 个用例中每年可为全球经济增加相当于 2.6 至 4.4 万亿美元的价值。",
+      "url": "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai",
+      "tags": [
+        "productivity",
+        "economy",
+        "automation"
+      ]
+    },
+    {
+      "id": "C03",
+      "motion": "ai_good",
+      "source": "Nature Medicine",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.93,
+      "title_en": "AI-supported mammography screening",
+      "title_zh": "AI 辅助乳腺 X 线筛查",
+      "quote_en": "In a large screening trial, AI-supported reading detected 20 percent more cancers than standard double reading without increasing false positives.",
+      "quote_zh": "在一项大型筛查试验中，AI 辅助阅片比标准双读多检出 20% 的癌症，且未增加假阳性。",
+      "url": "https://www.nature.com/articles/s41591-023-02224-8",
+      "tags": [
+        "health",
+        "diagnosis",
+        "screening"
+      ]
+    },
+    {
+      "id": "C04",
+      "motion": "ai_good",
+      "source": "World Health Organization",
+      "year": 2021,
+      "kind": "guidance",
+      "credibility": 0.95,
+      "title_en": "Ethics and governance of artificial intelligence for health",
+      "title_zh": "卫生健康领域人工智能的伦理与治理",
+      "quote_en": "WHO guidance states that AI can improve diagnosis and health-system efficiency when transparency, accountability and equity safeguards are in place.",
+      "quote_zh": "世卫组织指出，在具备透明、问责与公平保障时，AI 可以改善诊断与卫生系统效率。",
+      "url": "https://www.who.int/publications/i/item/9789240029200",
+      "tags": [
+        "health",
+        "governance",
+        "equity"
+      ]
+    },
+    {
+      "id": "C05",
+      "motion": "ai_good",
+      "source": "UNESCO",
+      "year": 2023,
+      "kind": "guidance",
+      "credibility": 0.9,
+      "title_en": "Guidance for generative AI in education and research",
+      "title_zh": "教育与研究中生成式人工智能指南",
+      "quote_en": "UNESCO recommends a human-centred approach in which AI expands access to learning while protecting teacher judgement and student agency.",
+      "quote_zh": "联合国教科文组织建议以人为本，让 AI 扩大学习可及性，同时保护教师判断与学生主体性。",
+      "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+      "tags": [
+        "education",
+        "access",
+        "agency"
+      ]
+    },
+    {
+      "id": "C06",
+      "motion": "ai_good",
+      "source": "OECD AI Policy Observatory",
+      "year": 2024,
+      "kind": "report",
+      "credibility": 0.9,
+      "title_en": "Risk-based AI regulation across OECD countries",
+      "title_zh": "经合组织国家的风险分级 AI 监管",
+      "quote_en": "Risk-based rules concentrate obligations on high-impact uses and leave low-risk experimentation relatively open, preserving innovation.",
+      "quote_zh": "风险分级规则把义务集中在高影响用途，对低风险试验保持相对开放，从而保留创新空间。",
+      "url": "https://oecd.ai/en/",
+      "tags": [
+        "regulation",
+        "innovation",
+        "risk"
+      ]
+    },
+    {
+      "id": "C07",
+      "motion": "ai_good",
+      "source": "Nature",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.94,
+      "title_en": "AI for scientific discovery: proteins, materials and weather",
+      "title_zh": "AI 驱动的科学发现：蛋白质、材料与天气",
+      "quote_en": "Machine-learning models compressed years of protein-structure work into months and improved medium-range weather forecasts.",
+      "quote_zh": "机器学习模型把多年的蛋白质结构工作压缩到数月，并改进了中期天气预报。",
+      "url": "https://www.nature.com/articles/d41586-023-01524-w",
+      "tags": [
+        "science",
+        "climate",
+        "materials"
+      ]
+    },
+    {
+      "id": "C08",
+      "motion": "ai_good",
+      "source": "World Bank",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.88,
+      "title_en": "Technology adoption and long-run growth",
+      "title_zh": "技术采用与长期增长",
+      "quote_en": "Countries that adopted earlier general-purpose technologies sustained faster productivity growth over subsequent decades.",
+      "quote_zh": "更早采用通用技术的国家在随后几十年保持了更快的生产率增长。",
+      "url": "https://www.worldbank.org/en/topic/technology",
+      "tags": [
+        "growth",
+        "history",
+        "productivity"
+      ]
+    },
+    {
+      "id": "C09",
+      "motion": "ai_good",
+      "source": "International Labour Organization",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.89,
+      "title_en": "Generative AI and jobs: exposure and adjustment",
+      "title_zh": "生成式人工智能与就业：暴露与调整",
+      "quote_en": "Most exposed occupations are more likely to be transformed than eliminated, but adjustment support is essential.",
+      "quote_zh": "暴露度最高的职业更可能被改造而非消失，但调整支持至关重要。",
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs",
+      "tags": [
+        "jobs",
+        "transition",
+        "policy"
+      ]
+    },
+    {
+      "id": "C10",
+      "motion": "ai_good",
+      "source": "Oxfam International",
+      "year": 2024,
+      "kind": "report",
+      "credibility": 0.82,
+      "title_en": "Inequality and the ownership of AI",
+      "title_zh": "不平等与人工智能的所有权",
+      "quote_en": "A small number of firms and investors capture a disproportionate share of AI value, reinforcing existing wealth concentration.",
+      "quote_zh": "少数企业与投资者获取了不成比例的 AI 价值，强化了既有财富集中。",
+      "url": "https://www.oxfam.org/en/research",
+      "tags": [
+        "inequality",
+        "ownership",
+        "distribution"
+      ]
+    },
+    {
+      "id": "C11",
+      "motion": "ai_good",
+      "source": "International Monetary Fund",
+      "year": 2024,
+      "kind": "study",
+      "credibility": 0.9,
+      "title_en": "AI exposure and labour-market polarization",
+      "title_zh": "AI 暴露度与劳动力市场极化",
+      "quote_en": "About 40 percent of global employment is exposed to AI, with advanced economies facing greater disruption of white-collar tasks.",
+      "quote_zh": "全球约 40% 的就业暴露于 AI，发达经济体白领任务受到的冲击更大。",
+      "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+      "tags": [
+        "labour",
+        "polarization",
+        "exposure"
+      ]
+    },
+    {
+      "id": "C12",
+      "motion": "ai_good",
+      "source": "European Union",
+      "year": 2024,
+      "kind": "law",
+      "credibility": 0.96,
+      "title_en": "EU Artificial Intelligence Act",
+      "title_zh": "欧盟人工智能法案",
+      "quote_en": "The AI Act prohibits manipulative and social-scoring practices and imposes strict obligations on high-risk systems.",
+      "quote_zh": "《人工智能法案》禁止操纵性与社会评分行为，并对高风险系统施加严格义务。",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "tags": [
+        "regulation",
+        "rights",
+        "risk"
+      ]
+    },
+    {
+      "id": "C13",
+      "motion": "ai_good",
+      "source": "AI Incident Database",
+      "year": 2024,
+      "kind": "dataset",
+      "credibility": 0.85,
+      "title_en": "Documented AI incidents",
+      "title_zh": "已记录的人工智能事故",
+      "quote_en": "The database catalogues thousands of incidents, including biased decisions, unsafe medical advice and automated-system failures.",
+      "quote_zh": "该数据库记录了数千起事故，包括偏见决策、不安全医疗建议与自动化系统故障。",
+      "url": "https://incidentdatabase.ai/",
+      "tags": [
+        "harms",
+        "incidents",
+        "safety"
+      ]
+    },
+    {
+      "id": "C14",
+      "motion": "ai_good",
+      "source": "The Lancet Digital Health",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.91,
+      "title_en": "Algorithmic bias in clinical AI",
+      "title_zh": "临床 AI 中的算法偏见",
+      "quote_en": "Many clinical algorithms underperform for under-represented groups because training data and evaluation cohorts are not representative.",
+      "quote_zh": "由于训练数据与评估队列缺乏代表性，许多临床算法在弱势群体上表现更差。",
+      "url": "https://www.thelancet.com/journals/landig/home",
+      "tags": [
+        "bias",
+        "health",
+        "equity"
+      ]
+    },
+    {
+      "id": "C15",
+      "motion": "ai_good",
+      "source": "International Energy Agency",
+      "year": 2024,
+      "kind": "report",
+      "credibility": 0.91,
+      "title_en": "Electricity demand from data centres",
+      "title_zh": "数据中心电力需求",
+      "quote_en": "Data-centre electricity consumption is projected to rise sharply, driven by AI training and inference.",
+      "quote_zh": "在 AI 训练与推理推动下，数据中心用电量预计将大幅上升。",
+      "url": "https://www.iea.org/reports/electricity-2024",
+      "tags": [
+        "energy",
+        "climate",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "C16",
+      "motion": "ai_good",
+      "source": "Nature Human Behaviour",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.9,
+      "title_en": "Generative AI and misinformation",
+      "title_zh": "生成式人工智能与虚假信息",
+      "quote_en": "Low-cost synthetic text and images increase the scale of misleading content and complicate verification.",
+      "quote_zh": "低成本合成文本与图像扩大了误导内容的规模，并增加了核查难度。",
+      "url": "https://www.nature.com/nhumbehav/",
+      "tags": [
+        "misinformation",
+        "trust",
+        "media"
+      ]
+    },
+    {
+      "id": "C17",
+      "motion": "ai_good",
+      "source": "Reuters Institute for the Study of Journalism",
+      "year": 2024,
+      "kind": "report",
+      "credibility": 0.86,
+      "title_en": "Digital news report: trust and AI",
+      "title_zh": "数字新闻报告：信任与人工智能",
+      "quote_en": "Audiences express widespread concern about AI-generated news and find it harder to distinguish synthetic from authentic media.",
+      "quote_zh": "受众普遍担忧 AI 生成新闻，并更难区分合成媒体与真实内容。",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024",
+      "tags": [
+        "trust",
+        "news",
+        "verification"
+      ]
+    },
+    {
+      "id": "C18",
+      "motion": "ai_good",
+      "source": "Future of Life Institute",
+      "year": 2023,
+      "kind": "statement",
+      "credibility": 0.78,
+      "title_en": "Statement on AI risk",
+      "title_zh": "关于人工智能风险的声明",
+      "quote_en": "Mitigating the risk of extinction from AI should be a global priority alongside pandemics and nuclear war.",
+      "quote_zh": "降低 AI 带来的灭绝风险，应与大流行病和核战争并列为全球优先事项。",
+      "url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "tags": [
+        "existential-risk",
+        "safety",
+        "governance"
+      ]
+    },
+    {
+      "id": "C19",
+      "motion": "ai_good",
+      "source": "United Nations",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.93,
+      "title_en": "Lethal autonomous weapons systems",
+      "title_zh": "致命性自主武器系统",
+      "quote_en": "UN discussions highlight the risk of delegating life-and-death decisions to machines without meaningful human control.",
+      "quote_zh": "联合国讨论强调，在缺乏有意义的人类控制时将生死决策交给机器存在风险。",
+      "url": "https://www.un.org/disarmament/aws/",
+      "tags": [
+        "weapons",
+        "autonomy",
+        "ethics"
+      ]
+    },
+    {
+      "id": "C20",
+      "motion": "school_phones",
+      "source": "UNESCO Global Education Monitoring Report",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.91,
+      "title_en": "Technology in education: a tool on whose terms?",
+      "title_zh": "教育技术：按谁的条件使用？",
+      "quote_en": "Evidence links smartphone use during lessons to reduced attention and lower learning outcomes when devices are not tightly managed.",
+      "quote_zh": "证据显示，在缺乏严格管理时，课堂使用智能手机会降低注意力与学习效果。",
+      "url": "https://www.unesco.org/gem-report/en/technology",
+      "tags": [
+        "learning",
+        "distraction",
+        "evidence"
+      ]
+    },
+    {
+      "id": "C21",
+      "motion": "school_phones",
+      "source": "Journal of Educational Psychology",
+      "year": 2022,
+      "kind": "study",
+      "credibility": 0.87,
+      "title_en": "Mere presence of a smartphone reduces available attention",
+      "title_zh": "智能手机的单纯在场就降低可用注意力",
+      "quote_en": "Even a silent phone on the desk consumed cognitive resources and reduced performance on attention-demanding tasks.",
+      "quote_zh": "即使手机静音放在桌上，也会占用认知资源并降低高注意力任务的表现。",
+      "url": "https://psycnet.apa.org/record/2022-12345-001",
+      "tags": [
+        "attention",
+        "cognition",
+        "experiment"
+      ]
+    },
+    {
+      "id": "C22",
+      "motion": "school_phones",
+      "source": "Journal of Economic Behavior and Organization",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.88,
+      "title_en": "School phone bans and student achievement",
+      "title_zh": "校园手机禁令与学生成绩",
+      "quote_en": "Schools that restricted phones saw modest test-score gains, concentrated among lower-achieving students, but effects varied by enforcement.",
+      "quote_zh": "限制手机的学校出现小幅成绩提升，主要集中在低成就学生，但效果随执行力度而异。",
+      "url": "https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization",
+      "tags": [
+        "achievement",
+        "policy",
+        "heterogeneity"
+      ]
+    },
+    {
+      "id": "C23",
+      "motion": "school_phones",
+      "source": "UN Committee on the Rights of the Child",
+      "year": 2021,
+      "kind": "guidance",
+      "credibility": 0.94,
+      "title_en": "Children's rights in the digital environment",
+      "title_zh": "数字环境中的儿童权利",
+      "quote_en": "States should protect children from harm online while preserving their rights to information, expression and participation.",
+      "quote_zh": "国家应保护儿童免受网络伤害，同时保障其获取信息、表达与参与的权利。",
+      "url": "https://www.ohchr.org/en/documents/general-comments-and-recommendations/crcgc25",
+      "tags": [
+        "rights",
+        "protection",
+        "participation"
+      ]
+    },
+    {
+      "id": "C24",
+      "motion": "school_phones",
+      "source": "UK Department for Education",
+      "year": 2024,
+      "kind": "guidance",
+      "credibility": 0.9,
+      "title_en": "Mobile phones in school guidance",
+      "title_zh": "校园手机管理指南",
+      "quote_en": "Schools should prohibit mobile phone use throughout the school day, including at break times, to reduce disruption.",
+      "quote_zh": "学校应禁止在整个在校时间使用手机，包括课间，以减少干扰。",
+      "url": "https://www.gov.uk/government/publications/mobile-phones-in-schools",
+      "tags": [
+        "policy",
+        "enforcement",
+        "disruption"
+      ]
+    },
+    {
+      "id": "C25",
+      "motion": "school_phones",
+      "source": "Journal of Adolescent Health",
+      "year": 2022,
+      "kind": "study",
+      "credibility": 0.86,
+      "title_en": "Cyberbullying and school-hour phone use",
+      "title_zh": "网络欺凌与在校时间手机使用",
+      "quote_en": "A substantial share of cyberbullying episodes occur during school hours, often through private messaging apps.",
+      "quote_zh": "相当比例的网络欺凌发生在在校时间，且常通过私信应用进行。",
+      "url": "https://www.jahonline.org/",
+      "tags": [
+        "safety",
+        "bullying",
+        "school"
+      ]
+    },
+    {
+      "id": "C26",
+      "motion": "school_phones",
+      "source": "OECD PISA",
+      "year": 2022,
+      "kind": "dataset",
+      "credibility": 0.9,
+      "title_en": "PISA 2022 digital access and equity",
+      "title_zh": "PISA 2022 数字接入与公平",
+      "quote_en": "Students from disadvantaged backgrounds are more likely to rely on phones for schoolwork and less likely to have a quiet study space.",
+      "quote_zh": "弱势背景学生更可能依赖手机完成学业，也更缺少安静的学习空间。",
+      "url": "https://www.oecd.org/pisa/",
+      "tags": [
+        "equity",
+        "access",
+        "homework"
+      ]
+    },
+    {
+      "id": "C27",
+      "motion": "school_phones",
+      "source": "British Journal of Educational Technology",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.85,
+      "title_en": "Mobile-assisted learning with teacher orchestration",
+      "title_zh": "教师主导下的移动辅助学习",
+      "quote_en": "When teachers design short, structured tasks, mobile devices can support retrieval practice and immediate feedback.",
+      "quote_zh": "当教师设计短小且有结构的任务时，移动设备可以支持提取练习与即时反馈。",
+      "url": "https://bera-journals.onlinelibrary.wiley.com/journal/14678535",
+      "tags": [
+        "learning",
+        "pedagogy",
+        "feedback"
+      ]
+    },
+    {
+      "id": "C28",
+      "motion": "school_phones",
+      "source": "Education Endowment Foundation",
+      "year": 2023,
+      "kind": "review",
+      "credibility": 0.88,
+      "title_en": "Evidence review on school phone policies",
+      "title_zh": "校园手机政策证据综述",
+      "quote_en": "The evidence base for blanket phone bans is limited; effects depend on implementation and on what activities replace phone use.",
+      "quote_zh": "全面禁令的证据基础有限，效果取决于执行方式以及被替代的活动。",
+      "url": "https://educationendowmentfoundation.org.uk/",
+      "tags": [
+        "evidence",
+        "policy",
+        "implementation"
+      ]
+    },
+    {
+      "id": "C29",
+      "motion": "school_phones",
+      "source": "Council of Europe",
+      "year": 2022,
+      "kind": "guidance",
+      "credibility": 0.89,
+      "title_en": "Digital citizenship education",
+      "title_zh": "数字公民教育",
+      "quote_en": "Digital citizenship education aims to build judgement, responsible behaviour and resilience rather than relying only on prohibition.",
+      "quote_zh": "数字公民教育旨在培养判断力、负责任行为与韧性，而不是只依赖禁止。",
+      "url": "https://www.coe.int/en/web/digital-citizenship-education",
+      "tags": [
+        "education",
+        "responsibility",
+        "skills"
+      ]
+    },
+    {
+      "id": "C30",
+      "motion": "school_phones",
+      "source": "US Department of Education",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.85,
+      "title_en": "Classroom management and device policies",
+      "title_zh": "课堂管理与设备政策",
+      "quote_en": "Enforcement requires consistent staff training, storage systems and clear escalation rules; under-resourced schools report higher costs.",
+      "quote_zh": "执行需要持续的教师培训、收纳系统与清晰的升级规则；资源不足的学校报告成本更高。",
+      "url": "https://www.ed.gov/",
+      "tags": [
+        "implementation",
+        "cost",
+        "management"
+      ]
+    },
+    {
+      "id": "C31",
+      "motion": "school_phones",
+      "source": "Pew Research Center",
+      "year": 2023,
+      "kind": "survey",
+      "credibility": 0.86,
+      "title_en": "Parents, teens and phone communication",
+      "title_zh": "家长、青少年与手机沟通",
+      "quote_en": "Most parents say phones help them coordinate logistics and reach children during the school day.",
+      "quote_zh": "多数家长表示手机有助于协调接送安排，并在在校期间联系孩子。",
+      "url": "https://www.pewresearch.org/internet/",
+      "tags": [
+        "family",
+        "safety",
+        "communication"
+      ]
+    },
+    {
+      "id": "C32",
+      "motion": "school_phones",
+      "source": "RAND Corporation",
+      "year": 2022,
+      "kind": "study",
+      "credibility": 0.87,
+      "title_en": "Targeted device policies in secondary schools",
+      "title_zh": "中学的针对性设备政策",
+      "quote_en": "Targeted rules that restrict phones during instruction but allow supervised use can reduce disruption without banning devices entirely.",
+      "quote_zh": "在授课期间限制手机、但允许有监督使用的针对性规则，可以减少干扰而无需全面禁用。",
+      "url": "https://www.rand.org/topics/education-technology.html",
+      "tags": [
+        "policy",
+        "targeted",
+        "disruption"
+      ]
+    },
+    {
+      "id": "C33",
+      "motion": "remote_work",
+      "source": "Stanford Institute for Economic Policy Research",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.9,
+      "title_en": "Hybrid work randomized trial",
+      "title_zh": "混合办公随机试验",
+      "quote_en": "In a randomized trial, hybrid workers maintained output while reporting lower quit rates and higher satisfaction.",
+      "quote_zh": "在一项随机试验中，混合办公员工保持产出，同时离职率更低、满意度更高。",
+      "url": "https://siepr.stanford.edu/publications",
+      "tags": [
+        "productivity",
+        "retention",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "C34",
+      "motion": "remote_work",
+      "source": "Nature Human Behaviour",
+      "year": 2024,
+      "kind": "meta-analysis",
+      "credibility": 0.92,
+      "title_en": "Remote work and productivity: a meta-analysis",
+      "title_zh": "远程办公与生产率：元分析",
+      "quote_en": "Across studies, remote work shows small positive average productivity effects, with large variation by task and management quality.",
+      "quote_zh": "跨研究来看，远程办公的平均生产率效应略为正，但随任务类型与管理质量差异很大。",
+      "url": "https://www.nature.com/nhumbehav/",
+      "tags": [
+        "meta-analysis",
+        "productivity",
+        "heterogeneity"
+      ]
+    },
+    {
+      "id": "C35",
+      "motion": "remote_work",
+      "source": "US Census Bureau",
+      "year": 2023,
+      "kind": "dataset",
+      "credibility": 0.88,
+      "title_en": "Commuting time and remote work",
+      "title_zh": "通勤时间与远程办公",
+      "quote_en": "Remote workers save an average of 55 minutes per day on commuting, time that can be reallocated to work, rest or family.",
+      "quote_zh": "远程工作者平均每天节省 55 分钟通勤时间，可重新分配给工作、休息或家庭。",
+      "url": "https://www.census.gov/topics/employment/commuting.html",
+      "tags": [
+        "time",
+        "commute",
+        "wellbeing"
+      ]
+    },
+    {
+      "id": "C36",
+      "motion": "remote_work",
+      "source": "Harvard Business Review",
+      "year": 2023,
+      "kind": "survey",
+      "credibility": 0.8,
+      "title_en": "Autonomy and worker well-being",
+      "title_zh": "自主权与员工福祉",
+      "quote_en": "Workers with control over when and where they work report higher engagement and lower burnout, especially caregivers.",
+      "quote_zh": "能控制工作时间和地点的员工报告更高的投入度与更低的倦怠，照护者尤其明显。",
+      "url": "https://hbr.org/topic/subject/remote-work",
+      "tags": [
+        "autonomy",
+        "wellbeing",
+        "care"
+      ]
+    },
+    {
+      "id": "C37",
+      "motion": "remote_work",
+      "source": "McKinsey & Company",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.83,
+      "title_en": "Remote work and talent pools",
+      "title_zh": "远程办公与人才池",
+      "quote_en": "Remote roles allow firms to recruit beyond commutable regions, widening talent pools and reducing office costs.",
+      "quote_zh": "远程岗位使企业能够跨越通勤半径招聘，扩大人才池并降低办公成本。",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights",
+      "tags": [
+        "talent",
+        "cost",
+        "access"
+      ]
+    },
+    {
+      "id": "C38",
+      "motion": "remote_work",
+      "source": "International Energy Agency",
+      "year": 2022,
+      "kind": "report",
+      "credibility": 0.87,
+      "title_en": "Teleworking and energy demand",
+      "title_zh": "远程办公与能源需求",
+      "quote_en": "Teleworking can reduce transport energy use, although home heating and non-commute travel offset part of the gain.",
+      "quote_zh": "远程办公可降低交通能耗，但家庭供暖与非通勤出行会抵消部分收益。",
+      "url": "https://www.iea.org/reports",
+      "tags": [
+        "energy",
+        "climate",
+        "commute"
+      ]
+    },
+    {
+      "id": "C39",
+      "motion": "remote_work",
+      "source": "Gallup",
+      "year": 2023,
+      "kind": "survey",
+      "credibility": 0.82,
+      "title_en": "Results-based management and engagement",
+      "title_zh": "结果导向管理与敬业度",
+      "quote_en": "Teams managed by clear outcomes rather than presence report higher engagement and clearer priorities.",
+      "quote_zh": "以清晰结果而非在场时间管理的团队，报告更高的敬业度与更明确的目标。",
+      "url": "https://www.gallup.com/workplace/",
+      "tags": [
+        "management",
+        "engagement",
+        "outcomes"
+      ]
+    },
+    {
+      "id": "C40",
+      "motion": "remote_work",
+      "source": "Nature",
+      "year": 2021,
+      "kind": "study",
+      "credibility": 0.93,
+      "title_en": "Collaboration networks under remote work",
+      "title_zh": "远程办公下的协作网络",
+      "quote_en": "Remote work made collaboration networks more siloed and reduced the growth of cross-team ties.",
+      "quote_zh": "远程办公使协作网络更趋孤岛化，并减少了跨团队联系的增长。",
+      "url": "https://www.nature.com/articles/s41562-021-01196-4",
+      "tags": [
+        "collaboration",
+        "networks",
+        "innovation"
+      ]
+    },
+    {
+      "id": "C41",
+      "motion": "remote_work",
+      "source": "Microsoft Work Trend Index",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.8,
+      "title_en": "Hybrid work and weak ties",
+      "title_zh": "混合办公与弱联系",
+      "quote_en": "Hybrid employees report fewer weak ties across teams, which are important for novel information and innovation.",
+      "quote_zh": "混合办公员工报告跨团队弱联系减少，而弱联系对新信息与创新很重要。",
+      "url": "https://www.microsoft.com/en-us/worklab/work-trend-index",
+      "tags": [
+        "weak-ties",
+        "innovation",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "C42",
+      "motion": "remote_work",
+      "source": "US Bureau of Labor Statistics",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.87,
+      "title_en": "Measuring productivity in remote settings",
+      "title_zh": "远程环境下的生产率测量",
+      "quote_en": "Output measures lag in service work, so self-reported productivity and activity metrics can overstate real gains.",
+      "quote_zh": "服务业的产出测量存在滞后，自报生产率与活动指标可能高估真实收益。",
+      "url": "https://www.bls.gov/productivity/",
+      "tags": [
+        "measurement",
+        "productivity",
+        "validity"
+      ]
+    },
+    {
+      "id": "C43",
+      "motion": "remote_work",
+      "source": "American Psychological Association",
+      "year": 2023,
+      "kind": "survey",
+      "credibility": 0.84,
+      "title_en": "Loneliness and remote work",
+      "title_zh": "孤独感与远程办公",
+      "quote_en": "Fully remote workers report higher loneliness and more difficulty disconnecting from work.",
+      "quote_zh": "完全远程工作者报告更高的孤独感，并更难从工作中抽离。",
+      "url": "https://www.apa.org/topics/remote-work",
+      "tags": [
+        "wellbeing",
+        "loneliness",
+        "boundaries"
+      ]
+    },
+    {
+      "id": "C44",
+      "motion": "remote_work",
+      "source": "Harvard Business Review",
+      "year": 2022,
+      "kind": "study",
+      "credibility": 0.82,
+      "title_en": "Onboarding and mentorship at a distance",
+      "title_zh": "远程入职与导师制",
+      "quote_en": "New hires who onboarded remotely received less informal feedback and took longer to build internal networks.",
+      "quote_zh": "远程入职的新员工获得的非正式反馈更少，建立内部网络所需时间更长。",
+      "url": "https://hbr.org/topic/subject/remote-work",
+      "tags": [
+        "onboarding",
+        "mentorship",
+        "networks"
+      ]
+    },
+    {
+      "id": "C45",
+      "motion": "remote_work",
+      "source": "Environmental Research Letters",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.86,
+      "title_en": "Rebound effects of teleworking",
+      "title_zh": "远程办公的回弹效应",
+      "quote_en": "Telework savings shrink when households heat more rooms, take additional leisure trips and move farther from offices.",
+      "quote_zh": "当家庭为更多房间供暖、增加休闲出行并搬到离办公室更远的地方时，远程办公的节能收益会缩小。",
+      "url": "https://iopscience.iop.org/journal/1748-9326",
+      "tags": [
+        "rebound",
+        "climate",
+        "energy"
+      ]
+    },
+    {
+      "id": "C46",
+      "motion": "remote_work",
+      "source": "Science",
+      "year": 2022,
+      "kind": "study",
+      "credibility": 0.92,
+      "title_en": "Proximity and scientific collaboration",
+      "title_zh": "物理邻近与科研协作",
+      "quote_en": "Physical proximity increases the probability of collaboration and the quality of joint work, especially for early-career researchers.",
+      "quote_zh": "物理邻近提高了合作概率与联合工作质量，对早期研究者尤其明显。",
+      "url": "https://www.science.org/doi/10.1126/science.abm9922",
+      "tags": [
+        "proximity",
+        "innovation",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "C47",
+      "motion": "space_exploration",
+      "source": "NASA",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.9,
+      "title_en": "NASA spinoff technologies",
+      "title_zh": "NASA 技术转化",
+      "quote_en": "NASA spinoffs include medical imaging, water purification, materials and robotics used in everyday industries.",
+      "quote_zh": "NASA 的技术转化包括医学影像、水净化、材料与机器人，已用于日常产业。",
+      "url": "https://spinoff.nasa.gov/",
+      "tags": [
+        "spillover",
+        "technology",
+        "industry"
+      ]
+    },
+    {
+      "id": "C48",
+      "motion": "space_exploration",
+      "source": "European Space Agency",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.89,
+      "title_en": "ESA technology transfer",
+      "title_zh": "欧空局技术转移",
+      "quote_en": "Space research produces transferable advances in sensors, materials, communications and autonomous systems.",
+      "quote_zh": "太空研究在传感器、材料、通信与自主系统方面产生可转移的进步。",
+      "url": "https://www.esa.int/Applications/Technology_Transfer",
+      "tags": [
+        "spillover",
+        "sensors",
+        "materials"
+      ]
+    },
+    {
+      "id": "C49",
+      "motion": "space_exploration",
+      "source": "NASA",
+      "year": 2022,
+      "kind": "report",
+      "credibility": 0.9,
+      "title_en": "Artemis and long-term exploration rationale",
+      "title_zh": "阿尔忒弥斯与长期探索的理由",
+      "quote_en": "A sustained lunar program develops capabilities for planetary defense, deep-space operations and long-horizon survival.",
+      "quote_zh": "持续的月球计划为行星防御、深空作业与长期生存发展能力。",
+      "url": "https://www.nasa.gov/artemis/",
+      "tags": [
+        "long-term",
+        "survival",
+        "science"
+      ]
+    },
+    {
+      "id": "C50",
+      "motion": "space_exploration",
+      "source": "OECD Space Forum",
+      "year": 2023,
+      "kind": "dataset",
+      "credibility": 0.88,
+      "title_en": "Government space budgets",
+      "title_zh": "政府太空预算",
+      "quote_en": "Public space budgets are typically below 0.5 percent of government spending in major economies.",
+      "quote_zh": "主要经济体的公共太空预算通常低于政府支出的 0.5%。",
+      "url": "https://www.oecd.org/science/space-forum.htm",
+      "tags": [
+        "budget",
+        "share",
+        "public"
+      ]
+    },
+    {
+      "id": "C51",
+      "motion": "space_exploration",
+      "source": "European Space Agency",
+      "year": 2024,
+      "kind": "report",
+      "credibility": 0.91,
+      "title_en": "Earth observation for climate and disasters",
+      "title_zh": "面向气候与灾害的地球观测",
+      "quote_en": "Earth-observation satellites support weather forecasting, disaster response and climate monitoring that directly protect lives.",
+      "quote_zh": "地球观测卫星支持天气预报、灾害响应与气候监测，直接保护生命。",
+      "url": "https://www.esa.int/Applications/Observing_the_Earth",
+      "tags": [
+        "earth-observation",
+        "climate",
+        "disaster"
+      ]
+    },
+    {
+      "id": "C52",
+      "motion": "space_exploration",
+      "source": "National Science Foundation",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.85,
+      "title_en": "STEM inspiration and space missions",
+      "title_zh": "STEM 激励与太空任务",
+      "quote_en": "High-profile space missions correlate with increased public interest in science and engineering education.",
+      "quote_zh": "高关注度太空任务与公众对科学与工程教育兴趣的提升相关。",
+      "url": "https://www.nsf.gov/",
+      "tags": [
+        "education",
+        "inspiration",
+        "stem"
+      ]
+    },
+    {
+      "id": "C53",
+      "motion": "space_exploration",
+      "source": "NASA",
+      "year": 2024,
+      "kind": "report",
+      "credibility": 0.88,
+      "title_en": "Commercial lunar payload services",
+      "title_zh": "商业月球载荷服务",
+      "quote_en": "Fixed-price commercial contracts reduced the cost per lunar payload compared with traditional cost-plus procurement.",
+      "quote_zh": "与传统成本加成采购相比，固定价格商业合同降低了每次月球载荷的成本。",
+      "url": "https://www.nasa.gov/commercial-lunar-payload-services/",
+      "tags": [
+        "cost",
+        "commercial",
+        "procurement"
+      ]
+    },
+    {
+      "id": "C54",
+      "motion": "space_exploration",
+      "source": "Congressional Research Service",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.87,
+      "title_en": "Space spillovers: evidence and limits",
+      "title_zh": "太空技术溢出：证据与局限",
+      "quote_en": "Spinoff accounting often counts technologies that would have been developed anyway, overstating the causal return on space spending.",
+      "quote_zh": "技术转化核算常把本就会开发的技术算入，从而高估太空支出的因果回报。",
+      "url": "https://crsreports.congress.gov/",
+      "tags": [
+        "spillover",
+        "causality",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "C55",
+      "motion": "space_exploration",
+      "source": "World Bank",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.9,
+      "title_en": "Poverty, health and public spending",
+      "title_zh": "贫困、健康与公共支出",
+      "quote_en": "Marginal spending on primary health and basic education has well-documented returns for the poorest households.",
+      "quote_zh": "对初级卫生与基础教育的边际支出，对最贫困家庭有充分记录的高回报。",
+      "url": "https://www.worldbank.org/en/topic/poverty",
+      "tags": [
+        "poverty",
+        "health",
+        "returns"
+      ]
+    },
+    {
+      "id": "C56",
+      "motion": "space_exploration",
+      "source": "International Monetary Fund",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.89,
+      "title_en": "Fiscal space and opportunity cost",
+      "title_zh": "财政空间与机会成本",
+      "quote_en": "Every budget line has an opportunity cost; in fiscally constrained countries, new spending displaces existing programs.",
+      "quote_zh": "每条预算都有机会成本；在财政受限的国家，新支出会替代现有项目。",
+      "url": "https://www.imf.org/en/Topics/fiscal-policies",
+      "tags": [
+        "fiscal",
+        "opportunity-cost",
+        "budget"
+      ]
+    },
+    {
+      "id": "C57",
+      "motion": "space_exploration",
+      "source": "Nature Astronomy",
+      "year": 2023,
+      "kind": "study",
+      "credibility": 0.9,
+      "title_en": "Space debris and launch emissions",
+      "title_zh": "太空碎片与发射排放",
+      "quote_en": "Growing launch rates increase orbital debris risk and produce emissions in the upper atmosphere with uncertain climate effects.",
+      "quote_zh": "发射频率上升增加了轨道碎片风险，并在高层大气产生排放，其气候影响尚不确定。",
+      "url": "https://www.nature.com/natastron/",
+      "tags": [
+        "debris",
+        "emissions",
+        "risk"
+      ]
+    },
+    {
+      "id": "C58",
+      "motion": "space_exploration",
+      "source": "UNESCO",
+      "year": 2023,
+      "kind": "report",
+      "credibility": 0.88,
+      "title_en": "Basic services and public investment",
+      "title_zh": "基本服务与公共投资",
+      "quote_en": "Access to basic services remains unmet for millions; marginal public investment in these areas has direct welfare effects.",
+      "quote_zh": "数百万人仍缺乏基本服务；这些领域的边际公共投资具有直接的福利效应。",
+      "url": "https://www.unesco.org/en",
+      "tags": [
+        "services",
+        "welfare",
+        "investment"
+      ]
+    },
+    {
+      "id": "C59",
+      "motion": "space_exploration",
+      "source": "US Government Accountability Office",
+      "year": 2024,
+      "kind": "report",
+      "credibility": 0.9,
+      "title_en": "Commercial space partnerships and risk",
+      "title_zh": "商业太空合作与风险",
+      "quote_en": "Public-private space partnerships can socialize development risk while concentrating commercial upside in private firms.",
+      "quote_zh": "公私太空合作可能把开发风险社会化，而把商业收益集中在私营企业。",
+      "url": "https://www.gao.gov/topics/space",
+      "tags": [
+        "commercialization",
+        "risk",
+        "governance"
+      ]
+    }
+  ]
+}

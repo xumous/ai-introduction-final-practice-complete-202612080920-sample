@@ -1,0 +1,40 @@
+{
+  "num": 24,
+  "folder": "24_HireLoop",
+  "app_name": "HireLoop",
+  "app_id": "hire_loop",
+  "title_en": "Resume Screen & Interview",
+  "title_zh": "简历筛选与面试模拟官",
+  "tagline_en": "Scores resumes against a JD and runs a multi-round technical interview.",
+  "tagline_zh": "解析简历与岗位匹配度，并进行多轮技术问答模拟面试。",
+  "port": 47147,
+  "accent": "#0F766E",
+  "brand": "HL",
+  "domain": "community",
+  "default_view": "screening",
+  "summary_en": "An HR co-pilot. Resume parsing extracts skills and experience, a TF-IDF + logistic model scores job fit, and an adaptive interview engine selects questions by estimated ability (IRT-style) and evaluates answers.",
+  "summary_zh": "HR 助手：简历解析提取技能与经历，TF-IDF + 逻辑回归评估岗位匹配，自适应面试引擎按能力估计（IRT 思路）选题并评分。",
+  "features_en": [
+    "Resume text/PDF parsing",
+    "Job-fit scoring with reasons",
+    "Skill gap analysis",
+    "Adaptive technical interview",
+    "Answer scoring and feedback",
+    "Candidate comparison table"
+  ],
+  "features_zh": [
+    "简历文本/PDF 解析",
+    "带理由的岗位匹配分",
+    "技能差距分析",
+    "自适应技术面试",
+    "回答评分与反馈",
+    "候选人对比表"
+  ],
+  "ai_methods": [
+    "TF-IDF cosine matching",
+    "Logistic Regression",
+    "Logistic IRT ability estimation",
+    "Decision Tree question routing",
+    "LSA semantic similarity"
+  ]
+}

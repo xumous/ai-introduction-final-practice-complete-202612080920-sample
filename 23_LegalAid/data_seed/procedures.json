@@ -1,0 +1,1631 @@
+{
+  "case_types": [
+    {
+      "key": "labor",
+      "label": {
+        "en": "Labor dispute",
+        "zh": "劳动争议"
+      },
+      "icon": "users",
+      "intro": {
+        "en": "Wages, contracts, dismissal, probation, social insurance, and deposits.",
+        "zh": "工资、劳动合同、解除、试用期、社保与押金等争议。"
+      },
+      "facts": [
+        {
+          "key": "unpaid_wages",
+          "label": {
+            "en": "Wages unpaid or underpaid",
+            "zh": "工资被拖欠或未足额支付"
+          },
+          "terms": {
+            "en": "unpaid wages delayed salary deduction",
+            "zh": "拖欠工资 未发工资 克扣工资 欠薪 劳动报酬"
+          },
+          "amount_key": "claim_amount"
+        },
+        {
+          "key": "salary_below_minimum",
+          "label": {
+            "en": "Pay below the local minimum wage",
+            "zh": "工资低于当地最低工资标准"
+          },
+          "terms": {
+            "en": "below minimum wage",
+            "zh": "最低工资 低于标准"
+          }
+        },
+        {
+          "key": "unpaid_overtime",
+          "label": {
+            "en": "Overtime worked but not paid",
+            "zh": "加班但未支付加班费"
+          },
+          "terms": {
+            "en": "overtime unpaid extra hours holiday work",
+            "zh": "加班 加班费 超时工作 法定节假日 休息日"
+          },
+          "amount_key": "claim_amount"
+        },
+        {
+          "key": "no_written_contract",
+          "label": {
+            "en": "No written labor contract",
+            "zh": "未签订书面劳动合同"
+          },
+          "terms": {
+            "en": "no written contract oral agreement",
+            "zh": "没有签合同 未签劳动合同 书面合同 口头约定"
+          }
+        },
+        {
+          "key": "worked_over_1m",
+          "label": {
+            "en": "Worked more than one month",
+            "zh": "已实际工作超过一个月"
+          },
+          "terms": {
+            "en": "worked more than one month",
+            "zh": "超过一个月 入职一个月 工作一个月"
+          }
+        },
+        {
+          "key": "worked_over_1y",
+          "label": {
+            "en": "Worked one year or more",
+            "zh": "连续工作满一年"
+          },
+          "terms": {
+            "en": "worked one year continuous service",
+            "zh": "工作满一年 连续工作 工龄"
+          }
+        },
+        {
+          "key": "unlawful_termination",
+          "label": {
+            "en": "Dismissed without lawful grounds",
+            "zh": "被违法解除或辞退"
+          },
+          "terms": {
+            "en": "unlawful dismissal fired without reason",
+            "zh": "违法解除 辞退 开除 无理由辞退"
+          }
+        },
+        {
+          "key": "termination_no_notice",
+          "label": {
+            "en": "No 30-day notice before dismissal",
+            "zh": "解除前未提前三十日通知"
+          },
+          "terms": {
+            "en": "no notice sudden dismissal pay in lieu",
+            "zh": "没有提前通知 突然辞退 代通知金"
+          }
+        },
+        {
+          "key": "no_termination_certificate",
+          "label": {
+            "en": "No termination certificate issued",
+            "zh": "未出具解除或终止劳动合同证明"
+          },
+          "terms": {
+            "en": "no termination certificate",
+            "zh": "离职证明 解除证明 没有给证明"
+          }
+        },
+        {
+          "key": "forced_resignation",
+          "label": {
+            "en": "Forced to resign (unpaid wages or no insurance)",
+            "zh": "因欠薪或未缴社保被迫辞职"
+          },
+          "terms": {
+            "en": "forced resignation constructive dismissal",
+            "zh": "被迫离职 被迫辞职 欠薪离职 未缴社保离职"
+          }
+        },
+        {
+          "key": "severance_unpaid",
+          "label": {
+            "en": "Economic compensation not paid",
+            "zh": "未支付经济补偿"
+          },
+          "terms": {
+            "en": "severance economic compensation not paid",
+            "zh": "经济补偿 补偿金 没有给补偿"
+          },
+          "amount_key": "claim_amount"
+        },
+        {
+          "key": "probation",
+          "label": {
+            "en": "A probation period was agreed",
+            "zh": "约定了试用期"
+          },
+          "terms": {
+            "en": "probation trial period",
+            "zh": "试用期 试用"
+          }
+        },
+        {
+          "key": "probation_too_long",
+          "label": {
+            "en": "Probation exceeded the legal limit",
+            "zh": "试用期超过法定上限"
+          },
+          "terms": {
+            "en": "probation too long over six months",
+            "zh": "试用期太长 超过六个月 超期试用"
+          }
+        },
+        {
+          "key": "probation_low_wage",
+          "label": {
+            "en": "Probation wage too low",
+            "zh": "试用期工资过低"
+          },
+          "terms": {
+            "en": "low probation wage 80 percent",
+            "zh": "试用期工资 百分之八十 低于最低工资"
+          },
+          "amount_key": "claim_amount"
+        },
+        {
+          "key": "no_social_insurance",
+          "label": {
+            "en": "Social insurance not paid",
+            "zh": "未依法缴纳社会保险"
+          },
+          "terms": {
+            "en": "no social insurance unpaid contributions",
+            "zh": "社保 未缴纳 断缴 五险 社会保险"
+          }
+        },
+        {
+          "key": "deposit_collected",
+          "label": {
+            "en": "Deposit or guarantee money collected",
+            "zh": "被收取押金或保证金"
+          },
+          "terms": {
+            "en": "deposit guarantee money collected",
+            "zh": "押金 保证金 收取财物 交押金"
+          },
+          "amount_key": "deposit_amount"
+        },
+        {
+          "key": "id_withheld",
+          "label": {
+            "en": "Identity documents withheld",
+            "zh": "身份证件被扣押"
+          },
+          "terms": {
+            "en": "identity document withheld",
+            "zh": "扣押身份证 扣证件 证件被扣"
+          }
+        },
+        {
+          "key": "contract_expired",
+          "label": {
+            "en": "Fixed-term contract expired",
+            "zh": "固定期限合同到期"
+          },
+          "terms": {
+            "en": "contract expired not renewed",
+            "zh": "合同到期 不续签 合同终止"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "key": "contract",
+          "label": {
+            "en": "Labor contract / onboarding form",
+            "zh": "劳动合同或入职登记表"
+          }
+        },
+        {
+          "key": "payslip",
+          "label": {
+            "en": "Payslips and wage details",
+            "zh": "工资条与工资明细"
+          }
+        },
+        {
+          "key": "bank_statement",
+          "label": {
+            "en": "Bank statements showing salary",
+            "zh": "显示工资入账的银行流水"
+          }
+        },
+        {
+          "key": "attendance",
+          "label": {
+            "en": "Attendance, rosters, clock-in records",
+            "zh": "考勤、排班与打卡记录"
+          }
+        },
+        {
+          "key": "work_chat",
+          "label": {
+            "en": "Work chats, emails, assignment records",
+            "zh": "工作聊天、邮件与任务安排记录"
+          }
+        },
+        {
+          "key": "id_badge",
+          "label": {
+            "en": "Badge, access card, work account",
+            "zh": "工牌、门禁卡或办公账号"
+          }
+        },
+        {
+          "key": "social_insurance",
+          "label": {
+            "en": "Social insurance contribution records",
+            "zh": "社会保险缴费记录"
+          }
+        },
+        {
+          "key": "termination_notice",
+          "label": {
+            "en": "Dismissal or termination notice",
+            "zh": "辞退通知或解除劳动合同通知"
+          }
+        },
+        {
+          "key": "resignation_letter",
+          "label": {
+            "en": "Resignation / forced-termination notice",
+            "zh": "辞职信或被迫解除通知"
+          }
+        },
+        {
+          "key": "payment_record",
+          "label": {
+            "en": "Deposit payment receipt or transfer",
+            "zh": "押金收据或转账记录"
+          }
+        },
+        {
+          "key": "notice_letter",
+          "label": {
+            "en": "Demand letter and proof of service",
+            "zh": "催告函及送达凭证"
+          }
+        },
+        {
+          "key": "arbitration_award",
+          "label": {
+            "en": "Arbitration acceptance notice or award",
+            "zh": "仲裁受理通知或裁决书"
+          }
+        },
+        {
+          "key": "witness",
+          "label": {
+            "en": "Colleague witness statement",
+            "zh": "同事证言"
+          }
+        },
+        {
+          "key": "medical_record",
+          "label": {
+            "en": "Medical records (if health was affected)",
+            "zh": "医疗记录（如健康受影响）"
+          }
+        }
+      ],
+      "issues": [
+        {
+          "key": "labor_wage",
+          "model_label": "labor_wage",
+          "label": {
+            "en": "Unpaid wages / underpayment",
+            "zh": "拖欠工资或未足额支付"
+          },
+          "query": {
+            "en": "unpaid wages salary arrears full payment",
+            "zh": "拖欠工资 未足额支付 劳动报酬 欠薪 克扣"
+          },
+          "fact_keys": [
+            "unpaid_wages",
+            "salary_below_minimum"
+          ],
+          "evidence_keys": [
+            "contract",
+            "payslip",
+            "bank_statement",
+            "attendance",
+            "work_chat",
+            "notice_letter"
+          ],
+          "demands": [
+            {
+              "en": "Pay the outstanding wages, currently estimated at {claim_amount}.",
+              "zh": "支付拖欠的劳动报酬，暂计 {claim_amount}。"
+            },
+            {
+              "en": "Pay the statutory additional compensation if payment is overdue after the labor authority's order.",
+              "zh": "如经劳动行政部门责令后仍逾期不付，支付法定加付赔偿金。"
+            }
+          ]
+        },
+        {
+          "key": "labor_overtime",
+          "model_label": "labor_overtime",
+          "label": {
+            "en": "Unpaid overtime",
+            "zh": "加班费争议"
+          },
+          "query": {
+            "en": "overtime pay extra hours rest day statutory holiday",
+            "zh": "加班费 超时工作 休息日 法定节假日 加班"
+          },
+          "fact_keys": [
+            "unpaid_overtime",
+            "unpaid_wages"
+          ],
+          "evidence_keys": [
+            "attendance",
+            "work_chat",
+            "payslip",
+            "contract"
+          ],
+          "demands": [
+            {
+              "en": "Pay the overtime difference, currently estimated at {claim_amount}.",
+              "zh": "支付加班费差额，暂计 {claim_amount}。"
+            },
+            {
+              "en": "Provide the attendance and payroll records in the employer's control.",
+              "zh": "提供由用人单位掌握的考勤与工资支付记录。"
+            }
+          ]
+        },
+        {
+          "key": "labor_contract",
+          "model_label": "labor_contract",
+          "label": {
+            "en": "No written contract / double wages",
+            "zh": "未签书面合同与二倍工资"
+          },
+          "query": {
+            "en": "no written labor contract double wages one month",
+            "zh": "未签书面劳动合同 二倍工资 一个月内订立"
+          },
+          "fact_keys": [
+            "no_written_contract",
+            "worked_over_1m",
+            "worked_over_1y"
+          ],
+          "evidence_keys": [
+            "work_chat",
+            "payslip",
+            "attendance",
+            "id_badge",
+            "social_insurance",
+            "contract"
+          ],
+          "demands": [
+            {
+              "en": "Pay the double-wage difference for the unsigned period, currently estimated at {claim_amount}.",
+              "zh": "支付未签书面劳动合同期间的二倍工资差额，暂计 {claim_amount}。"
+            },
+            {
+              "en": "Sign a written labor contract or an open-ended contract where the conditions are met.",
+              "zh": "补签书面劳动合同；符合条件时订立无固定期限劳动合同。"
+            }
+          ]
+        },
+        {
+          "key": "labor_termination",
+          "model_label": "labor_termination",
+          "label": {
+            "en": "Unlawful dismissal",
+            "zh": "违法解除与赔偿金"
+          },
+          "query": {
+            "en": "unlawful dismissal fired compensation reinstatement",
+            "zh": "违法解除 辞退 赔偿金 继续履行 开除"
+          },
+          "fact_keys": [
+            "unlawful_termination",
+            "termination_no_notice",
+            "no_termination_certificate",
+            "forced_resignation"
+          ],
+          "evidence_keys": [
+            "termination_notice",
+            "work_chat",
+            "payslip",
+            "social_insurance",
+            "resignation_letter"
+          ],
+          "demands": [
+            {
+              "en": "Pay compensation for unlawful dismissal, currently estimated at {claim_amount}.",
+              "zh": "支付违法解除劳动合同赔偿金，暂计 {claim_amount}。"
+            },
+            {
+              "en": "Issue the termination certificate and complete the file and social-insurance transfer within 15 days.",
+              "zh": "出具解除证明，并在十五日内办理档案和社会保险关系转移手续。"
+            }
+          ]
+        },
+        {
+          "key": "labor_severance",
+          "model_label": "labor_severance",
+          "label": {
+            "en": "Economic compensation",
+            "zh": "经济补偿争议"
+          },
+          "query": {
+            "en": "economic compensation severance calculation years service",
+            "zh": "经济补偿 补偿金 工作年限 月工资 计算"
+          },
+          "fact_keys": [
+            "severance_unpaid",
+            "contract_expired",
+            "forced_resignation"
+          ],
+          "evidence_keys": [
+            "contract",
+            "payslip",
+            "social_insurance",
+            "termination_notice"
+          ],
+          "demands": [
+            {
+              "en": "Pay economic compensation, currently estimated at {claim_amount}.",
+              "zh": "支付经济补偿，暂计 {claim_amount}。"
+            },
+            {
+              "en": "Provide the calculation basis for years of service and average monthly wage.",
+              "zh": "提供工作年限与月平均工资的计算依据。"
+            }
+          ]
+        },
+        {
+          "key": "labor_probation",
+          "model_label": "labor_probation",
+          "label": {
+            "en": "Probation problems",
+            "zh": "试用期争议"
+          },
+          "query": {
+            "en": "probation period too long low wage dismissal",
+            "zh": "试用期 超期 工资过低 试用期辞退"
+          },
+          "fact_keys": [
+            "probation",
+            "probation_too_long",
+            "probation_low_wage"
+          ],
+          "evidence_keys": [
+            "contract",
+            "payslip",
+            "termination_notice",
+            "work_chat"
+          ],
+          "demands": [
+            {
+              "en": "Pay the probation wage difference, currently estimated at {claim_amount}.",
+              "zh": "补足试用期工资差额，暂计 {claim_amount}。"
+            },
+            {
+              "en": "Confirm that the excessive probation term is invalid.",
+              "zh": "确认超出法定上限的试用期约定无效。"
+            }
+          ]
+        },
+        {
+          "key": "labor_insurance",
+          "model_label": "labor_insurance",
+          "label": {
+            "en": "Social insurance",
+            "zh": "社会保险争议"
+          },
+          "query": {
+            "en": "social insurance contributions gaps forced resignation",
+            "zh": "社保 未缴 断缴 被迫解除 社会保险"
+          },
+          "fact_keys": [
+            "no_social_insurance",
+            "forced_resignation"
+          ],
+          "evidence_keys": [
+            "social_insurance",
+            "contract",
+            "payslip",
+            "work_chat"
+          ],
+          "demands": [
+            {
+              "en": "Pay the social insurance contributions in arrears.",
+              "zh": "补缴欠缴的社会保险费。"
+            },
+            {
+              "en": "If the failure caused the resignation, pay economic compensation.",
+              "zh": "如因未缴社保导致解除劳动合同，支付经济补偿。"
+            }
+          ]
+        },
+        {
+          "key": "labor_deposit",
+          "model_label": "labor_deposit",
+          "label": {
+            "en": "Deposit or documents withheld",
+            "zh": "押金或证件被扣"
+          },
+          "query": {
+            "en": "deposit guarantee money identity document withheld",
+            "zh": "押金 保证金 扣押证件 收取财物"
+          },
+          "fact_keys": [
+            "deposit_collected",
+            "id_withheld"
+          ],
+          "evidence_keys": [
+            "payment_record",
+            "work_chat",
+            "id_badge",
+            "notice_letter"
+          ],
+          "demands": [
+            {
+              "en": "Return the deposit or identity documents in full.",
+              "zh": "全额退还押金或扣押的证件。"
+            },
+            {
+              "en": "Compensate any loss caused by the withholding.",
+              "zh": "赔偿因扣押造成的损失。"
+            }
+          ]
+        },
+        {
+          "key": "labor_general",
+          "model_label": "labor_general",
+          "label": {
+            "en": "Other labor issue",
+            "zh": "其他劳动争议"
+          },
+          "query": {
+            "en": "labor rights dispute general",
+            "zh": "劳动争议 劳动者权利 一般"
+          },
+          "fact_keys": [
+            "unpaid_wages",
+            "no_written_contract",
+            "unlawful_termination",
+            "no_social_insurance",
+            "deposit_collected"
+          ],
+          "evidence_keys": [
+            "contract",
+            "payslip",
+            "work_chat",
+            "notice_letter"
+          ],
+          "demands": [
+            {
+              "en": "Resolve the dispute according to law and reply in writing.",
+              "zh": "依法处理争议并书面答复。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rental",
+      "label": {
+        "en": "Rental dispute",
+        "zh": "房屋租赁争议"
+      },
+      "icon": "home",
+      "intro": {
+        "en": "Deposits, repairs, early termination, rent increases, safety, and sale of the leased home.",
+        "zh": "押金、维修、提前解约、涨租、安全隐患与房屋出售等争议。"
+      },
+      "facts": [
+        {
+          "key": "deposit_paid",
+          "label": {
+            "en": "Deposit was paid",
+            "zh": "已支付押金"
+          },
+          "terms": {
+            "en": "deposit paid",
+            "zh": "押金 保证金 已交押金"
+          },
+          "amount_key": "deposit_amount"
+        },
+        {
+          "key": "deposit_not_returned",
+          "label": {
+            "en": "Deposit not returned after move-out",
+            "zh": "退租后押金未退还"
+          },
+          "terms": {
+            "en": "deposit not returned withheld",
+            "zh": "押金不退 克扣押金 退还押金"
+          },
+          "amount_key": "deposit_amount"
+        },
+        {
+          "key": "lease_expired",
+          "label": {
+            "en": "Lease term ended / moved out",
+            "zh": "租期届满或已搬离"
+          },
+          "terms": {
+            "en": "lease expired moved out end of term",
+            "zh": "到期 退租 搬走 租期届满"
+          }
+        },
+        {
+          "key": "damage_dispute",
+          "label": {
+            "en": "Dispute over damage deductions",
+            "zh": "房屋损坏扣款有争议"
+          },
+          "terms": {
+            "en": "damage deduction repair cost",
+            "zh": "损坏 赔偿 维修费 扣款"
+          },
+          "amount_key": "claim_amount"
+        },
+        {
+          "key": "repair_needed",
+          "label": {
+            "en": "The property needs repair",
+            "zh": "房屋需要维修"
+          },
+          "terms": {
+            "en": "leak broken pipe electricity failure damage",
+            "zh": "漏水 水管 电路 空调故障 损坏 裂缝 发霉"
+          }
+        },
+        {
+          "key": "landlord_refuses_repair",
+          "label": {
+            "en": "Landlord refuses to repair",
+            "zh": "房东拒绝或拖延维修"
+          },
+          "terms": {
+            "en": "landlord refuses repair delay",
+            "zh": "拒绝维修 不管 拖延维修"
+          }
+        },
+        {
+          "key": "house_unsafe",
+          "label": {
+            "en": "Safety or health hazard",
+            "zh": "房屋存在安全或健康隐患"
+          },
+          "terms": {
+            "en": "unsafe hazard formaldehyde electricity danger",
+            "zh": "安全隐患 甲醛 漏电 危房 无法居住"
+          }
+        },
+        {
+          "key": "landlord_early_termination",
+          "label": {
+            "en": "Landlord ends the lease early",
+            "zh": "房东提前解约或收房"
+          },
+          "terms": {
+            "en": "landlord early termination eviction",
+            "zh": "提前收房 赶人 解除合同 要求搬走"
+          }
+        },
+        {
+          "key": "tenant_early_termination",
+          "label": {
+            "en": "Tenant needs to leave early",
+            "zh": "租客需提前退租"
+          },
+          "terms": {
+            "en": "tenant early termination break lease",
+            "zh": "提前退租 解约 违约金"
+          }
+        },
+        {
+          "key": "rent_increase",
+          "label": {
+            "en": "Unilateral rent increase",
+            "zh": "房东单方涨租"
+          },
+          "terms": {
+            "en": "rent increase higher rent",
+            "zh": "涨租 加租 提高租金"
+          }
+        },
+        {
+          "key": "rent_arrears",
+          "label": {
+            "en": "Rent arrears dispute",
+            "zh": "欠租争议"
+          },
+          "terms": {
+            "en": "rent arrears late payment",
+            "zh": "欠租 未交租金 迟延支付"
+          },
+          "amount_key": "claim_amount"
+        },
+        {
+          "key": "no_written_lease",
+          "label": {
+            "en": "No written lease",
+            "zh": "未签订书面租赁合同"
+          },
+          "terms": {
+            "en": "no written lease oral agreement",
+            "zh": "没有合同 口头约定 未签合同"
+          }
+        },
+        {
+          "key": "lease_over_6m",
+          "label": {
+            "en": "Lease term longer than six months",
+            "zh": "租期超过六个月"
+          },
+          "terms": {
+            "en": "lease longer than six months one year",
+            "zh": "半年 一年 租期超过六个月"
+          }
+        },
+        {
+          "key": "ownership_change",
+          "label": {
+            "en": "Ownership changed during the lease",
+            "zh": "租赁期间房屋所有权变更"
+          },
+          "terms": {
+            "en": "ownership change new landlord",
+            "zh": "换房东 产权变更 买卖不破租赁"
+          }
+        },
+        {
+          "key": "house_sold",
+          "label": {
+            "en": "The leased home was sold",
+            "zh": "租赁房屋被出售"
+          },
+          "terms": {
+            "en": "house sold sale first refusal",
+            "zh": "卖房 出售 优先购买"
+          }
+        },
+        {
+          "key": "sublet",
+          "label": {
+            "en": "Sublease involved",
+            "zh": "涉及转租"
+          },
+          "terms": {
+            "en": "sublease sublet",
+            "zh": "转租 二房东"
+          }
+        },
+        {
+          "key": "landlord_entry",
+          "label": {
+            "en": "Landlord entered without consent",
+            "zh": "房东擅自进入或换锁"
+          },
+          "terms": {
+            "en": "landlord entered changed lock harassment",
+            "zh": "擅自进入 换锁 骚扰"
+          }
+        },
+        {
+          "key": "priority_rent",
+          "label": {
+            "en": "Wants to renew the lease",
+            "zh": "希望续租或优先承租"
+          },
+          "terms": {
+            "en": "renew lease priority",
+            "zh": "续租 优先承租"
+          }
+        }
+      ],
+      "evidence": [
+        {
+          "key": "lease_contract",
+          "label": {
+            "en": "Lease contract",
+            "zh": "租赁合同"
+          }
+        },
+        {
+          "key": "deposit_receipt",
+          "label": {
+            "en": "Deposit receipt",
+            "zh": "押金收据"
+          }
+        },
+        {
+          "key": "payment_record",
+          "label": {
+            "en": "Rent and deposit transfer records",
+            "zh": "租金与押金转账记录"
+          }
+        },
+        {
+          "key": "handover_list",
+          "label": {
+            "en": "Move-in / move-out handover list",
+            "zh": "入住或退租交接清单"
+          }
+        },
+        {
+          "key": "photos",
+          "label": {
+            "en": "Photos or videos of the property",
+            "zh": "房屋照片或视频"
+          }
+        },
+        {
+          "key": "chat_records",
+          "label": {
+            "en": "Chat records with the landlord",
+            "zh": "与房东的聊天记录"
+          }
+        },
+        {
+          "key": "repair_request",
+          "label": {
+            "en": "Repair requests",
+            "zh": "报修记录"
+          }
+        },
+        {
+          "key": "repair_invoice",
+          "label": {
+            "en": "Repair invoices and payment proof",
+            "zh": "维修发票与付款凭证"
+          }
+        },
+        {
+          "key": "utility_bills",
+          "label": {
+            "en": "Utility bills",
+            "zh": "水电燃气账单"
+          }
+        },
+        {
+          "key": "property_cert",
+          "label": {
+            "en": "Ownership or transaction information",
+            "zh": "产权或交易信息"
+          }
+        },
+        {
+          "key": "notice_letter",
+          "label": {
+            "en": "Demand letter and proof of service",
+            "zh": "催告函及送达凭证"
+          }
+        },
+        {
+          "key": "medical_record",
+          "label": {
+            "en": "Medical records (if health was affected)",
+            "zh": "医疗记录（如健康受影响）"
+          }
+        },
+        {
+          "key": "witness",
+          "label": {
+            "en": "Neighbour or agent witness statement",
+            "zh": "邻居或中介证言"
+          }
+        }
+      ],
+      "issues": [
+        {
+          "key": "rental_deposit",
+          "model_label": "rental_deposit",
+          "label": {
+            "en": "Deposit not returned",
+            "zh": "押金退还争议"
+          },
+          "query": {
+            "en": "deposit return withheld after move out",
+            "zh": "押金退还 押金不退 克扣 退租"
+          },
+          "fact_keys": [
+            "deposit_paid",
+            "deposit_not_returned",
+            "lease_expired",
+            "damage_dispute"
+          ],
+          "evidence_keys": [
+            "lease_contract",
+            "deposit_receipt",
+            "payment_record",
+            "handover_list",
+            "photos",
+            "chat_records"
+          ],
+          "demands": [
+            {
+              "en": "Return the deposit, currently estimated at {claim_amount}.",
+              "zh": "退还押金，暂计 {claim_amount}。"
+            },
+            {
+              "en": "Provide an itemised deduction statement with supporting receipts.",
+              "zh": "提供逐项扣款明细及相应凭证。"
+            }
+          ]
+        },
+        {
+          "key": "rental_repair",
+          "model_label": "rental_repair",
+          "label": {
+            "en": "Repair obligations",
+            "zh": "维修义务争议"
+          },
+          "query": {
+            "en": "repair obligation landlord refuses leaking",
+            "zh": "维修义务 房东不修 漏水 损坏"
+          },
+          "fact_keys": [
+            "repair_needed",
+            "landlord_refuses_repair"
+          ],
+          "evidence_keys": [
+            "lease_contract",
+            "repair_request",
+            "repair_invoice",
+            "photos",
+            "chat_records"
+          ],
+          "demands": [
+            {
+              "en": "Perform the repair within a reasonable period or reimburse the repair cost of {claim_amount}.",
+              "zh": "在合理期限内履行维修义务，或支付维修费用 {claim_amount}。"
+            },
+            {
+              "en": "Reduce the rent or extend the term for the period the use was affected.",
+              "zh": "就影响使用的期间相应减少租金或延长租期。"
+            }
+          ]
+        },
+        {
+          "key": "rental_termination",
+          "model_label": "rental_termination",
+          "label": {
+            "en": "Early termination / penalty",
+            "zh": "提前解约与违约金"
+          },
+          "query": {
+            "en": "early termination break lease penalty damages",
+            "zh": "提前解约 提前退租 违约金 损失赔偿"
+          },
+          "fact_keys": [
+            "landlord_early_termination",
+            "tenant_early_termination",
+            "landlord_entry"
+          ],
+          "evidence_keys": [
+            "lease_contract",
+            "chat_records",
+            "notice_letter",
+            "payment_record",
+            "photos"
+          ],
+          "demands": [
+            {
+              "en": "Refund the unused rent and deposit, currently estimated at {claim_amount}.",
+              "zh": "返还未到期租金与押金，暂计 {claim_amount}。"
+            },
+            {
+              "en": "Adjust the liquidated damages to the actual loss where it is excessive.",
+              "zh": "违约金过分高于实际损失时，请求适当调整。"
+            }
+          ]
+        },
+        {
+          "key": "rental_safety",
+          "model_label": "rental_safety",
+          "label": {
+            "en": "Safety / unusable property",
+            "zh": "安全隐患与无法使用"
+          },
+          "query": {
+            "en": "unsafe property health hazard cannot live terminate",
+            "zh": "安全隐患 甲醛 漏电 无法居住 解除合同"
+          },
+          "fact_keys": [
+            "house_unsafe",
+            "ownership_change",
+            "damage_dispute"
+          ],
+          "evidence_keys": [
+            "photos",
+            "repair_request",
+            "medical_record",
+            "property_cert",
+            "chat_records"
+          ],
+          "demands": [
+            {
+              "en": "Terminate the lease immediately and refund the deposit and remaining rent, currently estimated at {claim_amount}.",
+              "zh": "立即解除租赁合同，退还押金与剩余租金，暂计 {claim_amount}。"
+            },
+            {
+              "en": "Compensate losses caused by the safety hazard.",
+              "zh": "赔偿因安全隐患造成的损失。"
+            }
+          ]
+        },
+        {
+          "key": "rental_rent",
+          "model_label": "rental_rent",
+          "label": {
+            "en": "Rent increase",
+            "zh": "租金调整争议"
+          },
+          "query": {
+            "en": "unilateral rent increase renewal priority",
+            "zh": "单方涨租 加租 续租 优先承租"
+          },
+          "fact_keys": [
+            "rent_increase",
+            "lease_expired",
+            "priority_rent"
+          ],
+          "evidence_keys": [
+            "lease_contract",
+            "chat_records",
+            "payment_record"
+          ],
+          "demands": [
+            {
+              "en": "Keep the agreed rent, or adjust it only by written agreement.",
+              "zh": "维持合同约定租金，或经双方书面协商一致后调整。"
+            },
+            {
+              "en": "Confirm the priority right to renew on equal terms.",
+              "zh": "确认在同等条件下的优先承租权。"
+            }
+          ]
+        },
+        {
+          "key": "rental_writing",
+          "model_label": "rental_writing",
+          "label": {
+            "en": "No written lease / indefinite term",
+            "zh": "未签书面合同与不定期租赁"
+          },
+          "query": {
+            "en": "no written lease six months indefinite term",
+            "zh": "未签书面合同 六个月 不定期租赁 租期"
+          },
+          "fact_keys": [
+            "no_written_lease",
+            "lease_over_6m",
+            "lease_expired"
+          ],
+          "evidence_keys": [
+            "lease_contract",
+            "chat_records",
+            "payment_record"
+          ],
+          "demands": [
+            {
+              "en": "Sign a written lease or confirm the indefinite lease with reasonable notice.",
+              "zh": "补签书面租赁合同，或确认不定期租赁并按合理期限通知解除。"
+            }
+          ]
+        },
+        {
+          "key": "rental_sale",
+          "model_label": "rental_sale",
+          "label": {
+            "en": "Sale of the leased home",
+            "zh": "房屋出售与优先权"
+          },
+          "query": {
+            "en": "house sold ownership change sale does not break lease first refusal",
+            "zh": "房屋出售 产权变更 买卖不破租赁 优先购买"
+          },
+          "fact_keys": [
+            "ownership_change",
+            "house_sold"
+          ],
+          "evidence_keys": [
+            "lease_contract",
+            "chat_records",
+            "property_cert"
+          ],
+          "demands": [
+            {
+              "en": "Confirm that the lease remains valid against the new owner.",
+              "zh": "确认租赁合同对新业主继续有效。"
+            },
+            {
+              "en": "Protect the priority right to purchase or renew on equal terms.",
+              "zh": "保障同等条件下的优先购买权或优先承租权。"
+            }
+          ]
+        },
+        {
+          "key": "rental_arrears",
+          "model_label": "rental_arrears",
+          "label": {
+            "en": "Rent arrears",
+            "zh": "欠租争议"
+          },
+          "query": {
+            "en": "rent arrears late payment demand termination",
+            "zh": "欠租 未交租金 催缴 迟延支付"
+          },
+          "fact_keys": [
+            "rent_arrears"
+          ],
+          "evidence_keys": [
+            "lease_contract",
+            "payment_record",
+            "chat_records"
+          ],
+          "demands": [
+            {
+              "en": "Provide a clear arrears statement and a reasonable period to pay.",
+              "zh": "提供清晰的欠租明细并给予合理补缴期限。"
+            }
+          ]
+        },
+        {
+          "key": "rental_general",
+          "model_label": "rental_general",
+          "label": {
+            "en": "Other rental issue",
+            "zh": "其他租赁争议"
+          },
+          "query": {
+            "en": "rental lease dispute general",
+            "zh": "租赁争议 房屋租赁 一般"
+          },
+          "fact_keys": [
+            "deposit_not_returned",
+            "repair_needed",
+            "rent_increase",
+            "house_unsafe"
+          ],
+          "evidence_keys": [
+            "lease_contract",
+            "chat_records",
+            "payment_record",
+            "notice_letter"
+          ],
+          "demands": [
+            {
+              "en": "Resolve the dispute according to the lease and the law, and reply in writing.",
+              "zh": "依照合同与法律处理争议，并书面答复。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "procedures": [
+    {
+      "key": "labor_arbitration",
+      "applies_to": [
+        "labor"
+      ],
+      "label": {
+        "en": "Labor arbitration (mandatory first step)",
+        "zh": "劳动仲裁（前置程序）"
+      },
+      "limitation": {
+        "days": 365,
+        "statute": "ldc_27",
+        "text": {
+          "en": "File within one year of knowing the infringement. Wage claims during employment are not subject to the one-year limit, but after termination they must be filed within one year of termination.",
+          "zh": "自知道或应当知道权利被侵害之日起一年内申请仲裁。劳动关系存续期间的欠薪不受一年限制，但劳动关系终止的，应自终止之日起一年内提出。"
+        }
+      },
+      "steps": [
+        {
+          "order": 1,
+          "offset_days": 0,
+          "title": {
+            "en": "Send a written demand",
+            "zh": "发出书面催告"
+          },
+          "desc": {
+            "en": "State the amount and legal basis, ask for payment within 7 days, and keep proof of delivery. This also interrupts the limitation period.",
+            "zh": "写明金额与法律依据，要求 7 日内支付，并保留送达凭证；书面主张可中断仲裁时效。"
+          },
+          "article_ids": [
+            "lcl_30",
+            "ldc_27"
+          ],
+          "documents": [
+            "notice_letter",
+            "chat_records"
+          ]
+        },
+        {
+          "order": 2,
+          "offset_days": 3,
+          "title": {
+            "en": "Assemble evidence",
+            "zh": "整理证据"
+          },
+          "desc": {
+            "en": "Collect the contract, payroll, attendance, chats, and termination documents. List evidence controlled by the employer and ask the tribunal to order production.",
+            "zh": "收集合同、工资、考勤、聊天与解除文件；列出由用人单位掌握的证据，并在申请中请求仲裁庭责令提交。"
+          },
+          "article_ids": [
+            "ldc_6"
+          ],
+          "documents": [
+            "contract",
+            "payslip",
+            "attendance",
+            "work_chat"
+          ]
+        },
+        {
+          "order": 3,
+          "offset_days": 7,
+          "title": {
+            "en": "File the arbitration application",
+            "zh": "提交仲裁申请"
+          },
+          "desc": {
+            "en": "File with the labor dispute arbitration committee at the workplace or employer's location. Include claims, facts, and evidence list.",
+            "zh": "向劳动合同履行地或用人单位所在地的劳动人事争议仲裁委员会提交申请书、请求事项、事实理由与证据清单。"
+          },
+          "article_ids": [
+            "ldc_5",
+            "ldc_27"
+          ],
+          "documents": [
+            "notice_letter",
+            "contract",
+            "payslip"
+          ]
+        },
+        {
+          "order": 4,
+          "offset_days": 12,
+          "title": {
+            "en": "Acceptance and hearing",
+            "zh": "受理与开庭"
+          },
+          "desc": {
+            "en": "The committee decides on acceptance and schedules the hearing. Attend on time and supplement evidence.",
+            "zh": "仲裁委决定是否受理并安排开庭；按期出庭并补充证据，逾期可能按撤回申请处理。"
+          },
+          "article_ids": [
+            "ldc_43"
+          ],
+          "documents": [
+            "arbitration_award"
+          ]
+        },
+        {
+          "order": 5,
+          "offset_days": 52,
+          "title": {
+            "en": "Receive the award",
+            "zh": "领取裁决"
+          },
+          "desc": {
+            "en": "The award should be issued within 45 days of acceptance, extendable by 15 days. Small wage claims may be final for the employer.",
+            "zh": "裁决应自受理之日起 45 日内作出，可延长 15 日；小额劳动报酬等争议对用人单位可能为终局裁决。"
+          },
+          "article_ids": [
+            "ldc_43",
+            "ldc_47"
+          ],
+          "documents": [
+            "arbitration_award"
+          ]
+        },
+        {
+          "order": 6,
+          "offset_days": 67,
+          "title": {
+            "en": "Sue within 15 days if dissatisfied",
+            "zh": "不服裁决 15 日内起诉"
+          },
+          "desc": {
+            "en": "A worker dissatisfied with the award may file a civil suit within 15 days of receipt.",
+            "zh": "劳动者对仲裁裁决不服的，可自收到裁决书之日起 15 日内向人民法院提起诉讼。"
+          },
+          "article_ids": [
+            "lab_79",
+            "ldc_47"
+          ],
+          "documents": [
+            "arbitration_award"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "labor_litigation",
+      "applies_to": [
+        "labor"
+      ],
+      "label": {
+        "en": "Labor litigation (after arbitration)",
+        "zh": "劳动诉讼（仲裁之后）"
+      },
+      "limitation": {
+        "days": 15,
+        "statute": "lab_79",
+        "text": {
+          "en": "A suit must be filed within 15 days after receiving the arbitration award.",
+          "zh": "应在收到仲裁裁决书之日起十五日内向人民法院提起诉讼。"
+        }
+      },
+      "steps": [
+        {
+          "order": 1,
+          "offset_days": 0,
+          "title": {
+            "en": "Prepare the complaint",
+            "zh": "准备起诉状"
+          },
+          "desc": {
+            "en": "Attach the arbitration award, evidence, and identity documents. State each claim separately.",
+            "zh": "附上仲裁裁决书、证据与身份证明；逐项列明诉讼请求。"
+          },
+          "article_ids": [
+            "lab_79"
+          ],
+          "documents": [
+            "arbitration_award"
+          ]
+        },
+        {
+          "order": 2,
+          "offset_days": 7,
+          "title": {
+            "en": "File with the court",
+            "zh": "向法院立案"
+          },
+          "desc": {
+            "en": "File at the competent people's court within 15 days. Keep the filing receipt.",
+            "zh": "在 15 日内向有管辖权的人民法院立案，并保留立案回执。"
+          },
+          "article_ids": [
+            "lab_79"
+          ],
+          "documents": [
+            "arbitration_award"
+          ]
+        },
+        {
+          "order": 3,
+          "offset_days": 30,
+          "title": {
+            "en": "Hearing",
+            "zh": "开庭审理"
+          },
+          "desc": {
+            "en": "Attend the hearing, cross-examine, and submit supplementary evidence.",
+            "zh": "按期出庭、质证并提交补充证据。"
+          },
+          "article_ids": [],
+          "documents": [
+            "contract",
+            "payslip",
+            "attendance"
+          ]
+        },
+        {
+          "order": 4,
+          "offset_days": 120,
+          "title": {
+            "en": "Judgment",
+            "zh": "一审判决"
+          },
+          "desc": {
+            "en": "The court issues the first-instance judgment. Check the appeal period in the judgment.",
+            "zh": "法院作出一审判决；注意判决书载明的上诉期限。"
+          },
+          "article_ids": [],
+          "documents": []
+        }
+      ]
+    },
+    {
+      "key": "rental_negotiation",
+      "applies_to": [
+        "rental"
+      ],
+      "label": {
+        "en": "Negotiation and mediation",
+        "zh": "协商与调解"
+      },
+      "limitation": {
+        "days": 1095,
+        "statute": "civ_188",
+        "text": {
+          "en": "Civil claims are limited to three years from knowledge of the harm and the obligor. Written demands interrupt the period.",
+          "zh": "民事权利诉讼时效为三年，自知道或应当知道权利受损及义务人之日起算；书面催告可中断时效。"
+        }
+      },
+      "steps": [
+        {
+          "order": 1,
+          "offset_days": 0,
+          "title": {
+            "en": "Send a written demand",
+            "zh": "发出书面催告"
+          },
+          "desc": {
+            "en": "State the facts, the amount, the legal basis, and a 7-day deadline. Send by a method that preserves proof.",
+            "zh": "写明事实、金额、法律依据与 7 日答复期限，通过可留痕方式送达。"
+          },
+          "article_ids": [
+            "civ_509",
+            "civ_577"
+          ],
+          "documents": [
+            "notice_letter",
+            "chat_records"
+          ]
+        },
+        {
+          "order": 2,
+          "offset_days": 7,
+          "title": {
+            "en": "Community or people's mediation",
+            "zh": "社区或人民调解"
+          },
+          "desc": {
+            "en": "Apply to the neighbourhood mediation committee or a people's mediation committee. A written mediation agreement can be judicialised.",
+            "zh": "向社区调解委员会或人民调解委员会申请调解；达成调解协议后可申请司法确认。"
+          },
+          "article_ids": [
+            "civ_509"
+          ],
+          "documents": [
+            "notice_letter",
+            "lease_contract"
+          ]
+        },
+        {
+          "order": 3,
+          "offset_days": 15,
+          "title": {
+            "en": "Formal notice or lawyer's letter",
+            "zh": "正式通知或律师函"
+          },
+          "desc": {
+            "en": "If negotiation fails, send a termination or final demand notice with a clear deadline.",
+            "zh": "协商不成时，发出解除通知或最终催告函，明确最后期限。"
+          },
+          "article_ids": [
+            "civ_563",
+            "civ_566"
+          ],
+          "documents": [
+            "notice_letter"
+          ]
+        },
+        {
+          "order": 4,
+          "offset_days": 22,
+          "title": {
+            "en": "Prepare for litigation",
+            "zh": "准备诉讼"
+          },
+          "desc": {
+            "en": "Organise the contract, payment records, photos, and chats. Calculate the claim and consider a payment order for undisputed sums.",
+            "zh": "整理合同、付款记录、照片与聊天；计算诉请金额，对无争议款项可考虑申请支付令。"
+          },
+          "article_ids": [
+            "civ_188"
+          ],
+          "documents": [
+            "lease_contract",
+            "payment_record",
+            "photos"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rental_litigation",
+      "applies_to": [
+        "rental"
+      ],
+      "label": {
+        "en": "Civil litigation",
+        "zh": "民事诉讼"
+      },
+      "limitation": {
+        "days": 1095,
+        "statute": "civ_188",
+        "text": {
+          "en": "File within three years; the court will not protect claims older than twenty years in ordinary circumstances.",
+          "zh": "应在三年内起诉；一般情况下超过二十年的权利法院不予保护。"
+        }
+      },
+      "steps": [
+        {
+          "order": 1,
+          "offset_days": 0,
+          "title": {
+            "en": "File the case",
+            "zh": "立案"
+          },
+          "desc": {
+            "en": "Submit the complaint, contract, payment records, and evidence to the competent court.",
+            "zh": "向有管辖权的法院提交起诉状、合同、付款记录与证据材料。"
+          },
+          "article_ids": [
+            "civ_188"
+          ],
+          "documents": [
+            "lease_contract",
+            "payment_record",
+            "notice_letter"
+          ]
+        },
+        {
+          "order": 2,
+          "offset_days": 7,
+          "title": {
+            "en": "Service and defence",
+            "zh": "送达与答辩"
+          },
+          "desc": {
+            "en": "The court serves the complaint; the defendant answers within the statutory period.",
+            "zh": "法院送达起诉状副本，被告在法定期限内提交答辩状。"
+          },
+          "article_ids": [],
+          "documents": []
+        },
+        {
+          "order": 3,
+          "offset_days": 30,
+          "title": {
+            "en": "Hearing",
+            "zh": "开庭审理"
+          },
+          "desc": {
+            "en": "Attend the hearing, present the evidence chain, and address the deposit deductions or repair costs item by item.",
+            "zh": "出庭举证质证，对押金扣款或维修费用逐项说明。"
+          },
+          "article_ids": [],
+          "documents": [
+            "photos",
+            "repair_invoice",
+            "handover_list"
+          ]
+        },
+        {
+          "order": 4,
+          "offset_days": 120,
+          "title": {
+            "en": "Judgment and enforcement",
+            "zh": "判决与执行"
+          },
+          "desc": {
+            "en": "If the other side does not perform, apply to the court for enforcement within the statutory period.",
+            "zh": "对方不履行生效判决的，在法定期限内向法院申请强制执行。"
+          },
+          "article_ids": [],
+          "documents": []
+        }
+      ]
+    }
+  ],
+  "escalation": {
+    "en": "If there is violence, threats, unlawful detention, wage arrears affecting basic living, or an imminent limitation deadline, contact the local legal aid center, the 12348 public legal service hotline, the 12333 labor security hotline, or the police immediately.",
+    "zh": "如遇暴力、威胁、非法限制人身自由、欠薪影响基本生活或时效即将届满，请立即联系当地法律援助中心、12348 公共法律服务热线、12333 劳动保障热线或报警。"
+  }
+}

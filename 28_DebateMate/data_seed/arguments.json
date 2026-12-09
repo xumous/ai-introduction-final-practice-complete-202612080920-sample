@@ -1,0 +1,1572 @@
+{
+  "version": 1,
+  "note": "48 claims (6 per side per motion). 'attacks' lists cross-side argument ids used to build the attack graph; 'evidence' cites corpus.json ids.",
+  "arguments": [
+    {
+      "id": "A01",
+      "motion": "ai_good",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "AI raises output per worker across a wide range of tasks.",
+      "claim_zh": "AI 在大量任务上提高了人均产出。",
+      "warrant_en": "General-purpose automation lowers the cost of prediction, drafting and analysis, so the same team can complete more high-value work.",
+      "warrant_zh": "通用自动化降低了预测、起草与分析的成本，同一团队可以完成更多高价值工作。",
+      "evidence": [
+        "C01",
+        "C02",
+        "C08"
+      ],
+      "links": [
+        "https://aiindex.stanford.edu/report/",
+        "https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai"
+      ],
+      "tags": [
+        "productivity",
+        "economy",
+        "automation"
+      ],
+      "specificity": 0.88,
+      "relevance": 0.94,
+      "clarity": 0.9,
+      "impact": 0.92,
+      "fallacies": [],
+      "attacks": [
+        "B01"
+      ]
+    },
+    {
+      "id": "A02",
+      "motion": "ai_good",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "AI improves diagnostic accuracy and expands access to specialist-quality screening.",
+      "claim_zh": "AI 提高诊断准确率，并扩大高质量筛查的可及性。",
+      "warrant_en": "Trained models can read images and signals consistently, catching cases that overloaded clinicians miss and reaching underserved regions.",
+      "warrant_zh": "训练好的模型能稳定读取影像与信号，发现超负荷医生可能漏掉的病例，并覆盖服务不足地区。",
+      "evidence": [
+        "C03",
+        "C04"
+      ],
+      "links": [
+        "https://www.nature.com/articles/s41591-023-02224-8",
+        "https://www.who.int/publications/i/item/9789240029200"
+      ],
+      "tags": [
+        "health",
+        "diagnosis",
+        "access"
+      ],
+      "specificity": 0.9,
+      "relevance": 0.95,
+      "clarity": 0.88,
+      "impact": 0.94,
+      "fallacies": [],
+      "attacks": [
+        "B03"
+      ]
+    },
+    {
+      "id": "A03",
+      "motion": "ai_good",
+      "side": "pro",
+      "type": "value",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "AI expands access to knowledge and personalized learning.",
+      "claim_zh": "AI 扩大了知识获取与个性化学习的机会。",
+      "warrant_en": "Tutoring and translation scale at near-zero marginal cost, giving learners who cannot afford private instruction a stronger starting point.",
+      "warrant_zh": "辅导与翻译的边际成本接近于零，使无法负担私人教学的学习者获得更好的起点。",
+      "evidence": [
+        "C05",
+        "C07"
+      ],
+      "links": [
+        "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research"
+      ],
+      "tags": [
+        "education",
+        "access",
+        "equity"
+      ],
+      "specificity": 0.74,
+      "relevance": 0.86,
+      "clarity": 0.9,
+      "impact": 0.85,
+      "fallacies": [],
+      "attacks": [
+        "B05"
+      ]
+    },
+    {
+      "id": "A04",
+      "motion": "ai_good",
+      "side": "pro",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Risk-based regulation can capture AI benefits while containing the worst harms.",
+      "claim_zh": "风险分级监管可以在获取 AI 收益的同时控制最严重危害。",
+      "warrant_en": "Concentrating rules on high-impact uses preserves low-risk experimentation and creates clear accountability for dangerous applications.",
+      "warrant_zh": "把规则集中在高影响用途，可保留低风险试验空间，并为危险应用建立清晰问责。",
+      "evidence": [
+        "C06",
+        "C12"
+      ],
+      "links": [
+        "https://oecd.ai/en/",
+        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      ],
+      "tags": [
+        "regulation",
+        "governance",
+        "innovation"
+      ],
+      "specificity": 0.86,
+      "relevance": 0.92,
+      "clarity": 0.87,
+      "impact": 0.9,
+      "fallacies": [],
+      "attacks": [
+        "B02",
+        "B06"
+      ]
+    },
+    {
+      "id": "A05",
+      "motion": "ai_good",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "AI accelerates scientific discovery in medicine, materials and climate modelling.",
+      "claim_zh": "AI 加速了医学、材料与气候建模中的科学发现。",
+      "warrant_en": "Machine learning searches vast hypothesis spaces that humans cannot enumerate, shortening discovery cycles from years to months.",
+      "warrant_zh": "机器学习能搜索人类无法穷举的巨大假设空间，把发现周期从数年缩短到数月。",
+      "evidence": [
+        "C07",
+        "C03"
+      ],
+      "links": [
+        "https://www.nature.com/articles/d41586-023-01524-w"
+      ],
+      "tags": [
+        "science",
+        "climate",
+        "health"
+      ],
+      "specificity": 0.84,
+      "relevance": 0.9,
+      "clarity": 0.86,
+      "impact": 0.9,
+      "fallacies": [],
+      "attacks": [
+        "B04"
+      ]
+    },
+    {
+      "id": "A06",
+      "motion": "ai_good",
+      "side": "pro",
+      "type": "value",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Historically, general-purpose technologies create more opportunities than they destroy.",
+      "claim_zh": "从历史看，通用技术创造的机会多于其摧毁的机会。",
+      "warrant_en": "Electricity and computing displaced tasks but created new industries; AI follows the same task-transformation pattern.",
+      "warrant_zh": "电力与计算技术替代了任务，却创造了新产业；AI 遵循同样的任务改造模式。",
+      "evidence": [
+        "C08",
+        "C09"
+      ],
+      "links": [
+        "https://www.worldbank.org/en/topic/technology",
+        "https://www.ilo.org/publications/generative-ai-and-jobs"
+      ],
+      "tags": [
+        "history",
+        "jobs",
+        "transition"
+      ],
+      "specificity": 0.66,
+      "relevance": 0.84,
+      "clarity": 0.85,
+      "impact": 0.82,
+      "fallacies": [],
+      "attacks": [
+        "B05",
+        "B06"
+      ]
+    },
+    {
+      "id": "B01",
+      "motion": "ai_good",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "AI concentrates wealth and displaces workers faster than they can adjust.",
+      "claim_zh": "AI 集中财富，并以劳动者来不及调整的速度取代岗位。",
+      "warrant_en": "Ownership of models and data is highly concentrated, and automation hits white-collar tasks that previously offered mobility.",
+      "warrant_zh": "模型与数据所有权高度集中，自动化冲击了原本提供阶层流动的白领岗位。",
+      "evidence": [
+        "C10",
+        "C11",
+        "C09"
+      ],
+      "links": [
+        "https://www.oxfam.org/en/research",
+        "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity"
+      ],
+      "tags": [
+        "inequality",
+        "labour",
+        "distribution"
+      ],
+      "specificity": 0.86,
+      "relevance": 0.93,
+      "clarity": 0.88,
+      "impact": 0.93,
+      "fallacies": [],
+      "attacks": [
+        "A01",
+        "A06"
+      ]
+    },
+    {
+      "id": "B02",
+      "motion": "ai_good",
+      "side": "con",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Regulation consistently lags behind AI deployment, so promised safeguards are not credible.",
+      "claim_zh": "监管始终落后于 AI 部署，因此承诺的保障并不可信。",
+      "warrant_en": "Documented incidents accumulate while rules are negotiated; voluntary commitments cannot bind firms that profit from speed.",
+      "warrant_zh": "规则谈判期间事故持续累积；自愿承诺无法约束从速度中获利的企业。",
+      "evidence": [
+        "C13",
+        "C12"
+      ],
+      "links": [
+        "https://incidentdatabase.ai/",
+        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      ],
+      "tags": [
+        "regulation",
+        "incidents",
+        "accountability"
+      ],
+      "specificity": 0.82,
+      "relevance": 0.92,
+      "clarity": 0.86,
+      "impact": 0.9,
+      "fallacies": [],
+      "attacks": [
+        "A04"
+      ]
+    },
+    {
+      "id": "B03",
+      "motion": "ai_good",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Clinical AI inherits bias and creates accountability gaps that harm patients.",
+      "claim_zh": "临床 AI 继承偏见并造成问责缺口，损害患者利益。",
+      "warrant_en": "Models trained on unrepresentative data underperform for minority groups, and responsibility is diffuse when a clinician follows an algorithm.",
+      "warrant_zh": "在缺乏代表性数据上训练的模型对少数群体表现更差，而医生遵循算法时责任难以归属。",
+      "evidence": [
+        "C14",
+        "C04"
+      ],
+      "links": [
+        "https://www.thelancet.com/journals/landig/home"
+      ],
+      "tags": [
+        "bias",
+        "health",
+        "accountability"
+      ],
+      "specificity": 0.88,
+      "relevance": 0.91,
+      "clarity": 0.87,
+      "impact": 0.91,
+      "fallacies": [],
+      "attacks": [
+        "A02"
+      ]
+    },
+    {
+      "id": "B04",
+      "motion": "ai_good",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "AI's energy and water footprint is large and growing.",
+      "claim_zh": "AI 的能源与水足迹巨大且仍在增长。",
+      "warrant_en": "Training and inference require data centres that consume electricity and water for cooling, adding pressure to climate goals.",
+      "warrant_zh": "训练与推理依赖数据中心，消耗电力与冷却用水，给气候目标增加压力。",
+      "evidence": [
+        "C15"
+      ],
+      "links": [
+        "https://www.iea.org/reports/electricity-2024"
+      ],
+      "tags": [
+        "energy",
+        "climate",
+        "infrastructure"
+      ],
+      "specificity": 0.78,
+      "relevance": 0.82,
+      "clarity": 0.88,
+      "impact": 0.8,
+      "fallacies": [],
+      "attacks": [
+        "A05"
+      ]
+    },
+    {
+      "id": "B05",
+      "motion": "ai_good",
+      "side": "con",
+      "type": "value",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "AI erodes epistemic trust by making convincing misinformation cheap.",
+      "claim_zh": "AI 让可信的虚假信息变得廉价，从而侵蚀认知信任。",
+      "warrant_en": "When synthetic text, images and audio are indistinguishable, verification costs rise and shared facts weaken, undermining democratic decisions.",
+      "warrant_zh": "当合成文本、图像与音频难以区分时，核查成本上升、共享事实削弱，进而损害民主决策。",
+      "evidence": [
+        "C16",
+        "C17"
+      ],
+      "links": [
+        "https://www.nature.com/nhumbehav/",
+        "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024"
+      ],
+      "tags": [
+        "misinformation",
+        "trust",
+        "democracy"
+      ],
+      "specificity": 0.8,
+      "relevance": 0.9,
+      "clarity": 0.9,
+      "impact": 0.92,
+      "fallacies": [
+        "appeal_to_emotion"
+      ],
+      "attacks": [
+        "A03",
+        "A06"
+      ]
+    },
+    {
+      "id": "B06",
+      "motion": "ai_good",
+      "side": "con",
+      "type": "value",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Low-probability catastrophic risks from autonomy and weapons outweigh marginal benefits.",
+      "claim_zh": "自主系统与武器带来的低概率灾难性风险，超过其边际收益。",
+      "warrant_en": "Expected harm includes irreversible outcomes, so even small probabilities deserve priority when human control is weakening.",
+      "warrant_zh": "预期损害包含不可逆结果，因此在人类控制力下降时，即使小概率也应优先考虑。",
+      "evidence": [
+        "C18",
+        "C19"
+      ],
+      "links": [
+        "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+        "https://www.un.org/disarmament/aws/"
+      ],
+      "tags": [
+        "existential-risk",
+        "weapons",
+        "safety"
+      ],
+      "specificity": 0.62,
+      "relevance": 0.84,
+      "clarity": 0.84,
+      "impact": 0.95,
+      "fallacies": [
+        "slippery_slope"
+      ],
+      "attacks": [
+        "A04",
+        "A06"
+      ]
+    },
+    {
+      "id": "A07",
+      "motion": "school_phones",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Phones during lessons reduce attention and learning time.",
+      "claim_zh": "课堂上的手机会降低注意力与有效学习时间。",
+      "warrant_en": "Even silent devices consume working memory, and notifications fragment the sustained attention that complex tasks require.",
+      "warrant_zh": "即使静音设备也占用工作记忆，通知会打断复杂任务所需的持续注意力。",
+      "evidence": [
+        "C20",
+        "C21"
+      ],
+      "links": [
+        "https://www.unesco.org/gem-report/en/technology"
+      ],
+      "tags": [
+        "attention",
+        "learning",
+        "distraction"
+      ],
+      "specificity": 0.9,
+      "relevance": 0.95,
+      "clarity": 0.91,
+      "impact": 0.93,
+      "fallacies": [],
+      "attacks": [
+        "B07"
+      ]
+    },
+    {
+      "id": "A08",
+      "motion": "school_phones",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "School phone restrictions produce measurable achievement gains, especially for lower-achieving students.",
+      "claim_zh": "校园手机限制带来可测量的成绩提升，低成就学生尤其明显。",
+      "warrant_en": "Removing a competing stimulus raises time on task; gains concentrate where baseline attention is weakest.",
+      "warrant_zh": "移除竞争性刺激会提高任务时间；基线注意力越弱的学生收益越明显。",
+      "evidence": [
+        "C22",
+        "C24"
+      ],
+      "links": [
+        "https://www.sciencedirect.com/journal/journal-of-economic-behavior-and-organization"
+      ],
+      "tags": [
+        "achievement",
+        "equity",
+        "evidence"
+      ],
+      "specificity": 0.84,
+      "relevance": 0.91,
+      "clarity": 0.88,
+      "impact": 0.9,
+      "fallacies": [],
+      "attacks": [
+        "B08"
+      ]
+    },
+    {
+      "id": "A09",
+      "motion": "school_phones",
+      "side": "pro",
+      "type": "value",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Schools have a duty of care to regulate a known source of distraction and harm.",
+      "claim_zh": "学校对已知的干扰与伤害来源负有管理与保护责任。",
+      "warrant_en": "In loco parentis means the institution must set boundaries during instructional time, just as it regulates other distractions.",
+      "warrant_zh": "学校承担替代监护责任，必须在授课时间设定边界，就像管理其它干扰一样。",
+      "evidence": [
+        "C23",
+        "C25"
+      ],
+      "links": [
+        "https://www.ohchr.org/en/documents/general-comments-and-recommendations/crcgc25"
+      ],
+      "tags": [
+        "duty",
+        "safety",
+        "rights"
+      ],
+      "specificity": 0.76,
+      "relevance": 0.88,
+      "clarity": 0.89,
+      "impact": 0.86,
+      "fallacies": [],
+      "attacks": [
+        "B09"
+      ]
+    },
+    {
+      "id": "A10",
+      "motion": "school_phones",
+      "side": "pro",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "A bell-to-bell storage rule is simple, consistent and cheap to enforce.",
+      "claim_zh": "从上课铃到下课铃统一收纳手机，规则简单、一致且执行成本低。",
+      "warrant_en": "Clear rules reduce teacher discretion and conflict; storage systems are a one-time cost shared across the school.",
+      "warrant_zh": "清晰规则减少教师自由裁量与冲突；收纳系统是全校分摊的一次性成本。",
+      "evidence": [
+        "C24",
+        "C30"
+      ],
+      "links": [
+        "https://www.gov.uk/government/publications/mobile-phones-in-schools"
+      ],
+      "tags": [
+        "policy",
+        "enforcement",
+        "consistency"
+      ],
+      "specificity": 0.82,
+      "relevance": 0.9,
+      "clarity": 0.9,
+      "impact": 0.85,
+      "fallacies": [],
+      "attacks": [
+        "B10",
+        "B12"
+      ]
+    },
+    {
+      "id": "A11",
+      "motion": "school_phones",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Phone access during school hours enables cyberbullying inside the school's jurisdiction.",
+      "claim_zh": "在校期间使用手机，使网络欺凌发生在学校管辖范围内。",
+      "warrant_en": "Schools are responsible for a safe climate; messaging apps turn hallway conflict into continuous online harassment.",
+      "warrant_zh": "学校有责任营造安全环境；消息应用把走廊冲突变成持续的网络骚扰。",
+      "evidence": [
+        "C25"
+      ],
+      "links": [
+        "https://www.jahonline.org/"
+      ],
+      "tags": [
+        "bullying",
+        "safety",
+        "climate"
+      ],
+      "specificity": 0.74,
+      "relevance": 0.84,
+      "clarity": 0.86,
+      "impact": 0.84,
+      "fallacies": [],
+      "attacks": [
+        "B11"
+      ]
+    },
+    {
+      "id": "A12",
+      "motion": "school_phones",
+      "side": "pro",
+      "type": "value",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "A universal rule protects disadvantaged students who cannot rely on home supervision.",
+      "claim_zh": "统一规则保护无法依赖家庭监督的弱势学生。",
+      "warrant_en": "Targeted rules depend on parental advocacy and teacher capacity, which are unevenly distributed across families and schools.",
+      "warrant_zh": "针对性规则依赖家长倡导与教师精力，而这些在家庭与学校之间分布不均。",
+      "evidence": [
+        "C26",
+        "C22"
+      ],
+      "links": [
+        "https://www.oecd.org/pisa/"
+      ],
+      "tags": [
+        "equity",
+        "supervision",
+        "fairness"
+      ],
+      "specificity": 0.72,
+      "relevance": 0.86,
+      "clarity": 0.84,
+      "impact": 0.82,
+      "fallacies": [
+        "false_dilemma"
+      ],
+      "attacks": [
+        "B12"
+      ]
+    },
+    {
+      "id": "B07",
+      "motion": "school_phones",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Managed phones are effective learning tools for feedback and retrieval practice.",
+      "claim_zh": "在有效管理下，手机是反馈与提取练习的有效学习工具。",
+      "warrant_en": "Short structured tasks with teacher orchestration use devices for immediate feedback, polling and access to references.",
+      "warrant_zh": "教师主导的短小结构化任务，可利用设备获得即时反馈、投票与参考资料。",
+      "evidence": [
+        "C27",
+        "C20"
+      ],
+      "links": [
+        "https://bera-journals.onlinelibrary.wiley.com/journal/14678535"
+      ],
+      "tags": [
+        "learning",
+        "pedagogy",
+        "feedback"
+      ],
+      "specificity": 0.8,
+      "relevance": 0.88,
+      "clarity": 0.87,
+      "impact": 0.84,
+      "fallacies": [],
+      "attacks": [
+        "A07",
+        "A08"
+      ]
+    },
+    {
+      "id": "B08",
+      "motion": "school_phones",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "The evidence for blanket bans is mixed and the average effect is small.",
+      "claim_zh": "全面禁令的证据并不一致，平均效应很小。",
+      "warrant_en": "Reviews find heterogeneous effects driven by implementation and replacement activities, not by phone removal alone.",
+      "warrant_zh": "综述发现效果高度异质，取决于执行方式与替代活动，而不是单纯移除手机。",
+      "evidence": [
+        "C28",
+        "C22"
+      ],
+      "links": [
+        "https://educationendowmentfoundation.org.uk/"
+      ],
+      "tags": [
+        "evidence",
+        "effect-size",
+        "implementation"
+      ],
+      "specificity": 0.86,
+      "relevance": 0.94,
+      "clarity": 0.9,
+      "impact": 0.88,
+      "fallacies": [],
+      "attacks": [
+        "A08"
+      ]
+    },
+    {
+      "id": "B09",
+      "motion": "school_phones",
+      "side": "con",
+      "type": "value",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Teaching digital responsibility is more valuable than prohibition.",
+      "claim_zh": "教授数字责任比单纯禁止更有价值。",
+      "warrant_en": "Students need guided practice to manage devices; a ban removes the chance to build judgement for adult life.",
+      "warrant_zh": "学生需要在指导下练习管理设备；禁令剥夺了为成年生活培养判断力的机会。",
+      "evidence": [
+        "C29",
+        "C23"
+      ],
+      "links": [
+        "https://www.coe.int/en/web/digital-citizenship-education"
+      ],
+      "tags": [
+        "education",
+        "responsibility",
+        "skills"
+      ],
+      "specificity": 0.72,
+      "relevance": 0.87,
+      "clarity": 0.88,
+      "impact": 0.85,
+      "fallacies": [],
+      "attacks": [
+        "A09",
+        "A12"
+      ]
+    },
+    {
+      "id": "B10",
+      "motion": "school_phones",
+      "side": "con",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Enforcement is costly and pushes phone use underground.",
+      "claim_zh": "执行成本高昂，并把手机使用推向地下。",
+      "warrant_en": "Schools with fewer resources struggle to monitor storage and enforce exceptions, creating conflict and inconsistent discipline.",
+      "warrant_zh": "资源较少的学校难以监督收纳与例外情况，导致冲突与纪律不一致。",
+      "evidence": [
+        "C30",
+        "C28"
+      ],
+      "links": [
+        "https://www.ed.gov/"
+      ],
+      "tags": [
+        "cost",
+        "enforcement",
+        "conflict"
+      ],
+      "specificity": 0.8,
+      "relevance": 0.88,
+      "clarity": 0.86,
+      "impact": 0.83,
+      "fallacies": [],
+      "attacks": [
+        "A10"
+      ]
+    },
+    {
+      "id": "B11",
+      "motion": "school_phones",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Phones provide a safety and coordination channel for families.",
+      "claim_zh": "手机为家庭提供安全与协调渠道。",
+      "warrant_en": "Parents use phones to coordinate pickups and reach children during emergencies; removal imposes real costs on families.",
+      "warrant_zh": "家长用手机协调接送并在紧急情况联系孩子；没收手机给家庭带来真实成本。",
+      "evidence": [
+        "C31"
+      ],
+      "links": [
+        "https://www.pewresearch.org/internet/"
+      ],
+      "tags": [
+        "family",
+        "safety",
+        "communication"
+      ],
+      "specificity": 0.68,
+      "relevance": 0.8,
+      "clarity": 0.87,
+      "impact": 0.76,
+      "fallacies": [],
+      "attacks": [
+        "A11"
+      ]
+    },
+    {
+      "id": "B12",
+      "motion": "school_phones",
+      "side": "con",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Targeted limits during instruction achieve the same focus without a blanket ban.",
+      "claim_zh": "授课期间的针对性限制即可实现同样专注，无需全面禁令。",
+      "warrant_en": "Rules can restrict phones in lessons while allowing supervised use at breaks and for accessibility, preserving benefits and reducing resistance.",
+      "warrant_zh": "规则可在课堂上限制手机，同时在课间与无障碍场景允许有监督使用，既保留收益又减少抵触。",
+      "evidence": [
+        "C32",
+        "C28"
+      ],
+      "links": [
+        "https://www.rand.org/topics/education-technology.html"
+      ],
+      "tags": [
+        "policy",
+        "targeted",
+        "flexibility"
+      ],
+      "specificity": 0.84,
+      "relevance": 0.9,
+      "clarity": 0.88,
+      "impact": 0.85,
+      "fallacies": [
+        "false_dilemma"
+      ],
+      "attacks": [
+        "A12"
+      ]
+    },
+    {
+      "id": "A13",
+      "motion": "remote_work",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Remote and hybrid workers maintain or increase output per hour.",
+      "claim_zh": "远程与混合办公者的每小时产出保持不降或上升。",
+      "warrant_en": "Fewer interruptions and reclaimed commute time increase focused work, and randomized trials show stable output.",
+      "warrant_zh": "更少打断与节省的通勤时间增加专注工作，随机试验显示产出稳定。",
+      "evidence": [
+        "C33",
+        "C34"
+      ],
+      "links": [
+        "https://siepr.stanford.edu/publications",
+        "https://www.nature.com/nhumbehav/"
+      ],
+      "tags": [
+        "productivity",
+        "focus",
+        "evidence"
+      ],
+      "specificity": 0.88,
+      "relevance": 0.95,
+      "clarity": 0.9,
+      "impact": 0.92,
+      "fallacies": [],
+      "attacks": [
+        "B13",
+        "B14"
+      ]
+    },
+    {
+      "id": "A14",
+      "motion": "remote_work",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Remote work reclaims substantial commute time for productive or restorative use.",
+      "claim_zh": "远程办公回收大量通勤时间，可用于生产或恢复。",
+      "warrant_en": "Time saved is a real resource; even partial reallocation to work or rest improves effective capacity.",
+      "warrant_zh": "节省的时间是真实资源；即使部分用于工作或休息，也提高有效产能。",
+      "evidence": [
+        "C35",
+        "C36"
+      ],
+      "links": [
+        "https://www.census.gov/topics/employment/commuting.html"
+      ],
+      "tags": [
+        "time",
+        "commute",
+        "wellbeing"
+      ],
+      "specificity": 0.9,
+      "relevance": 0.9,
+      "clarity": 0.91,
+      "impact": 0.86,
+      "fallacies": [],
+      "attacks": [
+        "B14"
+      ]
+    },
+    {
+      "id": "A15",
+      "motion": "remote_work",
+      "side": "pro",
+      "type": "value",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Autonomy over time and place improves well-being and retention.",
+      "claim_zh": "对时间与地点的自主权改善福祉与留任。",
+      "warrant_en": "Control reduces burnout and supports caregivers, and retaining experienced staff protects organizational productivity.",
+      "warrant_zh": "控制感降低倦怠并支持照护者，留住有经验员工也保护组织生产率。",
+      "evidence": [
+        "C36",
+        "C33"
+      ],
+      "links": [
+        "https://hbr.org/topic/subject/remote-work"
+      ],
+      "tags": [
+        "autonomy",
+        "retention",
+        "wellbeing"
+      ],
+      "specificity": 0.74,
+      "relevance": 0.88,
+      "clarity": 0.89,
+      "impact": 0.87,
+      "fallacies": [],
+      "attacks": [
+        "B15"
+      ]
+    },
+    {
+      "id": "A16",
+      "motion": "remote_work",
+      "side": "pro",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Remote hiring widens talent pools and lowers real-estate costs.",
+      "claim_zh": "远程招聘扩大人才池并降低办公场地成本。",
+      "warrant_en": "Firms can hire beyond commutable regions, improving matching and reducing expensive office footprints.",
+      "warrant_zh": "企业可跨越通勤半径招聘，改善人岗匹配并减少昂贵办公面积。",
+      "evidence": [
+        "C37",
+        "C33"
+      ],
+      "links": [
+        "https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights"
+      ],
+      "tags": [
+        "talent",
+        "cost",
+        "access"
+      ],
+      "specificity": 0.8,
+      "relevance": 0.86,
+      "clarity": 0.88,
+      "impact": 0.84,
+      "fallacies": [],
+      "attacks": [
+        "B16"
+      ]
+    },
+    {
+      "id": "A17",
+      "motion": "remote_work",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Remote work reduces transport emissions and office energy use.",
+      "claim_zh": "远程办公减少交通排放与办公室能耗。",
+      "warrant_en": "Eliminating daily commutes and shrinking office space lowers energy demand, even after accounting for home use.",
+      "warrant_zh": "消除日常通勤并缩小办公空间会降低能源需求，即使计入家庭用能仍然如此。",
+      "evidence": [
+        "C38",
+        "C35"
+      ],
+      "links": [
+        "https://www.iea.org/reports"
+      ],
+      "tags": [
+        "climate",
+        "energy",
+        "commute"
+      ],
+      "specificity": 0.78,
+      "relevance": 0.84,
+      "clarity": 0.87,
+      "impact": 0.8,
+      "fallacies": [],
+      "attacks": [
+        "B17"
+      ]
+    },
+    {
+      "id": "A18",
+      "motion": "remote_work",
+      "side": "pro",
+      "type": "value",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Managing by outcomes is fairer than managing by visible presence.",
+      "claim_zh": "以结果管理比以可见在场管理更公平。",
+      "warrant_en": "Presence metrics reward performance and penalize quiet contributors; outcome metrics align evaluation with actual value.",
+      "warrant_zh": "在场指标奖励表演并惩罚安静贡献者；结果指标让评价与实际价值一致。",
+      "evidence": [
+        "C39",
+        "C34"
+      ],
+      "links": [
+        "https://www.gallup.com/workplace/"
+      ],
+      "tags": [
+        "management",
+        "fairness",
+        "outcomes"
+      ],
+      "specificity": 0.72,
+      "relevance": 0.86,
+      "clarity": 0.88,
+      "impact": 0.82,
+      "fallacies": [],
+      "attacks": [
+        "B18"
+      ]
+    },
+    {
+      "id": "B13",
+      "motion": "remote_work",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Remote work weakens collaboration networks and innovation.",
+      "claim_zh": "远程办公削弱协作网络与创新能力。",
+      "warrant_en": "Cross-team ties and spontaneous encounters decline, reducing the weak ties that generate novel combinations.",
+      "warrant_zh": "跨团队联系与偶遇减少，产生新组合所需的弱联系随之下降。",
+      "evidence": [
+        "C40",
+        "C41",
+        "C46"
+      ],
+      "links": [
+        "https://www.nature.com/articles/s41562-021-01196-4",
+        "https://www.microsoft.com/en-us/worklab/work-trend-index"
+      ],
+      "tags": [
+        "collaboration",
+        "innovation",
+        "weak-ties"
+      ],
+      "specificity": 0.86,
+      "relevance": 0.94,
+      "clarity": 0.9,
+      "impact": 0.93,
+      "fallacies": [],
+      "attacks": [
+        "A13"
+      ]
+    },
+    {
+      "id": "B14",
+      "motion": "remote_work",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Measured productivity gains are inflated by self-reporting and task selection.",
+      "claim_zh": "测得的产出收益被自报数据与任务选择所夸大。",
+      "warrant_en": "Workers report their own output, and easy tasks move home first; service output measures lag, so gains may be illusory.",
+      "warrant_zh": "员工自报产出，简单任务先被带回家；服务业产出测量滞后，收益可能是假象。",
+      "evidence": [
+        "C42",
+        "C34"
+      ],
+      "links": [
+        "https://www.bls.gov/productivity/"
+      ],
+      "tags": [
+        "measurement",
+        "validity",
+        "productivity"
+      ],
+      "specificity": 0.84,
+      "relevance": 0.9,
+      "clarity": 0.88,
+      "impact": 0.88,
+      "fallacies": [],
+      "attacks": [
+        "A13",
+        "A14"
+      ]
+    },
+    {
+      "id": "B15",
+      "motion": "remote_work",
+      "side": "con",
+      "type": "value",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Remote work increases isolation and erodes boundaries between work and life.",
+      "claim_zh": "远程办公增加孤立感，并侵蚀工作与生活的边界。",
+      "warrant_en": "Fully remote workers report loneliness and difficulty disconnecting, which harms sustained performance.",
+      "warrant_zh": "完全远程工作者报告孤独感与难以抽离，从而损害持续绩效。",
+      "evidence": [
+        "C43",
+        "C36"
+      ],
+      "links": [
+        "https://www.apa.org/topics/remote-work"
+      ],
+      "tags": [
+        "wellbeing",
+        "loneliness",
+        "boundaries"
+      ],
+      "specificity": 0.8,
+      "relevance": 0.88,
+      "clarity": 0.89,
+      "impact": 0.86,
+      "fallacies": [],
+      "attacks": [
+        "A15"
+      ]
+    },
+    {
+      "id": "B16",
+      "motion": "remote_work",
+      "side": "con",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Remote onboarding and mentorship are weaker, slowing the next generation of talent.",
+      "claim_zh": "远程入职与导师制更弱，拖慢下一代人才成长。",
+      "warrant_en": "New hires receive less informal feedback and take longer to build networks, which compounds over careers.",
+      "warrant_zh": "新员工获得的非正式反馈更少，建立网络更慢，其影响会在职业生涯中累积。",
+      "evidence": [
+        "C44",
+        "C46"
+      ],
+      "links": [
+        "https://hbr.org/topic/subject/remote-work"
+      ],
+      "tags": [
+        "onboarding",
+        "mentorship",
+        "talent"
+      ],
+      "specificity": 0.8,
+      "relevance": 0.88,
+      "clarity": 0.87,
+      "impact": 0.85,
+      "fallacies": [],
+      "attacks": [
+        "A16"
+      ]
+    },
+    {
+      "id": "B17",
+      "motion": "remote_work",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Rebound effects shrink the climate benefit of remote work.",
+      "claim_zh": "回弹效应缩小了远程办公的气候收益。",
+      "warrant_en": "Households heat more space, take extra leisure trips and move farther away, offsetting commute savings.",
+      "warrant_zh": "家庭为更多空间供暖、增加休闲出行并搬得更远，抵消了通勤节省。",
+      "evidence": [
+        "C45",
+        "C38"
+      ],
+      "links": [
+        "https://iopscience.iop.org/journal/1748-9326"
+      ],
+      "tags": [
+        "rebound",
+        "climate",
+        "energy"
+      ],
+      "specificity": 0.78,
+      "relevance": 0.84,
+      "clarity": 0.86,
+      "impact": 0.78,
+      "fallacies": [],
+      "attacks": [
+        "A17"
+      ]
+    },
+    {
+      "id": "B18",
+      "motion": "remote_work",
+      "side": "con",
+      "type": "value",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Proximity builds trust and the weak ties that outcome metrics cannot capture.",
+      "claim_zh": "物理邻近建立信任与结果指标无法捕捉的弱联系。",
+      "warrant_en": "Trust and informal knowledge transfer depend on repeated low-stakes interaction, which remote schedules reduce.",
+      "warrant_zh": "信任与非正式知识转移依赖反复的低风险互动，而远程安排减少了这种互动。",
+      "evidence": [
+        "C46",
+        "C41"
+      ],
+      "links": [
+        "https://www.science.org/doi/10.1126/science.abm9922"
+      ],
+      "tags": [
+        "trust",
+        "proximity",
+        "innovation"
+      ],
+      "specificity": 0.74,
+      "relevance": 0.86,
+      "clarity": 0.87,
+      "impact": 0.85,
+      "fallacies": [],
+      "attacks": [
+        "A18"
+      ]
+    },
+    {
+      "id": "A19",
+      "motion": "space_exploration",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Space research generates measurable technology spillovers.",
+      "claim_zh": "太空研究产生可测量的技术溢出。",
+      "warrant_en": "Missions demand advances in sensors, materials, robotics and communications that later enter medicine and industry.",
+      "warrant_zh": "任务推动传感器、材料、机器人与通信进步，随后进入医疗与工业。",
+      "evidence": [
+        "C47",
+        "C48"
+      ],
+      "links": [
+        "https://spinoff.nasa.gov/",
+        "https://www.esa.int/Applications/Technology_Transfer"
+      ],
+      "tags": [
+        "spillover",
+        "technology",
+        "industry"
+      ],
+      "specificity": 0.86,
+      "relevance": 0.92,
+      "clarity": 0.9,
+      "impact": 0.89,
+      "fallacies": [],
+      "attacks": [
+        "B19"
+      ]
+    },
+    {
+      "id": "A20",
+      "motion": "space_exploration",
+      "side": "pro",
+      "type": "value",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Long-horizon survival and scientific discovery justify sustained space investment.",
+      "claim_zh": "长期生存与科学发现，证明持续太空投入的正当性。",
+      "warrant_en": "Planetary defense and deep-space capability protect humanity against low-probability, high-impact threats.",
+      "warrant_zh": "行星防御与深空能力保护人类免受低概率、高影响威胁。",
+      "evidence": [
+        "C49",
+        "C51"
+      ],
+      "links": [
+        "https://www.nasa.gov/artemis/"
+      ],
+      "tags": [
+        "survival",
+        "science",
+        "long-term"
+      ],
+      "specificity": 0.72,
+      "relevance": 0.88,
+      "clarity": 0.88,
+      "impact": 0.93,
+      "fallacies": [],
+      "attacks": [
+        "B20"
+      ]
+    },
+    {
+      "id": "A21",
+      "motion": "space_exploration",
+      "side": "pro",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Space is a small budget share, so the opportunity cost of a marginal increase is limited.",
+      "claim_zh": "太空只占预算很小份额，因此边际增加的机会成本有限。",
+      "warrant_en": "At under 0.5 percent of public spending, a modest increase buys large scientific and strategic returns.",
+      "warrant_zh": "在公共支出占比不到 0.5% 的情况下，适度增加即可获得可观的科学与战略回报。",
+      "evidence": [
+        "C50",
+        "C47"
+      ],
+      "links": [
+        "https://www.oecd.org/science/space-forum.htm"
+      ],
+      "tags": [
+        "budget",
+        "marginal",
+        "returns"
+      ],
+      "specificity": 0.88,
+      "relevance": 0.9,
+      "clarity": 0.9,
+      "impact": 0.86,
+      "fallacies": [],
+      "attacks": [
+        "B21"
+      ]
+    },
+    {
+      "id": "A22",
+      "motion": "space_exploration",
+      "side": "pro",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Earth observation from space directly protects lives and livelihoods.",
+      "claim_zh": "来自太空的地球观测直接保护生命与生计。",
+      "warrant_en": "Satellites improve weather warnings, disaster response and climate monitoring that ground systems cannot match.",
+      "warrant_zh": "卫星改进天气预警、灾害响应与气候监测，地面系统难以匹敌。",
+      "evidence": [
+        "C51",
+        "C49"
+      ],
+      "links": [
+        "https://www.esa.int/Applications/Observing_the_Earth"
+      ],
+      "tags": [
+        "earth-observation",
+        "climate",
+        "disaster"
+      ],
+      "specificity": 0.9,
+      "relevance": 0.94,
+      "clarity": 0.9,
+      "impact": 0.92,
+      "fallacies": [],
+      "attacks": [
+        "B22"
+      ]
+    },
+    {
+      "id": "A23",
+      "motion": "space_exploration",
+      "side": "pro",
+      "type": "value",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Space missions inspire STEM participation and national scientific ambition.",
+      "claim_zh": "太空任务激励 STEM 参与与国家科学雄心。",
+      "warrant_en": "Visible achievements attract students into science and engineering, expanding the future skilled workforce.",
+      "warrant_zh": "可见的成就吸引学生进入科学与工程领域，扩大未来技能劳动力。",
+      "evidence": [
+        "C52"
+      ],
+      "links": [
+        "https://www.nsf.gov/"
+      ],
+      "tags": [
+        "education",
+        "inspiration",
+        "stem"
+      ],
+      "specificity": 0.64,
+      "relevance": 0.8,
+      "clarity": 0.87,
+      "impact": 0.78,
+      "fallacies": [
+        "appeal_to_emotion"
+      ],
+      "attacks": [
+        "B23"
+      ]
+    },
+    {
+      "id": "A24",
+      "motion": "space_exploration",
+      "side": "pro",
+      "type": "policy",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Commercial partnerships lower the cost of access to space.",
+      "claim_zh": "商业合作降低进入太空的成本。",
+      "warrant_en": "Fixed-price contracts and reusable launch competition reduce cost per payload compared with cost-plus procurement.",
+      "warrant_zh": "固定价格合同与可重复使用发射竞争，相比成本加成采购降低单位载荷成本。",
+      "evidence": [
+        "C53",
+        "C48"
+      ],
+      "links": [
+        "https://www.nasa.gov/commercial-lunar-payload-services/"
+      ],
+      "tags": [
+        "cost",
+        "commercial",
+        "procurement"
+      ],
+      "specificity": 0.84,
+      "relevance": 0.88,
+      "clarity": 0.88,
+      "impact": 0.84,
+      "fallacies": [],
+      "attacks": [
+        "B24"
+      ]
+    },
+    {
+      "id": "B19",
+      "motion": "space_exploration",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Spillover estimates overstate the causal return on space spending.",
+      "claim_zh": "技术溢出估算高估了太空支出的因果回报。",
+      "warrant_en": "Many spinoffs would have been developed anyway; attribution inflates the apparent return and hides cheaper alternatives.",
+      "warrant_zh": "许多技术转化本就会发生；归因夸大了表面回报，并掩盖了更便宜的替代方案。",
+      "evidence": [
+        "C54",
+        "C47"
+      ],
+      "links": [
+        "https://crsreports.congress.gov/"
+      ],
+      "tags": [
+        "spillover",
+        "causality",
+        "evaluation"
+      ],
+      "specificity": 0.86,
+      "relevance": 0.93,
+      "clarity": 0.89,
+      "impact": 0.9,
+      "fallacies": [],
+      "attacks": [
+        "A19"
+      ]
+    },
+    {
+      "id": "B20",
+      "motion": "space_exploration",
+      "side": "con",
+      "type": "value",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Urgent poverty and health needs have a stronger claim on marginal public money.",
+      "claim_zh": "紧迫的贫困与健康需求，对边际公共资金有更强的正当性。",
+      "warrant_en": "Basic health and education spending has well-documented returns for the poorest, while space benefits are diffuse and delayed.",
+      "warrant_zh": "基础卫生与教育支出对最贫困者有充分记录的回报，而太空收益分散且延迟。",
+      "evidence": [
+        "C55",
+        "C58"
+      ],
+      "links": [
+        "https://www.worldbank.org/en/topic/poverty",
+        "https://www.unesco.org/en"
+      ],
+      "tags": [
+        "poverty",
+        "health",
+        "urgency"
+      ],
+      "specificity": 0.82,
+      "relevance": 0.92,
+      "clarity": 0.9,
+      "impact": 0.94,
+      "fallacies": [],
+      "attacks": [
+        "A20"
+      ]
+    },
+    {
+      "id": "B21",
+      "motion": "space_exploration",
+      "side": "con",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Even a small budget share has a real opportunity cost in fiscally constrained countries.",
+      "claim_zh": "在财政受限的国家，即使很小的预算份额也有真实机会成本。",
+      "warrant_en": "New spending displaces existing programs at the margin; the relevant comparison is the next best use, not the total budget.",
+      "warrant_zh": "新支出在边际上替代现有项目；相关比较是次优用途，而不是总预算。",
+      "evidence": [
+        "C56",
+        "C50"
+      ],
+      "links": [
+        "https://www.imf.org/en/Topics/fiscal-policies"
+      ],
+      "tags": [
+        "fiscal",
+        "opportunity-cost",
+        "marginal"
+      ],
+      "specificity": 0.84,
+      "relevance": 0.92,
+      "clarity": 0.9,
+      "impact": 0.9,
+      "fallacies": [],
+      "attacks": [
+        "A21"
+      ]
+    },
+    {
+      "id": "B22",
+      "motion": "space_exploration",
+      "side": "con",
+      "type": "fact",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Expanding space activity creates debris and atmospheric risks.",
+      "claim_zh": "扩大太空活动带来碎片与大气风险。",
+      "warrant_en": "Higher launch rates increase collision risk and deposit emissions in the upper atmosphere with uncertain effects.",
+      "warrant_zh": "更高发射频率增加碰撞风险，并在高层大气沉积排放，其影响尚不确定。",
+      "evidence": [
+        "C57"
+      ],
+      "links": [
+        "https://www.nature.com/natastron/"
+      ],
+      "tags": [
+        "debris",
+        "emissions",
+        "risk"
+      ],
+      "specificity": 0.8,
+      "relevance": 0.82,
+      "clarity": 0.86,
+      "impact": 0.78,
+      "fallacies": [],
+      "attacks": [
+        "A22"
+      ]
+    },
+    {
+      "id": "B23",
+      "motion": "space_exploration",
+      "side": "con",
+      "type": "value",
+      "role": "constructive",
+      "core": false,
+      "claim_en": "Inspiration cannot substitute for basic services that keep students healthy enough to learn.",
+      "claim_zh": "激励无法替代让学生健康学习的基本服务。",
+      "warrant_en": "STEM inspiration assumes functioning schools, nutrition and health; marginal spending there has more direct welfare effects.",
+      "warrant_zh": "STEM 激励以正常运转的学校、营养与健康为前提；这些领域的边际支出有更直接的福利效应。",
+      "evidence": [
+        "C58",
+        "C52"
+      ],
+      "links": [
+        "https://www.unesco.org/en"
+      ],
+      "tags": [
+        "services",
+        "welfare",
+        "education"
+      ],
+      "specificity": 0.7,
+      "relevance": 0.84,
+      "clarity": 0.88,
+      "impact": 0.84,
+      "fallacies": [],
+      "attacks": [
+        "A23"
+      ]
+    },
+    {
+      "id": "B24",
+      "motion": "space_exploration",
+      "side": "con",
+      "type": "policy",
+      "role": "constructive",
+      "core": true,
+      "claim_en": "Commercial partnerships socialize risk while privatizing gains.",
+      "claim_zh": "商业合作把风险社会化，却把收益私有化。",
+      "warrant_en": "Public agencies absorb development risk, while private firms capture upside and may relocate value away from the public.",
+      "warrant_zh": "公共机构承担开发风险，私营企业获取上行收益，并可能把价值转移到公众之外。",
+      "evidence": [
+        "C59",
+        "C53"
+      ],
+      "links": [
+        "https://www.gao.gov/topics/space"
+      ],
+      "tags": [
+        "commercialization",
+        "risk",
+        "governance"
+      ],
+      "specificity": 0.82,
+      "relevance": 0.88,
+      "clarity": 0.88,
+      "impact": 0.86,
+      "fallacies": [],
+      "attacks": [
+        "A24"
+      ]
+    }
+  ]
+}

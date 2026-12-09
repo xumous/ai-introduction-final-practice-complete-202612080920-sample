@@ -1,0 +1,40 @@
+{
+  "num": 28,
+  "folder": "28_DebateMate",
+  "app_name": "DebateMate",
+  "app_id": "debate_mate",
+  "title_en": "AI Debate Partner",
+  "title_zh": "AI 辩论队队友",
+  "tagline_en": "Builds arguments, anticipates attacks, and drills your defense.",
+  "tagline_zh": "生成论点与论据，模拟对手攻击路径，陪你还击演练。",
+  "port": 47155,
+  "accent": "#4338CA",
+  "brand": "DM",
+  "domain": "community",
+  "default_view": "debate",
+  "summary_en": "A debate sparring partner. An argument knowledge graph supplies claims and evidence, minimax with alpha-beta explores attack lines, MCTS plans multi-turn strategy, and a retrieval generator drafts rebuttals.",
+  "summary_zh": "辩论陪练：论点知识图谱提供主张与论据，极小极大 + α-β 剪枝推演攻击线，MCTS 规划多轮策略，检索生成器起草反驳。",
+  "features_en": [
+    "Motion and side selection",
+    "Argument and evidence builder",
+    "Attack-path simulation",
+    "MCTS strategy planner",
+    "Rebuttal drafting",
+    "Scorecard and improvement tips"
+  ],
+  "features_zh": [
+    "辩题与立场选择",
+    "论点与论据构建",
+    "攻击路径模拟",
+    "MCTS 策略规划",
+    "反驳稿起草",
+    "评分卡与提升建议"
+  ],
+  "ai_methods": [
+    "Minimax with alpha-beta pruning",
+    "Monte Carlo Tree Search",
+    "Knowledge Graph",
+    "TF-IDF retrieval",
+    "Argument scoring model"
+  ]
+}

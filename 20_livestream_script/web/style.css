@@ -1,0 +1,381 @@
+/* style.css —— 项目 20《农村电商直播脚本生成器》的专属样式。
+ *
+ * 设计思路：
+ * 1. 颜色沿用全局强调色（玫红 #db2777 + 琥珀 #f59e0b，由 /api/meta 注入到 --accent）；
+ * 2. 脚本以“段落卡片”呈现：左侧序号徽章、右侧三句话，主推句式高亮；
+ * 3. 直播模拟区做成“弹幕流”质感：评论靠左、建议回复靠右，情感分用横条；
+ * 4. 只补充本项目需要的组件类，基础设计系统（按钮/卡片/表单/表格）全部复用 base.css。
+ */
+
+/* ---------- 脚本工作台：表单 + 脚本两栏 ---------- */
+.studio-grid { /* 工作台主栅格 */
+    display: grid; /* 栅格布局 */
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr); /* 左表单右脚本 */
+    gap: 16px; /* 间距 */
+    align-items: start; /* 顶部对齐，避免左右互相拉伸 */
+}
+
+/* ---------- 产品预设快捷标签 ---------- */
+.preset-chips { /* 预设产品按钮容器 */
+    display: flex; /* 横向排列 */
+    flex-wrap: wrap; /* 自动换行 */
+    gap: 6px; /* 间距 */
+    margin-bottom: 12px; /* 与表单分隔 */
+}
+
+.preset-chips button { /* 单个预设按钮 */
+    border: 1px solid var(--line); /* 边框 */
+    background: var(--surface-2); /* 底色 */
+    color: var(--muted); /* 文字颜色 */
+    border-radius: 99px; /* 胶囊形 */
+    padding: 4px 10px; /* 内边距 */
+    font-size: 11.5px; /* 小字号 */
+    cursor: pointer; /* 手型 */
+    transition: all 0.15s ease; /* 过渡 */
+}
+
+.preset-chips button:hover {
+    background: var(--surface-3);
+    color: var(--text);
+}
+
+/* 悬浮态 */
+.preset-chips button.on { /* 选中态 */
+    background: var(--accent-soft); /* 淡强调底色 */
+    border-color: var(--accent); /* 强调边框 */
+    color: var(--accent); /* 强调文字 */
+}
+
+/* ---------- 表单里的小分段控件（风格选择） ---------- */
+.style-picker { /* 风格选择行 */
+    display: grid; /* 三列等宽 */
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* 三列 */
+    gap: 6px; /* 间距 */
+}
+
+.style-picker button { /* 每个风格卡 */
+    border: 1px solid var(--line); /* 边框 */
+    background: var(--surface-2); /* 底色 */
+    color: var(--muted); /* 文字 */
+    border-radius: 9px; /* 圆角 */
+    padding: 8px 6px; /* 内边距 */
+    font-size: 12px; /* 字号 */
+    cursor: pointer; /* 手型 */
+    text-align: center; /* 居中 */
+    transition: all 0.15s ease; /* 过渡 */
+}
+
+.style-picker button.on { /* 选中 */
+    border-color: var(--accent); /* 强调边框 */
+    background: var(--accent-soft); /* 淡底 */
+    color: var(--text); /* 亮文字 */
+}
+
+/* ---------- 脚本段落卡片 ---------- */
+.seg { /* 一个段落卡 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: var(--radius); /* 圆角 */
+    background: var(--surface-2); /* 浅底 */
+    padding: 12px 14px; /* 内边距 */
+    margin-bottom: 12px; /* 段间距 */
+}
+
+.seg:last-child {
+    margin-bottom: 0;
+}
+
+/* 最后一段去边距 */
+.seg-head { /* 段落标题行 */
+    display: flex; /* 横向 */
+    align-items: center; /* 垂直居中 */
+    gap: 10px; /* 间距 */
+    margin-bottom: 4px; /* 下边距 */
+}
+
+.seg-num { /* 序号徽章 */
+    width: 24px;
+    height: 24px; /* 尺寸 */
+    border-radius: 7px; /* 圆角 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: linear-gradient(135deg, var(--accent), var(--accent-2)); /* 渐变底 */
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 700; /* 白字 */
+    flex: none; /* 不压缩 */
+}
+
+.seg-title {
+    font-weight: 650;
+    font-size: 13.5px;
+}
+
+/* 段落名 */
+.seg-purpose {
+    color: var(--faint);
+    font-size: 11.5px;
+}
+
+/* 段落目的 */
+.seg-meta {
+    margin-left: auto;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+/* 右侧元信息 */
+
+.seg-line { /* 一条话术 */
+    border-left: 3px solid var(--line); /* 左侧竖条 */
+    padding: 6px 0 6px 10px; /* 内边距 */
+    margin-top: 8px; /* 上边距 */
+}
+
+.seg-line.main { /* 主推句式 */
+    border-left-color: var(--accent); /* 强调竖条 */
+    background: linear-gradient(90deg, var(--accent-soft), transparent); /* 轻微渐变底 */
+    border-radius: 0 8px 8px 0; /* 右侧圆角 */
+}
+
+.line-text {
+    font-size: 13.5px;
+    line-height: 1.65;
+}
+
+/* 话术正文 */
+.line-foot { /* 行底部信息 */
+    display: flex; /* 横向 */
+    gap: 8px; /* 间距 */
+    align-items: center; /* 居中 */
+    margin-top: 4px; /* 上边距 */
+    color: var(--faint); /* 弱文字 */
+    font-size: 11px; /* 小字号 */
+}
+
+.line-edit { /* 编辑态文本域 */
+    width: 100%; /* 占满 */
+    min-height: 62px; /* 最小高度 */
+    resize: vertical; /* 可竖向拉伸 */
+    background: var(--surface); /* 底色 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 8px; /* 圆角 */
+    color: var(--text); /* 文字 */
+    padding: 8px 10px; /* 内边距 */
+    font-size: 13px; /* 字号 */
+    line-height: 1.6; /* 行高 */
+}
+
+/* ---------- 直播模拟：弹幕流 ---------- */
+.live-feed { /* 评论流容器 */
+    display: flex; /* 纵向 */
+    flex-direction: column; /* 从上到下 */
+    gap: 10px; /* 间距 */
+    max-height: 460px; /* 最大高度 */
+    overflow-y: auto; /* 超出滚动 */
+    padding-right: 4px; /* 给滚动条留空间 */
+}
+
+.cmt { /* 一条评论 */
+    border: 1px solid var(--line); /* 边框 */
+    border-left: 3px solid var(--muted); /* 左侧竖条（按情绪着色） */
+    border-radius: 0 10px 10px 0; /* 右侧圆角 */
+    background: var(--surface-2); /* 底色 */
+    padding: 9px 12px; /* 内边距 */
+    animation: fade 0.2s ease; /* 淡入 */
+}
+
+.cmt.pos {
+    border-left-color: var(--ok);
+}
+
+/* 正面评论 */
+.cmt.neg {
+    border-left-color: var(--danger);
+}
+
+/* 负面评论 */
+.cmt.neu {
+    border-left-color: var(--warn);
+}
+
+/* 中性评论 */
+.cmt-head { /* 评论头部 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 8px; /* 间距 */
+    margin-bottom: 3px; /* 下边距 */
+}
+
+.cmt-who {
+    font-size: 11.5px;
+    color: var(--faint);
+}
+
+/* 观众名 */
+.cmt-text {
+    font-size: 13.5px;
+    line-height: 1.6;
+}
+
+/* 评论正文 */
+.sent-bar { /* 情感分横条 */
+    height: 5px; /* 高度 */
+    border-radius: 99px; /* 圆角 */
+    background: var(--surface-3); /* 轨道 */
+    overflow: hidden; /* 裁剪 */
+    margin-top: 6px; /* 上边距 */
+}
+
+.sent-bar > i { /* 填充 */
+    display: block;
+    height: 100%; /* 高度 */
+    border-radius: 99px; /* 圆角 */
+    transition: width 0.3s ease; /* 过渡 */
+}
+
+/* ---------- 建议回复卡 ---------- */
+.reply-card { /* 建议卡 */
+    border: 1px solid var(--accent); /* 强调边框 */
+    border-radius: var(--radius); /* 圆角 */
+    background: linear-gradient(180deg, var(--accent-soft), transparent); /* 渐变底 */
+    padding: 14px; /* 内边距 */
+}
+
+.reply-quote { /* 回复正文 */
+    font-size: 14px; /* 字号 */
+    line-height: 1.7; /* 行高 */
+    margin: 8px 0 10px; /* 上下边距 */
+}
+
+.alt-item { /* 备选回复 */
+    border-top: 1px dashed var(--line); /* 上虚线 */
+    padding-top: 8px; /* 上内边距 */
+    margin-top: 8px; /* 上外边距 */
+    font-size: 12.5px; /* 字号 */
+    color: var(--muted); /* 次要文字 */
+}
+
+/* ---------- 策略表现 ---------- */
+.arm-row { /* 一条手臂 */
+    display: grid; /* 栅格：名称 + 条 + 数字 */
+    grid-template-columns: 118px minmax(0, 1fr) 96px; /* 三列 */
+    gap: 10px; /* 间距 */
+    align-items: center; /* 居中 */
+    padding: 9px 0; /* 内边距 */
+    border-bottom: 1px solid var(--line-soft); /* 下分割线 */
+}
+
+.arm-row:last-child {
+    border-bottom: none;
+}
+
+/* 最后一行去线 */
+.arm-name {
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+/* 名称 */
+.arm-name small {
+    display: block;
+    color: var(--faint);
+    font-weight: 400;
+    font-size: 10.5px;
+}
+
+/* 副标题 */
+.arm-val {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* 数值 */
+
+/* 策略矩阵热力表：行=策略，列=情绪 */
+.matrix { /* 矩阵表 */
+    width: 100%; /* 占满 */
+    border-collapse: collapse; /* 合并边框 */
+    font-size: 11.5px; /* 小字号 */
+}
+
+.matrix th, .matrix td { /* 单元格 */
+    padding: 6px 4px; /* 内边距 */
+    text-align: center; /* 居中 */
+    border: 1px solid var(--line-soft); /* 边框 */
+}
+
+.matrix th {
+    color: var(--faint);
+    font-weight: 550;
+    background: var(--surface-2);
+}
+
+/* 表头 */
+.matrix td.hot {
+    color: var(--text);
+    font-weight: 650;
+}
+
+/* 高分格 */
+
+/* ---------- 数值徽章 ---------- */
+.big-num { /* 大数字 */
+    font-size: 26px; /* 字号 */
+    font-weight: 700; /* 粗体 */
+    letter-spacing: -0.02em; /* 字距 */
+}
+
+.sep {
+    height: 1px;
+    background: var(--line-soft);
+    margin: 12px 0;
+}
+
+/* 细分割线 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 中屏：工作台改单列 */
+    .studio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列堆叠 */
+    .arm-row {
+        grid-template-columns: 100px minmax(0, 1fr) 84px;
+    }
+
+    /* 收窄列宽 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .style-picker {
+        grid-template-columns: 1fr;
+    }
+
+    /* 风格竖排 */
+    .seat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .seg-head {
+        flex-wrap: wrap;
+    }
+
+    /* 标题换行 */
+    .seg-meta {
+        margin-left: 0;
+    }
+
+    /* 元信息不靠右 */
+    .arm-row {
+        grid-template-columns: 84px minmax(0, 1fr) 70px;
+    }
+
+    /* 进一步收窄 */
+}

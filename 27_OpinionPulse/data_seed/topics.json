@@ -1,0 +1,191 @@
+[
+  {
+    "code": "canteen",
+    "title_en": "Canteen price rise",
+    "title_zh": "食堂涨价风波",
+    "summary_en": "Students compare the new canteen price list with portion sizes, hygiene and queue times across four campus dining halls.",
+    "summary_zh": "学生围绕四个食堂的新价目表、份量、卫生与排队时间展开讨论。",
+    "hashtag": "#食堂涨价#",
+    "keywords": [
+      "食堂",
+      "涨价",
+      "份量",
+      "卫生",
+      "排队",
+      "外卖",
+      "性价比"
+    ],
+    "aspects": [
+      {
+        "code": "price",
+        "en": "Price & portions",
+        "zh": "价格与份量",
+        "keywords": [
+          "涨价",
+          "价格",
+          "份量",
+          "性价比"
+        ]
+      },
+      {
+        "code": "hygiene",
+        "en": "Food hygiene",
+        "zh": "食品卫生",
+        "keywords": [
+          "卫生",
+          "异物",
+          "后厨",
+          "消毒"
+        ]
+      },
+      {
+        "code": "service",
+        "en": "Service & queues",
+        "zh": "服务与排队",
+        "keywords": [
+          "阿姨",
+          "态度",
+          "排队",
+          "窗口"
+        ]
+      },
+      {
+        "code": "alternatives",
+        "en": "Alternatives",
+        "zh": "替代选择",
+        "keywords": [
+          "外卖",
+          "自带",
+          "便利店",
+          "夜宵"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "library",
+    "title_en": "Library seat booking",
+    "title_zh": "图书馆座位预约",
+    "summary_en": "A new seat reservation rule divides students: some praise the order, others complain about no-shows, noise and broken outlets.",
+    "summary_zh": "图书馆启用座位预约新规，有人称赞秩序变好，也有人吐槽爽约、噪音与插座故障。",
+    "hashtag": "#图书馆预约#",
+    "keywords": [
+      "图书馆",
+      "预约",
+      "占座",
+      "噪音",
+      "插座",
+      "开放时间",
+      "自习"
+    ],
+    "aspects": [
+      {
+        "code": "booking",
+        "en": "Booking fairness",
+        "zh": "预约公平",
+        "keywords": [
+          "预约",
+          "占座",
+          "爽约",
+          "系统"
+        ]
+      },
+      {
+        "code": "noise",
+        "en": "Noise & environment",
+        "zh": "噪音与环境",
+        "keywords": [
+          "噪音",
+          "安静",
+          "空调",
+          "座位"
+        ]
+      },
+      {
+        "code": "hours",
+        "en": "Opening hours",
+        "zh": "开放时间",
+        "keywords": [
+          "开放时间",
+          "闭馆",
+          "通宵",
+          "期末"
+        ]
+      },
+      {
+        "code": "facilities",
+        "en": "Facilities",
+        "zh": "设施设备",
+        "keywords": [
+          "插座",
+          "网络",
+          "灯光",
+          "桌椅"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "ebike",
+    "title_en": "Campus e-bike ban",
+    "title_zh": "校园电动车禁令",
+    "summary_en": "A campus-wide e-bike ban sparks debate about fire safety, commuting distance, parking and how the policy was announced.",
+    "summary_zh": "校园全面禁行电动车引发争论：消防安全、通勤距离、停车充电与政策沟通成为焦点。",
+    "hashtag": "#校园电动车禁令#",
+    "keywords": [
+      "电动车",
+      "禁令",
+      "安全",
+      "充电",
+      "通勤",
+      "停车",
+      "校门"
+    ],
+    "aspects": [
+      {
+        "code": "safety",
+        "en": "Fire safety",
+        "zh": "消防安全",
+        "keywords": [
+          "安全",
+          "起火",
+          "电池",
+          "消防"
+        ]
+      },
+      {
+        "code": "commute",
+        "en": "Commuting distance",
+        "zh": "通勤距离",
+        "keywords": [
+          "通勤",
+          "走路",
+          "宿舍",
+          "教学楼"
+        ]
+      },
+      {
+        "code": "parking",
+        "en": "Parking & charging",
+        "zh": "停车与充电",
+        "keywords": [
+          "停车",
+          "充电",
+          "车棚",
+          "车位"
+        ]
+      },
+      {
+        "code": "policy",
+        "en": "Policy communication",
+        "zh": "政策沟通",
+        "keywords": [
+          "通知",
+          "政策",
+          "听证",
+          "执行"
+        ]
+      }
+    ]
+  }
+]

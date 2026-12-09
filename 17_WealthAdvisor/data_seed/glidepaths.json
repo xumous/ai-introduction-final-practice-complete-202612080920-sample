@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "note": "Strategic glidepaths are the long-run anchors used both as the default portfolio and as the regularisation target of the Markowitz optimiser. Each row sums to 1.0 and respects every asset min/max bound.",
+  "profiles": [
+    {
+      "id": "conservative",
+      "label_en": "Conservative",
+      "label_zh": "保守型",
+      "min_score": 0.0,
+      "max_score": 0.38,
+      "risk_aversion": 9.0,
+      "color": "#0F766E",
+      "description_en": "Capital preservation comes first. The portfolio is bond-heavy with a small real-asset hedge, accepting lower expected return for a narrow range of outcomes.",
+      "description_zh": "以保本为首要目标。组合以债券为主，搭配少量实物资产对冲，用较低的预期回报换取更窄的结果区间。",
+      "glidepath": {
+        "cash": 0.25,
+        "bonds": 0.50,
+        "gold": 0.10,
+        "cn_equity": 0.03,
+        "global_equity": 0.05,
+        "reit": 0.07
+      }
+    },
+    {
+      "id": "balanced",
+      "label_en": "Balanced",
+      "label_zh": "稳健型",
+      "min_score": 0.38,
+      "max_score": 0.58,
+      "risk_aversion": 5.0,
+      "color": "#0369A1",
+      "description_en": "A middle path: bonds provide the ballast while equities and REITs supply long-run growth. Suitable for medium horizons and average loss tolerance.",
+      "description_zh": "中庸路线：债券提供压舱石，权益与 REITs 提供长期增长。适合中期期限与中等亏损容忍度。",
+      "glidepath": {
+        "cash": 0.10,
+        "bonds": 0.32,
+        "gold": 0.08,
+        "cn_equity": 0.20,
+        "global_equity": 0.24,
+        "reit": 0.06
+      }
+    },
+    {
+      "id": "growth",
+      "label_en": "Growth",
+      "label_zh": "成长型",
+      "min_score": 0.58,
+      "max_score": 0.78,
+      "risk_aversion": 2.8,
+      "color": "#B45309",
+      "description_en": "Growth is the priority. Equity exposure dominates, with bonds and gold retained as shock absorbers. Expect meaningful drawdowns along the way.",
+      "description_zh": "以增长为优先。权益仓位占主导，保留债券与黄金作为减震器。过程中需要接受明显的回撤。",
+      "glidepath": {
+        "cash": 0.05,
+        "bonds": 0.18,
+        "gold": 0.06,
+        "cn_equity": 0.30,
+        "global_equity": 0.33,
+        "reit": 0.08
+      }
+    },
+    {
+      "id": "aggressive",
+      "label_en": "Aggressive",
+      "label_zh": "进取型",
+      "min_score": 0.78,
+      "max_score": 1.0,
+      "risk_aversion": 1.4,
+      "color": "#B91C1C",
+      "description_en": "Maximum long-run return orientation. Almost all risk budget goes to equities and REITs; short-term losses can be large and prolonged.",
+      "description_zh": "以长期回报最大化为导向。几乎所有风险预算都分配给权益与 REITs，短期亏损可能又大又持久。",
+      "glidepath": {
+        "cash": 0.03,
+        "bonds": 0.08,
+        "gold": 0.04,
+        "cn_equity": 0.38,
+        "global_equity": 0.40,
+        "reit": 0.07
+      }
+    }
+  ]
+}

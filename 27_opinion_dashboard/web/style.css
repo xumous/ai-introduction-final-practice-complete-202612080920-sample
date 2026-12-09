@@ -1,0 +1,351 @@
+/* style.css —— 项目 27 的专属样式（通用设计系统在 base.css，这里补充本项目组件）。 */
+
+/* ---------------------------------------------------------------- 筛选区 */
+.filter-grid { /* 筛选条件网格 */
+    display: grid; /* 网格布局 */
+    grid-template-columns: repeat(6, minmax(0, 1fr)); /* 六列 */
+    gap: 4px 14px; /* 行列间距 */
+}
+
+/* ---------------------------------------------------------------- KPI */
+.kpi-grid { /* 顶部指标网格 */
+    display: grid; /* 网格 */
+    grid-template-columns: repeat(6, minmax(0, 1fr)); /* 六列 */
+    gap: 10px; /* 间距 */
+}
+
+.kpi-grid .stat {
+    padding: 13px 14px;
+}
+
+/* 指标卡稍紧凑 */
+.kpi-grid .stat .v {
+    font-size: 22px;
+}
+
+/* 数字略小 */
+.kpi-grid .stat .v.danger {
+    color: var(--danger);
+}
+
+/* 负面比例超标 */
+.kpi-grid .stat .v.warn {
+    color: var(--warn);
+}
+
+/* 情感偏负 */
+.kpi-grid .stat .v.ok {
+    color: var(--ok);
+}
+
+/* 健康 */
+
+/* ---------------------------------------------------------------- 告警条 */
+.alert-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* 多条告警纵向排列 */
+.alert { /* 单条告警 */
+    display: flex; /* 横向 */
+    gap: 10px; /* 间距 */
+    align-items: flex-start; /* 顶部对齐 */
+    padding: 10px 14px; /* 内边距 */
+    border-radius: 10px; /* 圆角 */
+    font-size: 12.8px; /* 字号 */
+    border: 1px solid var(--line); /* 边框 */
+    background: var(--surface-2); /* 底色 */
+}
+
+.alert.warn {
+    border-color: rgba(240, 180, 41, 0.45);
+    background: rgba(240, 180, 41, 0.08);
+}
+
+/* 警告 */
+.alert.danger {
+    border-color: rgba(239, 91, 107, 0.5);
+    background: rgba(239, 91, 107, 0.1);
+}
+
+/* 危险 */
+.alert.ok {
+    border-color: rgba(47, 191, 113, 0.4);
+    background: rgba(47, 191, 113, 0.08);
+}
+
+/* 正常 */
+.alert-dot { /* 告警圆点 */
+    width: 8px; /* 宽 */
+    height: 8px; /* 高 */
+    border-radius: 50%; /* 圆 */
+    margin-top: 4px; /* 对齐文字 */
+    flex: none; /* 不压缩 */
+    background: var(--warn); /* 默认黄色 */
+}
+
+.alert.danger .alert-dot {
+    background: var(--danger);
+}
+
+/* 危险红 */
+.alert.ok .alert-dot {
+    background: var(--ok);
+}
+
+/* 正常绿 */
+
+/* ---------------------------------------------------------------- 情感环 */
+.donut-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* 环形图 + 数字 */
+.donut-row .grow {
+    flex: 1;
+    min-width: 0;
+}
+
+/* 右侧键值表占满剩余宽度 */
+
+/* ---------------------------------------------------------------- 话题卡 */
+.topic { /* 话题卡 */
+    padding: 10px 12px; /* 内边距 */
+    border: 1px solid var(--line-soft); /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    margin-bottom: 8px; /* 卡间距 */
+    cursor: pointer; /* 可点击筛选 */
+    transition: border-color 0.15s ease, background 0.15s ease; /* 过渡 */
+}
+
+.topic:hover {
+    border-color: var(--accent);
+}
+
+/* 悬浮 */
+.topic.on {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+}
+
+/* 选中 */
+.topic-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* 簇颜色圆点 */
+
+/* ---------------------------------------------------------------- 帖子流 */
+.post { /* 单条帖子 */
+    padding: 12px 0; /* 上下留白 */
+    border-bottom: 1px solid var(--line-soft); /* 分隔线 */
+}
+
+.post:last-of-type {
+    border-bottom: none;
+}
+
+/* 最后一条去线 */
+.post-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 头部 */
+.post-head .grow {
+    flex: 1;
+    min-width: 0;
+}
+
+/* 作者信息占满 */
+.user-avatar.sm {
+    width: 24px;
+    height: 24px;
+    border-radius: 7px;
+    font-size: 10px;
+}
+
+/* 小头像 */
+.post-body { /* 正文 */
+    font-size: 13px; /* 字号 */
+    line-height: 1.65; /* 行高 */
+    margin: 8px 0; /* 上下间距 */
+    color: var(--text); /* 主色 */
+}
+
+.post-foot { /* 底部元信息 */
+    display: flex; /* 横向 */
+    gap: 12px; /* 间距 */
+    flex-wrap: wrap; /* 可换行 */
+    font-size: 11.5px; /* 小字 */
+    color: var(--faint); /* 次要色 */
+}
+
+/* ---------------------------------------------------------------- 影响力榜 */
+.influencer { /* 账号卡 */
+    padding: 8px 10px; /* 内边距 */
+    border-radius: 10px; /* 圆角 */
+    cursor: pointer; /* 可点击 */
+    transition: background 0.15s ease; /* 过渡 */
+}
+
+.influencer:hover {
+    background: var(--surface-2);
+}
+
+/* 悬浮 */
+.influencer.on {
+    background: var(--accent-soft);
+}
+
+/* 选中 */
+
+/* ---------------------------------------------------------------- 简报 */
+.brief-section {
+    margin-bottom: 16px;
+}
+
+/* 每段 */
+.brief-title { /* 段标题 */
+    font-weight: 650; /* 加粗 */
+    font-size: 13.5px; /* 字号 */
+    margin-bottom: 5px; /* 与正文间距 */
+    padding-left: 9px; /* 左侧留白 */
+    border-left: 3px solid var(--accent); /* 左侧色条 */
+}
+
+.brief-section p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+/* 正文行高 */
+
+/* ---------------------------------------------------------------- 通用 */
+.timeline {
+    position: relative;
+    padding-left: 18px;
+}
+
+/* 时间线（复用于历史） */
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 4px;
+    bottom: 4px;
+    width: 1px;
+    background: var(--line);
+}
+
+/* 竖线 */
+.tl-item {
+    position: relative;
+    padding: 0 0 16px 6px;
+}
+
+/* 单条 */
+.tl-item::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 5px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+/* 圆点 */
+.tl-item .t {
+    font-size: 11.5px;
+    color: var(--faint);
+}
+
+/* 时间行 */
+.tl-item .c {
+    font-size: 12.8px;
+    color: var(--text);
+    margin-top: 2px;
+}
+
+/* 内容 */
+.user-cell {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 用户单元格 */
+.user-avatar {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    flex: none;
+}
+
+/* 头像 */
+.actions {
+    display: flex;
+    gap: 5px;
+}
+
+/* 操作按钮组 */
+
+/* ---------------------------------------------------------------- 响应式 */
+@media (max-width: 1200px) {
+    /* 中宽屏 */
+    .filter-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    /* 筛选三列 */
+    .kpi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    /* 指标三列 */
+}
+
+@media (max-width: 1080px) {
+    /* 平板 */
+    .grid.side {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* 主区堆叠 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 筛选两列 */
+    .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 指标两列 */
+    .donut-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* 环图与数字上下排 */
+}

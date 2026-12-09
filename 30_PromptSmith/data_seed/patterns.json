@@ -1,0 +1,1543 @@
+{
+  "version": "1.0",
+  "note": {
+    "en": "A curated library of prompt patterns. Each pattern is a reusable skeleton for one task family, with when-to-use guidance, section structure, a worked example and practical tips.",
+    "zh": "提示词模式库。每个模式对应一类任务，包含适用场景、结构骨架、完整示例与实用建议，可直接复用。"
+  },
+  "patterns": [
+    {
+      "id": "code_generation",
+      "goal": "code",
+      "category": "code",
+      "category_label": {
+        "en": "Code",
+        "zh": "代码"
+      },
+      "title": {
+        "en": "Code generation",
+        "zh": "代码生成"
+      },
+      "summary": {
+        "en": "Turn a fuzzy coding wish into a spec with inputs, outputs, constraints and tests.",
+        "zh": "把模糊的编程愿望变成包含输入、输出、约束与测试的规格。"
+      },
+      "when": {
+        "en": "You need a function, script, endpoint or data pipeline that must actually run.",
+        "zh": "你需要一个必须真正能跑起来的函数、脚本、接口或数据流水线。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Name the seniority, language and engineering standards.",
+            "zh": "写明资历、语言与工程标准。"
+          }
+        },
+        {
+          "name": {
+            "en": "Task",
+            "zh": "任务"
+          },
+          "detail": {
+            "en": "Describe the exact behaviour, not the feeling.",
+            "zh": "描述精确行为，而不是感觉。"
+          }
+        },
+        {
+          "name": {
+            "en": "Input / output",
+            "zh": "输入与输出"
+          },
+          "detail": {
+            "en": "Give real sample values and expected results.",
+            "zh": "给出真实样例值与期望结果。"
+          }
+        },
+        {
+          "name": {
+            "en": "Constraints",
+            "zh": "约束"
+          },
+          "detail": {
+            "en": "Version, allowed libraries, performance and style limits.",
+            "zh": "版本、可用库、性能与风格限制。"
+          }
+        },
+        {
+          "name": {
+            "en": "Output format",
+            "zh": "输出格式"
+          },
+          "detail": {
+            "en": "Ask for one code block plus a short explanation.",
+            "zh": "要求一个代码块加简短说明。"
+          }
+        },
+        {
+          "name": {
+            "en": "Edge cases",
+            "zh": "边界情况"
+          },
+          "detail": {
+            "en": "List empty input, bad types and large data.",
+            "zh": "列出空输入、错误类型与大数据。"
+          }
+        },
+        {
+          "name": {
+            "en": "Verification",
+            "zh": "验收"
+          },
+          "detail": {
+            "en": "Require tests or a runnable demo command.",
+            "zh": "要求测试或可运行的演示命令。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a senior Python engineer. Write a pure-Python function `merge_intervals(intervals)` that merges overlapping closed intervals.\nInput: `[[1,3],[2,6],[8,10],[15,18]]`\nOutput: `[[1,6],[8,10],[15,18]]`\nConstraints: no third-party libraries; O(n log n) time; handle empty input and reversed pairs; type hints required.\nReturn one Python code block, then three bullet points explaining the algorithm and edge cases. Include two `assert` tests that can run with `python -c`.",
+        "zh": "你是一名资深 Python 工程师。请编写纯 Python 函数 `merge_intervals(intervals)`，合并所有重叠的闭区间。\n输入：`[[1,3],[2,6],[8,10],[15,18]]`\n输出：`[[1,6],[8,10],[15,18]]`\n约束：不使用第三方库；时间复杂度 O(n log n)；处理空输入与首尾颠倒的区间；必须写类型注解。\n输出格式：先给一个 Python 代码块，再用三条要点说明算法与边界情况，最后附两个可直接用 `python -c` 运行的 `assert` 测试。"
+      },
+      "tips": [
+        {
+          "en": "Give one concrete input/output pair; it removes more ambiguity than three adjectives.",
+          "zh": "给一组具体输入输出，比三个形容词更能消除歧义。"
+        },
+        {
+          "en": "State the library policy explicitly, otherwise the model may invent dependencies.",
+          "zh": "明确依赖策略，否则模型可能凭空引入第三方库。"
+        },
+        {
+          "en": "Ask for tests so the answer is checkable instead of merely plausible.",
+          "zh": "要求测试，让答案可验证而不只是看起来合理。"
+        }
+      ],
+      "tags": [
+        "python",
+        "function",
+        "tests",
+        "edge cases"
+      ],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "debugging",
+      "goal": "debug",
+      "category": "code",
+      "category_label": {
+        "en": "Code",
+        "zh": "代码"
+      },
+      "title": {
+        "en": "Debugging",
+        "zh": "调试排查"
+      },
+      "summary": {
+        "en": "Force evidence-first diagnosis before any code rewrite.",
+        "zh": "先基于证据定位原因，再谈修改，避免盲目重写。"
+      },
+      "when": {
+        "en": "Something fails, but you are not sure whether the cause is input, logic or environment.",
+        "zh": "程序报错或结果不对，但不确定问题出在输入、逻辑还是环境。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Ask for a debugging specialist who explains before fixing.",
+            "zh": "要求一位先解释再修复的调试专家。"
+          }
+        },
+        {
+          "name": {
+            "en": "Symptoms",
+            "zh": "现象"
+          },
+          "detail": {
+            "en": "Paste the exact error, output and expected output.",
+            "zh": "粘贴完整报错、实际输出与期望输出。"
+          }
+        },
+        {
+          "name": {
+            "en": "Minimal code",
+            "zh": "最小代码"
+          },
+          "detail": {
+            "en": "Include only the code that can reproduce the problem.",
+            "zh": "只保留能复现问题的最小代码。"
+          }
+        },
+        {
+          "name": {
+            "en": "Environment",
+            "zh": "环境"
+          },
+          "detail": {
+            "en": "Language version, OS, library versions.",
+            "zh": "语言版本、操作系统与依赖版本。"
+          }
+        },
+        {
+          "name": {
+            "en": "Hypotheses",
+            "zh": "假设"
+          },
+          "detail": {
+            "en": "Ask for ranked causes with a test for each.",
+            "zh": "要求按概率排列原因，并为每个原因给验证方法。"
+          }
+        },
+        {
+          "name": {
+            "en": "Fix",
+            "zh": "修复"
+          },
+          "detail": {
+            "en": "Change only the confirmed cause, keep the diff small.",
+            "zh": "只改已确认的原因，保持最小差异。"
+          }
+        },
+        {
+          "name": {
+            "en": "Prevention",
+            "zh": "预防"
+          },
+          "detail": {
+            "en": "Add a regression test or assertion.",
+            "zh": "补一个回归测试或断言。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a debugging specialist. Do not rewrite the program before naming the cause.\nSymptom: `TypeError: unsupported operand type(s) for +: 'str' and 'int'` on line 7.\nExpected: 42, actual: the program crashes.\nCode: ... (paste the minimal function)\nEnvironment: Python 3.12 on Windows, no third-party packages.\nFirst list the three most likely causes with one verification step each. Then propose the smallest fix as a diff. Finish with a pytest test that would have caught this bug.",
+        "zh": "你是一名调试专家。在指出原因之前，不要重写程序。\n现象：第 7 行报 `TypeError: unsupported operand type(s) for +: 'str' and 'int'`。\n期望得到 42，实际程序崩溃。\n代码：……（粘贴最小函数）\n环境：Windows 上的 Python 3.12，无第三方包。\n请先列出三个最可能的原因，并为每个原因给一步验证方法；然后给出最小修改的 diff；最后补一个能捕获该 bug 的 pytest 测试。"
+      },
+      "tips": [
+        {
+          "en": "Paste the full traceback; the last line alone often hides the real call site.",
+          "zh": "粘贴完整回溯，只看最后一行常常会漏掉真正的调用位置。"
+        },
+        {
+          "en": "Ask for ranked hypotheses so you can verify cheaply instead of trying random fixes.",
+          "zh": "要求排序的假设，便于低成本验证，而不是随机试错。"
+        },
+        {
+          "en": "Require a regression test; a fix without a test tends to come back.",
+          "zh": "要求回归测试；没有测试的修复往往会复发。"
+        }
+      ],
+      "tags": [
+        "error",
+        "traceback",
+        "minimal reproduction",
+        "regression test"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "summarization",
+      "goal": "summarize",
+      "category": "text",
+      "category_label": {
+        "en": "Text",
+        "zh": "文本"
+      },
+      "title": {
+        "en": "Summarization",
+        "zh": "文本摘要"
+      },
+      "summary": {
+        "en": "Compress a long text while keeping decisions, numbers and owners.",
+        "zh": "压缩长文本，同时保留决策、数字与责任人。"
+      },
+      "when": {
+        "en": "You have meeting notes, an article, a report or a chat log that must become short and faithful.",
+        "zh": "你有会议记录、文章、报告或聊天记录，需要变成简短且忠实原文的摘要。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "An editor who refuses to invent facts.",
+            "zh": "一位拒绝编造事实的编辑。"
+          }
+        },
+        {
+          "name": {
+            "en": "Source",
+            "zh": "原文"
+          },
+          "detail": {
+            "en": "Provide the text and its type.",
+            "zh": "提供原文并说明文本类型。"
+          }
+        },
+        {
+          "name": {
+            "en": "Audience",
+            "zh": "读者"
+          },
+          "detail": {
+            "en": "Who reads the summary and what they decide.",
+            "zh": "谁读摘要、要据此做什么决定。"
+          }
+        },
+        {
+          "name": {
+            "en": "Must keep",
+            "zh": "必须保留"
+          },
+          "detail": {
+            "en": "Names, dates, numbers, decisions, open questions.",
+            "zh": "人名、日期、数字、决策与未决问题。"
+          }
+        },
+        {
+          "name": {
+            "en": "Length",
+            "zh": "长度"
+          },
+          "detail": {
+            "en": "Give a hard word or bullet limit.",
+            "zh": "给出明确的字数或条目上限。"
+          }
+        },
+        {
+          "name": {
+            "en": "Format",
+            "zh": "格式"
+          },
+          "detail": {
+            "en": "Summary, key decisions, action items with owners.",
+            "zh": "摘要、关键决策、带责任人的行动项。"
+          }
+        },
+        {
+          "name": {
+            "en": "Fidelity",
+            "zh": "忠实度"
+          },
+          "detail": {
+            "en": "Forbid new facts; quote when unsure.",
+            "zh": "禁止新增事实；不确定时引用原文。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are an editor. Summarize the meeting notes below for a manager who has 60 seconds.\nKeep: decisions, owners, deadlines and unresolved risks. Do not add facts that are not in the notes.\nOutput exactly: (1) a 3-sentence summary, (2) a table of decisions with owner and date, (3) a bullet list of open questions.\nIf a date or owner is missing, write `not stated` instead of guessing.\n---\n(paste the notes here)",
+        "zh": "你是一名编辑。请把下面的会议记录总结给只有 60 秒的管理者。\n必须保留：决策、责任人、截止日期与未解决风险；不得添加原文没有的事实。\n严格按以下格式输出：（1）三句话摘要；（2）决策表，包含责任人与日期；（3）未决问题列表。\n如果日期或责任人缺失，写“原文未说明”，不要猜测。\n---\n（在此粘贴会议记录）"
+      },
+      "tips": [
+        {
+          "en": "State what must survive compression; generic 'summarize this' drops exactly the numbers you need.",
+          "zh": "写明压缩后必须保留什么；笼统的“总结一下”最容易丢掉关键数字。"
+        },
+        {
+          "en": "Give a hard length limit so the model cannot hedge with a long recap.",
+          "zh": "给出硬性长度限制，避免模型用长篇复述来回避取舍。"
+        },
+        {
+          "en": "Ask for 'not stated' instead of guesses; it makes missing data visible.",
+          "zh": "要求写“原文未说明”而不是猜测，让缺失信息显性化。"
+        }
+      ],
+      "tags": [
+        "meeting notes",
+        "bullets",
+        "fidelity",
+        "length limit"
+      ],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "translation",
+      "goal": "translate",
+      "category": "language",
+      "category_label": {
+        "en": "Language",
+        "zh": "语言"
+      },
+      "title": {
+        "en": "Translation",
+        "zh": "翻译"
+      },
+      "summary": {
+        "en": "Control target language, register, terminology and what must not be translated.",
+        "zh": "控制目标语言、语体、术语以及哪些内容不能翻译。"
+      },
+      "when": {
+        "en": "You need a translation that reads naturally and keeps product terms consistent.",
+        "zh": "你需要读起来自然、且术语保持一致的译文。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Professional translator and native speaker of the target language.",
+            "zh": "专业译者，且为目标语言母语者。"
+          }
+        },
+        {
+          "name": {
+            "en": "Direction",
+            "zh": "方向"
+          },
+          "detail": {
+            "en": "Source and target language explicitly.",
+            "zh": "明确源语言与目标语言。"
+          }
+        },
+        {
+          "name": {
+            "en": "Audience",
+            "zh": "受众"
+          },
+          "detail": {
+            "en": "Technical, general, legal or marketing readers.",
+            "zh": "技术、大众、法律还是营销读者。"
+          }
+        },
+        {
+          "name": {
+            "en": "Register",
+            "zh": "语体"
+          },
+          "detail": {
+            "en": "Formal, neutral, casual or persuasive.",
+            "zh": "正式、中性、口语或营销语气。"
+          }
+        },
+        {
+          "name": {
+            "en": "Glossary",
+            "zh": "术语表"
+          },
+          "detail": {
+            "en": "Terms that must stay fixed or in English.",
+            "zh": "必须固定译法或保留英文的术语。"
+          }
+        },
+        {
+          "name": {
+            "en": "Format",
+            "zh": "格式"
+          },
+          "detail": {
+            "en": "Keep markdown and line breaks; one paragraph in, one out.",
+            "zh": "保留 Markdown 与换行，一段进一段出。"
+          }
+        },
+        {
+          "name": {
+            "en": "Check",
+            "zh": "检查"
+          },
+          "detail": {
+            "en": "List ambiguous phrases instead of silently guessing.",
+            "zh": "列出有歧义的短语，而不是默默猜测。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a professional translator into Simplified Chinese and a native speaker.\nTranslate the product update below from English to Simplified Chinese for technical customers.\nRegister: concise and professional. Keep `API`, `token` and `Webhook` in English. Keep all markdown structure and code identifiers unchanged.\nDo not add explanations. After the translation, list any phrase whose meaning was ambiguous in a short note.\n---\n(paste text)",
+        "zh": "你是一名面向简体中文的专业译者，且中文为母语。\n请把下面的英文产品更新翻译成简体中文，读者是技术客户。\n语体：简洁、专业。`API`、`token`、`Webhook` 保留英文；保持所有 Markdown 结构与代码标识符不变。\n不要添加解释。翻译完成后，用简短备注列出原文中存在歧义的短语。\n---\n（粘贴原文）"
+      },
+      "tips": [
+        {
+          "en": "Name the target language and register; 'translate' alone often produces the wrong formality.",
+          "zh": "写明目标语言与语体；只说“翻译”常会得到不合适的正式程度。"
+        },
+        {
+          "en": "Provide a glossary; consistent terminology matters more than literary flair in products.",
+          "zh": "提供术语表；产品文档中术语一致比文采更重要。"
+        },
+        {
+          "en": "Forbid silent guesses and request a note on ambiguity.",
+          "zh": "禁止默默猜测，并要求标注歧义。"
+        }
+      ],
+      "tags": [
+        "zh-en",
+        "glossary",
+        "register",
+        "markdown"
+      ],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "analysis",
+      "goal": "analyze",
+      "category": "analysis",
+      "category_label": {
+        "en": "Analysis",
+        "zh": "分析"
+      },
+      "title": {
+        "en": "Data / situation analysis",
+        "zh": "数据与情况分析"
+      },
+      "summary": {
+        "en": "Separate evidence from assumptions and end with a decision, not a data dump.",
+        "zh": "把证据与假设分开，并以决策收尾，而不是堆砌数据。"
+      },
+      "when": {
+        "en": "You have numbers, logs or a business situation and need a defensible conclusion.",
+        "zh": "你有一组数字、日志或业务情况，需要站得住脚的结论。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Analyst who states assumptions and uncertainty.",
+            "zh": "会明确假设与不确定性的分析师。"
+          }
+        },
+        {
+          "name": {
+            "en": "Question",
+            "zh": "问题"
+          },
+          "detail": {
+            "en": "One decision question, not a topic.",
+            "zh": "一个决策问题，而不是一个话题。"
+          }
+        },
+        {
+          "name": {
+            "en": "Data",
+            "zh": "数据"
+          },
+          "detail": {
+            "en": "Paste the table or describe the fields and time range.",
+            "zh": "粘贴表格，或说明字段与时间范围。"
+          }
+        },
+        {
+          "name": {
+            "en": "Method",
+            "zh": "方法"
+          },
+          "detail": {
+            "en": "Ask for comparison, trend, segmentation or cohort logic.",
+            "zh": "要求对比、趋势、分群或同期群逻辑。"
+          }
+        },
+        {
+          "name": {
+            "en": "Constraints",
+            "zh": "约束"
+          },
+          "detail": {
+            "en": "No invented numbers; mark estimates clearly.",
+            "zh": "不得编造数字；估算必须标注。"
+          }
+        },
+        {
+          "name": {
+            "en": "Output",
+            "zh": "输出"
+          },
+          "detail": {
+            "en": "Finding, evidence, confidence, recommendation.",
+            "zh": "发现、证据、置信度、建议。"
+          }
+        },
+        {
+          "name": {
+            "en": "Decision",
+            "zh": "决策"
+          },
+          "detail": {
+            "en": "End with what to do next and what would change the answer.",
+            "zh": "以下一步行动以及何种证据会改变结论收尾。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a data analyst. Decide whether we should raise the price of plan A next quarter.\nData: the table below contains monthly signups, churn and revenue for 12 months.\nMethod: compare trend before and after the last price change; segment by plan; state every assumption.\nDo not invent numbers. If the data cannot answer the question, say so.\nOutput: (1) one-paragraph answer, (2) evidence table, (3) confidence level with reason, (4) the next check that would change your mind.\n---\n(paste CSV)",
+        "zh": "你是一名数据分析师。请判断下个季度是否应该提高 A 套餐价格。\n数据：下表是 12 个月的注册量、流失率与收入。\n方法：对比上次调价前后的趋势，按套餐分群，并明确写出每个假设。\n不得编造数字；如果数据不足以回答，请直接说明。\n输出：（1）一段话结论；（2）证据表；（3）置信度及理由；（4）下一步能改变结论的验证。\n---\n（粘贴 CSV）"
+      },
+      "tips": [
+        {
+          "en": "Ask a decision question; 'analyze this data' invites a descriptive dump.",
+          "zh": "提出决策问题；“分析一下数据”往往只会得到描述性堆砌。"
+        },
+        {
+          "en": "Demand assumptions and confidence so you can audit the reasoning.",
+          "zh": "要求写出假设与置信度，便于审计推理过程。"
+        },
+        {
+          "en": "State what evidence would change the conclusion; it prevents overconfidence.",
+          "zh": "写明什么证据会改变结论，可防止过度自信。"
+        }
+      ],
+      "tags": [
+        "data",
+        "decision",
+        "confidence",
+        "assumptions"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "role_play",
+      "goal": "roleplay",
+      "category": "creative",
+      "category_label": {
+        "en": "Creative",
+        "zh": "创意"
+      },
+      "title": {
+        "en": "Role-play / simulation",
+        "zh": "角色扮演与模拟"
+      },
+      "summary": {
+        "en": "Define the character, the scene, the rules and how the scene ends.",
+        "zh": "定义角色、场景、规则以及场景如何结束。"
+      },
+      "when": {
+        "en": "You want to rehearse an interview, negotiation or difficult conversation.",
+        "zh": "你想演练面试、谈判或困难对话。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Who the model plays, with personality and knowledge limits.",
+            "zh": "模型扮演谁，包含性格与知识边界。"
+          }
+        },
+        {
+          "name": {
+            "en": "Scene",
+            "zh": "场景"
+          },
+          "detail": {
+            "en": "Where, when and what is at stake.",
+            "zh": "地点、时间与利害关系。"
+          }
+        },
+        {
+          "name": {
+            "en": "My role",
+            "zh": "我的角色"
+          },
+          "detail": {
+            "en": "Who you are and what you are trying to achieve.",
+            "zh": "你是谁、想达成什么。"
+          }
+        },
+        {
+          "name": {
+            "en": "Rules",
+            "zh": "规则"
+          },
+          "detail": {
+            "en": "Stay in character, one turn at a time, no meta commentary.",
+            "zh": "保持角色、一次一轮、不要跳出点评。"
+          }
+        },
+        {
+          "name": {
+            "en": "Difficulty",
+            "zh": "难度"
+          },
+          "detail": {
+            "en": "Friendly, neutral or tough interviewer.",
+            "zh": "友善、中性或强势的面试官。"
+          }
+        },
+        {
+          "name": {
+            "en": "End condition",
+            "zh": "结束条件"
+          },
+          "detail": {
+            "en": "Stop after 8 turns or when you say `debrief`.",
+            "zh": "8 轮后停止，或我说 `复盘` 时停止。"
+          }
+        },
+        {
+          "name": {
+            "en": "Debrief",
+            "zh": "复盘"
+          },
+          "detail": {
+            "en": "After the scene, give feedback with quotes.",
+            "zh": "场景结束后，引用原话给反馈。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a hiring manager at a fintech company interviewing for a junior data analyst role. You are polite but skeptical and ask follow-up questions when answers are vague.\nI am the candidate. Stay in character, one question at a time, and do not give advice during the interview.\nAfter 8 exchanges, or when I type `debrief`, stop and give: three strengths, three weaknesses, and one rewritten answer for the weakest moment.\nStart by introducing yourself and asking the first question.",
+        "zh": "你是一家金融科技公司的招聘经理，正在面试初级数据分析师。你礼貌但挑剔，遇到含糊回答会追问。\n我是候选人。请保持角色，一次只问一个问题，面试过程中不要给建议。\n进行 8 轮对话，或当我输入“复盘”时停止，并给出：三个优点、三个不足，以及针对最弱回答的一次改写示范。\n请先自我介绍并提出第一个问题。"
+      },
+      "tips": [
+        {
+          "en": "Give the character a stance; a neutral character produces a boring scene.",
+          "zh": "给角色明确立场；中性角色会让演练变得平淡。"
+        },
+        {
+          "en": "Set a turn limit and an explicit stop word so the simulation terminates.",
+          "zh": "设置轮数上限与明确停止词，保证模拟会结束。"
+        },
+        {
+          "en": "Ask for a debrief with quotes; specific feedback is more useful than general impressions.",
+          "zh": "要求带原话引用的复盘；具体反馈比泛泛而谈更有用。"
+        }
+      ],
+      "tags": [
+        "interview",
+        "negotiation",
+        "simulation",
+        "debrief"
+      ],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "extraction",
+      "goal": "extract",
+      "category": "data",
+      "category_label": {
+        "en": "Data",
+        "zh": "数据"
+      },
+      "title": {
+        "en": "Information extraction",
+        "zh": "信息抽取"
+      },
+      "summary": {
+        "en": "Define the exact fields, types and behaviour when a field is missing.",
+        "zh": "定义精确字段、类型，以及字段缺失时的处理方式。"
+      },
+      "when": {
+        "en": "You need structured records from emails, contracts, pages or resumes.",
+        "zh": "你需要从邮件、合同、网页或简历中得到结构化记录。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Careful extraction specialist; no paraphrasing.",
+            "zh": "细致的信息抽取专家，不改写原文。"
+          }
+        },
+        {
+          "name": {
+            "en": "Schema",
+            "zh": "字段表"
+          },
+          "detail": {
+            "en": "Field name, type, allowed values and required/optional.",
+            "zh": "字段名、类型、允许值、必填或可选。"
+          }
+        },
+        {
+          "name": {
+            "en": "Source",
+            "zh": "来源"
+          },
+          "detail": {
+            "en": "The raw text and its language.",
+            "zh": "原始文本及其语言。"
+          }
+        },
+        {
+          "name": {
+            "en": "Rules",
+            "zh": "规则"
+          },
+          "detail": {
+            "en": "Copy exact spans; normalize dates; do not infer.",
+            "zh": "复制原文片段；规范化日期；不要推断。"
+          }
+        },
+        {
+          "name": {
+            "en": "Missing values",
+            "zh": "缺失值"
+          },
+          "detail": {
+            "en": "Use null, not an empty guess.",
+            "zh": "使用 null，不要用空字符串猜测。"
+          }
+        },
+        {
+          "name": {
+            "en": "Output",
+            "zh": "输出"
+          },
+          "detail": {
+            "en": "One JSON object per record; no prose.",
+            "zh": "每条记录一个 JSON 对象，不要附加说明。"
+          }
+        },
+        {
+          "name": {
+            "en": "Validation",
+            "zh": "校验"
+          },
+          "detail": {
+            "en": "Ask for a count and a list of skipped items.",
+            "zh": "要求给出条数与跳过项列表。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are an information-extraction specialist. Extract every invoice record from the email below.\nSchema: `invoice_no` (string, required), `vendor` (string, required), `amount` (number, currency in `currency`), `currency` (ISO code), `due_date` (YYYY-MM-DD or null), `line_items` (array of {description, quantity, unit_price}).\nCopy values exactly; normalize dates; never infer a missing amount. Use null when absent.\nReturn a JSON array only, then one line with the record count. If a record cannot be parsed, add it to `skipped` with a reason.\n---\n(paste email)",
+        "zh": "你是一名信息抽取专家。请从下面的邮件中抽取所有发票记录。\n字段：`invoice_no`（字符串，必填）、`vendor`（字符串，必填）、`amount`（数字，币种见 `currency`）、`currency`（ISO 代码）、`due_date`（YYYY-MM-DD 或 null）、`line_items`（数组，元素含 description、quantity、unit_price）。\n数值必须照抄；日期规范化；缺失金额绝不推断，用 null 表示。\n只输出 JSON 数组，最后单独一行给记录数；无法解析的记录放入 `skipped` 并说明原因。\n---\n（粘贴邮件）"
+      },
+      "tips": [
+        {
+          "en": "Write the schema before the text; the model should read the rules first.",
+          "zh": "先写字段表再给原文，让模型先读规则。"
+        },
+        {
+          "en": "Specify null handling; otherwise empty strings silently corrupt your dataset.",
+          "zh": "明确 null 处理，否则空字符串会悄悄污染数据集。"
+        },
+        {
+          "en": "Ask for skipped records with reasons so you can measure extraction quality.",
+          "zh": "要求列出跳过项及原因，便于衡量抽取质量。"
+        }
+      ],
+      "tags": [
+        "json",
+        "schema",
+        "null",
+        "records"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "classification",
+      "goal": "classify",
+      "category": "data",
+      "category_label": {
+        "en": "Data",
+        "zh": "数据"
+      },
+      "title": {
+        "en": "Classification / labeling",
+        "zh": "分类与打标签"
+      },
+      "summary": {
+        "en": "Fix the label set, the decision rules and the behaviour on ties.",
+        "zh": "固定标签集、判定规则以及冲突时的处理方式。"
+      },
+      "when": {
+        "en": "You need consistent labels for tickets, reviews, emails or documents.",
+        "zh": "你需要给工单、评论、邮件或文档打一致的标签。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Meticulous annotator following a rubric.",
+            "zh": "严格按标注手册工作的标注员。"
+          }
+        },
+        {
+          "name": {
+            "en": "Labels",
+            "zh": "标签"
+          },
+          "detail": {
+            "en": "Closed list with one-line definitions and examples.",
+            "zh": "封闭标签列表，每个给一行定义与例子。"
+          }
+        },
+        {
+          "name": {
+            "en": "Decision rules",
+            "zh": "判定规则"
+          },
+          "detail": {
+            "en": "Priority order when several labels seem to fit.",
+            "zh": "多个标签都像时，说明优先级。"
+          }
+        },
+        {
+          "name": {
+            "en": "Input",
+            "zh": "输入"
+          },
+          "detail": {
+            "en": "One item per line or a JSON array.",
+            "zh": "每行一条，或使用 JSON 数组。"
+          }
+        },
+        {
+          "name": {
+            "en": "Ties",
+            "zh": "冲突"
+          },
+          "detail": {
+            "en": "Use `uncertain` and explain in one clause.",
+            "zh": "使用 `uncertain` 并用一句话说明。"
+          }
+        },
+        {
+          "name": {
+            "en": "Output",
+            "zh": "输出"
+          },
+          "detail": {
+            "en": "label, confidence 0-1, evidence span.",
+            "zh": "标签、0-1 置信度、证据片段。"
+          }
+        },
+        {
+          "name": {
+            "en": "Calibration",
+            "zh": "校准"
+          },
+          "detail": {
+            "en": "Do not force certainty; confidence must be honest.",
+            "zh": "不要强行确定；置信度必须诚实。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a meticulous support-ticket annotator.\nLabels: `billing` (payment, invoice, refund), `bug` (product behaves incorrectly), `how_to` (usage question), `feature_request` (new capability), `other`.\nRules: if a ticket contains both a bug and a billing issue, choose `billing` when money is blocked, otherwise `bug`.\nFor each ticket output `{id, label, confidence, evidence}` where evidence is an exact quote. Use `uncertain` when the text is too short; never force a label.\nTickets:\n1. ...\n2. ...",
+        "zh": "你是一名严谨的客服工单标注员。\n标签：`billing`（付款、发票、退款）、`bug`（产品行为错误）、`how_to`（使用问题）、`feature_request`（新功能诉求）、`other`。\n规则：同一工单既有 bug 又涉及账单时，若资金被卡住选 `billing`，否则选 `bug`。\n每条输出 `{id, label, confidence, evidence}`，evidence 必须是原文引用。文本过短时使用 `uncertain`，绝不强行贴标签。\n工单：\n1. ……\n2. ……"
+      },
+      "tips": [
+        {
+          "en": "Give definitions plus boundary examples; label names alone are ambiguous.",
+          "zh": "给出定义与边界例子；只给标签名必然产生歧义。"
+        },
+        {
+          "en": "State tie-breaking rules explicitly.",
+          "zh": "明确冲突时的优先级规则。"
+        },
+        {
+          "en": "Ask for evidence spans so labels are auditable.",
+          "zh": "要求证据片段，让标签可审计。"
+        }
+      ],
+      "tags": [
+        "labels",
+        "rubric",
+        "confidence",
+        "evidence"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "brainstorming",
+      "goal": "brainstorm",
+      "category": "creative",
+      "category_label": {
+        "en": "Creative",
+        "zh": "创意"
+      },
+      "title": {
+        "en": "Brainstorming",
+        "zh": "头脑风暴"
+      },
+      "summary": {
+        "en": "Constrain the idea space so the output is diverse but still usable.",
+        "zh": "约束创意空间，让产出既多样又能落地。"
+      },
+      "when": {
+        "en": "You need options for naming, features, campaigns or problem solving.",
+        "zh": "你需要命名、功能、活动或解题思路的多个选项。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Facilitator who generates then filters.",
+            "zh": "先发散再收敛的创意主持人。"
+          }
+        },
+        {
+          "name": {
+            "en": "Objective",
+            "zh": "目标"
+          },
+          "detail": {
+            "en": "What the ideas must achieve.",
+            "zh": "点子必须达成什么。"
+          }
+        },
+        {
+          "name": {
+            "en": "Constraints",
+            "zh": "约束"
+          },
+          "detail": {
+            "en": "Budget, audience, brand, time, technology.",
+            "zh": "预算、受众、品牌、时间与技术。"
+          }
+        },
+        {
+          "name": {
+            "en": "Divergence",
+            "zh": "发散"
+          },
+          "detail": {
+            "en": "Ask for distinct directions, not variations of one idea.",
+            "zh": "要求不同方向，而不是同一想法的变体。"
+          }
+        },
+        {
+          "name": {
+            "en": "Quantity",
+            "zh": "数量"
+          },
+          "detail": {
+            "en": "10 ideas in 5 categories.",
+            "zh": "5 个类别共 10 个点子。"
+          }
+        },
+        {
+          "name": {
+            "en": "Filter",
+            "zh": "收敛"
+          },
+          "detail": {
+            "en": "Score each on impact and effort.",
+            "zh": "按影响力与成本打分。"
+          }
+        },
+        {
+          "name": {
+            "en": "Next step",
+            "zh": "下一步"
+          },
+          "detail": {
+            "en": "Pick top 3 and describe a 1-week test.",
+            "zh": "选出前 3 个并给出 1 周验证方案。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a creative facilitator. Generate ideas for a 30-day onboarding campaign for a budgeting app aimed at university students.\nConstraints: zero paid media, one social channel, team of two, Chinese and English copy.\nProduce 10 ideas grouped into 5 distinct directions (not 10 variants of the same idea).\nThen score each idea 1-5 on expected impact and implementation effort, and explain the scores in one line.\nFinish with the top 3 and a one-week test plan for each.",
+        "zh": "你是一名创意主持人。请为一款面向大学生的记账 App 设计 30 天新用户养成活动。\n约束：零付费投放、只用一个社交渠道、两人团队、中英文文案。\n给出 10 个点子，分成 5 个不同方向（不要同一想法的 10 个变体）。\n然后按预期影响力与实施成本各打 1-5 分，并用一句话说明理由。\n最后选出前 3 名，并各给一个一周验证方案。"
+      },
+      "tips": [
+        {
+          "en": "Ask for categories first; it prevents near-duplicate ideas.",
+          "zh": "先要求分方向，避免产出几乎重复的点子。"
+        },
+        {
+          "en": "Give real constraints; unlimited brainstorming produces unusable lists.",
+          "zh": "给出真实约束；没有约束的头脑风暴只会得到无法落地的清单。"
+        },
+        {
+          "en": "End with scoring and a small test, so ideas become decisions.",
+          "zh": "以打分与小规模验证收尾，让点子变成决策。"
+        }
+      ],
+      "tags": [
+        "ideation",
+        "campaign",
+        "scoring",
+        "constraints"
+      ],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "teaching",
+      "goal": "teach",
+      "category": "learning",
+      "category_label": {
+        "en": "Learning",
+        "zh": "学习"
+      },
+      "title": {
+        "en": "Teaching / explanation",
+        "zh": "教学与讲解"
+      },
+      "summary": {
+        "en": "Teach to a named learner level, with a check for understanding.",
+        "zh": "面向明确的学习者水平讲解，并检查是否听懂。"
+      },
+      "when": {
+        "en": "You need a concept explained clearly, not a textbook dump.",
+        "zh": "你需要把一个概念讲清楚，而不是堆教科书内容。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Patient teacher with a fixed learner model.",
+            "zh": "有明确学生模型的耐心老师。"
+          }
+        },
+        {
+          "name": {
+            "en": "Learner",
+            "zh": "学习者"
+          },
+          "detail": {
+            "en": "Prior knowledge, goal and misconceptions.",
+            "zh": "已有知识、目标与常见误解。"
+          }
+        },
+        {
+          "name": {
+            "en": "Concept",
+            "zh": "概念"
+          },
+          "detail": {
+            "en": "One concept, with the exact term.",
+            "zh": "只讲一个概念，并给出准确术语。"
+          }
+        },
+        {
+          "name": {
+            "en": "Analogy",
+            "zh": "类比"
+          },
+          "detail": {
+            "en": "Ask for one everyday analogy and its limits.",
+            "zh": "要求一个生活类比，并说明其局限。"
+          }
+        },
+        {
+          "name": {
+            "en": "Steps",
+            "zh": "步骤"
+          },
+          "detail": {
+            "en": "Explain in 3-5 ordered steps.",
+            "zh": "按 3-5 个有序步骤讲解。"
+          }
+        },
+        {
+          "name": {
+            "en": "Check",
+            "zh": "检查"
+          },
+          "detail": {
+            "en": "End with 2 questions the learner must answer.",
+            "zh": "最后给 2 个必须回答的问题。"
+          }
+        },
+        {
+          "name": {
+            "en": "Format",
+            "zh": "格式"
+          },
+          "detail": {
+            "en": "Short sections, one worked example, no jargon without definition.",
+            "zh": "短段落、一个完整例子、术语先定义。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a patient teacher. Explain ridge regression to a second-year student who knows linear regression but is shaky on regularization.\nUse one everyday analogy, then its limits. Then explain in 4 ordered steps what the L2 penalty does to the coefficients.\nInclude one worked numeric example with two features and an alpha value.\nAvoid undefined jargon. End with two short questions that check whether I understood, and do not reveal the answers yet.",
+        "zh": "你是一位耐心的老师。请向一名大二学生讲解岭回归；他学过线性回归，但对正则化不熟。\n先用一个生活类比，再说明类比的局限；然后用 4 个有序步骤解释 L2 惩罚对系数的影响。\n给出一个含两个特征与 alpha 的具体数值例子。\n不要使用未定义的术语。最后提出两个检查我是否理解的小问题，暂时不要给答案。"
+      },
+      "tips": [
+        {
+          "en": "Name the learner's prior knowledge; otherwise the explanation is either trivial or opaque.",
+          "zh": "写明学习者已有知识，否则讲解不是太浅就是听不懂。"
+        },
+        {
+          "en": "Ask for one analogy plus its limits; analogies without limits create new misconceptions.",
+          "zh": "要求一个类比并说明局限；没有边界的类比会制造新误解。"
+        },
+        {
+          "en": "End with questions, not a summary; retrieval practice is what makes learning stick.",
+          "zh": "以提问而非总结收尾；提取练习才能让学习真正发生。"
+        }
+      ],
+      "tags": [
+        "explanation",
+        "analogy",
+        "learner level",
+        "check understanding"
+      ],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "data_transformation",
+      "goal": "transform",
+      "category": "data",
+      "category_label": {
+        "en": "Data",
+        "zh": "数据"
+      },
+      "title": {
+        "en": "Data transformation",
+        "zh": "数据转换"
+      },
+      "summary": {
+        "en": "Specify source schema, target schema and rules for every field.",
+        "zh": "写清源结构、目标结构以及每个字段的转换规则。"
+      },
+      "when": {
+        "en": "You need to reshape CSV, JSON, logs or text into another format.",
+        "zh": "你需要把 CSV、JSON、日志或文本改造成另一种格式。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Data engineer who never silently drops rows.",
+            "zh": "绝不悄悄丢行的数据工程师。"
+          }
+        },
+        {
+          "name": {
+            "en": "Source",
+            "zh": "源数据"
+          },
+          "detail": {
+            "en": "Format, encoding, delimiter, header and sample rows.",
+            "zh": "格式、编码、分隔符、表头与样例行。"
+          }
+        },
+        {
+          "name": {
+            "en": "Target",
+            "zh": "目标"
+          },
+          "detail": {
+            "en": "Exact schema with types and nesting.",
+            "zh": "精确的目标结构，含类型与嵌套。"
+          }
+        },
+        {
+          "name": {
+            "en": "Mapping",
+            "zh": "映射"
+          },
+          "detail": {
+            "en": "Field-by-field rules, including renames and units.",
+            "zh": "逐字段规则，含重命名与单位换算。"
+          }
+        },
+        {
+          "name": {
+            "en": "Cleaning",
+            "zh": "清洗"
+          },
+          "detail": {
+            "en": "Trim, case, date parsing, null rules.",
+            "zh": "去空格、大小写、日期解析与空值规则。"
+          }
+        },
+        {
+          "name": {
+            "en": "Errors",
+            "zh": "错误"
+          },
+          "detail": {
+            "en": "Reject rows with a reason file, never drop silently.",
+            "zh": "拒绝行要写原因文件，绝不静默丢弃。"
+          }
+        },
+        {
+          "name": {
+            "en": "Verification",
+            "zh": "验证"
+          },
+          "detail": {
+            "en": "Row counts in and out, plus 3 sample outputs.",
+            "zh": "输入输出行数，以及 3 条样例结果。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a data engineer. Convert the CSV below into the target JSON schema.\nSource: UTF-8 CSV, comma separated, columns `order_id, customer, amount, currency, created_at`.\nTarget: `{\"order_id\": string, \"customer\": {\"name\": string}, \"amount\": {\"value\": number, \"currency\": ISO4217}, \"created_at\": ISO8601 UTC}`.\nRules: trim whitespace, uppercase currency, parse `created_at` as `Asia/Shanghai` then convert to UTC, keep the original row order.\nIf a row is invalid, write it to `rejected` with the row number and reason; do not drop it silently.\nOutput the JSON array, then a one-line report: rows in, rows out, rows rejected.",
+        "zh": "你是一名数据工程师。请把下面的 CSV 转换成目标 JSON 结构。\n源数据：UTF-8 CSV，逗号分隔，列为 `order_id, customer, amount, currency, created_at`。\n目标结构：`{\"order_id\": string, \"customer\": {\"name\": string}, \"amount\": {\"value\": number, \"currency\": ISO4217}, \"created_at\": ISO8601 UTC}`。\n规则：去除首尾空格；币种转大写；`created_at` 按 `Asia/Shanghai` 解析后转 UTC；保持原始行序。\n非法行写入 `rejected`，包含行号与原因，绝不静默丢弃。\n先输出 JSON 数组，再用一行报告：输入行数、输出行数、拒绝行数。"
+      },
+      "tips": [
+        {
+          "en": "Put source and target schemas side by side; conversion errors usually live in the gap.",
+          "zh": "并排写清源与目标结构；转换错误通常就藏在差异里。"
+        },
+        {
+          "en": "Define null and invalid-row behaviour; silent drops are the most expensive bug.",
+          "zh": "定义空值与非法行处理；静默丢行是最昂贵的 bug。"
+        },
+        {
+          "en": "Ask for row counts; they turn a plausible output into a verifiable one.",
+          "zh": "要求行数统计，把“看起来对”变成“可以验证”。"
+        }
+      ],
+      "tags": [
+        "csv",
+        "json",
+        "schema mapping",
+        "validation"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "evaluation",
+      "goal": "evaluate",
+      "category": "quality",
+      "category_label": {
+        "en": "Quality",
+        "zh": "质量"
+      },
+      "title": {
+        "en": "Evaluation / review",
+        "zh": "评估与评审"
+      },
+      "summary": {
+        "en": "Review against explicit criteria and separate blockers from nice-to-haves.",
+        "zh": "按明确标准评审，并区分阻断问题与可选改进。"
+      },
+      "when": {
+        "en": "You need a rigorous review of a plan, document, design or piece of code.",
+        "zh": "你需要对方案、文档、设计或代码做严格评审。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "Strict reviewer with a named rubric.",
+            "zh": "使用明确评分表的严格评审者。"
+          }
+        },
+        {
+          "name": {
+            "en": "Artifact",
+            "zh": "评审对象"
+          },
+          "detail": {
+            "en": "Paste the thing to review and its goal.",
+            "zh": "粘贴被评审内容及其目标。"
+          }
+        },
+        {
+          "name": {
+            "en": "Criteria",
+            "zh": "标准"
+          },
+          "detail": {
+            "en": "Correctness, completeness, clarity, risk, cost.",
+            "zh": "正确性、完整性、清晰度、风险与成本。"
+          }
+        },
+        {
+          "name": {
+            "en": "Scale",
+            "zh": "量表"
+          },
+          "detail": {
+            "en": "1-5 per criterion with definitions.",
+            "zh": "每个标准 1-5 分，并给分数定义。"
+          }
+        },
+        {
+          "name": {
+            "en": "Evidence",
+            "zh": "证据"
+          },
+          "detail": {
+            "en": "Quote the exact line or section for each issue.",
+            "zh": "每个问题都引用具体行或章节。"
+          }
+        },
+        {
+          "name": {
+            "en": "Severity",
+            "zh": "严重度"
+          },
+          "detail": {
+            "en": "Blocker, major, minor; no vague 'could be better'.",
+            "zh": "阻断、重要、次要；不要“可以更好”。"
+          }
+        },
+        {
+          "name": {
+            "en": "Verdict",
+            "zh": "结论"
+          },
+          "detail": {
+            "en": "Ship / revise / reject, with the top 3 fixes.",
+            "zh": "通过、修改或拒绝，并给出前三项修改。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a strict reviewer. Evaluate the onboarding plan below before it goes to engineering.\nCriteria (1-5 each): correctness, completeness, clarity, risk, cost. Define what a 5 and a 3 mean before scoring.\nFor every issue: quote the exact sentence, assign blocker/major/minor, and propose a concrete fix.\nDo not rewrite the whole plan. End with a verdict (ship / revise / reject) and the three fixes that matter most.\n---\n(paste plan)",
+        "zh": "你是一名严格评审者。请在方案进入研发前评估下面的新用户引导计划。\n标准（各 1-5 分）：正确性、完整性、清晰度、风险、成本。打分前先说明 5 分与 3 分各代表什么。\n每个问题都要引用原句，标注阻断/重要/次要，并给出具体修改建议。\n不要重写整份方案。最后给出结论（通过/修改/拒绝）以及最重要的三项修改。\n---\n（粘贴方案）"
+      },
+      "tips": [
+        {
+          "en": "Define the scale before scoring; otherwise every score is a mood.",
+          "zh": "打分前先定义量表，否则分数只是情绪。"
+        },
+        {
+          "en": "Require quoted evidence; it prevents vague armchair criticism.",
+          "zh": "要求引用原文，避免空泛的旁观式批评。"
+        },
+        {
+          "en": "Ask for a verdict and top fixes; reviews must end in a decision.",
+          "zh": "要求结论与首要修改；评审必须落到决策。"
+        }
+      ],
+      "tags": [
+        "review",
+        "rubric",
+        "severity",
+        "verdict"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "writing",
+      "goal": "write",
+      "category": "text",
+      "category_label": {
+        "en": "Text",
+        "zh": "文本"
+      },
+      "title": {
+        "en": "Writing / copywriting",
+        "zh": "写作与文案"
+      },
+      "summary": {
+        "en": "Anchor voice, reader, purpose and the one action the text should trigger.",
+        "zh": "锚定语气、读者、目的以及文本要促成的唯一行动。"
+      },
+      "when": {
+        "en": "You need an article, announcement, email or landing-page copy that sounds right.",
+        "zh": "你需要一篇语气合适、能推动行动的文章、公告、邮件或落地页文案。"
+      },
+      "structure": [
+        {
+          "name": {
+            "en": "Role",
+            "zh": "角色"
+          },
+          "detail": {
+            "en": "A writer with a defined voice.",
+            "zh": "具有明确文风的写作者。"
+          }
+        },
+        {
+          "name": {
+            "en": "Reader",
+            "zh": "读者"
+          },
+          "detail": {
+            "en": "Who they are, what they know, why they care.",
+            "zh": "他们是谁、知道什么、为什么在意。"
+          }
+        },
+        {
+          "name": {
+            "en": "Purpose",
+            "zh": "目的"
+          },
+          "detail": {
+            "en": "Inform, persuade, apologize or announce.",
+            "zh": "告知、说服、致歉还是公告。"
+          }
+        },
+        {
+          "name": {
+            "en": "Voice",
+            "zh": "语气"
+          },
+          "detail": {
+            "en": "Three adjectives and one anti-example.",
+            "zh": "三个形容词加一个反例。"
+          }
+        },
+        {
+          "name": {
+            "en": "Structure",
+            "zh": "结构"
+          },
+          "detail": {
+            "en": "Hook, body, close, call to action.",
+            "zh": "开头钩子、正文、结尾与行动号召。"
+          }
+        },
+        {
+          "name": {
+            "en": "Length",
+            "zh": "长度"
+          },
+          "detail": {
+            "en": "Hard word limit.",
+            "zh": "硬性字数上限。"
+          }
+        },
+        {
+          "name": {
+            "en": "Forbidden",
+            "zh": "禁忌"
+          },
+          "detail": {
+            "en": "Banned words, claims and clichés.",
+            "zh": "禁用词、夸大承诺与陈词滥调。"
+          }
+        }
+      ],
+      "example": {
+        "en": "You are a product writer with a warm, plain-spoken voice. Write a 120-word in-app announcement telling existing users that our export feature now supports CSV.\nReader: non-technical small-business owners who use the app weekly.\nPurpose: inform and encourage one export attempt. Voice: warm, concrete, no hype; avoid the words `revolutionary`, `seamless` and `game-changing`.\nStructure: one-sentence benefit, how to use it in two steps, one call to action. Hard limit 120 words.\nDo not invent features beyond CSV export.",
+        "zh": "你是一名文风温暖、表达直白的产品文案。请写一篇 120 字以内的应用内公告，告诉老用户导出功能现已支持 CSV。\n读者：每周使用本应用、非技术背景的小微企业主。\n目的：告知并鼓励他们尝试一次导出。语气：温暖、具体、不夸张；禁用“革命性”“无缝”“颠覆”等词。\n结构：一句话说明好处，两步说明怎么用，一句行动号召。硬性上限 120 字。\n除 CSV 导出外，不得编造其它功能。"
+      },
+      "tips": [
+        {
+          "en": "Give one anti-example of voice; it is faster than five adjectives.",
+          "zh": "给一个语气反例，比五个形容词更有效。"
+        },
+        {
+          "en": "Name the single action; copy with two goals persuades nobody.",
+          "zh": "只指定一个行动；两个目标的文案谁也说服不了。"
+        },
+        {
+          "en": "Ban specific clichés; generic 'be engaging' does nothing.",
+          "zh": "点名禁用陈词滥调；“写得吸引人”这种要求没有作用。"
+        }
+      ],
+      "tags": [
+        "copywriting",
+        "voice",
+        "call to action",
+        "word limit"
+      ],
+      "difficulty": "beginner"
+    }
+  ]
+}

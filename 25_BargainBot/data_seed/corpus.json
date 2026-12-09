@@ -1,0 +1,92 @@
+{
+  "documents": [
+    {
+      "id": "zopa",
+      "text": "The zone of possible agreement (ZOPA) is the price range between the seller's reservation price and the buyer's reservation price. A deal is possible only when the buyer is willing to pay at least what the seller is willing to accept. Campus second-hand deals often have a narrow ZOPA, because the buyer compares several listings while the seller knows the original cost."
+    },
+    {
+      "id": "zopa_zh",
+      "text": "可能达成协议区间（ZOPA）是卖家保留价与买家保留价之间的价格带。只有当买家愿意支付的价格不低于卖家愿意接受的价格时，交易才可能发生。校园二手交易的 ZOPA 往往很窄，因为买家会比较多个挂单，而卖家清楚自己的入手成本。"
+    },
+    {
+      "id": "batna",
+      "text": "BATNA means the best alternative to a negotiated agreement. For a seller it is keeping the item or selling to another buyer; for a buyer it is another listing or simply waiting. A strong BATNA increases patience and bargaining power, because walking away is no longer a loss."
+    },
+    {
+      "id": "batna_zh",
+      "text": "BATNA 是谈判协议的最佳替代方案。对卖家来说，是留着自用或卖给别人；对买家来说，是换一个挂单或继续等。BATNA 越强，耐心和议价力就越高，因为走开并不等于损失。"
+    },
+    {
+      "id": "rubinstein",
+      "text": "In the Rubinstein alternating-offer model, two players take turns proposing how to split a surplus and each pays a discount factor for every round of delay. The unique subgame-perfect equilibrium gives the first proposer a share (1 - delta_2) / (1 - delta_1 * delta_2). With equal discount factors delta the first proposer gets 1 / (1 + delta), which is more than half because moving first is an advantage."
+    },
+    {
+      "id": "rubinstein_zh",
+      "text": "Rubinstein 轮流出价模型中，双方轮流提出剩余分配方案，每延迟一轮都要承担贴现损失。唯一的子博弈精炼均衡给先出价方的份额是 (1 - δ2) / (1 - δ1·δ2)。若双方贴现因子相同为 δ，先出价方得到 1/(1+δ)，大于一半，因为先手是一种优势。"
+    },
+    {
+      "id": "nash",
+      "text": "The Nash bargaining solution chooses the split that maximizes the product of both players' gains over their disagreement points. With linear utilities and equal bargaining power the solution is an even split of the surplus. If the seller reservation is 600 and the buyer reservation is 1000, the Nash fair price is 800."
+    },
+    {
+      "id": "nash_zh",
+      "text": "纳什议价解选择使双方相对破裂点的收益乘积最大的分配。在线性效用与对等议价力下，解就是剩余的平均分配。若卖家保留价 600、买家保留价 1000，则纳什公平价为 800。"
+    },
+    {
+      "id": "anchoring",
+      "text": "Anchoring is the tendency to let the first number shape the rest of the negotiation. Sellers anchor high by quoting the original cost; buyers anchor low by quoting comparable listings. A good counter-offer acknowledges the anchor but immediately replaces it with evidence and a concrete number."
+    },
+    {
+      "id": "anchoring_zh",
+      "text": "锚定效应是指第一个数字会影响后续谈判。卖家常用入手价做高锚点，买家常用同类挂单做低锚点。好的还价会承认对方的锚点，但立刻用证据和一个具体数字替换它。"
+    },
+    {
+      "id": "concession",
+      "text": "Concession curves reveal how quickly each side gives ground. A seller who drops 20 percent in one step signals urgency and invites more pressure. Smaller, decreasing concessions signal resolve and usually produce a better final price without ending the talk."
+    },
+    {
+      "id": "concession_zh",
+      "text": "让步曲线反映双方让价的快慢。一步降 20% 的卖家会暴露急迫，招来更大压价。幅度逐渐减小的小让步既显示决心，又通常能拿到更好的成交价而不至于谈崩。"
+    },
+    {
+      "id": "qlearning",
+      "text": "Q-Learning is a model-free reinforcement learning method. The agent observes a state, picks an action, receives a reward, and updates Q(s,a) with the temporal-difference rule Q(s,a) <- Q(s,a) + alpha [r + gamma max Q(s',a') - Q(s,a)]. Epsilon-greedy exploration keeps the agent from locking into a bad tactic too early."
+    },
+    {
+      "id": "qlearning_zh",
+      "text": "Q-Learning 是无模型强化学习。智能体观察状态、选择动作、获得奖励，并用时序差分规则更新 Q(s,a)：Q(s,a) ← Q(s,a) + α[r + γ·max Q(s',a') − Q(s,a)]。ε-贪婪探索避免智能体过早锁死在坏策略上。"
+    },
+    {
+      "id": "minimax",
+      "text": "Minimax planning assumes the opponent will choose the response that hurts you most. For each candidate offer, the planner evaluates the worst-case continuation and picks the offer whose worst case is best. It is a safety layer for negotiation: it prevents a clever short-term tactic from producing a disaster if the counterpart is stubborn."
+    },
+    {
+      "id": "minimax_zh",
+      "text": "极小极大规划假设对手会选择最伤害你的回应。对每个候选报价，规划器评估最坏情况下的后续结果，再选择最坏情况最好的报价。它是谈判中的安全层：防止一个短期聪明的策略在对方强硬时变成灾难。"
+    },
+    {
+      "id": "privacy",
+      "text": "Negotiation logs often contain personal data. A privacy filter detects phone numbers, student IDs, addresses, email addresses, account handles and personal names, then replaces them with typed placeholders before storage. Masking before persistence, not only before rendering, prevents accidental leaks through exports or backups."
+    },
+    {
+      "id": "privacy_zh",
+      "text": "谈判记录里常含个人信息。隐私过滤器会检测手机号、学号、地址、邮箱、账号昵称和姓名，并在存储前替换为带类型的占位符。在落库前脱敏而不只是在渲染前脱敏，可以避免导出或备份造成意外泄露。"
+    },
+    {
+      "id": "fairness",
+      "text": "Fairness in bargaining is usually measured by comparing each side's share of the surplus. If the total surplus is 400 and the buyer captures 240, the buyer share is 60 percent and the fairness score is 80 out of 100 using one minus twice the absolute deviation from an even split."
+    },
+    {
+      "id": "fairness_zh",
+      "text": "议价公平性通常通过比较双方占剩余的比例来衡量。若总剩余 400、买家拿到 240，则买家份额 60%，用“1 减去与均分偏差绝对值的两倍”计算，公平度为 80 分。"
+    },
+    {
+      "id": "deadline",
+      "text": "Deadlines change bargaining power. A student who must clear a dorm before graduation has a low discount factor and will accept less. A patient reseller can wait, so the same item can command a higher price. This is why the model lets you set different discount factors for each side."
+    },
+    {
+      "id": "deadline_zh",
+      "text": "截止日期会改变议价力。毕业前必须清空宿舍的学生贴现因子低，会接受更低的价格；有耐心的二手商可以等，所以同样的物品能卖得更贵。这也是模型允许给双方设置不同贴现因子的原因。"
+    }
+  ]
+}

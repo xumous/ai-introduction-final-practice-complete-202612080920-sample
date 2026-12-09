@@ -1,0 +1,239 @@
+{
+  "asset_ids": [
+    "cash",
+    "bonds",
+    "gold",
+    "cn_equity",
+    "global_equity",
+    "reit"
+  ],
+  "asset_names": [
+    {
+      "en": "Cash & money market",
+      "zh": "现金与货币市场"
+    },
+    {
+      "en": "China bonds",
+      "zh": "中国债券"
+    },
+    {
+      "en": "Gold",
+      "zh": "黄金"
+    },
+    {
+      "en": "China equity",
+      "zh": "中国权益"
+    },
+    {
+      "en": "Global equity",
+      "zh": "全球权益"
+    },
+    {
+      "en": "REITs",
+      "zh": "公募 REITs"
+    }
+  ],
+  "mu": [
+    0.018,
+    0.034,
+    0.042,
+    0.075,
+    0.08,
+    0.06
+  ],
+  "volatility": [
+    0.005,
+    0.045,
+    0.14,
+    0.22,
+    0.17,
+    0.19
+  ],
+  "correlation": [
+    [
+      1.0,
+      0.05,
+      0.02,
+      0.0,
+      0.0,
+      0.03
+    ],
+    [
+      0.05,
+      1.0,
+      0.15,
+      -0.05,
+      -0.03,
+      0.12
+    ],
+    [
+      0.02,
+      0.15,
+      1.0,
+      0.04,
+      0.06,
+      0.1
+    ],
+    [
+      0.0,
+      -0.05,
+      0.04,
+      1.0,
+      0.65,
+      0.45
+    ],
+    [
+      0.0,
+      -0.03,
+      0.06,
+      0.65,
+      1.0,
+      0.55
+    ],
+    [
+      0.03,
+      0.12,
+      0.1,
+      0.45,
+      0.55,
+      1.0
+    ]
+  ],
+  "covariance": [
+    [
+      2.5e-05,
+      1.125e-05,
+      1.4000000000000001e-05,
+      0.0,
+      0.0,
+      2.8499999999999998e-05
+    ],
+    [
+      1.125e-05,
+      0.002025,
+      0.000945,
+      -0.000495,
+      -0.0002295,
+      0.001026
+    ],
+    [
+      1.4000000000000001e-05,
+      0.000945,
+      0.019600000000000003,
+      0.0012320000000000002,
+      0.0014280000000000002,
+      0.0026600000000000005
+    ],
+    [
+      0.0,
+      -0.000495,
+      0.0012320000000000002,
+      0.0484,
+      0.024310000000000002,
+      0.018810000000000004
+    ],
+    [
+      0.0,
+      -0.0002295,
+      0.0014280000000000002,
+      0.024310000000000002,
+      0.028900000000000006,
+      0.017765000000000003
+    ],
+    [
+      2.8499999999999998e-05,
+      0.001026,
+      0.0026600000000000005,
+      0.018810000000000004,
+      0.017765000000000003,
+      0.0361
+    ]
+  ],
+  "risk_free_rate": 0.02,
+  "profiles": [
+    {
+      "id": "conservative",
+      "label_en": "Conservative",
+      "label_zh": "保守型",
+      "min_score": 0.0,
+      "max_score": 0.38,
+      "risk_aversion": 9.0,
+      "color": "#0F766E",
+      "description_en": "Capital preservation comes first. The portfolio is bond-heavy with a small real-asset hedge, accepting lower expected return for a narrow range of outcomes.",
+      "description_zh": "以保本为首要目标。组合以债券为主，搭配少量实物资产对冲，用较低的预期回报换取更窄的结果区间。",
+      "glidepath": {
+        "cash": 0.25,
+        "bonds": 0.5,
+        "gold": 0.1,
+        "cn_equity": 0.03,
+        "global_equity": 0.05,
+        "reit": 0.07
+      }
+    },
+    {
+      "id": "balanced",
+      "label_en": "Balanced",
+      "label_zh": "稳健型",
+      "min_score": 0.38,
+      "max_score": 0.58,
+      "risk_aversion": 5.0,
+      "color": "#0369A1",
+      "description_en": "A middle path: bonds provide the ballast while equities and REITs supply long-run growth. Suitable for medium horizons and average loss tolerance.",
+      "description_zh": "中庸路线：债券提供压舱石，权益与 REITs 提供长期增长。适合中期期限与中等亏损容忍度。",
+      "glidepath": {
+        "cash": 0.1,
+        "bonds": 0.32,
+        "gold": 0.08,
+        "cn_equity": 0.2,
+        "global_equity": 0.24,
+        "reit": 0.06
+      }
+    },
+    {
+      "id": "growth",
+      "label_en": "Growth",
+      "label_zh": "成长型",
+      "min_score": 0.58,
+      "max_score": 0.78,
+      "risk_aversion": 2.8,
+      "color": "#B45309",
+      "description_en": "Growth is the priority. Equity exposure dominates, with bonds and gold retained as shock absorbers. Expect meaningful drawdowns along the way.",
+      "description_zh": "以增长为优先。权益仓位占主导，保留债券与黄金作为减震器。过程中需要接受明显的回撤。",
+      "glidepath": {
+        "cash": 0.05,
+        "bonds": 0.18,
+        "gold": 0.06,
+        "cn_equity": 0.3,
+        "global_equity": 0.33,
+        "reit": 0.08
+      }
+    },
+    {
+      "id": "aggressive",
+      "label_en": "Aggressive",
+      "label_zh": "进取型",
+      "min_score": 0.78,
+      "max_score": 1.0,
+      "risk_aversion": 1.4,
+      "color": "#B91C1C",
+      "description_en": "Maximum long-run return orientation. Almost all risk budget goes to equities and REITs; short-term losses can be large and prolonged.",
+      "description_zh": "以长期回报最大化为导向。几乎所有风险预算都分配给权益与 REITs，短期亏损可能又大又持久。",
+      "glidepath": {
+        "cash": 0.03,
+        "bonds": 0.08,
+        "gold": 0.04,
+        "cn_equity": 0.38,
+        "global_equity": 0.4,
+        "reit": 0.07
+      }
+    }
+  ],
+  "monte_carlo": {
+    "n_paths": 2000,
+    "default_horizon_years": 10,
+    "max_horizon_years": 30,
+    "seed": 20261208,
+    "model": "correlated multivariate normal annual returns with annual rebalancing"
+  },
+  "note": "Teaching assumptions; not forecasts and not investment advice."
+}

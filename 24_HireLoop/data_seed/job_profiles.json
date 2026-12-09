@@ -1,0 +1,770 @@
+{
+  "version": 1,
+  "note": "Three junior hiring profiles plus a bilingual skill gazetteer. The gazetteer drives resume parsing, skill-gap analysis and the TF-IDF feature text.",
+  "education_levels": {
+    "high_school": {
+      "en": "High school",
+      "zh": "高中",
+      "score": 0.2
+    },
+    "associate": {
+      "en": "Associate degree",
+      "zh": "大专",
+      "score": 0.5
+    },
+    "bachelor": {
+      "en": "Bachelor's degree",
+      "zh": "本科",
+      "score": 0.8
+    },
+    "master": {
+      "en": "Master's degree",
+      "zh": "硕士",
+      "score": 1.0
+    },
+    "phd": {
+      "en": "PhD",
+      "zh": "博士",
+      "score": 1.0
+    }
+  },
+  "skill_catalog": [
+    {
+      "id": "python",
+      "en": "Python",
+      "zh": "Python",
+      "category": "language",
+      "topic": "python",
+      "aliases": [
+        "python",
+        "python3",
+        "py3"
+      ]
+    },
+    {
+      "id": "javascript",
+      "en": "JavaScript",
+      "zh": "JavaScript",
+      "category": "language",
+      "topic": "frontend",
+      "aliases": [
+        "javascript",
+        "js",
+        "es6",
+        "ecmascript"
+      ]
+    },
+    {
+      "id": "typescript",
+      "en": "TypeScript",
+      "zh": "TypeScript",
+      "category": "language",
+      "topic": "frontend",
+      "aliases": [
+        "typescript",
+        "ts"
+      ]
+    },
+    {
+      "id": "java",
+      "en": "Java",
+      "zh": "Java",
+      "category": "language",
+      "topic": "backend",
+      "aliases": [
+        "java",
+        "spring boot"
+      ]
+    },
+    {
+      "id": "go",
+      "en": "Go",
+      "zh": "Go",
+      "category": "language",
+      "topic": "backend",
+      "aliases": [
+        "golang"
+      ]
+    },
+    {
+      "id": "sql",
+      "en": "SQL",
+      "zh": "SQL",
+      "category": "language",
+      "topic": "database",
+      "aliases": [
+        "sql",
+        "sql queries",
+        "结构化查询"
+      ]
+    },
+    {
+      "id": "html_css",
+      "en": "HTML / CSS",
+      "zh": "HTML / CSS",
+      "category": "frontend",
+      "topic": "frontend",
+      "aliases": [
+        "html",
+        "css",
+        "scss",
+        "sass",
+        "tailwind",
+        "前端页面",
+        "网页"
+      ]
+    },
+    {
+      "id": "vue",
+      "en": "Vue.js",
+      "zh": "Vue.js",
+      "category": "frontend",
+      "topic": "frontend",
+      "aliases": [
+        "vue",
+        "vue.js",
+        "vue3",
+        "vue 3",
+        "vuejs"
+      ]
+    },
+    {
+      "id": "react",
+      "en": "React",
+      "zh": "React",
+      "category": "frontend",
+      "topic": "frontend",
+      "aliases": [
+        "react",
+        "react.js",
+        "reactjs",
+        "next.js",
+        "nextjs"
+      ]
+    },
+    {
+      "id": "flask",
+      "en": "Flask",
+      "zh": "Flask",
+      "category": "backend",
+      "topic": "backend",
+      "aliases": [
+        "flask"
+      ]
+    },
+    {
+      "id": "django",
+      "en": "Django",
+      "zh": "Django",
+      "category": "backend",
+      "topic": "backend",
+      "aliases": [
+        "django"
+      ]
+    },
+    {
+      "id": "fastapi",
+      "en": "FastAPI",
+      "zh": "FastAPI",
+      "category": "backend",
+      "topic": "backend",
+      "aliases": [
+        "fastapi",
+        "fast api"
+      ]
+    },
+    {
+      "id": "rest_api",
+      "en": "REST APIs",
+      "zh": "REST 接口",
+      "category": "backend",
+      "topic": "backend",
+      "aliases": [
+        "rest",
+        "restful",
+        "rest api",
+        "restful api",
+        "api design",
+        "接口设计"
+      ]
+    },
+    {
+      "id": "orm",
+      "en": "ORM / SQLAlchemy",
+      "zh": "ORM / SQLAlchemy",
+      "category": "backend",
+      "topic": "database",
+      "aliases": [
+        "orm",
+        "sqlalchemy",
+        "prisma",
+        "sequelize",
+        "hibernate"
+      ]
+    },
+    {
+      "id": "postgresql",
+      "en": "PostgreSQL",
+      "zh": "PostgreSQL",
+      "category": "database",
+      "topic": "database",
+      "aliases": [
+        "postgresql",
+        "postgres"
+      ]
+    },
+    {
+      "id": "mysql",
+      "en": "MySQL",
+      "zh": "MySQL",
+      "category": "database",
+      "topic": "database",
+      "aliases": [
+        "mysql",
+        "mariadb"
+      ]
+    },
+    {
+      "id": "redis",
+      "en": "Redis / caching",
+      "zh": "Redis / 缓存",
+      "category": "backend",
+      "topic": "backend",
+      "aliases": [
+        "redis",
+        "caching",
+        "cache",
+        "memcached",
+        "缓存"
+      ]
+    },
+    {
+      "id": "docker",
+      "en": "Docker",
+      "zh": "Docker",
+      "category": "devops",
+      "topic": "devops",
+      "aliases": [
+        "docker",
+        "container",
+        "容器"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "en": "Kubernetes",
+      "zh": "Kubernetes",
+      "category": "devops",
+      "topic": "devops",
+      "aliases": [
+        "kubernetes",
+        "k8s"
+      ]
+    },
+    {
+      "id": "aws",
+      "en": "AWS",
+      "zh": "AWS",
+      "category": "devops",
+      "topic": "devops",
+      "aliases": [
+        "aws",
+        "amazon web services",
+        "ec2",
+        "s3",
+        "lambda"
+      ]
+    },
+    {
+      "id": "linux",
+      "en": "Linux / Shell",
+      "zh": "Linux / Shell",
+      "category": "devops",
+      "topic": "devops",
+      "aliases": [
+        "linux",
+        "bash",
+        "shell",
+        "ubuntu",
+        "命令行"
+      ]
+    },
+    {
+      "id": "git",
+      "en": "Git",
+      "zh": "Git",
+      "category": "devops",
+      "topic": "devops",
+      "aliases": [
+        "git",
+        "github",
+        "gitlab",
+        "版本控制"
+      ]
+    },
+    {
+      "id": "unit_testing",
+      "en": "Unit testing",
+      "zh": "单元测试",
+      "category": "quality",
+      "topic": "cs",
+      "aliases": [
+        "unit test",
+        "unit testing",
+        "pytest",
+        "jest",
+        "unittest",
+        "测试用例"
+      ]
+    },
+    {
+      "id": "ci_cd",
+      "en": "CI / CD",
+      "zh": "CI / CD",
+      "category": "devops",
+      "topic": "devops",
+      "aliases": [
+        "ci/cd",
+        "ci cd",
+        "github actions",
+        "jenkins",
+        "gitlab ci",
+        "持续集成"
+      ]
+    },
+    {
+      "id": "agile",
+      "en": "Agile / Scrum",
+      "zh": "敏捷 / Scrum",
+      "category": "soft",
+      "topic": "backend",
+      "aliases": [
+        "agile",
+        "scrum",
+        "kanban",
+        "敏捷"
+      ]
+    },
+    {
+      "id": "communication",
+      "en": "Communication",
+      "zh": "沟通协作",
+      "category": "soft",
+      "topic": "backend",
+      "aliases": [
+        "communication",
+        "stakeholder",
+        "cross-team",
+        "沟通",
+        "协作"
+      ]
+    },
+    {
+      "id": "numpy",
+      "en": "NumPy",
+      "zh": "NumPy",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "numpy"
+      ]
+    },
+    {
+      "id": "pandas",
+      "en": "Pandas",
+      "zh": "Pandas",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "pandas"
+      ]
+    },
+    {
+      "id": "statistics",
+      "en": "Statistics",
+      "zh": "统计学",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "statistics",
+        "statistical",
+        "probability",
+        "hypothesis test",
+        "统计学",
+        "概率"
+      ]
+    },
+    {
+      "id": "ml_basics",
+      "en": "Machine learning",
+      "zh": "机器学习",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "machine learning",
+        "ml model",
+        "supervised",
+        "classification",
+        "regression",
+        "机器学习"
+      ]
+    },
+    {
+      "id": "sklearn",
+      "en": "scikit-learn",
+      "zh": "scikit-learn",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "scikit-learn",
+        "sklearn"
+      ]
+    },
+    {
+      "id": "pytorch",
+      "en": "PyTorch",
+      "zh": "PyTorch",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "pytorch",
+        "torch"
+      ]
+    },
+    {
+      "id": "tensorflow",
+      "en": "TensorFlow",
+      "zh": "TensorFlow",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "tensorflow",
+        "keras"
+      ]
+    },
+    {
+      "id": "deep_learning",
+      "en": "Deep learning",
+      "zh": "深度学习",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "deep learning",
+        "neural network",
+        "cnn",
+        "rnn",
+        "transformer",
+        "深度学习",
+        "神经网络"
+      ]
+    },
+    {
+      "id": "nlp",
+      "en": "NLP",
+      "zh": "自然语言处理",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "nlp",
+        "natural language processing",
+        "text mining",
+        "自然语言处理"
+      ]
+    },
+    {
+      "id": "matplotlib",
+      "en": "Data visualization",
+      "zh": "数据可视化",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "matplotlib",
+        "seaborn",
+        "plotly",
+        "visualization",
+        "tableau",
+        "可视化"
+      ]
+    },
+    {
+      "id": "excel",
+      "en": "Excel",
+      "zh": "Excel",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "excel",
+        "spreadsheet",
+        "电子表格"
+      ]
+    },
+    {
+      "id": "data_pipeline",
+      "en": "Data pipelines",
+      "zh": "数据管道",
+      "category": "data",
+      "topic": "data_ai",
+      "aliases": [
+        "etl",
+        "data pipeline",
+        "airflow",
+        "spark",
+        "数据管道"
+      ]
+    },
+    {
+      "id": "responsive",
+      "en": "Responsive design",
+      "zh": "响应式设计",
+      "category": "frontend",
+      "topic": "frontend",
+      "aliases": [
+        "responsive",
+        "mobile-first",
+        "media query",
+        "响应式"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "en": "Accessibility",
+      "zh": "无障碍访问",
+      "category": "frontend",
+      "topic": "frontend",
+      "aliases": [
+        "accessibility",
+        "a11y",
+        "wcag",
+        "aria",
+        "无障碍"
+      ]
+    },
+    {
+      "id": "build_tooling",
+      "en": "Build tooling",
+      "zh": "构建工具",
+      "category": "frontend",
+      "topic": "frontend",
+      "aliases": [
+        "webpack",
+        "vite",
+        "babel",
+        "rollup",
+        "构建工具"
+      ]
+    },
+    {
+      "id": "figma",
+      "en": "Figma / design systems",
+      "zh": "Figma / 设计系统",
+      "category": "frontend",
+      "topic": "frontend",
+      "aliases": [
+        "figma",
+        "sketch",
+        "design system",
+        "设计系统"
+      ]
+    },
+    {
+      "id": "nodejs",
+      "en": "Node.js",
+      "zh": "Node.js",
+      "category": "backend",
+      "topic": "backend",
+      "aliases": [
+        "node.js",
+        "nodejs",
+        "node js"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "python_backend",
+      "title_en": "Junior Python Backend Developer",
+      "title_zh": "初级 Python 后端工程师",
+      "summary_en": "Build and maintain small REST services and internal tools with Python, SQL and a relational database.",
+      "summary_zh": "使用 Python、SQL 与关系型数据库开发和维护小型 REST 服务与内部工具。",
+      "description_en": "We are hiring a junior Python backend developer. You will build REST APIs with Flask or Django, model data in PostgreSQL or MySQL, write tests with pytest, and ship changes with Git and Docker. You are expected to read existing code, ask good questions, debug with logs, and work with a small product team using agile practices. Experience with caching, background jobs or cloud deployment is a plus. We value clear communication and curiosity more than years on a CV.",
+      "description_zh": "我们在招聘初级 Python 后端工程师：使用 Flask 或 Django 开发 REST 接口，在 PostgreSQL 或 MySQL 中设计数据模型，用 pytest 编写测试，并通过 Git 与 Docker 交付变更。你需要能阅读现有代码、提出好问题、用日志排查问题，并与小型产品团队以敏捷方式协作。有缓存、后台任务或云部署经验者优先。我们更看重清晰沟通与好奇心，而不是简历年限。",
+      "keywords_en": [
+        "python",
+        "flask",
+        "django",
+        "rest",
+        "sql",
+        "postgresql",
+        "docker",
+        "pytest",
+        "git",
+        "api",
+        "backend",
+        "linux"
+      ],
+      "keywords_zh": [
+        "Python",
+        "Flask",
+        "Django",
+        "REST",
+        "SQL",
+        "PostgreSQL",
+        "Docker",
+        "pytest",
+        "Git",
+        "接口",
+        "后端",
+        "Linux"
+      ],
+      "required_skills": [
+        "python",
+        "flask",
+        "sql",
+        "rest_api",
+        "git",
+        "linux"
+      ],
+      "preferred_skills": [
+        "postgresql",
+        "docker",
+        "redis",
+        "unit_testing",
+        "orm",
+        "fastapi"
+      ],
+      "min_years": 0.5,
+      "education": "bachelor",
+      "topics": {
+        "python": 0.3,
+        "backend": 0.3,
+        "database": 0.2,
+        "devops": 0.1,
+        "cs": 0.1
+      }
+    },
+    {
+      "id": "frontend",
+      "title_en": "Junior Frontend Developer",
+      "title_zh": "初级前端工程师",
+      "summary_en": "Turn product designs into accessible, responsive interfaces with Vue or React and modern CSS.",
+      "summary_zh": "使用 Vue 或 React 与现代 CSS，把产品设计实现为可访问、响应式的界面。",
+      "description_en": "We are hiring a junior frontend developer. You will implement product screens with Vue or React, write semantic HTML and maintainable CSS, call REST APIs, handle loading and error states, and keep the interface accessible on small screens. You should understand the DOM, browser events, component state and basic performance work such as debouncing. Experience with TypeScript, build tooling, testing and design systems is a plus. You will review code with senior engineers and participate in design discussions.",
+      "description_zh": "我们在招聘初级前端工程师：使用 Vue 或 React 实现产品页面，编写语义化 HTML 与可维护的 CSS，调用 REST 接口，处理加载与错误状态，并保证小屏设备上的可访问性。你需要理解 DOM、浏览器事件、组件状态，以及防抖等基础性能优化。有 TypeScript、构建工具、测试与设计系统经验者优先。你会与资深工程师一起代码评审并参与设计讨论。",
+      "keywords_en": [
+        "javascript",
+        "vue",
+        "react",
+        "html",
+        "css",
+        "responsive",
+        "api",
+        "typescript",
+        "accessibility",
+        "webpack",
+        "frontend",
+        "ui"
+      ],
+      "keywords_zh": [
+        "JavaScript",
+        "Vue",
+        "React",
+        "HTML",
+        "CSS",
+        "响应式",
+        "接口",
+        "TypeScript",
+        "无障碍",
+        "构建工具",
+        "前端",
+        "界面"
+      ],
+      "required_skills": [
+        "javascript",
+        "html_css",
+        "vue",
+        "git",
+        "rest_api",
+        "responsive"
+      ],
+      "preferred_skills": [
+        "typescript",
+        "react",
+        "unit_testing",
+        "build_tooling",
+        "accessibility",
+        "figma"
+      ],
+      "min_years": 0.5,
+      "education": "bachelor",
+      "topics": {
+        "frontend": 0.45,
+        "cs": 0.2,
+        "backend": 0.15,
+        "database": 0.1,
+        "devops": 0.1
+      }
+    },
+    {
+      "id": "data_ai",
+      "title_en": "Junior Data / AI Engineer",
+      "title_zh": "初级数据 / AI 工程师",
+      "summary_en": "Clean data, train baseline models and explain results to non-technical teammates.",
+      "summary_zh": "清洗数据、训练基线模型，并向非技术同事解释结果。",
+      "description_en": "We are hiring a junior data and AI engineer. You will load and clean tabular data with Pandas, run exploratory analysis, train baseline models with scikit-learn, evaluate them with a proper train and validation split, and explain precision, recall and error cases to product teammates. You should understand statistics, overfitting, data leakage and the trade-off between model complexity and interpretability. Experience with SQL, visualization, NumPy, PyTorch or NLP is a plus. You will ship small experiments end to end, from query to chart to recommendation.",
+      "description_zh": "我们在招聘初级数据 / AI 工程师：用 Pandas 加载与清洗表格数据，做探索性分析，用 scikit-learn 训练基线模型，按规范的训练 / 验证划分评估，并向产品同事解释精确率、召回率与错误案例。你需要理解统计学、过拟合、数据泄漏，以及模型复杂度与可解释性之间的取舍。有 SQL、可视化、NumPy、PyTorch 或自然语言处理经验者优先。你将端到端交付小实验：从查询到图表再到建议。",
+      "keywords_en": [
+        "python",
+        "pandas",
+        "numpy",
+        "statistics",
+        "machine learning",
+        "scikit-learn",
+        "sql",
+        "visualization",
+        "model",
+        "data",
+        "nlp",
+        "evaluation"
+      ],
+      "keywords_zh": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "统计学",
+        "机器学习",
+        "scikit-learn",
+        "SQL",
+        "可视化",
+        "模型",
+        "数据",
+        "自然语言处理",
+        "评估"
+      ],
+      "required_skills": [
+        "python",
+        "pandas",
+        "numpy",
+        "statistics",
+        "sql",
+        "ml_basics"
+      ],
+      "preferred_skills": [
+        "sklearn",
+        "matplotlib",
+        "pytorch",
+        "deep_learning",
+        "nlp",
+        "data_pipeline"
+      ],
+      "min_years": 0.5,
+      "education": "bachelor",
+      "topics": {
+        "data_ai": 0.4,
+        "python": 0.25,
+        "database": 0.15,
+        "cs": 0.1,
+        "devops": 0.1
+      }
+    }
+  ]
+}

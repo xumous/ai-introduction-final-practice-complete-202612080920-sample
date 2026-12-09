@@ -1,0 +1,460 @@
+/* style.css —— 项目 22《智能家居中央控制大脑》的专属样式。
+ *
+ * 设计思路：
+ * 1. 这是一个“控制台”，不是宣传页：设备卡要一眼看清状态，开关/滑杆要能直接操作；
+ * 2. 深色为默认（夜间看更舒服），强调色用主色（靛蓝）+ 辅助色（薄荷绿）表示“已开启”；
+ * 3. 指令栏放在最上方，解析结果用“意图 + 槽位 + 变化”三行讲清楚，避免黑盒感；
+ * 4. 场景做成四个大色块，点击即执行；规则编辑器用行内表单，不弹窗也能改。
+ */
+
+/* ---------- 自然语言指令栏 ---------- */
+.cmd-bar { /* 指令栏容器 */
+    display: flex; /* 横向 */
+    gap: 10px; /* 间距 */
+    align-items: center; /* 居中 */
+    background: var(--surface); /* 卡片底 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 14px; /* 圆角 */
+    padding: 12px 14px; /* 内边距 */
+    margin-bottom: 16px; /* 下边距 */
+}
+
+.cmd-bar .input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    font-size: 15px;
+}
+
+/* 输入框去掉边框 */
+.cmd-bar .input:focus {
+    box-shadow: none;
+}
+
+/* 去掉聚焦光圈 */
+.cmd-chip { /* 快捷指令 */
+    border: 1px solid var(--line); /* 边框 */
+    background: var(--surface-2); /* 底色 */
+    color: var(--muted); /* 字色 */
+    border-radius: 99px; /* 胶囊 */
+    padding: 5px 11px; /* 内边距 */
+    font-size: 11.5px; /* 字号 */
+    cursor: pointer; /* 手型 */
+    white-space: nowrap; /* 不换行 */
+}
+
+.cmd-chip:hover {
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+/* 悬浮 */
+
+/* ---------- 解析结果 ---------- */
+.parse-card { /* 解析结果卡 */
+    border: 1px solid var(--accent); /* 强调边框 */
+    border-radius: 14px; /* 圆角 */
+    background: linear-gradient(180deg, var(--accent-soft), transparent 80%); /* 渐变底 */
+    padding: 14px 16px; /* 内边距 */
+    margin-bottom: 16px; /* 下边距 */
+    animation: fade 0.2s ease; /* 淡入 */
+}
+
+.parse-msg {
+    font-size: 14.5px;
+    line-height: 1.7;
+}
+
+/* 执行消息 */
+.slot-grid { /* 槽位表 */
+    display: grid; /* 栅格 */
+    grid-template-columns: repeat(4, minmax(0, 1fr)); /* 四列 */
+    gap: 8px; /* 间距 */
+    margin-top: 10px; /* 上边距 */
+}
+
+.slot-box { /* 单个槽位 */
+    background: var(--surface-2); /* 底色 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 9px; /* 圆角 */
+    padding: 7px 10px; /* 内边距 */
+}
+
+.slot-box .k {
+    font-size: 10.5px;
+    color: var(--faint);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* 槽位名 */
+.slot-box .v {
+    font-size: 13px;
+    font-weight: 650;
+    margin-top: 2px;
+    word-break: break-all;
+}
+
+/* 槽位值 */
+.intent-bars {
+    margin-top: 10px;
+}
+
+/* 意图概率区 */
+.intent-row {
+    display: grid;
+    grid-template-columns: 92px minmax(0, 1fr) 52px;
+    gap: 8px;
+    align-items: center;
+    font-size: 11.5px;
+    margin-bottom: 5px;
+}
+
+/* 一行概率 */
+.intent-row.hit .name {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* 命中高亮 */
+.intent-row .bar {
+    height: 6px;
+}
+
+/* 细条 */
+
+/* ---------- 场景按钮 ---------- */
+.scene-grid { /* 场景网格 */
+    display: grid; /* 栅格 */
+    grid-template-columns: repeat(4, minmax(0, 1fr)); /* 四列 */
+    gap: 12px; /* 间距 */
+    margin-bottom: 16px; /* 下边距 */
+}
+
+.scene-tile { /* 单个场景 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 14px; /* 圆角 */
+    padding: 16px 14px; /* 内边距 */
+    cursor: pointer; /* 手型 */
+    background: linear-gradient(160deg, var(--surface-2), var(--surface)); /* 渐变 */
+    transition: transform 0.08s ease, border-color 0.15s ease; /* 过渡 */
+    text-align: left; /* 左对齐 */
+}
+
+.scene-tile:hover {
+    border-color: var(--accent-2);
+    transform: translateY(-2px);
+}
+
+/* 悬浮上浮 */
+.scene-tile .ico {
+    font-size: 22px;
+}
+
+/* 图标 */
+.scene-tile .name {
+    font-size: 14.5px;
+    font-weight: 700;
+    margin-top: 6px;
+}
+
+/* 场景名 */
+.scene-tile .desc {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 3px;
+    line-height: 1.5;
+}
+
+/* 说明 */
+
+/* ---------- 房间与设备卡 ---------- */
+.room-block {
+    margin-bottom: 18px;
+}
+
+/* 一个房间 */
+.room-title { /* 房间标题 */
+    display: flex; /* 横向 */
+    align-items: center; /* 居中 */
+    gap: 8px; /* 间距 */
+    font-weight: 650; /* 加粗 */
+    font-size: 14px; /* 字号 */
+    margin-bottom: 10px; /* 下边距 */
+}
+
+.room-title .line {
+    flex: 1;
+    height: 1px;
+    background: var(--line-soft);
+}
+
+/* 右侧横线 */
+.device-grid { /* 设备网格 */
+    display: grid; /* 栅格 */
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); /* 自适应列 */
+    gap: 12px; /* 间距 */
+}
+
+.device-card { /* 设备卡 */
+    border: 1px solid var(--line); /* 边框 */
+    border-radius: 13px; /* 圆角 */
+    background: var(--surface-2); /* 底色 */
+    padding: 13px 14px; /* 内边距 */
+    transition: border-color 0.15s ease, background 0.15s ease; /* 过渡 */
+}
+
+.device-card.on { /* 已开启 */
+    border-color: color-mix(in srgb, var(--accent-2) 60%, var(--line)); /* 薄荷色边框 */
+    background: linear-gradient(170deg, rgba(34, 211, 166, 0.10), var(--surface-2) 70%); /* 淡淡绿底 */
+}
+
+.device-head {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+/* 设备头 */
+.device-ico { /* 图标块 */
+    width: 32px;
+    height: 32px;
+    border-radius: 9px; /* 尺寸 */
+    display: grid;
+    place-items: center; /* 居中 */
+    background: var(--surface-3);
+    color: var(--muted);
+    font-size: 15px;
+    flex: none; /* 外观 */
+}
+
+.device-card.on .device-ico {
+    background: rgba(34, 211, 166, 0.18);
+    color: var(--accent-2);
+}
+
+/* 开启态图标 */
+.device-name {
+    font-size: 13.5px;
+    font-weight: 650;
+}
+
+/* 设备名 */
+.device-type {
+    font-size: 10.5px;
+    color: var(--faint);
+}
+
+/* 类型 */
+.device-state {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 8px;
+    min-height: 18px;
+}
+
+/* 状态文本 */
+.device-ops {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+/* 操作行 */
+.slider {
+    flex: 1;
+    accent-color: var(--accent-2);
+}
+
+/* 滑杆 */
+.device-val {
+    font-size: 11.5px;
+    color: var(--muted);
+    width: 38px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+/* 数值 */
+.mini-btn { /* 小图标按钮 */
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--line); /* 尺寸 */
+    background: var(--surface);
+    color: var(--muted);
+    cursor: pointer; /* 外观 */
+    display: grid;
+    place-items: center;
+    font-size: 13px;
+    flex: none; /* 居中 */
+}
+
+.mini-btn:hover {
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+/* 悬浮 */
+
+/* ---------- 待执行任务 ---------- */
+.pending-item { /* 一条定时任务 */
+    display: flex; /* 横向 */
+    justify-content: space-between; /* 两端 */
+    align-items: center; /* 居中 */
+    gap: 10px; /* 间距 */
+    padding: 9px 11px; /* 内边距 */
+    border: 1px dashed var(--line); /* 虚线边框 */
+    border-radius: 10px; /* 圆角 */
+    margin-bottom: 8px; /* 下边距 */
+    font-size: 12.5px; /* 字号 */
+}
+
+/* ---------- 自动化规则 ---------- */
+.rule-card { /* 规则卡 */
+    border: 1px solid var(--line); /* 边框 */
+    border-left: 3px solid var(--accent); /* 左强调条 */
+    border-radius: 0 12px 12px 0; /* 圆角 */
+    background: var(--surface-2); /* 底色 */
+    padding: 11px 13px; /* 内边距 */
+    margin-bottom: 10px; /* 下边距 */
+}
+
+.rule-card.off {
+    opacity: 0.55;
+    border-left-color: var(--faint);
+}
+
+/* 停用态 */
+.rule-if {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--muted);
+}
+
+/* IF 行 */
+.rule-name {
+    font-size: 13px;
+    font-weight: 650;
+}
+
+/* 规则名 */
+.rule-form { /* 行内新建表单 */
+    display: grid; /* 栅格 */
+    grid-template-columns: 110px 66px 88px minmax(0, 1fr) 110px 62px; /* 六列 */
+    gap: 8px; /* 间距 */
+    align-items: end; /* 底部对齐 */
+}
+
+.rule-form .field {
+    margin-bottom: 0;
+}
+
+/* 去掉默认下边距 */
+
+/* ---------- 能耗 ---------- */
+.energy-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 16px;
+}
+
+/* 能耗两栏 */
+.energy-row { /* 一条设备能耗 */
+    display: grid; /* 栅格 */
+    grid-template-columns: 116px minmax(0, 1fr) 64px; /* 三列 */
+    gap: 10px; /* 间距 */
+    align-items: center; /* 居中 */
+    padding: 7px 0; /* 内边距 */
+    border-bottom: 1px solid var(--line-soft); /* 分隔线 */
+    font-size: 12px; /* 字号 */
+}
+
+.energy-row:last-child {
+    border-bottom: none;
+}
+
+/* 最后一行无线 */
+
+/* ---------- 设备变化 / 规则明细列表 ---------- */
+.family-item { /* 一行明细（状态变化、规则命中） */
+    display: flex; /* 横向 */
+    gap: 12px; /* 间距 */
+    padding: 8px 0; /* 内边距 */
+    border-bottom: 1px solid var(--line-soft); /* 分隔线 */
+    font-size: 12.5px; /* 字号 */
+}
+
+.family-item:last-child {
+    border-bottom: none;
+}
+
+/* 最后一行无线 */
+.family-item .ts {
+    color: var(--faint);
+    font-size: 12px;
+    flex: none;
+    width: 132px;
+}
+
+/* 左侧时间/设备列 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 中屏 */
+    .scene-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 两列 */
+    .rule-form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* 表单两列 */
+    .energy-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .slot-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* 槽位两列 */
+}
+
+@media (max-width: 760px) {
+    /* 手机 */
+    .scene-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .device-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 单列 */
+    .cmd-bar {
+        flex-wrap: wrap;
+    }
+
+    /* 指令栏换行 */
+    .slot-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 槽位单列 */
+    .rule-form {
+        grid-template-columns: 1fr;
+    }
+
+    /* 表单单列 */
+    .intent-row {
+        grid-template-columns: 72px minmax(0, 1fr) 46px;
+    }
+
+    /* 概率条收窄 */
+}

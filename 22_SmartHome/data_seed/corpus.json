@@ -1,0 +1,29 @@
+{
+  "documents": [
+    "A smart home brain converts a natural-language command into an intent, then fills slots such as the room, the device type and the target value. Intent classification answers what the user wants; slot filling answers which device and which value.",
+    "Scene automation executes several device actions as one command. A movie scene dims the lights, closes the curtain, turns on the TV and the paired speaker, and sets the AC to 24 degrees Celsius.",
+    "Conflict detection checks the proposed actions against sensor facts before applying them. Running the air conditioner while a window sensor reports open wastes energy, so the system shows a warning banner instead of silently continuing.",
+    "A device knowledge graph stores rooms as nodes, devices as nodes, and relations such as contains, pairs_with, requires_closed and reads. Graph traversal finds the devices that must change together.",
+    "The rule engine expands a base action list with dependency rules. When the TV turns on, the paired speaker turns on and the main light dims to 30 percent to reduce glare.",
+    "Q-Learning is a model-free reinforcement learning algorithm. It updates each state-action value with reward plus the discounted best future value, and balances exploration with epsilon-greedy selection.",
+    "The energy policy uses the hour of day and whether someone is home as the state. Actions are eco, balanced and comfort; the reward trades comfort against electricity cost and the peak tariff.",
+    "Peak tariff hours are 18:00 to 21:00 in this simulation. Shifting cooling earlier and choosing the eco target during peak reduces the daily electricity bill without making the room uncomfortable.",
+    "The energy dashboard compares the baseline daily curve, the live estimate from current device states, and the Q-Learning policy curve. The difference between baseline and policy is the simulated saving.",
+    "Away scenes switch off lights, air conditioners, the television and the water heater, close every curtain and lock the front door. The refrigerator is protected and never switched off.",
+    "Sleep scenes switch other rooms off, keep a 15 percent bedside lamp, close the bedroom curtain, set the bedroom AC to 25 degrees and lock the door.",
+    "Morning scenes open the curtains, raise soft lights, start the water heater and switch the bedroom AC off, so the room warms naturally.",
+    "The smoke sensor has priority over every scene. If smoke is detected, the scene stops and ventilation is prioritised.",
+    "A water heater plus an air conditioner during peak tariff may exceed the household power budget. The conflict checker adds the rated power of proposed devices and reports an overload.",
+    "Battery levels matter for battery-powered sensors. The system flags any sensor below 20 percent before it drops offline.",
+    "中文说明：意图分类回答“用户想做什么”，槽位填充回答“哪个房间、哪个设备、什么数值”，两者组合后才能生成设备动作。",
+    "中文说明：场景把多个设备动作打包执行；观影场景会调暗灯光、拉上窗帘、打开电视与音箱，并把空调设为 24 度。",
+    "中文说明：冲突检测把动作与传感器事实对比；开窗时开空调会浪费电能，系统会显示警告而不是静默执行。",
+    "中文说明：设备知识图谱用房间、设备作为节点，用包含、配对、需要关闭、读取等关系作为边，帮助找到必须联动的设备。",
+    "中文说明：规则引擎在基础动作上做依赖扩展；电视打开时，配对音箱自动打开，同房间主灯自动降到 30% 亮度。",
+    "中文说明：Q-Learning 用奖励与折扣后的未来最优值更新状态动作价值，并用 ε-贪婪平衡探索与利用。",
+    "中文说明：节能策略以小时和是否有人在家作为状态，动作分为节能、均衡、舒适，奖励同时考虑舒适度、电费与峰时电价。",
+    "中文说明：峰时电价为 18:00 到 21:00；在峰时选择节能档、把制冷提前，可以在不明显牺牲舒适度的情况下降低电费。",
+    "中文说明：离家场景关闭灯光、空调、电视与热水器，拉上全部窗帘并锁门，但冰箱受到保护，永远不会被关闭。",
+    "中文说明：烟雾传感器优先级最高；检测到烟雾时场景停止执行并优先通风。"
+  ]
+}

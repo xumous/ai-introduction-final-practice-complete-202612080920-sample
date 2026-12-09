@@ -1,0 +1,727 @@
+{
+  "title_en": "Labelled livestream comment samples",
+  "title_zh": "带标签的直播评论样本",
+  "note_en": "Human-written seed comments with a sentiment label (positive / neutral / negative), an intent tag and an English gloss. The training script augments this set with slot-filled variants.",
+  "note_zh": "人工编写的种子评论，含情感标签（positive / neutral / negative）、意图标签与英文对照。训练脚本会用槽位模板做数据增强。",
+  "labels": [
+    "positive",
+    "neutral",
+    "negative"
+  ],
+  "comments": [
+    {
+      "text": "这个山核桃看着真香，已经下单了",
+      "text_en": "These pecans look great, already ordered",
+      "label": "positive",
+      "intent": "purchase"
+    },
+    {
+      "text": "回购第三次了，家里人都爱吃",
+      "text_en": "Third repurchase, my family loves it",
+      "label": "positive",
+      "intent": "purchase"
+    },
+    {
+      "text": "主播讲得很清楚，产地也说得很实在",
+      "text_en": "The host explains clearly and the origin sounds honest",
+      "label": "positive",
+      "intent": "trust"
+    },
+    {
+      "text": "价格实惠，比超市便宜多了",
+      "text_en": "Good value, much cheaper than the supermarket",
+      "label": "positive",
+      "intent": "price"
+    },
+    {
+      "text": "包装很精致，送人也有面子",
+      "text_en": "The packaging is lovely, good for gifting",
+      "label": "positive",
+      "intent": "packaging"
+    },
+    {
+      "text": "口感很好，不涩，奶香味足",
+      "text_en": "Tastes great, not bitter, nice creamy aroma",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "物流很快，第二天就到了",
+      "text_en": "Very fast delivery, arrived next day",
+      "label": "positive",
+      "intent": "shipping"
+    },
+    {
+      "text": "给爸妈买的，他们说很新鲜",
+      "text_en": "Bought for my parents, they said it is very fresh",
+      "label": "positive",
+      "intent": "purchase"
+    },
+    {
+      "text": "无硫的笋干真的少见，放心买",
+      "text_en": "Sulfur-free dried shoots are rare, confident purchase",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "泡发了四倍，一斤能吃很久",
+      "text_en": "It rehydrates to four times, one bag lasts ages",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "汤炖出来是清的，笋香很正",
+      "text_en": "The soup came out clear with a proper bamboo aroma",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "明前茶这个价很良心了",
+      "text_en": "This is a fair price for pre-Qingming tea",
+      "label": "positive",
+      "intent": "price"
+    },
+    {
+      "text": "豆香很足，喝完回甘明显",
+      "text_en": "Strong bean aroma and a clear sweet aftertaste",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "茶汤很清亮，不是那种碎茶",
+      "text_en": "The liquor is clear, not broken leaves",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "买来送领导的，礼盒很体面",
+      "text_en": "Bought as a gift for my boss, the box is presentable",
+      "label": "positive",
+      "intent": "packaging"
+    },
+    {
+      "text": "草莓到家一颗没坏，冰袋还是凉的",
+      "text_en": "Not one strawberry was damaged, the ice pack was still cold",
+      "label": "positive",
+      "intent": "shipping"
+    },
+    {
+      "text": "糖度真的高，孩子一口气吃了半盒",
+      "text_en": "Really sweet, my kid ate half the box",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "坏果真的赔了，客服态度很好",
+      "text_en": "They really refunded the damaged fruit, great service",
+      "label": "positive",
+      "intent": "service"
+    },
+    {
+      "text": "枇杷皮很薄，一剥就下来了",
+      "text_en": "The loquat skin is thin and peels off easily",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "老人牙口不好也能吃，很软",
+      "text_en": "Soft enough for my elderly parents",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "鱼干蒸了一下，特别下饭",
+      "text_en": "Steamed the dried fish, perfect with rice",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "真的只有盐味，没有防腐剂的味道",
+      "text_en": "Only salt, no preservative taste",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "在外地打工，吃到这个想家了",
+      "text_en": "Working away from home, this tastes like home",
+      "label": "positive",
+      "intent": "other"
+    },
+    {
+      "text": "蜜梨水分太足了，切开流汁",
+      "text_en": "The pear is so juicy it drips when cut",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "豆腐皮很薄但煮不烂，惊喜",
+      "text_en": "The tofu skin is thin but does not fall apart, a pleasant surprise",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "手工的东西就是不一样",
+      "text_en": "Handmade really is different",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "已经推荐给同事了",
+      "text_en": "Already recommended it to my colleagues",
+      "label": "positive",
+      "intent": "purchase"
+    },
+    {
+      "text": "关注主播很久了，从来没踩雷",
+      "text_en": "Followed the host for a long time, never disappointed",
+      "label": "positive",
+      "intent": "trust"
+    },
+    {
+      "text": "这个价格能买到地标产品，值",
+      "text_en": "A Geographical Indication product at this price is worth it",
+      "label": "positive",
+      "intent": "price"
+    },
+    {
+      "text": "第二次买了，和上次一样好",
+      "text_en": "Second time buying, as good as last time",
+      "label": "positive",
+      "intent": "purchase"
+    },
+    {
+      "text": "客服回复很快，问题解决了",
+      "text_en": "Customer service replied fast and solved my issue",
+      "label": "positive",
+      "intent": "service"
+    },
+    {
+      "text": "分量很足，称了一下还多一点",
+      "text_en": "Generous weight, actually a little over",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "主播不夸张，说多少就是多少",
+      "text_en": "The host does not exaggerate, what you see is what you get",
+      "label": "positive",
+      "intent": "trust"
+    },
+    {
+      "text": "收到货包装一点没压坏",
+      "text_en": "The packaging arrived without a dent",
+      "label": "positive",
+      "intent": "packaging"
+    },
+    {
+      "text": "闻着就很新鲜，没有陈味",
+      "text_en": "Smells fresh, no stale odour",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "太划算了，又下了一单",
+      "text_en": "Such a good deal, ordered another one",
+      "label": "positive",
+      "intent": "price"
+    },
+    {
+      "text": "这个甜度刚刚好，不腻",
+      "text_en": "The sweetness is just right, not cloying",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "产地直发就是快",
+      "text_en": "Shipping straight from the origin is fast",
+      "label": "positive",
+      "intent": "shipping"
+    },
+    {
+      "text": "检测报告都敢拿出来，信得过",
+      "text_en": "They show the test report, that builds trust",
+      "label": "positive",
+      "intent": "trust"
+    },
+    {
+      "text": "物流信息更新很及时",
+      "text_en": "Tracking updates were timely",
+      "label": "positive",
+      "intent": "shipping"
+    },
+    {
+      "text": "第一次买就爱上了",
+      "text_en": "First purchase and I already love it",
+      "label": "positive",
+      "intent": "purchase"
+    },
+    {
+      "text": "这个笋干炖肉绝了",
+      "text_en": "This dried bamboo with pork is amazing",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "茶叶没有碎末，很干净",
+      "text_en": "The tea has no dust, very clean",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "今天发货明天就到，太快了",
+      "text_en": "Shipped today, arrived tomorrow, so fast",
+      "label": "positive",
+      "intent": "shipping"
+    },
+    {
+      "text": "当零食吃很健康，不油",
+      "text_en": "A healthy snack, not oily",
+      "label": "positive",
+      "intent": "quality"
+    },
+    {
+      "text": "什么时候发货？",
+      "text_en": "When will it ship?",
+      "label": "neutral",
+      "intent": "shipping"
+    },
+    {
+      "text": "有优惠券吗？",
+      "text_en": "Is there a coupon?",
+      "label": "neutral",
+      "intent": "price"
+    },
+    {
+      "text": "多大一包？够吃多久？",
+      "text_en": "How big is one pack? How long does it last?",
+      "label": "neutral",
+      "intent": "other"
+    },
+    {
+      "text": "产地是哪里？",
+      "text_en": "Where is it from?",
+      "label": "neutral",
+      "intent": "trust"
+    },
+    {
+      "text": "能开发票吗？",
+      "text_en": "Can I get an invoice?",
+      "label": "neutral",
+      "intent": "service"
+    },
+    {
+      "text": "保质期多久？",
+      "text_en": "What is the shelf life?",
+      "label": "neutral",
+      "intent": "quality"
+    },
+    {
+      "text": "孕妇可以吃吗？",
+      "text_en": "Can pregnant women eat it?",
+      "label": "neutral",
+      "intent": "quality"
+    },
+    {
+      "text": "这个和上次那款有什么区别？",
+      "text_en": "What is the difference from the previous one?",
+      "label": "neutral",
+      "intent": "other"
+    },
+    {
+      "text": "支持七天无理由吗？",
+      "text_en": "Is seven-day return supported?",
+      "label": "neutral",
+      "intent": "service"
+    },
+    {
+      "text": "两件可以一起发吗？",
+      "text_en": "Can two items ship together?",
+      "label": "neutral",
+      "intent": "shipping"
+    },
+    {
+      "text": "怎么保存比较好？",
+      "text_en": "How should I store it?",
+      "label": "neutral",
+      "intent": "quality"
+    },
+    {
+      "text": "偏远地区包邮吗？",
+      "text_en": "Is shipping free to remote areas?",
+      "label": "neutral",
+      "intent": "shipping"
+    },
+    {
+      "text": "有没有小包装试吃？",
+      "text_en": "Is there a small trial pack?",
+      "label": "neutral",
+      "intent": "purchase"
+    },
+    {
+      "text": "这个适合送礼吗？",
+      "text_en": "Is it suitable as a gift?",
+      "label": "neutral",
+      "intent": "packaging"
+    },
+    {
+      "text": "下单后多久发货？",
+      "text_en": "How long after ordering does it ship?",
+      "label": "neutral",
+      "intent": "shipping"
+    },
+    {
+      "text": "茶要怎么泡？水温多少？",
+      "text_en": "How do I brew the tea? What water temperature?",
+      "label": "neutral",
+      "intent": "other"
+    },
+    {
+      "text": "含糖吗？",
+      "text_en": "Does it contain sugar?",
+      "label": "neutral",
+      "intent": "quality"
+    },
+    {
+      "text": "可以货到付款吗？",
+      "text_en": "Is cash on delivery available?",
+      "label": "neutral",
+      "intent": "service"
+    },
+    {
+      "text": "这个批次号是多少？",
+      "text_en": "What is the batch number?",
+      "label": "neutral",
+      "intent": "trust"
+    },
+    {
+      "text": "几个人吃比较合适？",
+      "text_en": "How many people is one pack for?",
+      "label": "neutral",
+      "intent": "other"
+    },
+    {
+      "text": "第二次买有优惠吗？",
+      "text_en": "Any discount for a second purchase?",
+      "label": "neutral",
+      "intent": "price"
+    },
+    {
+      "text": "能指定发货时间吗？",
+      "text_en": "Can I choose the shipping date?",
+      "label": "neutral",
+      "intent": "shipping"
+    },
+    {
+      "text": "有没有礼盒装？",
+      "text_en": "Is there a gift box version?",
+      "label": "neutral",
+      "intent": "packaging"
+    },
+    {
+      "text": "这个和超市的是同一个牌子吗？",
+      "text_en": "Is this the same brand as the supermarket?",
+      "label": "neutral",
+      "intent": "trust"
+    },
+    {
+      "text": "库存还有多少？",
+      "text_en": "How much stock is left?",
+      "label": "neutral",
+      "intent": "purchase"
+    },
+    {
+      "text": "小朋友能吃吗？",
+      "text_en": "Can children eat it?",
+      "label": "neutral",
+      "intent": "quality"
+    },
+    {
+      "text": "一箱几个？",
+      "text_en": "How many pieces in a box?",
+      "label": "neutral",
+      "intent": "other"
+    },
+    {
+      "text": "支持哪种付款方式？",
+      "text_en": "Which payment methods are supported?",
+      "label": "neutral",
+      "intent": "service"
+    },
+    {
+      "text": "这个价格含运费吗？",
+      "text_en": "Does this price include shipping?",
+      "label": "neutral",
+      "intent": "price"
+    },
+    {
+      "text": "什么时候还有下一批？",
+      "text_en": "When is the next batch?",
+      "label": "neutral",
+      "intent": "purchase"
+    },
+    {
+      "text": "太贵了吧，超市没这么贵",
+      "text_en": "Too expensive, the supermarket is cheaper",
+      "label": "negative",
+      "intent": "price"
+    },
+    {
+      "text": "上次买的有点潮，不脆了",
+      "text_en": "Last time it was a bit damp and lost its crunch",
+      "label": "negative",
+      "intent": "quality"
+    },
+    {
+      "text": "发货太慢了，等了五天才到",
+      "text_en": "Shipping is too slow, five days",
+      "label": "negative",
+      "intent": "shipping"
+    },
+    {
+      "text": "包装压扁了，里面碎了不少",
+      "text_en": "The box was crushed and a lot inside was broken",
+      "label": "negative",
+      "intent": "packaging"
+    },
+    {
+      "text": "感觉不像新货，有陈味",
+      "text_en": "Does not feel like a new batch, smells stale",
+      "label": "negative",
+      "intent": "quality"
+    },
+    {
+      "text": "客服半天不回消息",
+      "text_en": "Customer service does not reply",
+      "label": "negative",
+      "intent": "service"
+    },
+    {
+      "text": "实物和直播差太多了",
+      "text_en": "The real product is very different from the stream",
+      "label": "negative",
+      "intent": "trust"
+    },
+    {
+      "text": "太甜了，齁得慌",
+      "text_en": "Too sweet, cloying",
+      "label": "negative",
+      "intent": "taste"
+    },
+    {
+      "text": "这个价格不如去菜市场买",
+      "text_en": "At this price I would rather buy at the market",
+      "label": "negative",
+      "intent": "price"
+    },
+    {
+      "text": "感觉是智商税",
+      "text_en": "Feels like a waste of money",
+      "label": "negative",
+      "intent": "price"
+    },
+    {
+      "text": "有坏的，坏了三颗",
+      "text_en": "There were three damaged pieces",
+      "label": "negative",
+      "intent": "quality"
+    },
+    {
+      "text": "说好的赠品没有发",
+      "text_en": "The promised gift was not included",
+      "label": "negative",
+      "intent": "service"
+    },
+    {
+      "text": "味道一般，没有说的那么好",
+      "text_en": "Average taste, not as good as claimed",
+      "label": "negative",
+      "intent": "taste"
+    },
+    {
+      "text": "太咸了，没法直接吃",
+      "text_en": "Too salty to eat directly",
+      "label": "negative",
+      "intent": "taste"
+    },
+    {
+      "text": "分量比想象中少",
+      "text_en": "Less than I expected",
+      "label": "negative",
+      "intent": "quality"
+    },
+    {
+      "text": "这价格还收运费，不划算",
+      "text_en": "Charging shipping at this price is not worth it",
+      "label": "negative",
+      "intent": "price"
+    },
+    {
+      "text": "是不是假的？看着不像地标产品",
+      "text_en": "Is it fake? Does not look like a GI product",
+      "label": "negative",
+      "intent": "trust"
+    },
+    {
+      "text": "泡发之后没什么味道",
+      "text_en": "After soaking it had little flavour",
+      "label": "negative",
+      "intent": "taste"
+    },
+    {
+      "text": "茶叶碎得厉害",
+      "text_en": "The tea leaves are badly broken",
+      "label": "negative",
+      "intent": "quality"
+    },
+    {
+      "text": "下单三天了还没揽收",
+      "text_en": "Three days after ordering, still not picked up",
+      "label": "negative",
+      "intent": "shipping"
+    },
+    {
+      "text": "直播间说的和链接里不一样",
+      "text_en": "What the host said does not match the listing",
+      "label": "negative",
+      "intent": "trust"
+    },
+    {
+      "text": "有点腥，蒸完还是腥",
+      "text_en": "A bit fishy even after steaming",
+      "label": "negative",
+      "intent": "taste"
+    },
+    {
+      "text": "包装太简陋了，送不出手",
+      "text_en": "Packaging is too plain to give as a gift",
+      "label": "negative",
+      "intent": "packaging"
+    },
+    {
+      "text": "退款申请一直不处理",
+      "text_en": "My refund request is not being handled",
+      "label": "negative",
+      "intent": "service"
+    },
+    {
+      "text": "这个价格买不到这个品质吧",
+      "text_en": "At this price you cannot get that quality",
+      "label": "negative",
+      "intent": "price"
+    },
+    {
+      "text": "打开有一股怪味",
+      "text_en": "There was a strange smell when I opened it",
+      "label": "negative",
+      "intent": "quality"
+    },
+    {
+      "text": "吃了肚子不舒服",
+      "text_en": "My stomach was uncomfortable after eating",
+      "label": "negative",
+      "intent": "quality"
+    },
+    {
+      "text": "果子太小了，和图片不符",
+      "text_en": "The fruit is much smaller than the picture",
+      "label": "negative",
+      "intent": "trust"
+    },
+    {
+      "text": "别买了，我踩雷了",
+      "text_en": "Do not buy, I regret it",
+      "label": "negative",
+      "intent": "trust"
+    },
+    {
+      "text": "快递放驿站也不打电话",
+      "text_en": "The courier left it at the station without calling",
+      "label": "negative",
+      "intent": "shipping"
+    },
+    {
+      "text": "第二件半价是套路，原价抬高了",
+      "text_en": "The half-price second item is a trick, the base price was raised",
+      "label": "negative",
+      "intent": "price"
+    },
+    {
+      "text": "直播滤镜太重了，颜色不对",
+      "text_en": "The stream filter is too strong, colours are off",
+      "label": "negative",
+      "intent": "trust"
+    },
+    {
+      "text": "买了两包，有一包漏气",
+      "text_en": "Bought two packs, one had lost its seal",
+      "label": "negative",
+      "intent": "packaging"
+    },
+    {
+      "text": "不是很新鲜，叶子都黄了",
+      "text_en": "Not very fresh, the leaves had yellowed",
+      "label": "negative",
+      "intent": "quality"
+    },
+    {
+      "text": "说好的当天发货呢？",
+      "text_en": "You promised same-day shipping",
+      "label": "negative",
+      "intent": "shipping"
+    },
+    {
+      "text": "这个口感对不起这个价",
+      "text_en": "The taste does not justify the price",
+      "label": "negative",
+      "intent": "price"
+    },
+    {
+      "text": "差评，不会再来了",
+      "text_en": "Bad review, will not come back",
+      "label": "negative",
+      "intent": "trust"
+    },
+    {
+      "text": "怎么和上次买的颜色不一样",
+      "text_en": "Why is the colour different from last time",
+      "label": "negative",
+      "intent": "quality"
+    },
+    {
+      "text": "host, can you show the label again",
+      "text_en": "host, can you show the label again",
+      "label": "neutral",
+      "intent": "trust"
+    },
+    {
+      "text": "ordered two packs, hope it arrives before the weekend",
+      "text_en": "ordered two packs, hope it arrives before the weekend",
+      "label": "positive",
+      "intent": "purchase"
+    },
+    {
+      "text": "the price is higher than my local market",
+      "text_en": "the price is higher than my local market",
+      "label": "negative",
+      "intent": "price"
+    },
+    {
+      "text": "is this the new harvest or last year",
+      "text_en": "is this the new harvest or last year",
+      "label": "neutral",
+      "intent": "quality"
+    },
+    {
+      "text": "tastes amazing, my kids finished it",
+      "text_en": "tastes amazing, my kids finished it",
+      "label": "positive",
+      "intent": "taste"
+    },
+    {
+      "text": "shipping took a week last time",
+      "text_en": "shipping took a week last time",
+      "label": "negative",
+      "intent": "shipping"
+    }
+  ]
+}

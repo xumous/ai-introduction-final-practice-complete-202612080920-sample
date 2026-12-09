@@ -1,0 +1,1143 @@
+{
+  "intents": [
+    {
+      "id": "scene_movie",
+      "scene": "movie",
+      "label_en": "Start movie night",
+      "label_zh": "开启观影模式",
+      "target_type": null,
+      "default_room": "living_room",
+      "keywords": [
+        "movie",
+        "film",
+        "cinema",
+        "电影",
+        "观影",
+        "影院"
+      ],
+      "templates_en": [
+        "I want to watch a movie",
+        "movie time",
+        "let us watch a film",
+        "start movie night",
+        "cinema mode please",
+        "set up the living room for a movie",
+        "I feel like watching a movie tonight",
+        "dim the lights and turn on the TV for a film",
+        "make it a movie night",
+        "get the cinema ready"
+      ],
+      "templates_zh": [
+        "我要看电影了",
+        "看电影模式",
+        "开启观影模式",
+        "准备看电影",
+        "打开电影模式",
+        "我要看电影",
+        "把客厅调成影院模式",
+        "今晚想看电影",
+        "帮我布置一下观影环境",
+        "电影时间到了"
+      ]
+    },
+    {
+      "id": "scene_sleep",
+      "scene": "sleep",
+      "label_en": "Good night",
+      "label_zh": "开启晚安模式",
+      "target_type": null,
+      "default_room": "bedroom",
+      "keywords": [
+        "good night",
+        "bed",
+        "sleep",
+        "晚安",
+        "睡觉",
+        "睡眠"
+      ],
+      "templates_en": [
+        "good night",
+        "I am going to bed",
+        "sleep mode",
+        "time to sleep",
+        "turn everything off for bed",
+        "night night",
+        "I want to sleep now",
+        "set the night mode",
+        "prepare the bedroom for sleep",
+        "lights out, I am going to bed"
+      ],
+      "templates_zh": [
+        "晚安",
+        "我要睡觉了",
+        "睡眠模式",
+        "准备睡觉",
+        "关灯睡觉",
+        "该睡了",
+        "开启晚安模式",
+        "我要睡了",
+        "把卧室调成睡眠模式",
+        "关灯，我要休息了"
+      ]
+    },
+    {
+      "id": "scene_home",
+      "scene": "home",
+      "label_en": "I am home",
+      "label_zh": "开启回家模式",
+      "target_type": null,
+      "default_room": "living_room",
+      "keywords": [
+        "I am home",
+        "arrive home",
+        "welcome home",
+        "回家",
+        "到家",
+        "回来了"
+      ],
+      "templates_en": [
+        "I am home",
+        "welcome home",
+        "arriving home",
+        "home mode",
+        "I just got back",
+        "open the home scene",
+        "turn the house on, I am back",
+        "I am back home",
+        "start the home routine",
+        "let the house know I am home"
+      ],
+      "templates_zh": [
+        "我回来了",
+        "回家模式",
+        "我到家了",
+        "开启回家模式",
+        "刚到家",
+        "我回到家了",
+        "打开回家场景",
+        "帮我开一下回家模式",
+        "到家了，开灯",
+        "回家流程走一遍"
+      ]
+    },
+    {
+      "id": "scene_away",
+      "scene": "away",
+      "label_en": "Leaving home",
+      "label_zh": "开启离家模式",
+      "target_type": null,
+      "default_room": "living_room",
+      "keywords": [
+        "leaving",
+        "away",
+        "goodbye",
+        "出门",
+        "离家",
+        "再见"
+      ],
+      "templates_en": [
+        "I am leaving",
+        "goodbye",
+        "away mode",
+        "leaving home",
+        "lock up and go",
+        "nobody is home",
+        "turn everything off, I am going out",
+        "start the away routine",
+        "I am heading out",
+        "secure the house, I am leaving"
+      ],
+      "templates_zh": [
+        "我出门了",
+        "离家模式",
+        "我要走了",
+        "再见",
+        "出门了",
+        "开启离家模式",
+        "我要外出了",
+        "家里没人了",
+        "把家锁好，我走了",
+        "出门流程走一遍"
+      ]
+    },
+    {
+      "id": "scene_morning",
+      "scene": "morning",
+      "label_en": "Good morning",
+      "label_zh": "开启起床模式",
+      "target_type": null,
+      "default_room": "bedroom",
+      "keywords": [
+        "good morning",
+        "wake up",
+        "morning",
+        "早上好",
+        "起床",
+        "早安"
+      ],
+      "templates_en": [
+        "good morning",
+        "wake up",
+        "morning mode",
+        "rise and shine",
+        "start my morning",
+        "open the curtains, it is morning",
+        "morning routine please",
+        "time to get up",
+        "begin the morning scene",
+        "good morning, wake the house up"
+      ],
+      "templates_zh": [
+        "早上好",
+        "起床模式",
+        "我起床了",
+        "早安",
+        "开启起床模式",
+        "该起床了",
+        "早上好，拉开窗帘",
+        "起床流程走一遍",
+        "我醒了",
+        "开始早晨模式"
+      ]
+    },
+    {
+      "id": "scene_cooking",
+      "scene": "cooking",
+      "label_en": "Cooking mode",
+      "label_zh": "开启烹饪模式",
+      "target_type": null,
+      "default_room": "kitchen",
+      "keywords": [
+        "cooking",
+        "cook",
+        "kitchen",
+        "做饭",
+        "烹饪",
+        "厨房"
+      ],
+      "templates_en": [
+        "cooking mode",
+        "I am cooking",
+        "start cooking",
+        "kitchen mode",
+        "let us make dinner",
+        "turn on the range hood",
+        "prepare the kitchen for cooking",
+        "I am making dinner",
+        "start the cooking scene",
+        "time to cook"
+      ],
+      "templates_zh": [
+        "我要做饭",
+        "烹饪模式",
+        "开始做饭",
+        "厨房模式",
+        "做饭了",
+        "开启烹饪模式",
+        "我要下厨",
+        "准备做饭",
+        "把厨房灯打开，我要做饭",
+        "晚饭时间到了"
+      ]
+    },
+    {
+      "id": "scene_focus",
+      "scene": "focus",
+      "label_en": "Focus mode",
+      "label_zh": "开启专注模式",
+      "target_type": null,
+      "default_room": "study",
+      "keywords": [
+        "focus",
+        "study",
+        "work",
+        "专注",
+        "学习",
+        "工作"
+      ],
+      "templates_en": [
+        "focus mode",
+        "study time",
+        "I need to work",
+        "deep work",
+        "start studying",
+        "set up the study for work",
+        "turn on the desk lamp, I am studying",
+        "prepare my office",
+        "concentration mode",
+        "I am going to read"
+      ],
+      "templates_zh": [
+        "专注模式",
+        "我要学习",
+        "学习模式",
+        "开始工作",
+        "看书模式",
+        "开启专注模式",
+        "我要看书",
+        "准备学习",
+        "把书房灯打开",
+        "我要安静地工作"
+      ]
+    },
+    {
+      "id": "climate_cool",
+      "scene": null,
+      "label_en": "Cool the room",
+      "label_zh": "制冷降温",
+      "target_type": "ac",
+      "default_room": "living_room",
+      "keywords": [
+        "hot",
+        "cool",
+        "cooler",
+        "热",
+        "制冷",
+        "降温",
+        "凉快"
+      ],
+      "templates_en": [
+        "I am hot",
+        "it is too hot in here",
+        "make it cooler",
+        "cool the room down",
+        "set the AC to {value} degrees",
+        "set the {room} AC to {value} degrees",
+        "turn on the air conditioner in the {room}",
+        "cool the {room} to {value} degrees",
+        "lower the temperature",
+        "please make the {room} cooler"
+      ],
+      "templates_zh": [
+        "我有点热",
+        "太热了",
+        "制冷降温",
+        "把空调调到 24 度",
+        "打开{room}的空调",
+        "把{room}空调调到 23 度",
+        "凉快一点",
+        "降低温度",
+        "客厅太热了，开空调",
+        "帮我制冷到 24 度"
+      ]
+    },
+    {
+      "id": "climate_warm",
+      "scene": null,
+      "label_en": "Warm the room",
+      "label_zh": "制热升温",
+      "target_type": "ac",
+      "default_room": "living_room",
+      "keywords": [
+        "cold",
+        "warm",
+        "heat",
+        "冷",
+        "制热",
+        "取暖",
+        "暖和"
+      ],
+      "templates_en": [
+        "I am cold",
+        "it is too cold in here",
+        "make it warmer",
+        "heat the room",
+        "turn up the temperature",
+        "set the AC to {value} degrees",
+        "set the {room} AC to {value} degrees",
+        "warm the {room} to {value} degrees",
+        "turn on the heating in the {room}",
+        "please make the {room} warmer"
+      ],
+      "templates_zh": [
+        "我有点冷",
+        "太冷了",
+        "制热升温",
+        "把空调调到 26 度",
+        "打开{room}的空调制热",
+        "把{room}空调调到 26 度",
+        "暖和一点",
+        "升高温度",
+        "客厅太冷了，开暖气",
+        "帮我取暖到 26 度"
+      ]
+    },
+    {
+      "id": "climate_off",
+      "scene": null,
+      "label_en": "Turn off the AC",
+      "label_zh": "关闭空调",
+      "target_type": "ac",
+      "default_room": "living_room",
+      "keywords": [
+        "turn off the AC",
+        "stop cooling",
+        "关空调",
+        "停止制冷",
+        "关掉空调"
+      ],
+      "templates_en": [
+        "turn off the AC",
+        "stop cooling",
+        "air conditioner off",
+        "switch off the air con in the {room}",
+        "no more AC please",
+        "shut down the air conditioner",
+        "turn the {room} AC off"
+      ],
+      "templates_zh": [
+        "关空调",
+        "把空调关了",
+        "停止制冷",
+        "关掉{room}的空调",
+        "不要开空调了",
+        "关闭空调",
+        "把{room}空调关掉"
+      ]
+    },
+    {
+      "id": "light_on",
+      "scene": null,
+      "label_en": "Turn the lights on",
+      "label_zh": "打开灯光",
+      "target_type": "light",
+      "default_room": "living_room",
+      "keywords": [
+        "lights on",
+        "turn on the light",
+        "开灯",
+        "打开灯",
+        "亮起来"
+      ],
+      "templates_en": [
+        "turn on the lights",
+        "lights on",
+        "switch on the {room} light",
+        "I need some light",
+        "open the lamp",
+        "turn the {room} lights on",
+        "please light up the {room}",
+        "give me some light in the {room}",
+        "let there be light"
+      ],
+      "templates_zh": [
+        "开灯",
+        "打开{room}的灯",
+        "把灯打开",
+        "开一下灯",
+        "我需要光",
+        "点亮{room}",
+        "把{room}灯打开",
+        "开一下{room}的灯",
+        "亮起来"
+      ]
+    },
+    {
+      "id": "light_off",
+      "scene": null,
+      "label_en": "Turn the lights off",
+      "label_zh": "关闭灯光",
+      "target_type": "light",
+      "default_room": "living_room",
+      "keywords": [
+        "lights off",
+        "turn off the light",
+        "关灯",
+        "关闭灯",
+        "关掉灯"
+      ],
+      "templates_en": [
+        "turn off the lights",
+        "lights off",
+        "switch off the {room} light",
+        "kill the lights",
+        "turn the {room} lights off",
+        "no light in the {room}",
+        "shut the lamp",
+        "please switch the {room} light off"
+      ],
+      "templates_zh": [
+        "关灯",
+        "把灯关了",
+        "关闭{room}的灯",
+        "关一下灯",
+        "关掉{room}的灯",
+        "不要开灯",
+        "把{room}灯关掉",
+        "熄灭{room}的灯光"
+      ]
+    },
+    {
+      "id": "light_dim",
+      "scene": null,
+      "label_en": "Dim the lights",
+      "label_zh": "调暗灯光",
+      "target_type": "light",
+      "default_room": "living_room",
+      "keywords": [
+        "dim",
+        "softer",
+        "调暗",
+        "暗一点",
+        "降低亮度"
+      ],
+      "templates_en": [
+        "dim the lights",
+        "make the lights softer",
+        "lower the brightness",
+        "set brightness to {value} percent",
+        "dim the {room} light",
+        "a little darker please",
+        "turn the {room} lights down",
+        "reduce the light in the {room}"
+      ],
+      "templates_zh": [
+        "把灯调暗",
+        "灯光柔和一点",
+        "亮度调到 {value}%",
+        "调低亮度",
+        "暗一点",
+        "把{room}的灯调暗",
+        "降低{room}的亮度",
+        "灯光太亮了，暗一些"
+      ]
+    },
+    {
+      "id": "light_bright",
+      "scene": null,
+      "label_en": "Brighten the lights",
+      "label_zh": "调亮灯光",
+      "target_type": "light",
+      "default_room": "living_room",
+      "keywords": [
+        "brighter",
+        "brightness",
+        "调亮",
+        "亮一点",
+        "提高亮度"
+      ],
+      "templates_en": [
+        "brighten the lights",
+        "make it brighter",
+        "increase brightness",
+        "set brightness to {value} percent",
+        "full brightness",
+        "turn the {room} lights up",
+        "make the {room} brighter",
+        "raise the light level"
+      ],
+      "templates_zh": [
+        "把灯调亮",
+        "亮一点",
+        "亮度调到 {value}%",
+        "调高亮度",
+        "最亮",
+        "把{room}的灯调亮",
+        "提高{room}的亮度",
+        "灯光太暗了，亮一些"
+      ]
+    },
+    {
+      "id": "curtain_open",
+      "scene": null,
+      "label_en": "Open the curtains",
+      "label_zh": "打开窗帘",
+      "target_type": "curtain",
+      "default_room": "living_room",
+      "keywords": [
+        "open the curtain",
+        "let the sun in",
+        "打开窗帘",
+        "拉开窗帘",
+        "开窗帘"
+      ],
+      "templates_en": [
+        "open the curtains",
+        "let the sun in",
+        "open the {room} curtain",
+        "curtains open",
+        "draw the {room} curtains",
+        "pull the curtains apart",
+        "I want daylight in the {room}",
+        "open up the blinds"
+      ],
+      "templates_zh": [
+        "打开窗帘",
+        "拉开窗帘",
+        "让阳光进来",
+        "开{room}窗帘",
+        "把{room}窗帘拉开",
+        "打开{room}的窗帘",
+        "我想晒晒太阳",
+        "窗帘打开"
+      ]
+    },
+    {
+      "id": "curtain_close",
+      "scene": null,
+      "label_en": "Close the curtains",
+      "label_zh": "关闭窗帘",
+      "target_type": "curtain",
+      "default_room": "living_room",
+      "keywords": [
+        "close the curtain",
+        "shut the curtain",
+        "关闭窗帘",
+        "拉上窗帘",
+        "关窗帘"
+      ],
+      "templates_en": [
+        "close the curtains",
+        "shut the curtains",
+        "close the {room} curtain",
+        "block the light",
+        "draw the {room} curtains closed",
+        "pull the curtains shut",
+        "no sunlight in the {room}",
+        "close up the blinds"
+      ],
+      "templates_zh": [
+        "关闭窗帘",
+        "拉上窗帘",
+        "关{room}窗帘",
+        "挡住光",
+        "把{room}窗帘拉上",
+        "关闭{room}的窗帘",
+        "别让阳光进来",
+        "窗帘拉上"
+      ]
+    },
+    {
+      "id": "tv_on",
+      "scene": null,
+      "label_en": "Turn on the TV",
+      "label_zh": "打开电视",
+      "target_type": "tv",
+      "default_room": "living_room",
+      "keywords": [
+        "turn on the TV",
+        "TV on",
+        "打开电视",
+        "开电视"
+      ],
+      "templates_en": [
+        "turn on the TV",
+        "switch on the television",
+        "TV on",
+        "start the TV in the {room}",
+        "I want to watch TV",
+        "power on the television",
+        "turn the {room} TV on"
+      ],
+      "templates_zh": [
+        "打开电视",
+        "开电视",
+        "把电视打开",
+        "我想看电视",
+        "开启电视",
+        "把{room}电视打开",
+        "电视开机"
+      ]
+    },
+    {
+      "id": "tv_off",
+      "scene": null,
+      "label_en": "Turn off the TV",
+      "label_zh": "关闭电视",
+      "target_type": "tv",
+      "default_room": "living_room",
+      "keywords": [
+        "turn off the TV",
+        "TV off",
+        "关电视",
+        "关闭电视"
+      ],
+      "templates_en": [
+        "turn off the TV",
+        "switch off the television",
+        "TV off",
+        "stop the TV in the {room}",
+        "power off the television",
+        "turn the {room} TV off",
+        "no more TV"
+      ],
+      "templates_zh": [
+        "关电视",
+        "把电视关了",
+        "关闭电视",
+        "关掉{room}的电视",
+        "不看电视了",
+        "把{room}电视关掉",
+        "电视关机"
+      ]
+    },
+    {
+      "id": "music_on",
+      "scene": null,
+      "label_en": "Play music",
+      "label_zh": "播放音乐",
+      "target_type": "speaker",
+      "default_room": "living_room",
+      "keywords": [
+        "play music",
+        "music on",
+        "播放音乐",
+        "放音乐",
+        "打开音箱"
+      ],
+      "templates_en": [
+        "play some music",
+        "turn on the speaker",
+        "music on",
+        "play jazz",
+        "start the music in the {room}",
+        "I want to listen to music",
+        "turn the {room} speaker on"
+      ],
+      "templates_zh": [
+        "放点音乐",
+        "打开音箱",
+        "播放音乐",
+        "来点音乐",
+        "我想听音乐",
+        "打开{room}的音箱",
+        "放一首歌"
+      ]
+    },
+    {
+      "id": "music_off",
+      "scene": null,
+      "label_en": "Stop the music",
+      "label_zh": "停止音乐",
+      "target_type": "speaker",
+      "default_room": "living_room",
+      "keywords": [
+        "stop the music",
+        "music off",
+        "关掉音乐",
+        "停止播放",
+        "关闭音箱"
+      ],
+      "templates_en": [
+        "stop the music",
+        "turn off the speaker",
+        "music off",
+        "silence please",
+        "stop the {room} speaker",
+        "I do not want music",
+        "turn the {room} speaker off"
+      ],
+      "templates_zh": [
+        "关掉音乐",
+        "停止播放",
+        "关闭音箱",
+        "安静一点",
+        "把{room}的音箱关掉",
+        "不想听音乐了",
+        "关掉{room}的音乐"
+      ]
+    },
+    {
+      "id": "purifier_on",
+      "scene": null,
+      "label_en": "Turn on the purifier",
+      "label_zh": "打开净化器",
+      "target_type": "purifier",
+      "default_room": "living_room",
+      "keywords": [
+        "purifier on",
+        "clean the air",
+        "净化器",
+        "净化空气",
+        "打开净化器"
+      ],
+      "templates_en": [
+        "turn on the purifier",
+        "clean the air",
+        "air purifier on",
+        "start the purifier in the {room}",
+        "the air feels dirty, purify it",
+        "turn the {room} purifier on"
+      ],
+      "templates_zh": [
+        "打开净化器",
+        "净化空气",
+        "开空气净化器",
+        "空气不好，开净化器",
+        "把{room}净化器打开",
+        "启动净化器"
+      ]
+    },
+    {
+      "id": "purifier_off",
+      "scene": null,
+      "label_en": "Turn off the purifier",
+      "label_zh": "关闭净化器",
+      "target_type": "purifier",
+      "default_room": "living_room",
+      "keywords": [
+        "purifier off",
+        "关净化器",
+        "关闭净化器"
+      ],
+      "templates_en": [
+        "turn off the purifier",
+        "stop the air purifier",
+        "purifier off",
+        "switch the {room} purifier off",
+        "no need to purify the air",
+        "turn the {room} purifier off"
+      ],
+      "templates_zh": [
+        "关净化器",
+        "关闭净化器",
+        "停止净化",
+        "不用净化空气了",
+        "把{room}净化器关掉",
+        "关掉空气净化器"
+      ]
+    },
+    {
+      "id": "water_heater_on",
+      "scene": null,
+      "label_en": "Turn on the water heater",
+      "label_zh": "打开热水器",
+      "target_type": "water_heater",
+      "default_room": "bathroom",
+      "keywords": [
+        "water heater",
+        "hot water",
+        "hot bath",
+        "热水器",
+        "烧水",
+        "洗澡"
+      ],
+      "templates_en": [
+        "turn on the water heater",
+        "heat the water",
+        "I want a hot bath",
+        "prepare hot water",
+        "start the boiler",
+        "turn the water heater on before I shower"
+      ],
+      "templates_zh": [
+        "打开热水器",
+        "烧水",
+        "我要洗澡",
+        "准备热水",
+        "开启热水器",
+        "洗澡前把热水器打开"
+      ]
+    },
+    {
+      "id": "water_heater_off",
+      "scene": null,
+      "label_en": "Turn off the water heater",
+      "label_zh": "关闭热水器",
+      "target_type": "water_heater",
+      "default_room": "bathroom",
+      "keywords": [
+        "turn off the water heater",
+        "stop heating water",
+        "关热水器",
+        "关闭热水器"
+      ],
+      "templates_en": [
+        "turn off the water heater",
+        "stop heating the water",
+        "water heater off",
+        "switch the boiler off",
+        "no more hot water needed",
+        "shut down the water heater"
+      ],
+      "templates_zh": [
+        "关热水器",
+        "停止烧水",
+        "关闭热水器",
+        "不用热水了",
+        "把热水器关掉",
+        "热水器停一下"
+      ]
+    },
+    {
+      "id": "door_lock",
+      "scene": null,
+      "label_en": "Lock the door",
+      "label_zh": "锁门",
+      "target_type": "door_lock",
+      "default_room": "living_room",
+      "keywords": [
+        "lock the door",
+        "lock up",
+        "锁门",
+        "上锁",
+        "锁上"
+      ],
+      "templates_en": [
+        "lock the door",
+        "lock up",
+        "secure the front door",
+        "please lock the entrance",
+        "make sure the door is locked",
+        "engage the door lock"
+      ],
+      "templates_zh": [
+        "锁门",
+        "把门锁上",
+        "锁定大门",
+        "记得锁门",
+        "门上锁",
+        "把门锁好"
+      ]
+    },
+    {
+      "id": "door_unlock",
+      "scene": null,
+      "label_en": "Unlock the door",
+      "label_zh": "开门",
+      "target_type": "door_lock",
+      "default_room": "living_room",
+      "keywords": [
+        "unlock the door",
+        "open the door",
+        "开门",
+        "解锁"
+      ],
+      "templates_en": [
+        "unlock the door",
+        "open the door",
+        "let me in",
+        "unlock the front door",
+        "disengage the door lock",
+        "open the entrance please"
+      ],
+      "templates_zh": [
+        "开门",
+        "解锁门",
+        "把门打开",
+        "让我进去",
+        "打开大门",
+        "解锁大门"
+      ]
+    },
+    {
+      "id": "status_query",
+      "scene": null,
+      "label_en": "Device status",
+      "label_zh": "设备状态",
+      "target_type": null,
+      "default_room": "living_room",
+      "keywords": [
+        "status",
+        "what is on",
+        "energy",
+        "状态",
+        "什么开着",
+        "多少电"
+      ],
+      "templates_en": [
+        "what is on right now",
+        "show me the device status",
+        "is the AC on",
+        "how much energy am I using",
+        "what are the devices doing",
+        "give me a home status report",
+        "which lights are on",
+        "how much power is the house using"
+      ],
+      "templates_zh": [
+        "现在什么开着",
+        "查看设备状态",
+        "空调开着吗",
+        "用了多少电",
+        "设备情况",
+        "给我一份家庭状态报告",
+        "哪些灯开着",
+        "现在家里功率多少"
+      ]
+    },
+    {
+      "id": "greeting",
+      "scene": null,
+      "label_en": "Greeting",
+      "label_zh": "问候",
+      "target_type": null,
+      "default_room": "living_room",
+      "keywords": [
+        "hello",
+        "hi",
+        "hey",
+        "你好",
+        "嗨",
+        "在吗"
+      ],
+      "templates_en": [
+        "hello",
+        "hi there",
+        "hey",
+        "good afternoon",
+        "hello home",
+        "hi, how are you"
+      ],
+      "templates_zh": [
+        "你好",
+        "嗨",
+        "在吗",
+        "下午好",
+        "你好呀",
+        "家里的助手在吗"
+      ]
+    }
+  ],
+  "slots": {
+    "rooms": {
+      "living_room": [
+        "客厅",
+        "起居室",
+        "大厅",
+        "living room",
+        "lounge",
+        "sitting room",
+        "front room"
+      ],
+      "bedroom": [
+        "卧室",
+        "主卧",
+        "bedroom",
+        "master bedroom",
+        "bed room"
+      ],
+      "kitchen": [
+        "厨房",
+        "kitchen"
+      ],
+      "bathroom": [
+        "浴室",
+        "卫生间",
+        "洗手间",
+        "bathroom",
+        "bath room",
+        "restroom"
+      ],
+      "study": [
+        "书房",
+        "study",
+        "home office",
+        "office"
+      ]
+    },
+    "device_types": {
+      "light": [
+        "灯光",
+        "台灯",
+        "吊灯",
+        "照明",
+        "灯",
+        "lights",
+        "lighting",
+        "light",
+        "lamp"
+      ],
+      "ac": [
+        "空气调节器",
+        "冷气",
+        "暖气",
+        "空调",
+        "air conditioner",
+        "air conditioning",
+        "air con",
+        "aircon",
+        "cooling",
+        "ac"
+      ],
+      "curtain": [
+        "遮光帘",
+        "窗帘",
+        "帘子",
+        "curtains",
+        "curtain",
+        "blinds",
+        "blind"
+      ],
+      "tv": [
+        "电视机",
+        "电视",
+        "television",
+        "tv",
+        "telly"
+      ],
+      "speaker": [
+        "音响",
+        "音箱",
+        "喇叭",
+        "sound system",
+        "speakers",
+        "speaker",
+        "stereo"
+      ],
+      "purifier": [
+        "空气净化器",
+        "净化器",
+        "air purifier",
+        "purifier"
+      ],
+      "water_heater": [
+        "电热水器",
+        "热水器",
+        "water heater",
+        "boiler"
+      ],
+      "fridge": [
+        "冰箱",
+        "refrigerator",
+        "fridge"
+      ],
+      "door_lock": [
+        "智能门锁",
+        "门锁",
+        "大门",
+        "door lock",
+        "front door",
+        "lock"
+      ],
+      "fan": [
+        "排风扇",
+        "排气扇",
+        "风扇",
+        "exhaust fan",
+        "fan"
+      ],
+      "hood": [
+        "抽油烟机",
+        "油烟机",
+        "range hood",
+        "hood"
+      ],
+      "sensor": [
+        "传感器",
+        "探测器",
+        "sensor",
+        "detector"
+      ]
+    },
+    "value_words": {
+      "temperature": [
+        "度",
+        "摄氏度",
+        "°c",
+        "°",
+        "degrees",
+        "degree"
+      ],
+      "percent": [
+        "%",
+        "percent",
+        "百分比"
+      ],
+      "volume": [
+        "音量",
+        "volume"
+      ]
+    }
+  }
+}

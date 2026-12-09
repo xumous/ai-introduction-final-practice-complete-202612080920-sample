@@ -1,0 +1,14 @@
+{
+  "kind": "char-ngram",
+  "generated_at": "2026-12-07T21:44:17Z",
+  "n": 3,
+  "train_documents": 56,
+  "test_documents": 15,
+  "corpus_characters": 10835,
+  "vocabulary": 554,
+  "perplexity_heldout": 579.28,
+  "perplexity_raw": 293994.87,
+  "smoothing_epsilon": 0.1,
+  "sample": "A good prompt fiden the crearactestaing, and se goal tatablocuraphreadds annatione cor conel the the re moderappes, prompars an the t",
+  "note": "Runtime uses the same corpus to rebuild the retrieval index and character n-gram; this file records the measured held-out perplexity."
+}

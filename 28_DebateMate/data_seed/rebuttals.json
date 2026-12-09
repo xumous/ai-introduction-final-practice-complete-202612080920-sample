@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "note": "Pre-written rebuttal moves. 'against' is the incoming attack argument, 'argument' is the response claim on the opposite side. Used as weighted defence edges in the game tree.",
+  "rebuttals": [
+    {
+      "id": "R01",
+      "motion": "ai_good",
+      "argument": "A01",
+      "against": "B01",
+      "type": "turnaround",
+      "text_en": "Displacement is a transition cost, not a reason to reject a technology that raises total output. The comparison is between AI plus adjustment policy and no AI at all.",
+      "text_zh": "岗位替代是转型成本，而不是拒绝一项提高总产出的技术的理由。比较对象应是“AI 加调整政策”与“没有 AI”。",
+      "strength": 0.84,
+      "evidence": [
+        "C09",
+        "C01"
+      ]
+    },
+    {
+      "id": "R02",
+      "motion": "ai_good",
+      "argument": "A02",
+      "against": "B03",
+      "type": "mitigation",
+      "text_en": "Bias is a data and evaluation problem with a known fix: representative cohorts, subgroup reporting and human review. It is not an argument that the technology cannot help.",
+      "text_zh": "偏见是数据与评估问题，有已知解法：代表性队列、分组报告与人工复核。它不能证明该技术无法带来帮助。",
+      "strength": 0.82,
+      "evidence": [
+        "C04",
+        "C14"
+      ]
+    },
+    {
+      "id": "R03",
+      "motion": "ai_good",
+      "argument": "A03",
+      "against": "B05",
+      "type": "weigh",
+      "text_en": "Misinformation is serious, but the same models power detection and verification at scale. The net effect depends on investment in provenance and literacy, not on rejecting access.",
+      "text_zh": "虚假信息确实严重，但同样的模型也能大规模用于检测与核查。净效应取决于对来源溯源与素养的投入，而不是拒绝可及性。",
+      "strength": 0.78,
+      "evidence": [
+        "C16",
+        "C05"
+      ]
+    },
+    {
+      "id": "R04",
+      "motion": "ai_good",
+      "argument": "A04",
+      "against": "B02",
+      "type": "counterexample",
+      "text_en": "The EU AI Act shows regulation is not merely aspirational: prohibited practices and high-risk obligations are binding. Lag is a reason to strengthen enforcement, not to abandon governance.",
+      "text_zh": "欧盟《人工智能法案》表明监管并非空谈：禁止性做法与高风险义务具有约束力。滞后应促使加强执行，而不是放弃治理。",
+      "strength": 0.83,
+      "evidence": [
+        "C12",
+        "C06"
+      ]
+    },
+    {
+      "id": "R05",
+      "motion": "ai_good",
+      "argument": "A05",
+      "against": "B04",
+      "type": "mitigation",
+      "text_en": "Energy use is measurable and manageable through efficiency, scheduling and clean procurement. A cost that can be priced is not a decisive objection.",
+      "text_zh": "能耗是可测量、可管理的，可通过效率、调度与清洁采购解决。能够被定价的成本并不是决定性反对理由。",
+      "strength": 0.76,
+      "evidence": [
+        "C15",
+        "C07"
+      ]
+    },
+    {
+      "id": "R06",
+      "motion": "ai_good",
+      "argument": "A06",
+      "against": "B06",
+      "type": "weigh",
+      "text_en": "Existential risk deserves serious governance, but the response is control and treaties, not rejecting the productivity and health gains already documented.",
+      "text_zh": "生存风险值得严肃治理，但应对方式是控制与条约，而不是否定已经记录的生产率与健康收益。",
+      "strength": 0.72,
+      "evidence": [
+        "C18",
+        "C08"
+      ]
+    },
+    {
+      "id": "R07",
+      "motion": "ai_good",
+      "argument": "B01",
+      "against": "A01",
+      "type": "reframe",
+      "text_en": "Aggregate output can rise while most people lose. The proposition must show distribution, not just GDP, and the evidence shows concentration.",
+      "text_zh": "总产出可以上升而多数人受损。正方必须证明分配，而不只是 GDP；证据显示的是集中。",
+      "strength": 0.85,
+      "evidence": [
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "id": "R08",
+      "motion": "ai_good",
+      "argument": "B03",
+      "against": "A02",
+      "type": "counterexample",
+      "text_en": "A diagnostic tool that underperforms for minority patients is not neutral. Until subgroup performance is proven, scaling it converts bias into policy.",
+      "text_zh": "对少数患者表现更差的诊断工具并非中性。在分组性能被证明之前，推广它会把偏见变成政策。",
+      "strength": 0.84,
+      "evidence": [
+        "C14"
+      ]
+    },
+    {
+      "id": "R09",
+      "motion": "ai_good",
+      "argument": "B05",
+      "against": "A03",
+      "type": "turnaround",
+      "text_en": "Access to more text is not access to better understanding. When verification is expensive, expanding output can reduce the value of the information commons.",
+      "text_zh": "接触更多文本不等于更好理解。当核查成本高昂时，扩大产出的同时可能降低信息公地的价值。",
+      "strength": 0.8,
+      "evidence": [
+        "C17",
+        "C16"
+      ]
+    },
+    {
+      "id": "R10",
+      "motion": "ai_good",
+      "argument": "B02",
+      "against": "A04",
+      "type": "counterexample",
+      "text_en": "Rules written after deployment cannot restore lost trust or compensate irreversible harm. Ex ante approval matters more than ex post enforcement.",
+      "text_zh": "部署后制定的规则无法恢复已失去的信任，也无法补偿不可逆损害。事前审批比事后执法更重要。",
+      "strength": 0.81,
+      "evidence": [
+        "C13",
+        "C12"
+      ]
+    },
+    {
+      "id": "R11",
+      "motion": "ai_good",
+      "argument": "B04",
+      "against": "A05",
+      "type": "reframe",
+      "text_en": "Scientific benefits are real but concentrated; energy and water costs are local and immediate. The proposition must weigh both, not cite only the upside.",
+      "text_zh": "科学收益真实但集中；能源与水成本却是本地且即时的。正方必须同时权衡，而不能只引用好处。",
+      "strength": 0.77,
+      "evidence": [
+        "C15"
+      ]
+    },
+    {
+      "id": "R12",
+      "motion": "ai_good",
+      "argument": "B06",
+      "against": "A04",
+      "type": "weigh",
+      "text_en": "Regulatory capacity is not the same as regulatory success. Autonomous weapons and model opacity are moving faster than the institutions cited as safeguards.",
+      "text_zh": "监管能力不等于监管成功。自主武器与模型不透明性的发展速度快于被引用的保障机构。",
+      "strength": 0.75,
+      "evidence": [
+        "C19",
+        "C18"
+      ]
+    },
+    {
+      "id": "R13",
+      "motion": "school_phones",
+      "argument": "A07",
+      "against": "B07",
+      "type": "turnaround",
+      "text_en": "A tool that helps in a planned five-minute activity does not justify unrestricted access for the other fifty minutes.",
+      "text_zh": "一个在计划好的五分钟活动中有效的工具，不能证明其余五十分钟可以无限制使用。",
+      "strength": 0.86,
+      "evidence": [
+        "C20",
+        "C27"
+      ]
+    },
+    {
+      "id": "R14",
+      "motion": "school_phones",
+      "argument": "A08",
+      "against": "B08",
+      "type": "weigh",
+      "text_en": "Mixed evidence with gains concentrated among low achievers is still a reason to act, because equity gains matter more than average effects.",
+      "text_zh": "证据虽混合，但收益集中在低成就学生，这仍是行动理由，因为公平收益比平均效应更重要。",
+      "strength": 0.84,
+      "evidence": [
+        "C22",
+        "C26"
+      ]
+    },
+    {
+      "id": "R15",
+      "motion": "school_phones",
+      "argument": "A09",
+      "against": "B09",
+      "type": "reframe",
+      "text_en": "Digital responsibility can be taught without giving students a distraction device during every lesson. Boundaries are part of the lesson.",
+      "text_zh": "数字责任可以在不把干扰设备带进每节课的情况下教授。设定边界本身就是课程的一部分。",
+      "strength": 0.82,
+      "evidence": [
+        "C29",
+        "C23"
+      ]
+    },
+    {
+      "id": "R16",
+      "motion": "school_phones",
+      "argument": "A10",
+      "against": "B10",
+      "type": "counterexample",
+      "text_en": "Schools already enforce dress codes, attendance and exam rules. A storage rule is simpler than discretionary enforcement and reduces conflict over exceptions.",
+      "text_zh": "学校本就执行着装、出勤与考试规则。统一收纳规则比自由裁量更简单，也减少例外冲突。",
+      "strength": 0.8,
+      "evidence": [
+        "C24",
+        "C30"
+      ]
+    },
+    {
+      "id": "R17",
+      "motion": "school_phones",
+      "argument": "A11",
+      "against": "B11",
+      "type": "mitigation",
+      "text_en": "Safety can be preserved through office phones and emergency protocols. A general messaging channel is not required for emergencies.",
+      "text_zh": "安全可通过办公室电话与应急流程保障。紧急情况并不需要普遍的消息通道。",
+      "strength": 0.78,
+      "evidence": [
+        "C31",
+        "C25"
+      ]
+    },
+    {
+      "id": "R18",
+      "motion": "school_phones",
+      "argument": "A12",
+      "against": "B12",
+      "type": "weigh",
+      "text_en": "Targeted rules sound flexible but depend on consistent adult capacity. Universal rules protect students whose parents cannot advocate for exceptions.",
+      "text_zh": "针对性规则听起来灵活，却依赖稳定的大人精力。统一规则保护那些家长无法争取例外的学生。",
+      "strength": 0.79,
+      "evidence": [
+        "C26",
+        "C32"
+      ]
+    },
+    {
+      "id": "R19",
+      "motion": "school_phones",
+      "argument": "B07",
+      "against": "A07",
+      "type": "reframe",
+      "text_en": "The issue is not whether phones can distract, but whether prohibition is the least restrictive effective remedy. Structured use is a proven alternative.",
+      "text_zh": "问题不是手机是否会分心，而是禁令是否是最少限制的有效手段。结构化使用是已被证明的替代方案。",
+      "strength": 0.78,
+      "evidence": [
+        "C27",
+        "C32"
+      ]
+    },
+    {
+      "id": "R20",
+      "motion": "school_phones",
+      "argument": "B10",
+      "against": "A10",
+      "type": "counterexample",
+      "text_en": "Simple on paper is not simple in practice: exceptions, accessibility plans and storage logistics consume staff time every day.",
+      "text_zh": "纸面简单不等于实践简单：例外、无障碍安排与收纳流程每天都在消耗教职员工时间。",
+      "strength": 0.76,
+      "evidence": [
+        "C30"
+      ]
+    },
+    {
+      "id": "R21",
+      "motion": "remote_work",
+      "argument": "A13",
+      "against": "B13",
+      "type": "weigh",
+      "text_en": "Collaboration losses are real but task-specific. For focused analytical work, the measured output gain is larger than the coordination loss.",
+      "text_zh": "协作损失真实存在，但与任务相关。对专注的分析工作而言，测得的产出收益大于协调损失。",
+      "strength": 0.84,
+      "evidence": [
+        "C34",
+        "C40"
+      ]
+    },
+    {
+      "id": "R22",
+      "motion": "remote_work",
+      "argument": "A15",
+      "against": "B15",
+      "type": "mitigation",
+      "text_en": "Isolation is a design problem: scheduled in-person time, mentorship and boundaries can preserve autonomy without full isolation.",
+      "text_zh": "孤立是设计问题：安排线下时间、导师制与边界，可以在保留自主权的同时避免完全孤立。",
+      "strength": 0.8,
+      "evidence": [
+        "C36",
+        "C43"
+      ]
+    },
+    {
+      "id": "R23",
+      "motion": "remote_work",
+      "argument": "A17",
+      "against": "B17",
+      "type": "weigh",
+      "text_en": "Rebound effects reduce but do not eliminate the climate gain. A partial reduction in commuting emissions is still a benefit.",
+      "text_zh": "回弹效应会减少但不会消除气候收益。通勤排放的部分下降仍然是收益。",
+      "strength": 0.76,
+      "evidence": [
+        "C38",
+        "C45"
+      ]
+    },
+    {
+      "id": "R24",
+      "motion": "remote_work",
+      "argument": "B14",
+      "against": "A14",
+      "type": "reframe",
+      "text_en": "Saved commute time only counts as productivity if it is actually reallocated to work. Surveys show much of it goes to leisure or care.",
+      "text_zh": "节省的通勤时间只有在真正重新分配给工作时才算生产率。调查显示很大一部分用于休闲或照护。",
+      "strength": 0.8,
+      "evidence": [
+        "C35",
+        "C42"
+      ]
+    },
+    {
+      "id": "R25",
+      "motion": "remote_work",
+      "argument": "B16",
+      "against": "A16",
+      "type": "counterexample",
+      "text_en": "A wider talent pool is not a productivity gain if onboarding takes longer and new hires leave sooner. The cost shifts to the future.",
+      "text_zh": "如果入职更慢、新人更早离职，更宽的人才池就不是生产率收益。成本只是被推到了未来。",
+      "strength": 0.78,
+      "evidence": [
+        "C44",
+        "C46"
+      ]
+    },
+    {
+      "id": "R26",
+      "motion": "remote_work",
+      "argument": "B18",
+      "against": "A18",
+      "type": "weigh",
+      "text_en": "Outcome metrics are attractive but incomplete: they miss trust, mentoring and informal knowledge transfer that proximity produces.",
+      "text_zh": "结果指标有吸引力却不完整：它忽略了邻近所产生的信任、指导与非正式知识转移。",
+      "strength": 0.79,
+      "evidence": [
+        "C46",
+        "C41"
+      ]
+    },
+    {
+      "id": "R27",
+      "motion": "space_exploration",
+      "argument": "A19",
+      "against": "B19",
+      "type": "counterexample",
+      "text_en": "Even discounting attribution, space-derived sensors and materials have documented uses. The burden is to show the marginal dollar is worse, not that accounting is imperfect.",
+      "text_zh": "即使打折归因，太空衍生的传感器与材料也有记录在案的应用。反方需证明边际美元更差，而不是会计不完美。",
+      "strength": 0.8,
+      "evidence": [
+        "C47",
+        "C54"
+      ]
+    },
+    {
+      "id": "R28",
+      "motion": "space_exploration",
+      "argument": "A21",
+      "against": "B21",
+      "type": "weigh",
+      "text_en": "Opportunity cost is real, but the comparison is marginal return per dollar. Space is a small line item with high scientific leverage.",
+      "text_zh": "机会成本真实存在，但比较的是每美元的边际回报。太空是小预算项，却有很高的科学杠杆。",
+      "strength": 0.78,
+      "evidence": [
+        "C50",
+        "C56"
+      ]
+    },
+    {
+      "id": "R29",
+      "motion": "space_exploration",
+      "argument": "A22",
+      "against": "B22",
+      "type": "mitigation",
+      "text_en": "Debris and emissions are governance problems: tracking, deorbit rules and launch standards can contain them while preserving Earth-observation benefits.",
+      "text_zh": "碎片与排放是治理问题：追踪、离轨规则与发射标准可以在保留地球观测收益的同时加以控制。",
+      "strength": 0.77,
+      "evidence": [
+        "C51",
+        "C57"
+      ]
+    },
+    {
+      "id": "R30",
+      "motion": "space_exploration",
+      "argument": "B20",
+      "against": "A20",
+      "type": "weigh",
+      "text_en": "Long-term survival is important but speculative; immediate health and education returns are measurable and accrue to the poorest now.",
+      "text_zh": "长期生存重要但具有推测性；眼前的健康与教育回报可测量，并立即惠及最贫困者。",
+      "strength": 0.85,
+      "evidence": [
+        "C55",
+        "C58"
+      ]
+    },
+    {
+      "id": "R31",
+      "motion": "space_exploration",
+      "argument": "B23",
+      "against": "A23",
+      "type": "reframe",
+      "text_en": "Inspiration is a bonus, not a budget justification. Students cannot be inspired by missions if their schools lack basic resources.",
+      "text_zh": "激励是额外收益，不是预算理由。如果学校缺乏基本资源，学生也无法从任务中获得激励。",
+      "strength": 0.78,
+      "evidence": [
+        "C58",
+        "C52"
+      ]
+    },
+    {
+      "id": "R32",
+      "motion": "space_exploration",
+      "argument": "B24",
+      "against": "A24",
+      "type": "counterexample",
+      "text_en": "Lower sticker price can hide public risk absorption. The relevant cost includes guarantees, infrastructure and lost public capacity.",
+      "text_zh": "更低的标价可能掩盖公共风险承担。相关成本包括担保、基础设施与失去的公共能力。",
+      "strength": 0.79,
+      "evidence": [
+        "C59",
+        "C53"
+      ]
+    }
+  ]
+}

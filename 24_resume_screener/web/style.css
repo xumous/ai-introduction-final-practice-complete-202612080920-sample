@@ -1,0 +1,181 @@
+/* style.css —— 24《简历筛选与面试模拟官》项目专属样式。
+ * 共用设计系统在 base.css；这里补充：简历编辑块、排序表迷你条形图、
+ * 决策树规则行、候选人画像、面试题列表与评分量规条。
+ */
+
+/* ---------- 简历输入块 ---------- */
+.resume-row { /* 每份简历一个浅色块 */
+    padding: 11px 12px; /* 内边距 */
+    border: 1px solid var(--line); /* 描边 */
+    border-radius: 10px; /* 圆角 */
+    background: var(--surface-2); /* 底色 */
+    margin-bottom: 9px; /* 块间距 */
+}
+
+.resume-row .textarea {
+    min-height: 92px;
+    font-size: 12.4px;
+    line-height: 1.6;
+}
+
+/* 简历正文略小 */
+.resume-row .input {
+    font-size: 12.6px;
+}
+
+/* 姓名输入 */
+.editor-foot { /* 字数提示行 */
+    display: flex;
+    justify-content: space-between; /* 两端对齐 */
+    margin-top: 6px;
+    font-size: 11.5px;
+    color: var(--faint); /* 小字淡色 */
+}
+
+.field-error { /* 就地校验错误 */
+    margin-top: 8px;
+    padding: 8px 11px;
+    border-radius: 8px; /* 外观 */
+    background: rgba(239, 91, 107, 0.1);
+    border: 1px solid rgba(239, 91, 107, 0.32); /* 淡红底红边 */
+    color: #ff9aa8;
+    font-size: 12.2px; /* 红色文字 */
+}
+
+/* ---------- 排序表 ---------- */
+.total-score { /* 总分数字 */
+    font-size: 16px;
+    font-variant-numeric: tabular-nums; /* 等宽数字 */
+    color: var(--text); /* 主文字色 */
+}
+
+.mini-bars { /* 五维迷你柱组 */
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 28px; /* 底部对齐 */
+}
+
+.mini-bars i { /* 单个迷你柱 */
+    display: block;
+    width: 7px;
+    border-radius: 2px 2px 0 0; /* 细柱 */
+    background: linear-gradient(180deg, var(--accent), var(--accent-2)); /* 渐变填充 */
+    opacity: 0.85; /* 略透明 */
+}
+
+tr.row-on td {
+    background: var(--accent-soft);
+}
+
+/* 选中行高亮 */
+.rule { /* 决策树规则行 */
+    font-size: 11.6px;
+    line-height: 1.6; /* 等宽小字 */
+    color: var(--muted); /* 次要色 */
+    padding: 6px 9px;
+    border-radius: 7px; /* 外观 */
+    background: var(--surface-2);
+    border: 1px dashed var(--line); /* 虚线框 */
+    margin-bottom: 6px;
+    word-break: break-word; /* 间距与换行 */
+}
+
+/* ---------- 候选人详情 ---------- */
+.proj { /* 单条项目描述 */
+    font-size: 12.4px;
+    line-height: 1.7;
+    color: var(--muted); /* 正文 */
+    padding: 7px 10px;
+    border-left: 2px solid var(--accent-2); /* 左侧色条 */
+    background: var(--surface-2);
+    border-radius: 0 7px 7px 0; /* 圆角 */
+    margin-bottom: 6px; /* 间距 */
+}
+
+/* ---------- 面试页 ---------- */
+.chat-page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 16px;
+}
+
+/* 聊天 + 侧栏 */
+.q-item { /* 题目卡片 */
+    padding: 9px 10px;
+    border-radius: 9px; /* 外观 */
+    border: 1px solid var(--line);
+    background: var(--surface-2); /* 底色 */
+    margin-bottom: 8px;
+    transition: border-color 0.15s ease; /* 间距与过渡 */
+}
+
+.q-item.on {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+/* 当前题高亮 */
+.q-text {
+    font-size: 12.4px;
+    line-height: 1.65;
+    margin-top: 5px;
+    color: var(--text);
+}
+
+/* 题干 */
+.rubric { /* 评分量规区 */
+    margin-top: 9px;
+    padding-top: 8px; /* 与正文分隔 */
+    border-top: 1px dashed var(--line); /* 虚线分隔 */
+}
+
+.rubric-bars { /* 四项量规 */
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* 两列 */
+    gap: 6px 14px;
+    margin-top: 8px; /* 间距 */
+}
+
+.rubric-bars .rb span { /* 量规名称 */
+    display: block;
+    font-size: 10.5px;
+    color: var(--faint);
+    margin-bottom: 3px; /* 小字 */
+}
+
+.bar.thin {
+    height: 4px;
+}
+
+/* 细进度条 */
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1080px) {
+    /* 中屏 */
+    .chat-page {
+        grid-template-columns: 1fr;
+    }
+
+    /* 聊天单列 */
+    .rubric-bars {
+        grid-template-columns: 1fr;
+    }
+
+    /* 量规单列 */
+}
+
+@media (max-width: 760px) {
+    /* 小屏 */
+    .mini-bars {
+        display: none;
+    }
+
+    /* 窄屏隐藏迷你柱 */
+    .composer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    /* 输入区纵向 */
+}

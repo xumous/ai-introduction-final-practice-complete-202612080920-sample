@@ -1,0 +1,138 @@
+{
+  "categories": {
+    "opening_seller": [
+      {
+        "en": "Hi! The {item} is in great shape. I listed it at {price}; it is my honest asking price, not a random number.",
+        "zh": "你好！{item} 成色很好，我挂的价格是 {price}，这是认真标价，不是随便写的。"
+      },
+      {
+        "en": "Thanks for asking about the {item}. At {price} it already costs less than half of what I paid, so please be reasonable with counter-offers.",
+        "zh": "谢谢你关注 {item}。{price} 已经不到我入手价的一半了，还价时请合理一些。"
+      },
+      {
+        "en": "The {item} is ready for pickup today. I am asking {price}; message me if you want to see it first.",
+        "zh": "{item} 今天就能自提。我报价 {price}，想先看货也可以联系我。"
+      }
+    ],
+    "opening_buyer": [
+      {
+        "en": "Hello, I am interested in the {item}. I can pay {price} today, cash on pickup, if the condition matches the photos.",
+        "zh": "你好，我对 {item} 感兴趣。如果成色和照片一致，我今天可以自提并付 {price}。"
+      },
+      {
+        "en": "I saw your {item}. My budget is tight this month, so I would like to start at {price} and we can find a fair point.",
+        "zh": "我看到了你的 {item}。这个月预算比较紧，我想从 {price} 开始谈，一起找个公平的价格。"
+      },
+      {
+        "en": "For the {item}, {price} is what comparable listings go for on campus. Could we start there?",
+        "zh": "关于 {item}，校内类似成色的价格大概就是 {price}，我们从这个价开始谈可以吗？"
+      }
+    ],
+    "counter_small": [
+      {
+        "en": "I can move a little: {price}. The {item} is worth it, but I cannot jump straight to your number.",
+        "zh": "我可以让一点：{price}。{item} 值这个价，但我没法一下跳到你的数字。"
+      },
+      {
+        "en": "{price} is a small step toward you. Let us keep the {item} in the deal and close the gap.",
+        "zh": "{price} 是我向你的方向迈出的一小步。我们别让 {item} 谈崩，把差价补上。"
+      },
+      {
+        "en": "How about {price}? That is already below the average listing for this condition, and I would like to settle quickly.",
+        "zh": "{price} 怎么样？这个成色已经低于平均挂价了，我也想尽快成交。"
+      }
+    ],
+    "counter_large": [
+      {
+        "en": "To save us both time, I will go to {price}. That is a real concession on the {item}; can we agree?",
+        "zh": "为了节省双方时间，我直接到 {price}。这对 {item} 来说是实打实的让步，能成交吗？"
+      },
+      {
+        "en": "I am serious about selling today: {price} for the {item}, and I can hand it over this evening.",
+        "zh": "我确实想今天出掉：{item} 就 {price}，今晚就能交付。"
+      },
+      {
+        "en": "Fine, let us meet near {price}. I am giving up {pct}% of my remaining margin to close this now.",
+        "zh": "好吧，我们靠近 {price}。为了现在成交，我让出了剩余空间的 {pct}%。"
+      }
+    ],
+    "accept": [
+      {
+        "en": "Deal! The {item} is yours for {price}. I will keep the accessories together and meet you at the library entrance.",
+        "zh": "成交！{item} 就以 {price} 归你，配件我会收好，在图书馆门口见。"
+      },
+      {
+        "en": "Agreed at {price}. I will send the pickup details after we finish; please check the item before paying.",
+        "zh": "{price} 我接受。稍后我把取货信息发你，付款前请先验货。"
+      },
+      {
+        "en": "That works for me: {price} for the {item}. Nice clean negotiation.",
+        "zh": "可以，{item} 就 {price}。这次谈得挺痛快。"
+      }
+    ],
+    "reject": [
+      {
+        "en": "{price} is too far from my floor for the {item}. I cannot go below {floor}; otherwise I would rather keep it.",
+        "zh": "{price} 离 {item} 的底价太远了。低于 {floor} 我宁可不卖。"
+      },
+      {
+        "en": "Sorry, {price} does not work. The {item} cost me {cost} and this condition is rare on campus.",
+        "zh": "抱歉，{price} 不行。{item} 当初花了 {cost}，这种成色校内不多。"
+      },
+      {
+        "en": "I have another buyer near my asking price, so {price} is not enough for the {item} right now.",
+        "zh": "还有别人接近我的标价，所以 {price} 现在还买不到 {item}。"
+      }
+    ],
+    "walk": [
+      {
+        "en": "I think we are too far apart on the {item}. Let us stop here rather than waste each other's time.",
+        "zh": "{item} 的价格差距太大了，我们就到这里，别浪费彼此时间。"
+      },
+      {
+        "en": "Thanks for the chat, but I will pass on the {item}. The gap is wider than my budget allows.",
+        "zh": "谢谢沟通，但 {item} 我先不要了，差价超出我的预算。"
+      },
+      {
+        "en": "No deal this time. If your price changes, message me again; otherwise good luck with the {item}.",
+        "zh": "这次就不成交了。如果你改价可以再联系我，否则祝你的 {item} 早日出手。"
+      }
+    ],
+    "final_deal": [
+      {
+        "en": "Final summary: the {item} changes hands at {price} after {round} rounds. Both sides left surplus on the table but reached a fair split.",
+        "zh": "最终摘要：{item} 在第 {round} 轮以 {price} 成交。双方都保留了一部分剩余，但分配是公平的。"
+      },
+      {
+        "en": "We closed the {item} at {price}. Fairness score is {fairness}/100, and the buyer saved {saved} against the opening ask.",
+        "zh": "{item} 以 {price} 成交。公平度 {fairness}/100，买家相对初始标价节省了 {saved}。"
+      }
+    ],
+    "smalltalk": [
+      {
+        "en": "I can show you the {item} near the east gate; bring a friend if you want a second opinion.",
+        "zh": "{item} 可以在东门附近看货，想找人帮忙看也可以带朋友。"
+      },
+      {
+        "en": "Payment by campus wallet or cash both work for me; what is easier for you?",
+        "zh": "校园卡转账或现金都可以，你哪种方便？"
+      }
+    ],
+    "privacy": [
+      {
+        "en": "Privacy note: names, phone numbers, addresses and student IDs are masked before any message is stored or shown.",
+        "zh": "隐私提示：姓名、电话、地址和学号在存储与展示前都会自动脱敏。"
+      }
+    ],
+    "strategy_tip": [
+      {
+        "en": "The Rubinstein equilibrium splits the surplus according to patience, while the Nash solution splits it evenly. Use both as reference points, not as commands.",
+        "zh": "Rubinstein 均衡按耐心程度分配剩余，纳什解则平均分配。把两者当作参考点，而不是必须执行的价格。"
+      },
+      {
+        "en": "Your walk-away price is the only number that truly protects you. Everything above it is a negotiation detail.",
+        "zh": "真正保护你的只有保留价（走开价），在它之上的都只是谈判细节。"
+      }
+    ]
+  }
+}

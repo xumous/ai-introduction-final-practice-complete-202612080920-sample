@@ -1,0 +1,3001 @@
+{
+  "meta": {
+    "note_en": "Statute knowledge graph: statutes, legal concepts, evidence types, and procedures. Generated from statutes.json and procedures.json.",
+    "note_zh": "法条知识图谱：法条、法律概念、证据类型与维权程序；由 statutes.json 与 procedures.json 生成，保证 id 一致。"
+  },
+  "nodes": [
+    {
+      "id": "labor_relationship",
+      "type": "concept",
+      "label_zh": "劳动关系",
+      "label_en": "Employment relationship",
+      "group": "labor"
+    },
+    {
+      "id": "written_contract",
+      "type": "concept",
+      "label_zh": "书面劳动合同",
+      "label_en": "Written labor contract",
+      "group": "labor"
+    },
+    {
+      "id": "double_wage",
+      "type": "concept",
+      "label_zh": "二倍工资",
+      "label_en": "Double wages",
+      "group": "labor"
+    },
+    {
+      "id": "probation",
+      "type": "concept",
+      "label_zh": "试用期",
+      "label_en": "Probation period",
+      "group": "labor"
+    },
+    {
+      "id": "wages",
+      "type": "concept",
+      "label_zh": "劳动报酬",
+      "label_en": "Wages",
+      "group": "labor"
+    },
+    {
+      "id": "overtime",
+      "type": "concept",
+      "label_zh": "加班费",
+      "label_en": "Overtime pay",
+      "group": "labor"
+    },
+    {
+      "id": "termination",
+      "type": "concept",
+      "label_zh": "解除劳动合同",
+      "label_en": "Termination",
+      "group": "labor"
+    },
+    {
+      "id": "unlawful_termination",
+      "type": "concept",
+      "label_zh": "违法解除",
+      "label_en": "Unlawful dismissal",
+      "group": "labor"
+    },
+    {
+      "id": "severance",
+      "type": "concept",
+      "label_zh": "经济补偿",
+      "label_en": "Economic compensation",
+      "group": "labor"
+    },
+    {
+      "id": "social_insurance",
+      "type": "concept",
+      "label_zh": "社会保险",
+      "label_en": "Social insurance",
+      "group": "labor"
+    },
+    {
+      "id": "deposit",
+      "type": "concept",
+      "label_zh": "押金与证件",
+      "label_en": "Deposit and documents",
+      "group": "labor"
+    },
+    {
+      "id": "arbitration",
+      "type": "concept",
+      "label_zh": "劳动仲裁",
+      "label_en": "Labor arbitration",
+      "group": "labor"
+    },
+    {
+      "id": "limitation",
+      "type": "concept",
+      "label_zh": "仲裁时效",
+      "label_en": "Arbitration limitation",
+      "group": "labor"
+    },
+    {
+      "id": "lease",
+      "type": "concept",
+      "label_zh": "房屋租赁合同",
+      "label_en": "Residential lease",
+      "group": "rental"
+    },
+    {
+      "id": "deposit_rental",
+      "type": "concept",
+      "label_zh": "租赁押金",
+      "label_en": "Rental deposit",
+      "group": "rental"
+    },
+    {
+      "id": "repair",
+      "type": "concept",
+      "label_zh": "维修义务",
+      "label_en": "Repair obligation",
+      "group": "rental"
+    },
+    {
+      "id": "safety",
+      "type": "concept",
+      "label_zh": "安全与健康",
+      "label_en": "Safety and health",
+      "group": "rental"
+    },
+    {
+      "id": "rent",
+      "type": "concept",
+      "label_zh": "租金",
+      "label_en": "Rent",
+      "group": "rental"
+    },
+    {
+      "id": "sale",
+      "type": "concept",
+      "label_zh": "买卖不破租赁",
+      "label_en": "Sale does not break lease",
+      "group": "rental"
+    },
+    {
+      "id": "termination_rental",
+      "type": "concept",
+      "label_zh": "租赁解除",
+      "label_en": "Lease termination",
+      "group": "rental"
+    },
+    {
+      "id": "limitation_civil",
+      "type": "concept",
+      "label_zh": "诉讼时效",
+      "label_en": "Civil limitation",
+      "group": "rental"
+    },
+    {
+      "id": "evidence",
+      "type": "concept",
+      "label_zh": "证据",
+      "label_en": "Evidence",
+      "group": "general"
+    },
+    {
+      "id": "demand_letter",
+      "type": "concept",
+      "label_zh": "催告函",
+      "label_en": "Demand letter",
+      "group": "general"
+    },
+    {
+      "id": "legal_aid",
+      "type": "concept",
+      "label_zh": "法律援助",
+      "label_en": "Legal aid",
+      "group": "general"
+    },
+    {
+      "id": "ev_contract",
+      "type": "evidence",
+      "label_zh": "劳动合同或入职登记表",
+      "label_en": "Labor contract / onboarding form",
+      "group": "labor"
+    },
+    {
+      "id": "ev_payslip",
+      "type": "evidence",
+      "label_zh": "工资条与工资明细",
+      "label_en": "Payslips and wage details",
+      "group": "labor"
+    },
+    {
+      "id": "ev_bank_statement",
+      "type": "evidence",
+      "label_zh": "显示工资入账的银行流水",
+      "label_en": "Bank statements showing salary",
+      "group": "labor"
+    },
+    {
+      "id": "ev_attendance",
+      "type": "evidence",
+      "label_zh": "考勤、排班与打卡记录",
+      "label_en": "Attendance, rosters, clock-in records",
+      "group": "labor"
+    },
+    {
+      "id": "ev_work_chat",
+      "type": "evidence",
+      "label_zh": "工作聊天、邮件与任务安排记录",
+      "label_en": "Work chats, emails, assignment records",
+      "group": "labor"
+    },
+    {
+      "id": "ev_id_badge",
+      "type": "evidence",
+      "label_zh": "工牌、门禁卡或办公账号",
+      "label_en": "Badge, access card, work account",
+      "group": "labor"
+    },
+    {
+      "id": "ev_social_insurance",
+      "type": "evidence",
+      "label_zh": "社会保险缴费记录",
+      "label_en": "Social insurance contribution records",
+      "group": "labor"
+    },
+    {
+      "id": "ev_termination_notice",
+      "type": "evidence",
+      "label_zh": "辞退通知或解除劳动合同通知",
+      "label_en": "Dismissal or termination notice",
+      "group": "labor"
+    },
+    {
+      "id": "ev_resignation_letter",
+      "type": "evidence",
+      "label_zh": "辞职信或被迫解除通知",
+      "label_en": "Resignation / forced-termination notice",
+      "group": "labor"
+    },
+    {
+      "id": "ev_payment_record",
+      "type": "evidence",
+      "label_zh": "租金与押金转账记录",
+      "label_en": "Rent and deposit transfer records",
+      "group": "rental"
+    },
+    {
+      "id": "ev_notice_letter",
+      "type": "evidence",
+      "label_zh": "催告函及送达凭证",
+      "label_en": "Demand letter and proof of service",
+      "group": "rental"
+    },
+    {
+      "id": "ev_arbitration_award",
+      "type": "evidence",
+      "label_zh": "仲裁受理通知或裁决书",
+      "label_en": "Arbitration acceptance notice or award",
+      "group": "labor"
+    },
+    {
+      "id": "ev_witness",
+      "type": "evidence",
+      "label_zh": "邻居或中介证言",
+      "label_en": "Neighbour or agent witness statement",
+      "group": "rental"
+    },
+    {
+      "id": "ev_medical_record",
+      "type": "evidence",
+      "label_zh": "医疗记录（如健康受影响）",
+      "label_en": "Medical records (if health was affected)",
+      "group": "rental"
+    },
+    {
+      "id": "ev_lease_contract",
+      "type": "evidence",
+      "label_zh": "租赁合同",
+      "label_en": "Lease contract",
+      "group": "rental"
+    },
+    {
+      "id": "ev_deposit_receipt",
+      "type": "evidence",
+      "label_zh": "押金收据",
+      "label_en": "Deposit receipt",
+      "group": "rental"
+    },
+    {
+      "id": "ev_handover_list",
+      "type": "evidence",
+      "label_zh": "入住或退租交接清单",
+      "label_en": "Move-in / move-out handover list",
+      "group": "rental"
+    },
+    {
+      "id": "ev_photos",
+      "type": "evidence",
+      "label_zh": "房屋照片或视频",
+      "label_en": "Photos or videos of the property",
+      "group": "rental"
+    },
+    {
+      "id": "ev_chat_records",
+      "type": "evidence",
+      "label_zh": "与房东的聊天记录",
+      "label_en": "Chat records with the landlord",
+      "group": "rental"
+    },
+    {
+      "id": "ev_repair_request",
+      "type": "evidence",
+      "label_zh": "报修记录",
+      "label_en": "Repair requests",
+      "group": "rental"
+    },
+    {
+      "id": "ev_repair_invoice",
+      "type": "evidence",
+      "label_zh": "维修发票与付款凭证",
+      "label_en": "Repair invoices and payment proof",
+      "group": "rental"
+    },
+    {
+      "id": "ev_utility_bills",
+      "type": "evidence",
+      "label_zh": "水电燃气账单",
+      "label_en": "Utility bills",
+      "group": "rental"
+    },
+    {
+      "id": "ev_property_cert",
+      "type": "evidence",
+      "label_zh": "产权或交易信息",
+      "label_en": "Ownership or transaction information",
+      "group": "rental"
+    },
+    {
+      "id": "proc_labor_arbitration",
+      "type": "procedure",
+      "label_zh": "劳动仲裁（前置程序）",
+      "label_en": "Labor arbitration (mandatory first step)",
+      "group": "labor"
+    },
+    {
+      "id": "proc_labor_litigation",
+      "type": "procedure",
+      "label_zh": "劳动诉讼（仲裁之后）",
+      "label_en": "Labor litigation (after arbitration)",
+      "group": "labor"
+    },
+    {
+      "id": "proc_rental_negotiation",
+      "type": "procedure",
+      "label_zh": "协商与调解",
+      "label_en": "Negotiation and mediation",
+      "group": "rental"
+    },
+    {
+      "id": "proc_rental_litigation",
+      "type": "procedure",
+      "label_zh": "民事诉讼",
+      "label_en": "Civil litigation",
+      "group": "rental"
+    },
+    {
+      "id": "lcl_7",
+      "type": "statute",
+      "label_zh": "劳动合同法·第七条",
+      "label_en": "Labor Contract Law of the PRC, 第七条",
+      "law": "劳动合同法",
+      "article": "第七条",
+      "priority": 5,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_10",
+      "type": "statute",
+      "label_zh": "劳动合同法·第十条",
+      "label_en": "Labor Contract Law of the PRC, 第十条",
+      "law": "劳动合同法",
+      "article": "第十条",
+      "priority": 9,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_14",
+      "type": "statute",
+      "label_zh": "劳动合同法·第十四条",
+      "label_en": "Labor Contract Law of the PRC, 第十四条",
+      "law": "劳动合同法",
+      "article": "第十四条",
+      "priority": 6,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_19",
+      "type": "statute",
+      "label_zh": "劳动合同法·第十九条",
+      "label_en": "Labor Contract Law of the PRC, 第十九条",
+      "law": "劳动合同法",
+      "article": "第十九条",
+      "priority": 8,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_20",
+      "type": "statute",
+      "label_zh": "劳动合同法·第二十条",
+      "label_en": "Labor Contract Law of the PRC, 第二十条",
+      "law": "劳动合同法",
+      "article": "第二十条",
+      "priority": 8,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_21",
+      "type": "statute",
+      "label_zh": "劳动合同法·第二十一条",
+      "label_en": "Labor Contract Law of the PRC, 第二十一条",
+      "law": "劳动合同法",
+      "article": "第二十一条",
+      "priority": 7,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_30",
+      "type": "statute",
+      "label_zh": "劳动合同法·第三十条",
+      "label_en": "Labor Contract Law of the PRC, 第三十条",
+      "law": "劳动合同法",
+      "article": "第三十条",
+      "priority": 10,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_31",
+      "type": "statute",
+      "label_zh": "劳动合同法·第三十一条",
+      "label_en": "Labor Contract Law of the PRC, 第三十一条",
+      "law": "劳动合同法",
+      "article": "第三十一条",
+      "priority": 9,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_38",
+      "type": "statute",
+      "label_zh": "劳动合同法·第三十八条",
+      "label_en": "Labor Contract Law of the PRC, 第三十八条",
+      "law": "劳动合同法",
+      "article": "第三十八条",
+      "priority": 9,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_40",
+      "type": "statute",
+      "label_zh": "劳动合同法·第四十条",
+      "label_en": "Labor Contract Law of the PRC, 第四十条",
+      "law": "劳动合同法",
+      "article": "第四十条",
+      "priority": 8,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_46",
+      "type": "statute",
+      "label_zh": "劳动合同法·第四十六条",
+      "label_en": "Labor Contract Law of the PRC, 第四十六条",
+      "law": "劳动合同法",
+      "article": "第四十六条",
+      "priority": 8,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_47",
+      "type": "statute",
+      "label_zh": "劳动合同法·第四十七条",
+      "label_en": "Labor Contract Law of the PRC, 第四十七条",
+      "law": "劳动合同法",
+      "article": "第四十七条",
+      "priority": 8,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_48",
+      "type": "statute",
+      "label_zh": "劳动合同法·第四十八条",
+      "label_en": "Labor Contract Law of the PRC, 第四十八条",
+      "law": "劳动合同法",
+      "article": "第四十八条",
+      "priority": 9,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_82",
+      "type": "statute",
+      "label_zh": "劳动合同法·第八十二条",
+      "label_en": "Labor Contract Law of the PRC, 第八十二条",
+      "law": "劳动合同法",
+      "article": "第八十二条",
+      "priority": 10,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_84",
+      "type": "statute",
+      "label_zh": "劳动合同法·第八十四条",
+      "label_en": "Labor Contract Law of the PRC, 第八十四条",
+      "law": "劳动合同法",
+      "article": "第八十四条",
+      "priority": 9,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_85",
+      "type": "statute",
+      "label_zh": "劳动合同法·第八十五条",
+      "label_en": "Labor Contract Law of the PRC, 第八十五条",
+      "law": "劳动合同法",
+      "article": "第八十五条",
+      "priority": 9,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lcl_87",
+      "type": "statute",
+      "label_zh": "劳动合同法·第八十七条",
+      "label_en": "Labor Contract Law of the PRC, 第八十七条",
+      "law": "劳动合同法",
+      "article": "第八十七条",
+      "priority": 10,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lab_3",
+      "type": "statute",
+      "label_zh": "劳动法·第三条",
+      "label_en": "Labor Law of the PRC, 第三条",
+      "law": "劳动法",
+      "article": "第三条",
+      "priority": 4,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lab_36",
+      "type": "statute",
+      "label_zh": "劳动法·第三十六条",
+      "label_en": "Labor Law of the PRC, 第三十六条",
+      "law": "劳动法",
+      "article": "第三十六条",
+      "priority": 7,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lab_44",
+      "type": "statute",
+      "label_zh": "劳动法·第四十四条",
+      "label_en": "Labor Law of the PRC, 第四十四条",
+      "law": "劳动法",
+      "article": "第四十四条",
+      "priority": 9,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lab_50",
+      "type": "statute",
+      "label_zh": "劳动法·第五十条",
+      "label_en": "Labor Law of the PRC, 第五十条",
+      "law": "劳动法",
+      "article": "第五十条",
+      "priority": 8,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "lab_79",
+      "type": "statute",
+      "label_zh": "劳动法·第七十九条",
+      "label_en": "Labor Law of the PRC, 第七十九条",
+      "law": "劳动法",
+      "article": "第七十九条",
+      "priority": 6,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "ldc_2",
+      "type": "statute",
+      "label_zh": "劳动争议调解仲裁法·第二条",
+      "label_en": "Labor Dispute Mediation and Arbitration Law of the PRC, 第二条",
+      "law": "劳动争议调解仲裁法",
+      "article": "第二条",
+      "priority": 5,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "ldc_5",
+      "type": "statute",
+      "label_zh": "劳动争议调解仲裁法·第五条",
+      "label_en": "Labor Dispute Mediation and Arbitration Law of the PRC, 第五条",
+      "law": "劳动争议调解仲裁法",
+      "article": "第五条",
+      "priority": 6,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "ldc_6",
+      "type": "statute",
+      "label_zh": "劳动争议调解仲裁法·第六条",
+      "label_en": "Labor Dispute Mediation and Arbitration Law of the PRC, 第六条",
+      "law": "劳动争议调解仲裁法",
+      "article": "第六条",
+      "priority": 7,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "ldc_27",
+      "type": "statute",
+      "label_zh": "劳动争议调解仲裁法·第二十七条",
+      "label_en": "Labor Dispute Mediation and Arbitration Law of the PRC, 第二十七条",
+      "law": "劳动争议调解仲裁法",
+      "article": "第二十七条",
+      "priority": 10,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "ldc_43",
+      "type": "statute",
+      "label_zh": "劳动争议调解仲裁法·第四十三条",
+      "label_en": "Labor Dispute Mediation and Arbitration Law of the PRC, 第四十三条",
+      "law": "劳动争议调解仲裁法",
+      "article": "第四十三条",
+      "priority": 6,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "ldc_47",
+      "type": "statute",
+      "label_zh": "劳动争议调解仲裁法·第四十七条",
+      "label_en": "Labor Dispute Mediation and Arbitration Law of the PRC, 第四十七条",
+      "law": "劳动争议调解仲裁法",
+      "article": "第四十七条",
+      "priority": 7,
+      "dispute_types": [
+        "labor"
+      ]
+    },
+    {
+      "id": "civ_188",
+      "type": "statute",
+      "label_zh": "民法典·第一百八十八条",
+      "label_en": "Civil Code of the PRC, 第一百八十八条",
+      "law": "民法典",
+      "article": "第一百八十八条",
+      "priority": 8,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_509",
+      "type": "statute",
+      "label_zh": "民法典·第五百零九条",
+      "label_en": "Civil Code of the PRC, 第五百零九条",
+      "law": "民法典",
+      "article": "第五百零九条",
+      "priority": 5,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_563",
+      "type": "statute",
+      "label_zh": "民法典·第五百六十三条",
+      "label_en": "Civil Code of the PRC, 第五百六十三条",
+      "law": "民法典",
+      "article": "第五百六十三条",
+      "priority": 7,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_566",
+      "type": "statute",
+      "label_zh": "民法典·第五百六十六条",
+      "label_en": "Civil Code of the PRC, 第五百六十六条",
+      "law": "民法典",
+      "article": "第五百六十六条",
+      "priority": 7,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_577",
+      "type": "statute",
+      "label_zh": "民法典·第五百七十七条",
+      "label_en": "Civil Code of the PRC, 第五百七十七条",
+      "law": "民法典",
+      "article": "第五百七十七条",
+      "priority": 8,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_585",
+      "type": "statute",
+      "label_zh": "民法典·第五百八十五条",
+      "label_en": "Civil Code of the PRC, 第五百八十五条",
+      "law": "民法典",
+      "article": "第五百八十五条",
+      "priority": 7,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_703",
+      "type": "statute",
+      "label_zh": "民法典·第七百零三条",
+      "label_en": "Civil Code of the PRC, 第七百零三条",
+      "law": "民法典",
+      "article": "第七百零三条",
+      "priority": 4,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_707",
+      "type": "statute",
+      "label_zh": "民法典·第七百零七条",
+      "label_en": "Civil Code of the PRC, 第七百零七条",
+      "law": "民法典",
+      "article": "第七百零七条",
+      "priority": 8,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_708",
+      "type": "statute",
+      "label_zh": "民法典·第七百零八条",
+      "label_en": "Civil Code of the PRC, 第七百零八条",
+      "law": "民法典",
+      "article": "第七百零八条",
+      "priority": 7,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_712",
+      "type": "statute",
+      "label_zh": "民法典·第七百一十二条",
+      "label_en": "Civil Code of the PRC, 第七百一十二条",
+      "law": "民法典",
+      "article": "第七百一十二条",
+      "priority": 9,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_713",
+      "type": "statute",
+      "label_zh": "民法典·第七百一十三条",
+      "label_en": "Civil Code of the PRC, 第七百一十三条",
+      "law": "民法典",
+      "article": "第七百一十三条",
+      "priority": 9,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_721",
+      "type": "statute",
+      "label_zh": "民法典·第七百二十一条",
+      "label_en": "Civil Code of the PRC, 第七百二十一条",
+      "law": "民法典",
+      "article": "第七百二十一条",
+      "priority": 6,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_722",
+      "type": "statute",
+      "label_zh": "民法典·第七百二十二条",
+      "label_en": "Civil Code of the PRC, 第七百二十二条",
+      "law": "民法典",
+      "article": "第七百二十二条",
+      "priority": 7,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_724",
+      "type": "statute",
+      "label_zh": "民法典·第七百二十四条",
+      "label_en": "Civil Code of the PRC, 第七百二十四条",
+      "law": "民法典",
+      "article": "第七百二十四条",
+      "priority": 8,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_725",
+      "type": "statute",
+      "label_zh": "民法典·第七百二十五条",
+      "label_en": "Civil Code of the PRC, 第七百二十五条",
+      "law": "民法典",
+      "article": "第七百二十五条",
+      "priority": 9,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_726",
+      "type": "statute",
+      "label_zh": "民法典·第七百二十六条",
+      "label_en": "Civil Code of the PRC, 第七百二十六条",
+      "law": "民法典",
+      "article": "第七百二十六条",
+      "priority": 7,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_729",
+      "type": "statute",
+      "label_zh": "民法典·第七百二十九条",
+      "label_en": "Civil Code of the PRC, 第七百二十九条",
+      "law": "民法典",
+      "article": "第七百二十九条",
+      "priority": 7,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_731",
+      "type": "statute",
+      "label_zh": "民法典·第七百三十一条",
+      "label_en": "Civil Code of the PRC, 第七百三十一条",
+      "law": "民法典",
+      "article": "第七百三十一条",
+      "priority": 10,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_733",
+      "type": "statute",
+      "label_zh": "民法典·第七百三十三条",
+      "label_en": "Civil Code of the PRC, 第七百三十三条",
+      "law": "民法典",
+      "article": "第七百三十三条",
+      "priority": 10,
+      "dispute_types": [
+        "rental"
+      ]
+    },
+    {
+      "id": "civ_734",
+      "type": "statute",
+      "label_zh": "民法典·第七百三十四条",
+      "label_en": "Civil Code of the PRC, 第七百三十四条",
+      "law": "民法典",
+      "article": "第七百三十四条",
+      "priority": 6,
+      "dispute_types": [
+        "rental"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "lcl_7",
+      "target": "labor_relationship",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_7",
+      "target": "written_contract",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_7",
+      "target": "double_wage",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_7",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_7",
+      "target": "ev_work_chat",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_7",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_7",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_10",
+      "target": "written_contract",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_10",
+      "target": "double_wage",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_10",
+      "target": "ev_work_chat",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_10",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_10",
+      "target": "ev_id_badge",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_10",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_10",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_14",
+      "target": "written_contract",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_14",
+      "target": "double_wage",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_14",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_14",
+      "target": "ev_social_insurance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_14",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_14",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_19",
+      "target": "probation",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_19",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_19",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_19",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_19",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_20",
+      "target": "probation",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_20",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_20",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_20",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_20",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_20",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_21",
+      "target": "probation",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_21",
+      "target": "termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_21",
+      "target": "unlawful_termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_21",
+      "target": "ev_termination_notice",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_21",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_21",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_21",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_30",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_30",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_30",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_30",
+      "target": "ev_attendance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_30",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_30",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_31",
+      "target": "overtime",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_31",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_31",
+      "target": "ev_attendance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_31",
+      "target": "ev_work_chat",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_31",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_31",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_31",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_38",
+      "target": "termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_38",
+      "target": "unlawful_termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_38",
+      "target": "social_insurance",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_38",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_38",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_38",
+      "target": "ev_social_insurance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_38",
+      "target": "ev_resignation_letter",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_38",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_38",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_40",
+      "target": "termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_40",
+      "target": "unlawful_termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_40",
+      "target": "severance",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_40",
+      "target": "ev_termination_notice",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_40",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_40",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_40",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_46",
+      "target": "severance",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_46",
+      "target": "termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_46",
+      "target": "unlawful_termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_46",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_46",
+      "target": "ev_termination_notice",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_46",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_46",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_46",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_47",
+      "target": "severance",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_47",
+      "target": "ev_social_insurance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_47",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_47",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_47",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_48",
+      "target": "termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_48",
+      "target": "unlawful_termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_48",
+      "target": "ev_termination_notice",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_48",
+      "target": "ev_work_chat",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_48",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_48",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_82",
+      "target": "written_contract",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_82",
+      "target": "double_wage",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_82",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_82",
+      "target": "ev_work_chat",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_82",
+      "target": "ev_attendance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_82",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_82",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_84",
+      "target": "deposit",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_84",
+      "target": "ev_payment_record",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_84",
+      "target": "ev_work_chat",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_84",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_84",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_85",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_85",
+      "target": "overtime",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_85",
+      "target": "severance",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_85",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_85",
+      "target": "ev_attendance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_85",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_85",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_85",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lcl_87",
+      "target": "termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_87",
+      "target": "unlawful_termination",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_87",
+      "target": "ev_termination_notice",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_87",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_87",
+      "target": "ev_social_insurance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lcl_87",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lcl_87",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lab_3",
+      "target": "labor_relationship",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lab_3",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lab_3",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lab_3",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lab_36",
+      "target": "overtime",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lab_36",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lab_36",
+      "target": "ev_attendance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lab_36",
+      "target": "ev_work_chat",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lab_36",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lab_36",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lab_44",
+      "target": "overtime",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lab_44",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lab_44",
+      "target": "ev_attendance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lab_44",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lab_44",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lab_44",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lab_50",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lab_50",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lab_50",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lab_50",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lab_50",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "lab_79",
+      "target": "labor_relationship",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lab_79",
+      "target": "arbitration",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "lab_79",
+      "target": "ev_notice_letter",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "lab_79",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "lab_79",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "ldc_2",
+      "target": "labor_relationship",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_2",
+      "target": "arbitration",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_2",
+      "target": "ev_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "ldc_2",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "ldc_2",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "ldc_5",
+      "target": "labor_relationship",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_5",
+      "target": "arbitration",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_5",
+      "target": "ev_notice_letter",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "ldc_5",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "ldc_5",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "ldc_6",
+      "target": "labor_relationship",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_6",
+      "target": "ev_work_chat",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "ldc_6",
+      "target": "ev_attendance",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "ldc_6",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "ldc_6",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "ldc_27",
+      "target": "labor_relationship",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_27",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_27",
+      "target": "limitation",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_27",
+      "target": "arbitration",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_27",
+      "target": "ev_notice_letter",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "ldc_27",
+      "target": "ev_work_chat",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "ldc_27",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "ldc_27",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "ldc_43",
+      "target": "labor_relationship",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_43",
+      "target": "arbitration",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_43",
+      "target": "ev_arbitration_award",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "ldc_43",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "ldc_43",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "ldc_47",
+      "target": "wages",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_47",
+      "target": "overtime",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_47",
+      "target": "social_insurance",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_47",
+      "target": "arbitration",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "ldc_47",
+      "target": "ev_payslip",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "ldc_47",
+      "target": "ev_arbitration_award",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "ldc_47",
+      "target": "proc_labor_arbitration",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "ldc_47",
+      "target": "proc_labor_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_188",
+      "target": "lease",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_188",
+      "target": "limitation_civil",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_188",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_188",
+      "target": "ev_notice_letter",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_188",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_188",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_509",
+      "target": "lease",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_509",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_509",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_509",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_509",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_563",
+      "target": "termination_rental",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_563",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_563",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_563",
+      "target": "ev_notice_letter",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_563",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_563",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_566",
+      "target": "termination_rental",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_566",
+      "target": "deposit_rental",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_566",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_566",
+      "target": "ev_handover_list",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_566",
+      "target": "ev_payment_record",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_566",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_566",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_577",
+      "target": "termination_rental",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_577",
+      "target": "repair",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_577",
+      "target": "deposit_rental",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_577",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_577",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_577",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_577",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_585",
+      "target": "termination_rental",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_585",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_585",
+      "target": "ev_payment_record",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_585",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_585",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_703",
+      "target": "lease",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_703",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_703",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_703",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_707",
+      "target": "lease",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_707",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_707",
+      "target": "ev_payment_record",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_707",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_707",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_708",
+      "target": "repair",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_708",
+      "target": "safety",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_708",
+      "target": "lease",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_708",
+      "target": "ev_photos",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_708",
+      "target": "ev_repair_request",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_708",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_708",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_712",
+      "target": "repair",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_712",
+      "target": "ev_repair_request",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_712",
+      "target": "ev_photos",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_712",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_712",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_712",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_713",
+      "target": "repair",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_713",
+      "target": "ev_repair_request",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_713",
+      "target": "ev_repair_invoice",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_713",
+      "target": "ev_photos",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_713",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_713",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_721",
+      "target": "rent",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_721",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_721",
+      "target": "ev_payment_record",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_721",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_721",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_722",
+      "target": "rent",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_722",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_722",
+      "target": "ev_payment_record",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_722",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_722",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_722",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_724",
+      "target": "safety",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_724",
+      "target": "lease",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_724",
+      "target": "termination_rental",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_724",
+      "target": "ev_photos",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_724",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_724",
+      "target": "ev_property_cert",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_724",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_724",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_725",
+      "target": "sale",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_725",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_725",
+      "target": "ev_property_cert",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_725",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_725",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_725",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_726",
+      "target": "sale",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_726",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_726",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_726",
+      "target": "ev_property_cert",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_726",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_726",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_729",
+      "target": "safety",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_729",
+      "target": "lease",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_729",
+      "target": "termination_rental",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_729",
+      "target": "ev_photos",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_729",
+      "target": "ev_repair_request",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_729",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_729",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_731",
+      "target": "safety",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_731",
+      "target": "lease",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_731",
+      "target": "ev_photos",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_731",
+      "target": "ev_repair_request",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_731",
+      "target": "ev_medical_record",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_731",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_731",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_733",
+      "target": "deposit_rental",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_733",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_733",
+      "target": "ev_handover_list",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_733",
+      "target": "ev_photos",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_733",
+      "target": "ev_payment_record",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_733",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_733",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "civ_734",
+      "target": "lease",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_734",
+      "target": "rent",
+      "relation": "addresses",
+      "weight": 1.0
+    },
+    {
+      "source": "civ_734",
+      "target": "ev_lease_contract",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_734",
+      "target": "ev_payment_record",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_734",
+      "target": "ev_chat_records",
+      "relation": "requires",
+      "weight": 0.8
+    },
+    {
+      "source": "civ_734",
+      "target": "proc_rental_negotiation",
+      "relation": "enforced_through",
+      "weight": 0.7
+    },
+    {
+      "source": "civ_734",
+      "target": "proc_rental_litigation",
+      "relation": "enforced_through",
+      "weight": 0.5
+    },
+    {
+      "source": "written_contract",
+      "target": "labor_relationship",
+      "relation": "establishes",
+      "weight": 1.0
+    },
+    {
+      "source": "double_wage",
+      "target": "written_contract",
+      "relation": "remedy_for",
+      "weight": 1.0
+    },
+    {
+      "source": "probation",
+      "target": "labor_relationship",
+      "relation": "part_of",
+      "weight": 1.0
+    },
+    {
+      "source": "wages",
+      "target": "labor_relationship",
+      "relation": "core_right",
+      "weight": 1.0
+    },
+    {
+      "source": "overtime",
+      "target": "wages",
+      "relation": "calculation_of",
+      "weight": 1.0
+    },
+    {
+      "source": "termination",
+      "target": "labor_relationship",
+      "relation": "ends",
+      "weight": 1.0
+    },
+    {
+      "source": "unlawful_termination",
+      "target": "termination",
+      "relation": "type_of",
+      "weight": 1.0
+    },
+    {
+      "source": "severance",
+      "target": "termination",
+      "relation": "consequence_of",
+      "weight": 1.0
+    },
+    {
+      "source": "social_insurance",
+      "target": "labor_relationship",
+      "relation": "part_of",
+      "weight": 1.0
+    },
+    {
+      "source": "deposit",
+      "target": "labor_relationship",
+      "relation": "prohibited_practice",
+      "weight": 1.0
+    },
+    {
+      "source": "limitation",
+      "target": "arbitration",
+      "relation": "constrains",
+      "weight": 1.0
+    },
+    {
+      "source": "lease",
+      "target": "rent",
+      "relation": "defines",
+      "weight": 1.0
+    },
+    {
+      "source": "deposit_rental",
+      "target": "lease",
+      "relation": "security_under",
+      "weight": 1.0
+    },
+    {
+      "source": "repair",
+      "target": "lease",
+      "relation": "obligation_under",
+      "weight": 1.0
+    },
+    {
+      "source": "safety",
+      "target": "lease",
+      "relation": "obligation_under",
+      "weight": 1.0
+    },
+    {
+      "source": "sale",
+      "target": "lease",
+      "relation": "protects",
+      "weight": 1.0
+    },
+    {
+      "source": "termination_rental",
+      "target": "lease",
+      "relation": "ends",
+      "weight": 1.0
+    },
+    {
+      "source": "limitation_civil",
+      "target": "demand_letter",
+      "relation": "constrains",
+      "weight": 1.0
+    },
+    {
+      "source": "evidence",
+      "target": "arbitration",
+      "relation": "required_for",
+      "weight": 1.0
+    },
+    {
+      "source": "demand_letter",
+      "target": "arbitration",
+      "relation": "precedes",
+      "weight": 1.0
+    },
+    {
+      "source": "demand_letter",
+      "target": "termination_rental",
+      "relation": "precedes",
+      "weight": 1.0
+    },
+    {
+      "source": "legal_aid",
+      "target": "arbitration",
+      "relation": "assists",
+      "weight": 1.0
+    },
+    {
+      "source": "legal_aid",
+      "target": "demand_letter",
+      "relation": "assists",
+      "weight": 1.0
+    },
+    {
+      "source": "lcl_10",
+      "target": "lcl_82",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "lcl_82",
+      "target": "lcl_10",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "lcl_48",
+      "target": "lcl_87",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "lcl_87",
+      "target": "lcl_47",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "lcl_46",
+      "target": "lcl_47",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "lcl_38",
+      "target": "lcl_46",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "lcl_40",
+      "target": "lcl_46",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "lcl_30",
+      "target": "lcl_85",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "lcl_31",
+      "target": "lab_44",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "lab_36",
+      "target": "lab_44",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "ldc_27",
+      "target": "lcl_30",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "ldc_5",
+      "target": "lab_79",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "ldc_6",
+      "target": "ldc_43",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "ldc_47",
+      "target": "lab_79",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "civ_712",
+      "target": "civ_713",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "civ_713",
+      "target": "civ_708",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "civ_725",
+      "target": "civ_726",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "civ_731",
+      "target": "civ_724",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "civ_733",
+      "target": "civ_566",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "civ_563",
+      "target": "civ_566",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "civ_188",
+      "target": "civ_577",
+      "relation": "cross_reference",
+      "weight": 0.6
+    },
+    {
+      "source": "civ_509",
+      "target": "civ_577",
+      "relation": "cross_reference",
+      "weight": 0.6
+    }
+  ]
+}
